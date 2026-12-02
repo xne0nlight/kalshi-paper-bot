@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.51,
+   "mark_price": 0.53,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -186,7 +186,7 @@
    "opened_ts": 1796235326,
    "close_ts": 1796364000.0,
    "score": 0.3495,
-   "mark_price": 0.84,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -203,7 +203,7 @@
    "opened_ts": 1796238926,
    "close_ts": 1796367600.0,
    "score": 0.4604,
-   "mark_price": 0.89,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -220,7 +220,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.75,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -243,7 +243,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796364000.0,
    "score": 0.3491,
-   "mark_price": 0.83,
+   "mark_price": 0.84,
    "shadow": {}
   },
   {
@@ -277,7 +277,7 @@
    "opened_ts": 1796241629,
    "close_ts": 1796371200.0,
    "score": 0.469,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -311,7 +311,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -345,8 +345,29 @@
    "opened_ts": 1796246126,
    "close_ts": 1796335200.0,
    "score": 0.4408,
-   "mark_price": 0.86,
-   "shadow": {}
+   "mark_price": 0.42,
+   "shadow": {
+    "10": {
+     "ts": 1796247926,
+     "bid": 0.42,
+     "proceeds": 1.2
+    },
+    "15": {
+     "ts": 1796247926,
+     "bid": 0.42,
+     "proceeds": 1.2
+    },
+    "20": {
+     "ts": 1796247926,
+     "bid": 0.42,
+     "proceeds": 1.2
+    },
+    "30": {
+     "ts": 1796247926,
+     "bid": 0.42,
+     "proceeds": 1.2
+    }
+   }
   }
  ],
  "closed_positions": [
@@ -24792,18 +24813,23 @@
    1796247026,
    94.442,
    89.752
+  ],
+  [
+   1796247926,
+   94.442,
+   89.372
   ]
  ],
  "last_run": {
-  "ts": 1796247026,
+  "ts": 1796247926,
   "error": null,
   "markets_scanned": 3881,
-  "candidates": 32,
+  "candidates": 36,
   "rejections": {
-   "too little volume": 3754,
-   "no favorite in 80-95c band": 85,
-   "spread too wide": 8,
-   "nothing for sale at the ask": 2
+   "too little volume": 3739,
+   "no favorite in 80-95c band": 94,
+   "spread too wide": 11,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -24812,72 +24838,72 @@
    {
     "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 32.49,
-    "volume_24h": 4482.49,
-    "score": 0.5984
+    "price": 0.9,
+    "hours_to_close": 32.24,
+    "volume_24h": 4492.49,
+    "score": 0.5789
    },
    {
     "label": "Will it rain in College Station on Dec 3, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 1277.01,
-    "score": 0.5775
+    "score": 0.5779
    },
    {
     "label": "Will the 7Y U.S. Treasury yield be above 5.06% on Dec 3, 2026? \u2014 5.07% or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.99,
-    "volume_24h": 911.0,
-    "score": 0.5744
+    "hours_to_close": 22.74,
+    "volume_24h": 912.0,
+    "score": 0.5751
    },
    {
-    "label": "Will it rain in New Orleans on Dec 3, 2026?",
-    "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 32.49,
-    "volume_24h": 7034.0,
-    "score": 0.5631
+    "label": "Will the 10Y U.S. Treasury yield be above 5.14% on Dec 3, 2026? \u2014 5.15% or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 22.74,
+    "volume_24h": 1191.0,
+    "score": 0.5738
    },
    {
     "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 32.49,
-    "volume_24h": 498.84,
-    "score": 0.557
+    "hours_to_close": 32.24,
+    "volume_24h": 546.67,
+    "score": 0.5603
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 21.74,
+    "volume_24h": 261.84,
+    "score": 0.5472
    },
    {
     "label": "Will the WTI crude oil settlement price be above 89.49 USD/Bbl on Dec 3, 2026? \u2014 Above $89.49",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 21.99,
+    "hours_to_close": 21.74,
     "volume_24h": 1011.77,
-    "score": 0.5404
+    "score": 0.5411
    },
    {
-    "label": "Will the maximum temperature be 45-46\u00b0 on Dec 3, 2026? \u2014 45\u00b0 to 46\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.49,
-    "volume_24h": 382.11,
-    "score": 0.5356
-   },
-   {
-    "label": "Will it rain in Tampa on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.86,
-    "hours_to_close": 31.49,
-    "volume_24h": 2918.93,
-    "score": 0.5259
+    "label": "Will the WTI crude oil settlement price be above 85.49 USD/Bbl on Dec 3, 2026? \u2014 Above $85.49",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 21.74,
+    "volume_24h": 506.21,
+    "score": 0.5386
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 5
   },
-  "watch_added": 0,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 41
  },

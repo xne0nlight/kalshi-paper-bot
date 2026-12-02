@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 53.372,
- "fees_paid": 10.47,
+ "cash": 48.042,
+ "fees_paid": 10.52,
  "peak_equity": 109.65,
  "day": "2026-12-02",
  "day_start_equity": 88.812,
- "next_id": 418,
+ "next_id": 419,
  "open_positions": [
   {
    "id": 409,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -112,7 +112,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360400.0,
    "score": 0.4832,
-   "mark_price": 0.88,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -181,6 +181,23 @@
    "close_ts": 1796364000.0,
    "score": 0.3495,
    "mark_price": 0.81,
+   "shadow": {}
+  },
+  {
+   "id": 418,
+   "ticker": "KXHIGHTSATX-26DEC03-T78",
+   "event_ticker": "KXHIGHTSATX-26DEC03",
+   "series": "KXHIGHTSATX",
+   "label": "Will the maximum temperature be <78\u00b0 on Dec 3, 2026? \u2014 77\u00b0 or below",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.88,
+   "fee": 0.05,
+   "cost": 5.33,
+   "opened_ts": 1796238926,
+   "close_ts": 1796367600.0,
+   "score": 0.4604,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -24577,90 +24594,97 @@
    1796238030,
    94.442,
    90.902
+  ],
+  [
+   1796238926,
+   94.442,
+   90.562
   ]
  ],
  "last_run": {
-  "ts": 1796238030,
+  "ts": 1796238926,
   "error": null,
   "markets_scanned": 690,
   "candidates": 15,
   "rejections": {
-   "too little volume": 613,
-   "no favorite in 80-95c band": 51,
-   "spread too wide": 10,
+   "too little volume": 608,
+   "no favorite in 80-95c band": 53,
+   "spread too wide": 13,
    "nothing for sale at the ask": 1
   },
-  "opened": [],
+  "opened": [
+   418
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 33.73,
+    "volume_24h": 19117.99,
+    "score": 0.6229
+   },
+   {
     "label": "FK Pohronie wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 20.99,
-    "volume_24h": 16113.41,
-    "score": 0.6178
+    "hours_to_close": 20.74,
+    "volume_24h": 14488.15,
+    "score": 0.6185
    },
    {
     "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 34.99,
-    "volume_24h": 3952.27,
-    "score": 0.611
-   },
-   {
-    "label": "Will it rain in Lexington on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 33.99,
-    "volume_24h": 3432.32,
-    "score": 0.5877
-   },
-   {
-    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 33.97,
-    "volume_24h": 19242.32,
-    "score": 0.5825
-   },
-   {
-    "label": "Will it rain in Tampa on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 33.99,
-    "volume_24h": 2554.65,
-    "score": 0.5481
-   },
-   {
-    "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 34.99,
-    "volume_24h": 371.11,
-    "score": 0.514
+    "hours_to_close": 34.74,
+    "volume_24h": 4462.09,
+    "score": 0.6153
    },
    {
     "label": "Will it rain in College Station on Dec 3, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 34.99,
-    "volume_24h": 513.01,
-    "score": 0.5046
+    "hours_to_close": 34.74,
+    "volume_24h": 1067.01,
+    "score": 0.5787
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 24.24,
+    "volume_24h": 568.46,
+    "score": 0.5661
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 3, 2026?",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 33.74,
+    "volume_24h": 2768.26,
+    "score": 0.521
+   },
+   {
+    "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 34.74,
+    "volume_24h": 372.11,
+    "score": 0.5144
    },
    {
     "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 34.99,
-    "volume_24h": 375.61,
-    "score": 0.4844
+    "hours_to_close": 34.74,
+    "volume_24h": 379.76,
+    "score": 0.4851
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 2
+   "tracked only (below bet price floor)": 1
   },
   "watch_added": 2,
   "watch_graded": 0,

@@ -23,7 +23,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796313600.0,
    "score": 0.6489,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.52,
+   "mark_price": 0.48,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -129,7 +129,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.5207,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -180,7 +180,7 @@
    "opened_ts": 1796235326,
    "close_ts": 1796364000.0,
    "score": 0.3495,
-   "mark_price": 0.83,
+   "mark_price": 0.81,
    "shadow": {}
   }
  ],
@@ -24572,18 +24572,23 @@
    1796237125,
    94.442,
    91.282
+  ],
+  [
+   1796238030,
+   94.442,
+   90.902
   ]
  ],
  "last_run": {
-  "ts": 1796237125,
+  "ts": 1796238030,
   "error": null,
-  "markets_scanned": 580,
-  "candidates": 13,
+  "markets_scanned": 690,
+  "candidates": 15,
   "rejections": {
-   "too little volume": 508,
-   "no favorite in 80-95c band": 48,
+   "too little volume": 613,
+   "no favorite in 80-95c band": 51,
    "spread too wide": 10,
-   "favorite is slipping fast": 1
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -24593,71 +24598,71 @@
     "label": "FK Pohronie wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 21.24,
-    "volume_24h": 17336.07,
-    "score": 0.6671
+    "hours_to_close": 20.99,
+    "volume_24h": 16113.41,
+    "score": 0.6178
    },
    {
     "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 3952.27,
-    "score": 0.6107
+    "score": 0.611
    },
    {
     "label": "Will it rain in Lexington on Dec 3, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 3432.32,
-    "score": 0.5874
-   },
-   {
-    "label": "Will it rain in Tampa on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 34.24,
-    "volume_24h": 2554.65,
-    "score": 0.5477
+    "score": 0.5877
    },
    {
     "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 34.23,
-    "volume_24h": 19419.27,
-    "score": 0.5322
+    "hours_to_close": 33.97,
+    "volume_24h": 19242.32,
+    "score": 0.5825
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 3, 2026?",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 33.99,
+    "volume_24h": 2554.65,
+    "score": 0.5481
+   },
+   {
+    "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 34.99,
+    "volume_24h": 371.11,
+    "score": 0.514
+   },
+   {
+    "label": "Will it rain in College Station on Dec 3, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 34.99,
+    "volume_24h": 513.01,
+    "score": 0.5046
    },
    {
     "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 375.61,
-    "score": 0.4841
-   },
-   {
-    "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 35.24,
-    "volume_24h": 348.06,
-    "score": 0.4816
-   },
-   {
-    "label": "Will the maximum temperature be 83-84\u00b0 on Dec 3, 2026? \u2014 83\u00b0 to 84\u00b0",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 35.24,
-    "volume_24h": 313.0,
-    "score": 0.4682
+    "score": 0.4844
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 2
   },
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 41
  },

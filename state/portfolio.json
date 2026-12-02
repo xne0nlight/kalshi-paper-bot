@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 39.252,
- "fees_paid": 10.61,
+ "cash": 34.092,
+ "fees_paid": 10.67,
  "peak_equity": 109.65,
  "day": "2026-12-02",
  "day_start_equity": 88.812,
- "next_id": 421,
+ "next_id": 422,
  "open_positions": [
   {
    "id": 409,
@@ -23,7 +23,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796313600.0,
    "score": 0.6489,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.48,
+   "mark_price": 0.65,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -146,7 +146,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4825,
-   "mark_price": 0.88,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -163,7 +163,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4591,
-   "mark_price": 0.84,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -214,7 +214,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -231,7 +231,24 @@
    "opened_ts": 1796239826,
    "close_ts": 1796364000.0,
    "score": 0.3491,
-   "mark_price": 0.84,
+   "mark_price": 0.82,
+   "shadow": {}
+  },
+  {
+   "id": 421,
+   "ticker": "KXTRUMPAPPROVE-26DEC03-E38.3",
+   "event_ticker": "KXTRUMPAPPROVE-26DEC03",
+   "series": "KXTRUMPAPPROVE",
+   "label": "Will Trump's RCP approval average be exactly 38.3 on Dec 3, 2026? \u2014 38.3%",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.85,
+   "fee": 0.06,
+   "cost": 5.16,
+   "opened_ts": 1796240727,
+   "close_ts": 1796320740.0,
+   "score": 0.3642,
+   "mark_price": 0.82,
    "shadow": {}
   }
  ],
@@ -24638,21 +24655,25 @@
    1796239826,
    94.442,
    90.392
+  ],
+  [
+   1796240727,
+   94.442,
+   91.342
   ]
  ],
  "last_run": {
-  "ts": 1796239826,
+  "ts": 1796240727,
   "error": null,
   "markets_scanned": 690,
-  "candidates": 20,
+  "candidates": 18,
   "rejections": {
-   "too little volume": 605,
-   "no favorite in 80-95c band": 55,
-   "spread too wide": 10
+   "too little volume": 602,
+   "no favorite in 80-95c band": 62,
+   "spread too wide": 8
   },
   "opened": [
-   419,
-   420
+   421
   ],
   "settled": [],
   "halt": null,
@@ -24660,72 +24681,72 @@
    {
     "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 33.48,
-    "volume_24h": 19077.37,
-    "score": 0.6332
-   },
-   {
-    "label": "FK Pohronie wins",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 20.49,
-    "volume_24h": 12983.99,
-    "score": 0.6193
-   },
-   {
-    "label": "Will it rain in Minneapolis on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.49,
-    "volume_24h": 4462.09,
-    "score": 0.6156
+    "price": 0.95,
+    "hours_to_close": 33.23,
+    "volume_24h": 19929.36,
+    "score": 0.6035
    },
    {
     "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 23.99,
+    "hours_to_close": 23.74,
     "volume_24h": 1148.46,
-    "score": 0.5896
+    "score": 0.5901
    },
    {
     "label": "Will it rain in College Station on Dec 3, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 34.49,
+    "hours_to_close": 34.24,
     "volume_24h": 1067.01,
-    "score": 0.579
+    "score": 0.5793
    },
    {
     "label": "Will it rain in Lexington on Dec 3, 2026?",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 33.49,
+    "price": 0.88,
+    "hours_to_close": 33.24,
     "volume_24h": 3436.32,
-    "score": 0.5584
-   },
-   {
-    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 3, 2026 be above 7.23%? \u2014 Above 7.23%",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 21.48,
-    "volume_24h": 1174.52,
-    "score": 0.5267
+    "score": 0.5487
    },
    {
     "label": "Will it rain in Tampa on Dec 3, 2026?",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 33.49,
-    "volume_24h": 2768.26,
-    "score": 0.5214
+    "hours_to_close": 33.24,
+    "volume_24h": 2770.26,
+    "score": 0.5217
+   },
+   {
+    "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 34.24,
+    "volume_24h": 458.84,
+    "score": 0.5119
+   },
+   {
+    "label": "Will the maximum temperature be 83-84\u00b0 on Dec 3, 2026? \u2014 83\u00b0 to 84\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 34.24,
+    "volume_24h": 345.0,
+    "score": 0.4926
+   },
+   {
+    "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 34.24,
+    "volume_24h": 416.73,
+    "score": 0.4588
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 3
+   "tracked only (below bet price floor)": 1
   },
-  "watch_added": 4,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 41
  },

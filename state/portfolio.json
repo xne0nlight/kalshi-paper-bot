@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.53,
+   "mark_price": 0.55,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -129,7 +129,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.5207,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -146,7 +146,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4825,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -220,7 +220,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.84,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -345,7 +345,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796335200.0,
    "score": 0.4408,
-   "mark_price": 0.42,
+   "mark_price": 0.9,
    "shadow": {
     "10": {
      "ts": 1796247926,
@@ -24818,17 +24818,22 @@
    1796247926,
    94.442,
    89.372
+  ],
+  [
+   1796248829,
+   94.442,
+   90.642
   ]
  ],
  "last_run": {
-  "ts": 1796247926,
+  "ts": 1796248829,
   "error": null,
-  "markets_scanned": 3881,
-  "candidates": 36,
+  "markets_scanned": 4021,
+  "candidates": 40,
   "rejections": {
-   "too little volume": 3739,
-   "no favorite in 80-95c band": 94,
-   "spread too wide": 11,
+   "too little volume": 3869,
+   "no favorite in 80-95c band": 97,
+   "spread too wide": 14,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -24836,74 +24841,74 @@
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.99,
+    "volume_24h": 5807.0,
+    "score": 0.6523
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,250 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.99,
+    "volume_24h": 5402.0,
+    "score": 0.63
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,000 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 23.99,
+    "volume_24h": 3251.0,
+    "score": 0.5834
+   },
+   {
+    "label": "Will the 30Y U.S. Treasury yield be above 5.49% on Dec 3, 2026? \u2014 5.5% or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 22.49,
+    "volume_24h": 596.0,
+    "score": 0.5819
+   },
+   {
     "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 32.24,
+    "hours_to_close": 31.99,
     "volume_24h": 4492.49,
-    "score": 0.5789
+    "score": 0.5792
    },
    {
     "label": "Will it rain in College Station on Dec 3, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 32.24,
+    "hours_to_close": 31.99,
     "volume_24h": 1277.01,
-    "score": 0.5779
+    "score": 0.5783
    },
    {
     "label": "Will the 7Y U.S. Treasury yield be above 5.06% on Dec 3, 2026? \u2014 5.07% or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.74,
+    "hours_to_close": 22.49,
     "volume_24h": 912.0,
-    "score": 0.5751
+    "score": 0.5757
    },
    {
-    "label": "Will the 10Y U.S. Treasury yield be above 5.14% on Dec 3, 2026? \u2014 5.15% or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 22.74,
-    "volume_24h": 1191.0,
-    "score": 0.5738
-   },
-   {
-    "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 32.24,
-    "volume_24h": 546.67,
-    "score": 0.5603
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.74,
-    "volume_24h": 261.84,
-    "score": 0.5472
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 89.49 USD/Bbl on Dec 3, 2026? \u2014 Above $89.49",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 21.74,
-    "volume_24h": 1011.77,
-    "score": 0.5411
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 85.49 USD/Bbl on Dec 3, 2026? \u2014 Above $85.49",
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,000 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 21.74,
-    "volume_24h": 506.21,
-    "score": 0.5386
+    "price": 0.93,
+    "hours_to_close": 23.99,
+    "volume_24h": 1000.0,
+    "score": 0.5751
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 5
   },
-  "watch_added": 5,
+  "watch_added": 7,
   "watch_graded": 0,
   "api_calls": 41
  },

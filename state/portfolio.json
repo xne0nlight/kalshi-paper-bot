@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.8,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -220,7 +220,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.79,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -260,7 +260,7 @@
    "opened_ts": 1796240727,
    "close_ts": 1796320740.0,
    "score": 0.3642,
-   "mark_price": 0.82,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -311,7 +311,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.6,
+   "mark_price": 0.61,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -349,7 +349,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796329800.0,
    "score": 0.4738,
-   "mark_price": 0.09,
+   "mark_price": 0.1,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -387,7 +387,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796335200.0,
    "score": 0.4408,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796247926,
@@ -24875,91 +24875,96 @@
    1796250624,
    94.442,
    85.372
+  ],
+  [
+   1796251526,
+   94.442,
+   85.862
   ]
  ],
  "last_run": {
-  "ts": 1796250624,
+  "ts": 1796251526,
   "error": null,
   "markets_scanned": 4021,
-  "candidates": 47,
+  "candidates": 46,
   "rejections": {
-   "too little volume": 3842,
+   "too little volume": 3839,
    "no favorite in 80-95c band": 114,
-   "spread too wide": 18
+   "spread too wide": 22
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,500 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 23.24,
+    "volume_24h": 12154.03,
+    "score": 0.6718
+   },
+   {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,750 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 23.49,
+    "hours_to_close": 23.24,
     "volume_24h": 8832.0,
-    "score": 0.6572
+    "score": 0.6578
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 23.49,
-    "volume_24h": 7479.0,
-    "score": 0.6517
+    "hours_to_close": 23.24,
+    "volume_24h": 7480.0,
+    "score": 0.6524
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,250 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 23.49,
-    "volume_24h": 6598.22,
-    "score": 0.6277
-   },
-   {
-    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 30.48,
-    "volume_24h": 20051.22,
-    "score": 0.6076
+    "hours_to_close": 23.24,
+    "volume_24h": 8273.46,
+    "score": 0.6356
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,000 or above",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 23.49,
-    "volume_24h": 5548.86,
-    "score": 0.592
+    "hours_to_close": 23.24,
+    "volume_24h": 8571.15,
+    "score": 0.6068
+   },
+   {
+    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 30.23,
+    "volume_24h": 20929.36,
+    "score": 0.598
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,250 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 23.49,
-    "volume_24h": 2797.33,
-    "score": 0.5897
-   },
-   {
-    "label": "Will the 30Y U.S. Treasury yield be above 5.49% on Dec 3, 2026? \u2014 5.5% or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 21.99,
-    "volume_24h": 597.0,
-    "score": 0.5833
+    "price": 0.9,
+    "hours_to_close": 23.24,
+    "volume_24h": 3899.33,
+    "score": 0.5911
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,000 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 23.49,
-    "volume_24h": 1672.88,
-    "score": 0.583
+    "hours_to_close": 23.24,
+    "volume_24h": 1972.88,
+    "score": 0.589
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 7
+   "tracked only (below bet price floor)": 6
   },
-  "watch_added": 3,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 41
  },

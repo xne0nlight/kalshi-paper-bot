@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 78.452,
- "fees_paid": 10.24,
+ "cash": 68.402,
+ "fees_paid": 10.31,
  "peak_equity": 109.65,
  "day": "2026-12-02",
  "day_start_equity": 88.812,
- "next_id": 412,
+ "next_id": 414,
  "open_positions": [
   {
    "id": 409,
@@ -70,6 +70,40 @@
      "proceeds": 4.35
     }
    }
+  },
+  {
+   "id": 412,
+   "ticker": "KXHUANGFIFTH-26DEC04-26DEC04",
+   "event_ticker": "KXHUANGFIFTH-26DEC04",
+   "series": "KXHUANGFIFTH",
+   "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796230830,
+   "close_ts": 1796360340.0,
+   "score": 0.59,
+   "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 413,
+   "ticker": "KXRAIN-26DEC03-TPA",
+   "event_ticker": "KXRAIN-26DEC03",
+   "series": "KXRAIN",
+   "label": "Will it rain in Tampa on Dec 3, 2026?",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.88,
+   "fee": 0.05,
+   "cost": 5.33,
+   "opened_ts": 1796230830,
+   "close_ts": 1796360400.0,
+   "score": 0.4832,
+   "mark_price": 0.86,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -24420,50 +24454,59 @@
    1796229926,
    94.442,
    93.092
+  ],
+  [
+   1796230830,
+   94.442,
+   92.802
   ]
  ],
  "last_run": {
-  "ts": 1796229926,
+  "ts": 1796230830,
   "error": null,
-  "markets_scanned": 535,
+  "markets_scanned": 455,
   "candidates": 3,
   "rejections": {
-   "too little volume": 502,
-   "no favorite in 80-95c band": 25,
-   "spread too wide": 4,
-   "favorite is slipping fast": 1
+   "too little volume": 414,
+   "no favorite in 80-95c band": 30,
+   "spread too wide": 6,
+   "favorite is slipping fast": 1,
+   "nothing for sale at the ask": 1
   },
-  "opened": [],
+  "opened": [
+   412,
+   413
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "FK Pohronie wins",
+    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 23.24,
-    "volume_24h": 54934.89,
-    "score": 0.5918
+    "price": 0.94,
+    "hours_to_close": 35.97,
+    "volume_24h": 19865.71,
+    "score": 0.59
    },
    {
     "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 26.74,
+    "hours_to_close": 26.49,
     "volume_24h": 200.0,
-    "score": 0.5369
+    "score": 0.5374
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 26.74,
-    "volume_24h": 368.46,
-    "score": 0.4167
+    "label": "Will it rain in Tampa on Dec 3, 2026?",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.99,
+    "volume_24h": 2377.65,
+    "score": 0.4832
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 41
  },

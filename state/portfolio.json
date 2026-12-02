@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 68.402,
- "fees_paid": 10.31,
+ "cash": 58.592,
+ "fees_paid": 10.41,
  "peak_equity": 109.65,
  "day": "2026-12-02",
  "day_start_equity": 88.812,
- "next_id": 414,
+ "next_id": 417,
  "open_positions": [
   {
    "id": 409,
@@ -23,7 +23,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796313600.0,
    "score": 0.6489,
-   "mark_price": 0.9,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.5,
+   "mark_price": 0.52,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.91,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -113,6 +113,57 @@
    "close_ts": 1796360400.0,
    "score": 0.4832,
    "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 414,
+   "ticker": "KXHIGHMIA-26DEC03-B87.5",
+   "event_ticker": "KXHIGHMIA-26DEC03",
+   "series": "KXHIGHMIA",
+   "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.93,
+   "fee": 0.01,
+   "cost": 0.94,
+   "opened_ts": 1796234427,
+   "close_ts": 1796364000.0,
+   "score": 0.5207,
+   "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 415,
+   "ticker": "KXHIGHNY-26DEC03-B58.5",
+   "event_ticker": "KXHIGHNY-26DEC03",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.89,
+   "fee": 0.05,
+   "cost": 5.39,
+   "opened_ts": 1796234427,
+   "close_ts": 1796364000.0,
+   "score": 0.4825,
+   "mark_price": 0.88,
+   "shadow": {}
+  },
+  {
+   "id": 416,
+   "ticker": "KXHIGHTBOS-26DEC03-B54.5",
+   "event_ticker": "KXHIGHTBOS-26DEC03",
+   "series": "KXHIGHTBOS",
+   "label": "Will the maximum temperature be 54-55\u00b0 on Dec 3, 2026? \u2014 54\u00b0 to 55\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.86,
+   "fee": 0.04,
+   "cost": 3.48,
+   "opened_ts": 1796234427,
+   "close_ts": 1796364000.0,
+   "score": 0.4591,
+   "mark_price": 0.85,
    "shadow": {}
   }
  ],
@@ -24484,81 +24535,100 @@
    1796233525,
    94.442,
    91.372
+  ],
+  [
+   1796234427,
+   94.442,
+   91.302
   ]
  ],
  "last_run": {
-  "ts": 1796233525,
+  "ts": 1796234427,
   "error": null,
-  "markets_scanned": 460,
-  "candidates": 7,
+  "markets_scanned": 580,
+  "candidates": 14,
   "rejections": {
-   "too little volume": 416,
-   "no favorite in 80-95c band": 31,
+   "too little volume": 512,
+   "no favorite in 80-95c band": 48,
    "spread too wide": 6
   },
-  "opened": [],
+  "opened": [
+   414,
+   415,
+   416
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "FK Pohronie wins",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 22.24,
-    "volume_24h": 30931.01,
-    "score": 0.5944
-   },
-   {
-    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
-    "side": "no",
     "price": 0.93,
-    "hours_to_close": 35.23,
-    "volume_24h": 20138.75,
-    "score": 0.5809
+    "hours_to_close": 21.99,
+    "volume_24h": 27774.61,
+    "score": 0.655
    },
    {
-    "label": "Will it rain in Lexington on Dec 3, 2026?",
+    "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 35.24,
-    "volume_24h": 3432.32,
-    "score": 0.5761
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 3742.27,
+    "score": 0.608
    },
    {
     "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 25.74,
+    "hours_to_close": 25.49,
     "volume_24h": 200.0,
-    "score": 0.5389
+    "score": 0.5394
    },
    {
     "label": "Will it rain in Tampa on Dec 3, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 2554.65,
-    "score": 0.5365
+    "score": 0.5368
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 3, 2026? \u2014 Above $83.99",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 25.74,
-    "volume_24h": 470.3,
-    "score": 0.5167
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
-    "side": "yes",
+    "label": "Will it rain in Lexington on Dec 3, 2026?",
+    "side": "no",
     "price": 0.92,
-    "hours_to_close": 25.74,
-    "volume_24h": 568.46,
-    "score": 0.4428
+    "hours_to_close": 34.99,
+    "volume_24h": 3432.32,
+    "score": 0.5364
+   },
+   {
+    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 34.98,
+    "volume_24h": 20944.13,
+    "score": 0.5212
+   },
+   {
+    "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.99,
+    "volume_24h": 348.06,
+    "score": 0.5207
+   },
+   {
+    "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 35.99,
+    "volume_24h": 367.61,
+    "score": 0.4825
    }
   ],
-  "skipped": {},
-  "watch_added": 1,
+  "skipped": {
+   "tracked only (below bet price floor)": 2
+  },
+  "watch_added": 8,
   "watch_graded": 0,
   "api_calls": 41
  },

@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 18.262,
- "fees_paid": 10.76,
+ "cash": 10.012,
+ "fees_paid": 10.82,
  "peak_equity": 109.65,
  "day": "2026-12-02",
  "day_start_equity": 88.812,
- "next_id": 425,
+ "next_id": 427,
  "open_positions": [
   {
    "id": 409,
@@ -40,7 +40,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796326200.0,
    "score": 0.435,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.59,
+   "mark_price": 0.61,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -146,7 +146,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4825,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -220,7 +220,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.73,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -294,7 +294,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796335200.0,
    "score": 0.4943,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -311,7 +311,41 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 425,
+   "ticker": "KXUST7AD-26DEC03-T5.06",
+   "event_ticker": "KXUST7AD-26DEC03",
+   "series": "KXUST7AD",
+   "label": "Will the 7Y U.S. Treasury yield be above 5.06% on Dec 3, 2026? \u2014 5.07% or above",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 5.61,
+   "opened_ts": 1796246126,
+   "close_ts": 1796329800.0,
+   "score": 0.4738,
+   "mark_price": 0.9,
+   "shadow": {}
+  },
+  {
+   "id": 426,
+   "ticker": "KXSOLD-26DEC0317-T74.9999",
+   "event_ticker": "KXSOLD-26DEC0317",
+   "series": "KXSOLD",
+   "label": "SOL price on Dec 3, 2026? \u2014 $75 or above",
+   "side": "no",
+   "contracts": 3,
+   "price": 0.87,
+   "fee": 0.03,
+   "cost": 2.64,
+   "opened_ts": 1796246126,
+   "close_ts": 1796335200.0,
+   "score": 0.4408,
+   "mark_price": 0.85,
    "shadow": {}
   }
  ],
@@ -24748,95 +24782,100 @@
    1796245229,
    94.442,
    90.142
+  ],
+  [
+   1796246126,
+   94.442,
+   90.532
   ]
  ],
  "last_run": {
-  "ts": 1796245229,
+  "ts": 1796246126,
   "error": null,
-  "markets_scanned": 3899,
-  "candidates": 27,
+  "markets_scanned": 3881,
+  "candidates": 28,
   "rejections": {
-   "too little volume": 3774,
-   "no favorite in 80-95c band": 88,
-   "spread too wide": 9,
-   "nothing for sale at the ask": 1
+   "too little volume": 3756,
+   "no favorite in 80-95c band": 81,
+   "spread too wide": 14,
+   "nothing for sale at the ask": 2
   },
   "opened": [
-   423,
-   424
+   425,
+   426
   ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Minneapolis on Dec 3, 2026?",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 32.74,
+    "volume_24h": 4472.49,
+    "score": 0.598
+   },
+   {
     "label": "Will it rain in College Station on Dec 3, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 32.99,
-    "volume_24h": 1067.01,
-    "score": 0.581
+    "hours_to_close": 32.74,
+    "volume_24h": 1277.01,
+    "score": 0.5872
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
+    "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 22.49,
-    "volume_24h": 226.84,
-    "score": 0.5405
+    "price": 0.95,
+    "hours_to_close": 32.74,
+    "volume_24h": 498.84,
+    "score": 0.5566
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 89.49 USD/Bbl on Dec 3, 2026? \u2014 Above $89.49",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 22.24,
+    "volume_24h": 1011.77,
+    "score": 0.5498
    },
    {
     "label": "Will the maximum temperature be 45-46\u00b0 on Dec 3, 2026? \u2014 45\u00b0 to 46\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 381.11,
-    "score": 0.5349
-   },
-   {
-    "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 32.99,
-    "volume_24h": 463.84,
-    "score": 0.5339
+    "score": 0.5352
    },
    {
     "label": "Will it rain in Tampa on Dec 3, 2026?",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 31.99,
-    "volume_24h": 2771.41,
-    "score": 0.5235
+    "hours_to_close": 31.74,
+    "volume_24h": 2802.93,
+    "score": 0.5242
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 89.49 USD/Bbl on Dec 3, 2026? \u2014 Above $89.49",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 22.49,
-    "volume_24h": 1011.77,
-    "score": 0.5091
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 85.49 USD/Bbl on Dec 3, 2026? \u2014 Above $85.49",
+    "label": "Will it rain in New Orleans on Dec 3, 2026?",
     "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 22.49,
-    "volume_24h": 506.21,
-    "score": 0.5066
+    "price": 0.81,
+    "hours_to_close": 32.74,
+    "volume_24h": 7027.0,
+    "score": 0.5027
    },
    {
     "label": "Will it rain in Lexington on Dec 3, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 31.99,
+    "hours_to_close": 31.74,
     "volume_24h": 3436.32,
-    "score": 0.5005
+    "score": 0.5009
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 4
   },
-  "watch_added": 3,
+  "watch_added": 7,
   "watch_graded": 0,
   "api_calls": 41
  },

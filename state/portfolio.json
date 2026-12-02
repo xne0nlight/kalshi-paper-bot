@@ -23,7 +23,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796313600.0,
    "score": 0.6489,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.51,
+   "mark_price": 0.5,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -112,7 +112,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360400.0,
    "score": 0.4832,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -24474,17 +24474,22 @@
    1796231726,
    94.442,
    91.472
+  ],
+  [
+   1796232625,
+   94.442,
+   91.482
   ]
  ],
  "last_run": {
-  "ts": 1796231726,
+  "ts": 1796232625,
   "error": null,
-  "markets_scanned": 455,
-  "candidates": 5,
+  "markets_scanned": 460,
+  "candidates": 6,
   "rejections": {
-   "too little volume": 413,
-   "no favorite in 80-95c band": 32,
-   "spread too wide": 5
+   "too little volume": 416,
+   "no favorite in 80-95c band": 31,
+   "spread too wide": 7
   },
   "opened": [],
   "settled": [],
@@ -24493,46 +24498,54 @@
    {
     "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 35.73,
-    "volume_24h": 19792.44,
-    "score": 0.6403
+    "price": 0.93,
+    "hours_to_close": 35.48,
+    "volume_24h": 19917.02,
+    "score": 0.6306
    },
    {
     "label": "FK Pohronie wins",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 22.74,
-    "volume_24h": 39813.15,
-    "score": 0.5931
+    "hours_to_close": 22.49,
+    "volume_24h": 35567.77,
+    "score": 0.5937
    },
    {
     "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 200.0,
-    "score": 0.5379
+    "score": 0.5384
    },
    {
     "label": "Will it rain in Tampa on Dec 3, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.74,
-    "volume_24h": 2529.65,
-    "score": 0.4856
+    "hours_to_close": 35.49,
+    "volume_24h": 2534.65,
+    "score": 0.5359
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 3, 2026? \u2014 Above $83.99",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 25.99,
+    "volume_24h": 470.3,
+    "score": 0.4561
    },
    {
     "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
     "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 26.24,
+    "price": 0.91,
+    "hours_to_close": 25.99,
     "volume_24h": 568.46,
-    "score": 0.4618
+    "score": 0.4323
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 41
  },

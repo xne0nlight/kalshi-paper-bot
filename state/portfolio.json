@@ -57,8 +57,19 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.92,
-   "shadow": {}
+   "mark_price": 0.74,
+   "shadow": {
+    "10": {
+     "ts": 1796229926,
+     "bid": 0.74,
+     "proceeds": 4.35
+    },
+    "15": {
+     "ts": 1796229926,
+     "bid": 0.74,
+     "proceeds": 4.35
+    }
+   }
   }
  ],
  "closed_positions": [
@@ -24404,51 +24415,55 @@
    1796229026,
    94.442,
    94.172
+  ],
+  [
+   1796229926,
+   94.442,
+   93.092
   ]
  ],
  "last_run": {
-  "ts": 1796229026,
+  "ts": 1796229926,
   "error": null,
   "markets_scanned": 535,
   "candidates": 3,
   "rejections": {
    "too little volume": 502,
-   "no favorite in 80-95c band": 26,
-   "spread too wide": 4
+   "no favorite in 80-95c band": 25,
+   "spread too wide": 4,
+   "favorite is slipping fast": 1
   },
-  "opened": [
-   411
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Slovan Bratislava wins by more than 1.5 goals?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.49,
-    "volume_24h": 72317.57,
-    "score": 0.6512
-   },
-   {
     "label": "FK Pohronie wins",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 23.49,
-    "volume_24h": 77179.14,
-    "score": 0.5912
+    "hours_to_close": 23.24,
+    "volume_24h": 54934.89,
+    "score": 0.5918
    },
    {
     "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 26.99,
+    "hours_to_close": 26.74,
     "volume_24h": 200.0,
-    "score": 0.5364
+    "score": 0.5369
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 26.74,
+    "volume_24h": 368.46,
+    "score": 0.4167
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 41
  },

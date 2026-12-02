@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 58.592,
- "fees_paid": 10.41,
+ "cash": 53.372,
+ "fees_paid": 10.47,
  "peak_equity": 109.65,
  "day": "2026-12-02",
  "day_start_equity": 88.812,
- "next_id": 417,
+ "next_id": 418,
  "open_positions": [
   {
    "id": 409,
@@ -23,7 +23,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796313600.0,
    "score": 0.6489,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -163,7 +163,24 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4591,
-   "mark_price": 0.85,
+   "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 417,
+   "ticker": "KXHIGHTATL-26DEC03-T62",
+   "event_ticker": "KXHIGHTATL-26DEC03",
+   "series": "KXHIGHTATL",
+   "label": "Will the maximum temperature be <62\u00b0 on Dec 3, 2026? \u2014 61\u00b0 or below",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.86,
+   "fee": 0.06,
+   "cost": 5.22,
+   "opened_ts": 1796235326,
+   "close_ts": 1796364000.0,
+   "score": 0.3495,
+   "mark_price": 0.83,
    "shadow": {}
   }
  ],
@@ -24540,22 +24557,25 @@
    1796234427,
    94.442,
    91.302
+  ],
+  [
+   1796235326,
+   94.442,
+   91.202
   ]
  ],
  "last_run": {
-  "ts": 1796234427,
+  "ts": 1796235326,
   "error": null,
   "markets_scanned": 580,
-  "candidates": 14,
+  "candidates": 13,
   "rejections": {
-   "too little volume": 512,
-   "no favorite in 80-95c band": 48,
-   "spread too wide": 6
+   "too little volume": 508,
+   "no favorite in 80-95c band": 52,
+   "spread too wide": 7
   },
   "opened": [
-   414,
-   415,
-   416
+   417
   ],
   "settled": [],
   "halt": null,
@@ -24563,72 +24583,72 @@
    {
     "label": "FK Pohronie wins",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 21.99,
-    "volume_24h": 27774.61,
-    "score": 0.655
+    "price": 0.94,
+    "hours_to_close": 21.74,
+    "volume_24h": 22158.25,
+    "score": 0.6657
    },
    {
     "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 35.99,
-    "volume_24h": 3742.27,
-    "score": 0.608
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 89.99 USD/Bbl on Dec 3, 2026? \u2014 Above $89.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.49,
-    "volume_24h": 200.0,
-    "score": 0.5394
-   },
-   {
-    "label": "Will it rain in Tampa on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 34.99,
-    "volume_24h": 2554.65,
-    "score": 0.5368
+    "hours_to_close": 35.74,
+    "volume_24h": 3952.27,
+    "score": 0.6101
    },
    {
     "label": "Will it rain in Lexington on Dec 3, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 3432.32,
-    "score": 0.5364
+    "score": 0.5867
    },
    {
     "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 34.98,
-    "volume_24h": 20944.13,
-    "score": 0.5212
+    "hours_to_close": 34.73,
+    "volume_24h": 20650.67,
+    "score": 0.5216
    },
    {
     "label": "Will the maximum temperature be 87-88\u00b0 on Dec 3, 2026? \u2014 87\u00b0 to 88\u00b0",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 348.06,
-    "score": 0.5207
+    "score": 0.521
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 3, 2026?",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 34.74,
+    "volume_24h": 2554.65,
+    "score": 0.4971
    },
    {
     "label": "Will the maximum temperature be 58-59\u00b0 on Dec 3, 2026? \u2014 58\u00b0 to 59\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.99,
-    "volume_24h": 367.61,
-    "score": 0.4825
+    "hours_to_close": 35.74,
+    "volume_24h": 374.61,
+    "score": 0.4834
+   },
+   {
+    "label": "Will the maximum temperature be 83-84\u00b0 on Dec 3, 2026? \u2014 83\u00b0 to 84\u00b0",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.74,
+    "volume_24h": 313.0,
+    "score": 0.4676
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 2
+   "tracked only (below bet price floor)": 1
   },
-  "watch_added": 8,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 41
  },

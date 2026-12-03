@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.972,
- "fees_paid": 10.89,
+ "cash": 9.232,
+ "fees_paid": 10.93,
  "peak_equity": 109.65,
  "day": "2026-12-03",
  "day_start_equity": 94.442,
- "next_id": 432,
+ "next_id": 433,
  "open_positions": [
   {
    "id": 410,
@@ -25,44 +25,6 @@
    "score": 0.435,
    "mark_price": 0.99,
    "shadow": {}
-  },
-  {
-   "id": 411,
-   "ticker": "KXSVKCUPSPREAD-26DEC01POHSLO-SLO2",
-   "event_ticker": "KXSVKCUPSPREAD-26DEC01POHSLO",
-   "series": "KXSVKCUPSPREAD",
-   "label": "Slovan Bratislava wins by more than 1.5 goals?",
-   "side": "no",
-   "contracts": 6,
-   "price": 0.93,
-   "fee": 0.03,
-   "cost": 5.61,
-   "opened_ts": 1796229026,
-   "close_ts": 1796313600.0,
-   "score": 0.6512,
-   "mark_price": 0.82,
-   "shadow": {
-    "10": {
-     "ts": 1796229926,
-     "bid": 0.74,
-     "proceeds": 4.35
-    },
-    "15": {
-     "ts": 1796229926,
-     "bid": 0.74,
-     "proceeds": 4.35
-    },
-    "20": {
-     "ts": 1796231726,
-     "bid": 0.51,
-     "proceeds": 2.95
-    },
-    "30": {
-     "ts": 1796231726,
-     "bid": 0.51,
-     "proceeds": 2.95
-    }
-   }
   },
   {
    "id": 412,
@@ -145,7 +107,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4825,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -334,7 +296,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -372,7 +334,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796329800.0,
    "score": 0.4738,
-   "mark_price": 0.75,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -448,7 +410,7 @@
    "opened_ts": 1796318125,
    "close_ts": 1796421600.0,
    "score": 0.6604,
-   "mark_price": 0.96,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -499,7 +461,7 @@
    "opened_ts": 1796328038,
    "close_ts": 1796454000.0,
    "score": 0.5205,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -516,7 +478,24 @@
    "opened_ts": 1796328038,
    "close_ts": 1796421600.0,
    "score": 0.4406,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
+   "shadow": {}
+  },
+  {
+   "id": 432,
+   "ticker": "KXHIGHTPHX-26DEC04-B64.5",
+   "event_ticker": "KXHIGHTPHX-26DEC04",
+   "series": "KXHIGHTPHX",
+   "label": "Will the maximum temperature be 64-65\u00b0 on Dec 4, 2026? \u2014 64\u00b0 to 65\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.87,
+   "fee": 0.04,
+   "cost": 3.52,
+   "opened_ts": 1796328926,
+   "close_ts": 1796454000.0,
+   "score": 0.4114,
+   "mark_price": 0.85,
    "shadow": {}
   }
  ],
@@ -11260,6 +11239,48 @@
    "pnl": -0.33,
    "result": "SCALAR",
    "closed_ts": 1796328038,
+   "won": true
+  },
+  {
+   "id": 411,
+   "ticker": "KXSVKCUPSPREAD-26DEC01POHSLO-SLO2",
+   "event_ticker": "KXSVKCUPSPREAD-26DEC01POHSLO",
+   "series": "KXSVKCUPSPREAD",
+   "label": "Slovan Bratislava wins by more than 1.5 goals?",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 5.61,
+   "opened_ts": 1796229026,
+   "close_ts": 1796313600.0,
+   "score": 0.6512,
+   "shadow": {
+    "10": {
+     "ts": 1796229926,
+     "bid": 0.74,
+     "proceeds": 4.35
+    },
+    "15": {
+     "ts": 1796229926,
+     "bid": 0.74,
+     "proceeds": 4.35
+    },
+    "20": {
+     "ts": 1796231726,
+     "bid": 0.51,
+     "proceeds": 2.95
+    },
+    "30": {
+     "ts": 1796231726,
+     "bid": 0.51,
+     "proceeds": 2.95
+    }
+   },
+   "payout": 3.78,
+   "pnl": -1.83,
+   "result": "SCALAR",
+   "closed_ts": 1796328926,
    "won": true
   }
  ],
@@ -25518,102 +25539,106 @@
    1796328038,
    89.682,
    92.652
+  ],
+  [
+   1796328926,
+   87.852,
+   92.612
   ]
  ],
  "last_run": {
-  "ts": 1796328038,
+  "ts": 1796328926,
   "error": null,
   "markets_scanned": 2524,
-  "candidates": 44,
+  "candidates": 41,
   "rejections": {
-   "too little volume": 2150,
-   "no favorite in 80-95c band": 299,
-   "spread too wide": 26,
-   "favorite is slipping fast": 3,
-   "nothing for sale at the ask": 2
+   "too little volume": 2146,
+   "no favorite in 80-95c band": 302,
+   "spread too wide": 28,
+   "favorite is slipping fast": 4,
+   "nothing for sale at the ask": 3
   },
   "opened": [
-   430,
-   431
+   432
   ],
   "settled": [
-   409
+   411
   ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,500 or above",
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 25.99,
-    "volume_24h": 80477.9,
-    "score": 0.6556
+    "hours_to_close": 25.74,
+    "volume_24h": 17954.9,
+    "score": 0.6562
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,000 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 25.99,
-    "volume_24h": 134365.66,
-    "score": 0.6256
-   },
-   {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $57,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 76096.49,
-    "score": 0.6156
-   },
-   {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $55,500 or above",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 25.99,
-    "volume_24h": 130972.61,
-    "score": 0.6056
-   },
-   {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,500 to 53,999.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 1526.08,
-    "score": 0.6044
-   },
-   {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $50,000 to 50,499.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 1445.17,
-    "score": 0.6027
-   },
-   {
-    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,460 or above",
+    "label": "Will the silver close price be above 43.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $43.99",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 25.99,
-    "volume_24h": 3743.67,
-    "score": 0.5937
+    "price": 0.95,
+    "hours_to_close": 25.74,
+    "volume_24h": 3564.72,
+    "score": 0.6326
+   },
+   {
+    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,740 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 25.74,
+    "volume_24h": 4075.27,
+    "score": 0.6169
    },
    {
     "label": "Will it rain in St. Louis on Dec 4, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 33.99,
+    "hours_to_close": 33.74,
     "volume_24h": 5594.99,
-    "score": 0.5936
+    "score": 0.5939
+   },
+   {
+    "label": "Will the brent crude oil close price be above 95.99 USD/Bbl on December 04, 2026 at 5:00 PM EST? \u2014 Above $95.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 25.74,
+    "volume_24h": 1002.58,
+    "score": 0.5913
+   },
+   {
+    "label": "Will it rain in Trenton on Dec 4, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 32.74,
+    "volume_24h": 1143.04,
+    "score": 0.5836
+   },
+   {
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $57,000 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 25.74,
+    "volume_24h": 76541.32,
+    "score": 0.5662
+   },
+   {
+    "label": "Will the maximum temperature be 86-87\u00b0 on Dec 4, 2026? \u2014 86\u00b0 to 87\u00b0",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 34.74,
+    "volume_24h": 952.26,
+    "score": 0.565
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 10,
+   "related-market cap (Crypto)": 6,
+   "related-market cap (Precious metals)": 5,
    "related-market cap (Oil prices)": 5,
-   "related-market cap (Precious metals)": 3,
-   "tracked only (below bet price floor)": 1
+   "tracked only (below bet price floor)": 2
   },
-  "watch_added": 4,
-  "watch_graded": 1,
+  "watch_added": 2,
+  "watch_graded": 2,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

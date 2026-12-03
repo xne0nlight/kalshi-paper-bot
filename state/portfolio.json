@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.7,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -220,12 +220,22 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.85,
+   "mark_price": 0.6,
    "shadow": {
     "10": {
      "ts": 1796243426,
      "bid": 0.74,
      "proceeds": 4.35
+    },
+    "15": {
+     "ts": 1796256926,
+     "bid": 0.6,
+     "proceeds": 3.49
+    },
+    "20": {
+     "ts": 1796256926,
+     "bid": 0.6,
+     "proceeds": 3.49
     }
    }
   },
@@ -277,7 +287,7 @@
    "opened_ts": 1796241629,
    "close_ts": 1796371200.0,
    "score": 0.469,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -294,7 +304,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796335200.0,
    "score": 0.4943,
-   "mark_price": 0.83,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796256026,
@@ -317,7 +327,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.9,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -355,7 +365,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796329800.0,
    "score": 0.4738,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -393,7 +403,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796335200.0,
    "score": 0.4408,
-   "mark_price": 0.96,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796247926,
@@ -24911,18 +24921,22 @@
    1796256026,
    94.442,
    91.912
+  ],
+  [
+   1796256926,
+   94.442,
+   91.322
   ]
  ],
  "last_run": {
-  "ts": 1796256026,
+  "ts": 1796256926,
   "error": null,
   "markets_scanned": 4222,
-  "candidates": 55,
+  "candidates": 57,
   "rejections": {
-   "too little volume": 3992,
-   "no favorite in 80-95c band": 159,
-   "spread too wide": 15,
-   "nothing for sale at the ask": 1
+   "too little volume": 3986,
+   "no favorite in 80-95c band": 160,
+   "spread too wide": 19
   },
   "opened": [],
   "settled": [],
@@ -24932,71 +24946,71 @@
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,250 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 21.99,
+    "hours_to_close": 21.74,
     "volume_24h": 12797.38,
-    "score": 0.675
+    "score": 0.6757
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,250 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 21.99,
-    "volume_24h": 14039.79,
-    "score": 0.675
+    "hours_to_close": 21.74,
+    "volume_24h": 14117.95,
+    "score": 0.6757
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,500 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 21.99,
+    "hours_to_close": 21.74,
     "volume_24h": 13408.9,
-    "score": 0.665
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,000 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 21.99,
-    "volume_24h": 12824.5,
-    "score": 0.655
+    "score": 0.6657
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,750 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 21.99,
-    "volume_24h": 10647.75,
-    "score": 0.645
+    "price": 0.93,
+    "hours_to_close": 21.74,
+    "volume_24h": 10869.5,
+    "score": 0.6557
    },
    {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $60,750 or above",
+    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 21.99,
-    "volume_24h": 8323.41,
-    "score": 0.619
+    "price": 0.94,
+    "hours_to_close": 28.73,
+    "volume_24h": 21182.93,
+    "score": 0.6505
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,000 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 21.74,
+    "volume_24h": 13222.5,
+    "score": 0.6457
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,000 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 21.99,
-    "volume_24h": 7635.78,
-    "score": 0.6162
+    "price": 0.91,
+    "hours_to_close": 21.74,
+    "volume_24h": 7796.72,
+    "score": 0.6276
    },
    {
-    "label": "Will it rain in Minneapolis on Dec 3, 2026?",
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $60,750 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 29.99,
-    "volume_24h": 5335.98,
-    "score": 0.6079
+    "price": 0.89,
+    "hours_to_close": 21.74,
+    "volume_24h": 9479.9,
+    "score": 0.614
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 8
+   "tracked only (below bet price floor)": 10
   },
-  "watch_added": 1,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 41
  },

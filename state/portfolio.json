@@ -40,7 +40,7 @@
    "opened_ts": 1796225433,
    "close_ts": 1796326200.0,
    "score": 0.435,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -129,7 +129,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.5207,
-   "mark_price": 0.95,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -191,7 +191,7 @@
    "opened_ts": 1796235326,
    "close_ts": 1796364000.0,
    "score": 0.3495,
-   "mark_price": 0.88,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -291,7 +291,7 @@
    "opened_ts": 1796240727,
    "close_ts": 1796320740.0,
    "score": 0.3642,
-   "mark_price": 0.59,
+   "mark_price": 0.6,
    "shadow": {
     "10": {
      "ts": 1796264126,
@@ -25209,94 +25209,99 @@
    1796294725,
    94.442,
    90.962
+  ],
+  [
+   1796295629,
+   94.442,
+   91.132
   ]
  ],
  "last_run": {
-  "ts": 1796294725,
+  "ts": 1796295629,
   "error": null,
   "markets_scanned": 2789,
-  "candidates": 39,
+  "candidates": 42,
   "rejections": {
-   "too little volume": 2504,
-   "no favorite in 80-95c band": 224,
-   "spread too wide": 19,
-   "favorite is slipping fast": 3
+   "too little volume": 2502,
+   "no favorite in 80-95c band": 222,
+   "spread too wide": 18,
+   "favorite is slipping fast": 5
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $59,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 34.99,
+    "volume_24h": 37354.64,
+    "score": 0.6512
+   },
+   {
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $59,000 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 34.99,
+    "volume_24h": 24396.68,
+    "score": 0.6412
+   },
+   {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 13197.35,
-    "score": 0.6409
+    "score": 0.6412
    },
    {
     "label": "Will the unemployment rate (U-3) be above 3.9% in November? \u2014 Above 3.9%",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 26.73,
+    "hours_to_close": 26.48,
     "volume_24h": 6849.64,
-    "score": 0.6318
+    "score": 0.6323
+   },
+   {
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,500 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 34.99,
+    "volume_24h": 44295.99,
+    "score": 0.6312
    },
    {
     "label": "Will the gold close price be above 3584.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $3584.99",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 35.24,
+    "price": 0.95,
+    "hours_to_close": 34.99,
     "volume_24h": 4519.05,
-    "score": 0.6151
+    "score": 0.6254
+   },
+   {
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,000 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 34.99,
+    "volume_24h": 31550.68,
+    "score": 0.6112
    },
    {
     "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,660 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 6523.6,
-    "score": 0.607
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be between 88.00 and 88.99 USD/Bbl on Dec 4, 2026? \u2014 $88.00 to $88.99",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 32.74,
-    "volume_24h": 3947.5,
-    "score": 0.6039
-   },
-   {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $59,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 35.24,
-    "volume_24h": 24388.71,
-    "score": 0.6009
-   },
-   {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,500 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 35.24,
-    "volume_24h": 43837.99,
-    "score": 0.5909
-   },
-   {
-    "label": "Will the silver close price be above 43.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $43.99",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 35.24,
-    "volume_24h": 5107.41,
-    "score": 0.589
+    "score": 0.6073
    }
   ],
   "skipped": {
-   "related-market cap (Precious metals)": 7,
+   "related-market cap (Precious metals)": 8,
    "related-market cap (Oil prices)": 4,
-   "tracked only (below bet price floor)": 8
+   "tracked only (below bet price floor)": 9
   },
-  "watch_added": 0,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 41
  },

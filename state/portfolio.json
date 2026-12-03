@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.81,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -112,7 +112,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360400.0,
    "score": 0.4832,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -146,7 +146,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4825,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -186,7 +186,7 @@
    "opened_ts": 1796235326,
    "close_ts": 1796364000.0,
    "score": 0.3495,
-   "mark_price": 0.88,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -203,7 +203,7 @@
    "opened_ts": 1796238926,
    "close_ts": 1796367600.0,
    "score": 0.4604,
-   "mark_price": 0.87,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -220,7 +220,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.83,
+   "mark_price": 0.72,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -253,7 +253,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796364000.0,
    "score": 0.3491,
-   "mark_price": 0.74,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1796257825,
@@ -281,7 +281,7 @@
    "opened_ts": 1796240727,
    "close_ts": 1796320740.0,
    "score": 0.3642,
-   "mark_price": 0.62,
+   "mark_price": 0.6,
    "shadow": {
     "10": {
      "ts": 1796264126,
@@ -319,7 +319,7 @@
    "opened_ts": 1796241629,
    "close_ts": 1796371200.0,
    "score": 0.469,
-   "mark_price": 0.73,
+   "mark_price": 0.64,
    "shadow": {
     "10": {
      "ts": 1796277628,
@@ -352,7 +352,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796335200.0,
    "score": 0.4943,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796256026,
@@ -375,7 +375,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.93,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -451,7 +451,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796335200.0,
    "score": 0.4408,
-   "mark_price": 0.94,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796247926,
@@ -25089,17 +25089,22 @@
    1796277628,
    94.442,
    89.872
+  ],
+  [
+   1796278525,
+   94.442,
+   88.512
   ]
  ],
  "last_run": {
-  "ts": 1796277628,
+  "ts": 1796278525,
   "error": null,
   "markets_scanned": 5150,
-  "candidates": 67,
+  "candidates": 71,
   "rejections": {
-   "too little volume": 4672,
-   "no favorite in 80-95c band": 360,
-   "spread too wide": 50,
+   "too little volume": 4661,
+   "no favorite in 80-95c band": 362,
+   "spread too wide": 55,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -25107,73 +25112,74 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $60,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 15.99,
-    "volume_24h": 11870.72,
-    "score": 0.6955
-   },
-   {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $59,750 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 15.99,
-    "volume_24h": 12949.71,
-    "score": 0.6955
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $53,750 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 15.99,
-    "volume_24h": 13086.15,
-    "score": 0.6855
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $54,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 15.99,
-    "volume_24h": 17939.09,
-    "score": 0.6755
+    "hours_to_close": 15.74,
+    "volume_24h": 13708.77,
+    "score": 0.6966
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $59,500 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 15.99,
-    "volume_24h": 15491.28,
-    "score": 0.6655
+    "price": 0.94,
+    "hours_to_close": 15.74,
+    "volume_24h": 17121.76,
+    "score": 0.6866
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $53,250 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 15.74,
+    "volume_24h": 30816.95,
+    "score": 0.6866
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $53,000 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 15.74,
+    "volume_24h": 23139.78,
+    "score": 0.6866
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $52,750 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 15.74,
+    "volume_24h": 6899.01,
+    "score": 0.6845
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $59,250 or above",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 15.99,
-    "volume_24h": 21004.64,
-    "score": 0.6555
+    "price": 0.93,
+    "hours_to_close": 15.74,
+    "volume_24h": 23404.15,
+    "score": 0.6766
    },
    {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $54,250 or above",
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $53,500 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 15.99,
-    "volume_24h": 19246.26,
-    "score": 0.6555
+    "price": 0.92,
+    "hours_to_close": 15.74,
+    "volume_24h": 31929.59,
+    "score": 0.6666
    },
    {
-    "label": "Will it rain in Chicago on Dec 3, 2026?",
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $59,000 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 23.99,
-    "volume_24h": 6097.36,
-    "score": 0.6539
+    "price": 0.91,
+    "hours_to_close": 15.74,
+    "volume_24h": 65523.86,
+    "score": 0.6566
    }
   ],
   "skipped": {
+   "tracked only (below bet price floor)": 10,
    "related-market cap (Presidential approval)": 1,
-   "tracked only (below bet price floor)": 9,
+   "related-market cap (Oil prices)": 1,
    "related-market cap (Precious metals)": 1
   },
   "watch_added": 10,

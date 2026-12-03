@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.59,
+   "mark_price": 0.51,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -225,7 +225,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.59,
+   "mark_price": 0.61,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -263,7 +263,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796364000.0,
    "score": 0.3491,
-   "mark_price": 0.77,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796257825,
@@ -25199,94 +25199,99 @@
    1796292925,
    94.442,
    89.462
+  ],
+  [
+   1796293826,
+   94.442,
+   89.182
   ]
  ],
  "last_run": {
-  "ts": 1796292925,
+  "ts": 1796293826,
   "error": null,
   "markets_scanned": 2789,
-  "candidates": 29,
+  "candidates": 47,
   "rejections": {
    "too little volume": 2503,
-   "no favorite in 80-95c band": 219,
-   "spread too wide": 33,
-   "favorite is slipping fast": 5
+   "no favorite in 80-95c band": 218,
+   "spread too wide": 17,
+   "favorite is slipping fast": 4
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $60,000 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 35.49,
+    "volume_24h": 14522.92,
+    "score": 0.6506
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 35.49,
+    "volume_24h": 10197.35,
+    "score": 0.6406
+   },
+   {
     "label": "Will the unemployment rate (U-3) be above 3.9% in November? \u2014 Above 3.9%",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 27.23,
+    "hours_to_close": 26.98,
     "volume_24h": 6849.64,
-    "score": 0.6309
+    "score": 0.6314
    },
    {
     "label": "Will the gold close price be above 3584.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $3584.99",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 35.74,
+    "hours_to_close": 35.49,
     "volume_24h": 4519.05,
-    "score": 0.6044
+    "score": 0.6047
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $60,500 or above",
-    "side": "no",
+    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,380 or above",
+    "side": "yes",
     "price": 0.95,
-    "hours_to_close": 35.74,
-    "volume_24h": 12102.3,
-    "score": 0.6003
+    "hours_to_close": 35.49,
+    "volume_24h": 2151.88,
+    "score": 0.6006
    },
    {
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $59,500 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 35.74,
-    "volume_24h": 36205.88,
-    "score": 0.5703
-   },
-   {
-    "label": "Will the unemployment rate (U-3) be above 4.2% in November? \u2014 Above 4.2%",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 27.23,
-    "volume_24h": 1027.52,
-    "score": 0.5691
-   },
-   {
-    "label": "Will the gold close price be above 3564.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $3564.99",
-    "side": "yes",
     "price": 0.95,
-    "hours_to_close": 35.74,
-    "volume_24h": 502.0,
-    "score": 0.5529
+    "hours_to_close": 35.49,
+    "volume_24h": 36222.52,
+    "score": 0.6006
    },
    {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $55,500 to 55,999.99",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,000 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 35.74,
-    "volume_24h": 1853.0,
-    "score": 0.5454
+    "price": 0.9,
+    "hours_to_close": 35.49,
+    "volume_24h": 29390.87,
+    "score": 0.6006
    },
    {
-    "label": "Will above 0 jobs be added in November 2026? \u2014 Above 0",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $49,000 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 27.23,
-    "volume_24h": 555.26,
-    "score": 0.5391
+    "price": 0.9,
+    "hours_to_close": 35.49,
+    "volume_24h": 48327.09,
+    "score": 0.6006
    }
   ],
   "skipped": {
-   "related-market cap (Precious metals)": 6,
-   "related-market cap (Oil prices)": 4,
-   "tracked only (below bet price floor)": 6
+   "related-market cap (Precious metals)": 7,
+   "related-market cap (Oil prices)": 5,
+   "tracked only (below bet price floor)": 9
   },
-  "watch_added": 18,
+  "watch_added": 21,
   "watch_graded": 0,
   "api_calls": 41
  },

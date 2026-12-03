@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.61,
+   "mark_price": 0.53,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.94,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -163,7 +163,7 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4591,
-   "mark_price": 0.83,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796241629,
@@ -220,7 +220,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.85,
+   "mark_price": 0.7,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -293,7 +293,7 @@
    "opened_ts": 1796241629,
    "close_ts": 1796371200.0,
    "score": 0.469,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -333,7 +333,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -371,7 +371,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796329800.0,
    "score": 0.4738,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -409,7 +409,7 @@
    "opened_ts": 1796246126,
    "close_ts": 1796335200.0,
    "score": 0.4408,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796247926,
@@ -24952,17 +24952,22 @@
    1796260524,
    94.442,
    91.602
+  ],
+  [
+   1796261425,
+   94.442,
+   90.072
   ]
  ],
  "last_run": {
-  "ts": 1796260524,
+  "ts": 1796261425,
   "error": null,
-  "markets_scanned": 4239,
-  "candidates": 64,
+  "markets_scanned": 4331,
+  "candidates": 70,
   "rejections": {
-   "too little volume": 3983,
-   "no favorite in 80-95c band": 173,
-   "spread too wide": 18,
+   "too little volume": 4051,
+   "no favorite in 80-95c band": 184,
+   "spread too wide": 25,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -24970,74 +24975,75 @@
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 20.49,
+    "volume_24h": 9823.72,
+    "score": 0.6787
+   },
+   {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,250 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 20.74,
-    "volume_24h": 15017.63,
-    "score": 0.6785
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,750 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 20.74,
-    "volume_24h": 12883.59,
-    "score": 0.6785
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $56,500 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 20.74,
-    "volume_24h": 15463.15,
-    "score": 0.6785
-   },
-   {
-    "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 27.73,
-    "volume_24h": 24317.37,
-    "score": 0.6623
+    "price": 0.94,
+    "hours_to_close": 20.49,
+    "volume_24h": 17052.63,
+    "score": 0.6693
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $61,000 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 20.74,
-    "volume_24h": 14320.91,
-    "score": 0.6585
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 20.74,
-    "volume_24h": 9821.72,
-    "score": 0.6579
+    "price": 0.92,
+    "hours_to_close": 20.49,
+    "volume_24h": 14323.0,
+    "score": 0.6493
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,250 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 20.74,
-    "volume_24h": 6959.55,
-    "score": 0.6267
+    "price": 0.93,
+    "hours_to_close": 20.49,
+    "volume_24h": 6962.55,
+    "score": 0.6475
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 3, 2026? \u2014 Above $84.49",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 17.99,
+    "volume_24h": 1430.6,
+    "score": 0.6242
+   },
+   {
+    "label": "Bitcoin price on Dec 3, 2026? \u2014 $57,500 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 20.49,
+    "volume_24h": 7418.74,
+    "score": 0.6195
+   },
+   {
+    "label": "Will the unemployment rate (U-3) be above 3.9% in November? \u2014 Above 3.9%",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 35.98,
+    "volume_24h": 6219.38,
+    "score": 0.6146
    },
    {
     "label": "Bitcoin price on Dec 3, 2026? \u2014 $60,750 or above",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 20.74,
-    "volume_24h": 9904.95,
-    "score": 0.6182
+    "price": 0.88,
+    "hours_to_close": 20.49,
+    "volume_24h": 10245.73,
+    "score": 0.6093
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 5
+   "tracked only (below bet price floor)": 7,
+   "related-market cap (Precious metals)": 2
   },
-  "watch_added": 4,
+  "watch_added": 9,
   "watch_graded": 0,
   "api_calls": 41
  },

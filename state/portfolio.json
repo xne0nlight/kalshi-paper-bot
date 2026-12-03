@@ -95,7 +95,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360340.0,
    "score": 0.59,
-   "mark_price": 0.9,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -291,7 +291,7 @@
    "opened_ts": 1796240727,
    "close_ts": 1796320740.0,
    "score": 0.3642,
-   "mark_price": 0.59,
+   "mark_price": 0.48,
    "shadow": {
     "10": {
      "ts": 1796264126,
@@ -25144,17 +25144,22 @@
    1796285725,
    94.442,
    87.962
+  ],
+  [
+   1796286631,
+   94.442,
+   87.202
   ]
  ],
  "last_run": {
-  "ts": 1796285725,
+  "ts": 1796286631,
   "error": null,
-  "markets_scanned": 4777,
-  "candidates": 16,
+  "markets_scanned": 4912,
+  "candidates": 13,
   "rejections": {
-   "too little volume": 4220,
-   "no favorite in 80-95c band": 431,
-   "spread too wide": 110
+   "too little volume": 4353,
+   "no favorite in 80-95c band": 432,
+   "spread too wide": 114
   },
   "opened": [],
   "settled": [],
@@ -25164,70 +25169,68 @@
     "label": "Will it rain in Lexington on Dec 3, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 20.74,
+    "hours_to_close": 20.49,
     "volume_24h": 8592.41,
-    "score": 0.6536
+    "score": 0.6543
    },
    {
     "label": "Will the unemployment rate (U-3) be above 3.9% in November? \u2014 Above 3.9%",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 29.23,
+    "hours_to_close": 28.97,
     "volume_24h": 6849.64,
-    "score": 0.6273
+    "score": 0.6277
    },
    {
     "label": "Will it rain in Milwaukee on Dec 3, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 21.74,
+    "hours_to_close": 21.49,
     "volume_24h": 6132.97,
-    "score": 0.6198
-   },
-   {
-    "label": "Will it rain in Minneapolis on Dec 3, 2026?",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 21.74,
-    "volume_24h": 8211.41,
-    "score": 0.6193
+    "score": 0.6205
    },
    {
     "label": "Will Gina Hinojosa be the top ActBlue fundraiser on Dec 4 at 10:00 AM ET?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 30.73,
+    "hours_to_close": 30.47,
     "volume_24h": 1329.6,
-    "score": 0.5915
+    "score": 0.5919
    },
    {
     "label": "Will the unemployment rate (U-3) be above 4.2% in November? \u2014 Above 4.2%",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 29.23,
+    "hours_to_close": 28.97,
     "volume_24h": 1027.52,
-    "score": 0.5655
+    "score": 0.566
    },
    {
     "label": "Will Pat Moore be the top ActBlue fundraiser on Dec 4 at 10:00 AM ET?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 30.73,
+    "hours_to_close": 30.47,
     "volume_24h": 1532.33,
-    "score": 0.5461
+    "score": 0.5465
    },
    {
     "label": "Will above 0 jobs be added in November 2026? \u2014 Above 0",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 29.23,
+    "hours_to_close": 28.97,
     "volume_24h": 555.26,
-    "score": 0.5355
+    "score": 0.5359
+   },
+   {
+    "label": "Will it rain in Las Vegas on Dec 3, 2026?",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 23.49,
+    "volume_24h": 5619.92,
+    "score": 0.5324
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 1
-  },
+  "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 41

@@ -57,7 +57,7 @@
    "opened_ts": 1796229026,
    "close_ts": 1796313600.0,
    "score": 0.6512,
-   "mark_price": 0.81,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796229926,
@@ -163,12 +163,17 @@
    "opened_ts": 1796234427,
    "close_ts": 1796364000.0,
    "score": 0.4591,
-   "mark_price": 0.72,
+   "mark_price": 0.7,
    "shadow": {
     "10": {
      "ts": 1796241629,
      "bid": 0.75,
      "proceeds": 2.94
+    },
+    "15": {
+     "ts": 1796285725,
+     "bid": 0.7,
+     "proceeds": 2.74
     }
    }
   },
@@ -186,7 +191,7 @@
    "opened_ts": 1796235326,
    "close_ts": 1796364000.0,
    "score": 0.3495,
-   "mark_price": 0.91,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -220,7 +225,7 @@
    "opened_ts": 1796239826,
    "close_ts": 1796317140.0,
    "score": 0.5267,
-   "mark_price": 0.75,
+   "mark_price": 0.45,
    "shadow": {
     "10": {
      "ts": 1796243426,
@@ -236,6 +241,11 @@
      "ts": 1796256926,
      "bid": 0.6,
      "proceeds": 3.49
+    },
+    "30": {
+     "ts": 1796285725,
+     "bid": 0.45,
+     "proceeds": 2.59
     }
    }
   },
@@ -375,7 +385,7 @@
    "opened_ts": 1796245229,
    "close_ts": 1796329800.0,
    "score": 0.416,
-   "mark_price": 0.92,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796250624,
@@ -25129,86 +25139,90 @@
    1796284824,
    94.442,
    90.622
+  ],
+  [
+   1796285725,
+   94.442,
+   87.962
   ]
  ],
  "last_run": {
-  "ts": 1796284824,
+  "ts": 1796285725,
   "error": null,
   "markets_scanned": 4777,
-  "candidates": 19,
+  "candidates": 16,
   "rejections": {
-   "too little volume": 4222,
-   "no favorite in 80-95c band": 423,
-   "spread too wide": 112,
-   "nothing for sale at the ask": 1
+   "too little volume": 4220,
+   "no favorite in 80-95c band": 431,
+   "spread too wide": 110
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $53,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 13.99,
-    "volume_24h": 44401.28,
-    "score": 0.685
-   },
-   {
     "label": "Will it rain in Lexington on Dec 3, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 20.99,
-    "volume_24h": 8585.41,
-    "score": 0.6528
+    "hours_to_close": 20.74,
+    "volume_24h": 8592.41,
+    "score": 0.6536
    },
    {
     "label": "Will the unemployment rate (U-3) be above 3.9% in November? \u2014 Above 3.9%",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 29.48,
+    "hours_to_close": 29.23,
     "volume_24h": 6849.64,
-    "score": 0.6269
+    "score": 0.6273
    },
    {
     "label": "Will it rain in Milwaukee on Dec 3, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 21.99,
-    "volume_24h": 6110.97,
-    "score": 0.619
+    "hours_to_close": 21.74,
+    "volume_24h": 6132.97,
+    "score": 0.6198
    },
    {
     "label": "Will it rain in Minneapolis on Dec 3, 2026?",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 21.99,
-    "volume_24h": 8206.41,
-    "score": 0.6186
-   },
-   {
-    "label": "Bitcoin price on Dec 3, 2026? \u2014 $59,000 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 13.99,
-    "volume_24h": 100891.04,
-    "score": 0.595
+    "hours_to_close": 21.74,
+    "volume_24h": 8211.41,
+    "score": 0.6193
    },
    {
     "label": "Will Gina Hinojosa be the top ActBlue fundraiser on Dec 4 at 10:00 AM ET?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 30.98,
+    "hours_to_close": 30.73,
     "volume_24h": 1329.6,
-    "score": 0.5911
+    "score": 0.5915
    },
    {
-    "label": "Will it rain in New Orleans on Dec 3, 2026?",
+    "label": "Will the unemployment rate (U-3) be above 4.2% in November? \u2014 Above 4.2%",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 29.23,
+    "volume_24h": 1027.52,
+    "score": 0.5655
+   },
+   {
+    "label": "Will Pat Moore be the top ActBlue fundraiser on Dec 4 at 10:00 AM ET?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 30.73,
+    "volume_24h": 1532.33,
+    "score": 0.5461
+   },
+   {
+    "label": "Will above 0 jobs be added in November 2026? \u2014 Above 0",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 21.99,
-    "volume_24h": 15084.07,
-    "score": 0.575
+    "price": 0.92,
+    "hours_to_close": 29.23,
+    "volume_24h": 555.26,
+    "score": 0.5355
    }
   ],
   "skipped": {

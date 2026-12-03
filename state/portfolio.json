@@ -258,7 +258,7 @@
    "opened_ts": 1796318125,
    "close_ts": 1796421600.0,
    "score": 0.6604,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -275,7 +275,7 @@
    "opened_ts": 1796318125,
    "close_ts": 1796446800.0,
    "score": 0.5967,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -343,7 +343,7 @@
    "opened_ts": 1796328926,
    "close_ts": 1796454000.0,
    "score": 0.4114,
-   "mark_price": 0.84,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -25668,106 +25668,98 @@
    1796336125,
    89.382,
    93.002
+  ],
+  [
+   1796337024,
+   89.382,
+   93.002
   ]
  ],
  "last_run": {
-  "ts": 1796336125,
+  "ts": 1796337024,
   "error": null,
   "markets_scanned": 5341,
-  "candidates": 50,
+  "candidates": 55,
   "rejections": {
    "too little volume": 4921,
    "no favorite in 80-95c band": 330,
-   "spread too wide": 36,
-   "favorite is slipping fast": 2,
-   "nothing for sale at the ask": 2
+   "spread too wide": 29,
+   "nothing for sale at the ask": 4,
+   "favorite is slipping fast": 2
   },
-  "opened": [
-   433,
-   434,
-   435,
-   436
-  ],
-  "settled": [
-   423,
-   424,
-   425,
-   426
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $59,000 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 23.74,
-    "volume_24h": 46613.86,
-    "score": 0.6706
+    "price": 0.94,
+    "hours_to_close": 23.49,
+    "volume_24h": 47106.38,
+    "score": 0.6612
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,500 or above",
-    "side": "no",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $49,000 or above",
+    "side": "yes",
     "price": 0.94,
-    "hours_to_close": 23.74,
-    "volume_24h": 48339.83,
-    "score": 0.6606
+    "hours_to_close": 23.49,
+    "volume_24h": 197743.44,
+    "score": 0.6612
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 23.74,
-    "volume_24h": 18327.59,
-    "score": 0.6606
+    "hours_to_close": 23.49,
+    "volume_24h": 18364.47,
+    "score": 0.6612
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $49,000 or above",
-    "side": "yes",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,500 or above",
+    "side": "no",
     "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 195050.68,
-    "score": 0.6506
+    "hours_to_close": 23.49,
+    "volume_24h": 48324.56,
+    "score": 0.6512
+   },
+   {
+    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,500 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 23.49,
+    "volume_24h": 6421.11,
+    "score": 0.6468
    },
    {
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $58,000 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 23.74,
-    "volume_24h": 80077.72,
-    "score": 0.6306
+    "hours_to_close": 23.49,
+    "volume_24h": 80190.91,
+    "score": 0.6312
    },
    {
-    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,540 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 23.74,
-    "volume_24h": 20784.74,
-    "score": 0.6206
-   },
-   {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $57,500 or above",
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $56,000 to 56,499.99",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 23.74,
-    "volume_24h": 94888.23,
-    "score": 0.6206
+    "price": 0.95,
+    "hours_to_close": 23.49,
+    "volume_24h": 2460.91,
+    "score": 0.6255
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $50,000 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 23.74,
-    "volume_24h": 112040.37,
-    "score": 0.6206
+    "label": "Will the silver close price be above 47.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $47.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 23.49,
+    "volume_24h": 2431.23,
+    "score": 0.6152
    }
   ],
-  "skipped": {
-   "related-market cap (Crypto)": 9,
-   "related-market cap (Oil prices)": 2
-  },
-  "watch_added": 4,
-  "watch_graded": 123,
-  "api_calls": 44
+  "skipped": {},
+  "watch_added": 2,
+  "watch_graded": 0,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

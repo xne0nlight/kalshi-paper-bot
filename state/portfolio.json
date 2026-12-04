@@ -40,7 +40,7 @@
    "opened_ts": 1796318125,
    "close_ts": 1796446800.0,
    "score": 0.5967,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -107,7 +107,7 @@
    "opened_ts": 1796328038,
    "close_ts": 1796421600.0,
    "score": 0.4406,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -296,7 +296,7 @@
    "opened_ts": 1796390124,
    "close_ts": 1796482800.0,
    "score": 0.6378,
-   "mark_price": 0.97,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -313,7 +313,7 @@
    "opened_ts": 1796390124,
    "close_ts": 1796482800.0,
    "score": 0.5191,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -26413,17 +26413,23 @@
    1796418925,
    94.072,
    93.532
+  ],
+  [
+   1796419824,
+   94.072,
+   93.652
   ]
  ],
  "last_run": {
-  "ts": 1796418925,
+  "ts": 1796419824,
   "error": null,
   "markets_scanned": 1320,
-  "candidates": 29,
+  "candidates": 26,
   "rejections": {
-   "too little volume": 1098,
-   "no favorite in 80-95c band": 184,
-   "spread too wide": 9
+   "too little volume": 1093,
+   "no favorite in 80-95c band": 190,
+   "spread too wide": 8,
+   "nothing for sale at the ask": 3
   },
   "opened": [],
   "settled": [],
@@ -26433,69 +26439,69 @@
     "label": "Will it rain in Dallas on Dec 5, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 32.74,
+    "hours_to_close": 32.49,
     "volume_24h": 12717.62,
-    "score": 0.6442
-   },
-   {
-    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,620 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 24.74,
-    "volume_24h": 6000.0,
-    "score": 0.6417
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $45,500 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 24.74,
-    "volume_24h": 1235.37,
-    "score": 0.6002
+    "score": 0.6446
    },
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,500 or above",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 24.74,
-    "volume_24h": 25878.53,
-    "score": 0.5883
+    "price": 0.89,
+    "hours_to_close": 24.49,
+    "volume_24h": 28175.03,
+    "score": 0.6089
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,750 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 24.49,
+    "volume_24h": 1764.54,
+    "score": 0.5824
    },
    {
     "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 31.74,
+    "hours_to_close": 31.49,
     "volume_24h": 2491.71,
-    "score": 0.5804
+    "score": 0.5808
    },
    {
     "label": "Shiba Inu price range on Dec 5, 2026? \u2014 $0.000003 to 0.000003499",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 24.74,
+    "hours_to_close": 24.49,
     "volume_24h": 900.0,
-    "score": 0.5799
+    "score": 0.5805
    },
    {
-    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,460 or above",
-    "side": "yes",
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,250 or above",
+    "side": "no",
     "price": 0.86,
-    "hours_to_close": 24.74,
-    "volume_24h": 8075.97,
-    "score": 0.5714
+    "hours_to_close": 24.49,
+    "volume_24h": 23695.3,
+    "score": 0.5789
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $46,250 or above",
+    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,580 or above",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 24.49,
+    "volume_24h": 4328.05,
+    "score": 0.5616
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $45,500 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 24.74,
-    "volume_24h": 2141.77,
-    "score": 0.5681
+    "price": 0.91,
+    "hours_to_close": 24.49,
+    "volume_24h": 1265.37,
+    "score": 0.5616
    }
   ],
   "skipped": {},
-  "watch_added": 15,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

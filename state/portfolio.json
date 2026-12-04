@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 44.432,
- "fees_paid": 11.12,
+ "cash": 33.372,
+ "fees_paid": 11.2,
  "peak_equity": 109.65,
  "day": "2026-12-04",
  "day_start_equity": 89.382,
- "next_id": 442,
+ "next_id": 444,
  "open_positions": [
   {
    "id": 427,
@@ -241,7 +241,7 @@
    "opened_ts": 1796350525,
    "close_ts": 1796412600.0,
    "score": 0.6037,
-   "mark_price": 0.95,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1796372124,
@@ -331,6 +331,40 @@
    "close_ts": 1796533200.0,
    "score": 0.6023,
    "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 442,
+   "ticker": "KXHIGHTBOS-26DEC05-B64.5",
+   "event_ticker": "KXHIGHTBOS-26DEC05",
+   "series": "KXHIGHTBOS",
+   "label": "Will the maximum temperature be 64-65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 to 65\u00b0",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.92,
+   "fee": 0.04,
+   "cost": 5.56,
+   "opened_ts": 1796407234,
+   "close_ts": 1796536800.0,
+   "score": 0.5107,
+   "mark_price": 0.91,
+   "shadow": {}
+  },
+  {
+   "id": 443,
+   "ticker": "KXHIGHNY-26DEC05-T65",
+   "event_ticker": "KXHIGHNY-26DEC05",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be <65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 or below",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.91,
+   "fee": 0.04,
+   "cost": 5.5,
+   "opened_ts": 1796407234,
+   "close_ts": 1796536800.0,
+   "score": 0.4895,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -26252,19 +26286,27 @@
    1796406325,
    94.072,
    93.802
+  ],
+  [
+   1796407234,
+   94.072,
+   93.452
   ]
  ],
  "last_run": {
-  "ts": 1796406325,
+  "ts": 1796407234,
   "error": null,
-  "markets_scanned": 261,
-  "candidates": 6,
+  "markets_scanned": 381,
+  "candidates": 12,
   "rejections": {
-   "too little volume": 149,
-   "no favorite in 80-95c band": 100,
-   "spread too wide": 6
+   "too little volume": 250,
+   "no favorite in 80-95c band": 114,
+   "spread too wide": 5
   },
-  "opened": [],
+  "opened": [
+   442,
+   443
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -26272,55 +26314,71 @@
     "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 2310.23,
-    "score": 0.6032
+    "score": 0.6035
+   },
+   {
+    "label": "Will the maximum temperature be 64-65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 to 65\u00b0",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 35.99,
+    "volume_24h": 347.54,
+    "score": 0.5107
+   },
+   {
+    "label": "Will the maximum temperature be <65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 or below",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 35.99,
+    "volume_24h": 246.0,
+    "score": 0.4895
    },
    {
     "label": "Will it rain in Trenton on Dec 5, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 334.0,
-    "score": 0.4803
+    "score": 0.4806
    },
    {
     "label": "Will it rain in Miami on Dec 5, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 796.99,
-    "score": 0.4686
+    "score": 0.4689
    },
    {
     "label": "Will it rain in Washington DC on Dec 5, 2026?",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 1517.38,
-    "score": 0.4495
+    "score": 0.4498
    },
    {
-    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 59.7%? \u2014 Above 59.7%",
+    "label": "Will it rain in College Station on Dec 5, 2026?",
     "side": "yes",
-    "price": 0.8,
-    "hours_to_close": 21.24,
-    "volume_24h": 545.0,
-    "score": 0.4324
+    "price": 0.81,
+    "hours_to_close": 35.99,
+    "volume_24h": 3749.25,
+    "score": 0.3781
    },
    {
-    "label": "Will Footwear Retail Ad Spend for November 2026 be above 109.5 ? \u2014 Above 109.5",
+    "label": "Will the maximum temperature be 62-63\u00b0 on Dec 5, 2026? \u2014 62\u00b0 to 63\u00b0",
     "side": "no",
     "price": 0.8,
-    "hours_to_close": 35.23,
-    "volume_24h": 500.0,
-    "score": 0.3534
+    "hours_to_close": 35.99,
+    "volume_24h": 228.56,
+    "score": 0.3771
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 1
   },
-  "watch_added": 0,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -90,7 +90,7 @@
    "opened_ts": 1796328038,
    "close_ts": 1796454000.0,
    "score": 0.5205,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -107,7 +107,7 @@
    "opened_ts": 1796328038,
    "close_ts": 1796421600.0,
    "score": 0.4406,
-   "mark_price": 0.92,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -124,7 +124,7 @@
    "opened_ts": 1796328926,
    "close_ts": 1796454000.0,
    "score": 0.4114,
-   "mark_price": 0.88,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -186,7 +186,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.13,
+   "mark_price": 0.1,
    "shadow": {
     "10": {
      "ts": 1796364027,
@@ -224,7 +224,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796454000.0,
    "score": 0.5335,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -241,7 +241,7 @@
    "opened_ts": 1796350525,
    "close_ts": 1796412600.0,
    "score": 0.6037,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796372124,
@@ -26306,17 +26306,22 @@
    1796409934,
    94.072,
    93.592
+  ],
+  [
+   1796410833,
+   94.072,
+   93.462
   ]
  ],
  "last_run": {
-  "ts": 1796409934,
+  "ts": 1796410833,
   "error": null,
-  "markets_scanned": 381,
+  "markets_scanned": 491,
   "candidates": 9,
   "rejections": {
-   "too little volume": 247,
-   "no favorite in 80-95c band": 118,
-   "spread too wide": 6,
+   "too little volume": 344,
+   "no favorite in 80-95c band": 129,
+   "spread too wide": 8,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -26327,69 +26332,69 @@
     "label": "Will it rain in Miami on Dec 5, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 857.99,
-    "score": 0.5722
+    "score": 0.5726
    },
    {
     "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 2365.23,
-    "score": 0.5552
+    "score": 0.5556
    },
    {
     "label": "Will it rain in Trenton on Dec 5, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 359.0,
-    "score": 0.5439
+    "score": 0.5442
    },
    {
     "label": "Will the maximum temperature be 64-65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 to 65\u00b0",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 347.54,
-    "score": 0.5116
+    "score": 0.5119
    },
    {
     "label": "Will the maximum temperature be <65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 or below",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 246.0,
-    "score": 0.4904
+    "score": 0.4907
    },
    {
     "label": "Will it rain in Washington DC on Dec 5, 2026?",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 1528.38,
-    "score": 0.451
+    "score": 0.4514
+   },
+   {
+    "label": "Will it rain in Albuquerque on Dec 5, 2026?",
+    "side": "yes",
+    "price": 0.84,
+    "hours_to_close": 35.99,
+    "volume_24h": 502.93,
+    "score": 0.4427
    },
    {
     "label": "Will it rain in Lexington on Dec 5, 2026?",
     "side": "no",
     "price": 0.82,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 1755.07,
-    "score": 0.4155
-   },
-   {
-    "label": "Will it rain in College Station on Dec 5, 2026?",
-    "side": "yes",
-    "price": 0.81,
-    "hours_to_close": 35.24,
-    "volume_24h": 3752.25,
-    "score": 0.379
+    "score": 0.4159
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

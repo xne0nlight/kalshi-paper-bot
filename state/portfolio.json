@@ -242,7 +242,7 @@
    "opened_ts": 1796321726,
    "close_ts": 1796418000.0,
    "score": 0.5709,
-   "mark_price": 0.81,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796360426,
@@ -304,7 +304,7 @@
    "opened_ts": 1796328926,
    "close_ts": 1796454000.0,
    "score": 0.4114,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -366,7 +366,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.79,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1796364027,
@@ -411,8 +411,14 @@
    "opened_ts": 1796350525,
    "close_ts": 1796412600.0,
    "score": 0.6037,
-   "mark_price": 0.84,
-   "shadow": {}
+   "mark_price": 0.79,
+   "shadow": {
+    "10": {
+     "ts": 1796372124,
+     "bid": 0.79,
+     "proceeds": 3.89
+    }
+   }
   },
   {
    "id": 438,
@@ -428,7 +434,7 @@
    "opened_ts": 1796362230,
    "close_ts": 1796446740.0,
    "score": 0.5936,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -25938,18 +25944,23 @@
    1796371231,
    89.892,
    93.182
+  ],
+  [
+   1796372124,
+   89.892,
+   93.002
   ]
  ],
  "last_run": {
-  "ts": 1796371231,
+  "ts": 1796372124,
   "error": null,
   "markets_scanned": 5076,
-  "candidates": 65,
+  "candidates": 79,
   "rejections": {
-   "too little volume": 4451,
-   "no favorite in 80-95c band": 491,
-   "spread too wide": 61,
-   "favorite is slipping fast": 5,
+   "too little volume": 4442,
+   "no favorite in 80-95c band": 496,
+   "spread too wide": 53,
+   "favorite is slipping fast": 3,
    "nothing for sale at the ask": 3
   },
   "opened": [],
@@ -25960,69 +25971,69 @@
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,000 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 13.99,
-    "volume_24h": 134309.18,
-    "score": 0.705
+    "hours_to_close": 13.74,
+    "volume_24h": 134444.94,
+    "score": 0.7064
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 85.99 USD/Bbl on Dec 4, 2026? \u2014 Above $85.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 11.24,
+    "volume_24h": 5326.54,
+    "score": 0.6813
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $51,000 to 51,499.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 13.99,
-    "volume_24h": 4056.68,
-    "score": 0.6757
+    "hours_to_close": 13.74,
+    "volume_24h": 4065.71,
+    "score": 0.6771
    },
    {
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $55,500 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 13.99,
-    "volume_24h": 60927.05,
-    "score": 0.675
+    "hours_to_close": 13.74,
+    "volume_24h": 61093.58,
+    "score": 0.6764
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $51,500 to 51,999.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 13.99,
+    "hours_to_close": 13.74,
     "volume_24h": 3465.23,
-    "score": 0.6705
+    "score": 0.6719
+   },
+   {
+    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,660 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 13.74,
+    "volume_24h": 18253.84,
+    "score": 0.6664
    },
    {
     "label": "Will it rain in Springfield on Dec 4, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 21.99,
-    "volume_24h": 14205.79,
-    "score": 0.665
+    "hours_to_close": 21.74,
+    "volume_24h": 15531.67,
+    "score": 0.6657
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $50,500 to 50,999.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 13.99,
-    "volume_24h": 2523.73,
-    "score": 0.6602
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 85.99 USD/Bbl on Dec 4, 2026? \u2014 Above $85.99",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 11.49,
-    "volume_24h": 5326.54,
-    "score": 0.6595
-   },
-   {
-    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,660 or above",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 13.99,
-    "volume_24h": 17152.65,
-    "score": 0.655
+    "hours_to_close": 13.74,
+    "volume_24h": 2530.43,
+    "score": 0.6616
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 10,
   "watch_graded": 0,
   "api_calls": 42
  },

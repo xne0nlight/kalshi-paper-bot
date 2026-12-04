@@ -186,7 +186,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.07,
+   "mark_price": 0.01,
    "shadow": {
     "10": {
      "ts": 1796364027,
@@ -330,7 +330,7 @@
    "opened_ts": 1796403629,
    "close_ts": 1796533200.0,
    "score": 0.6023,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -398,7 +398,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.84,
+   "mark_price": 0.82,
    "shadow": {}
   },
   {
@@ -415,7 +415,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.83,
+   "mark_price": 0.81,
    "shadow": {}
   }
  ],
@@ -26377,23 +26377,25 @@
    1796413525,
    94.072,
    93.662
+  ],
+  [
+   1796414428,
+   94.072,
+   93.312
   ]
  ],
  "last_run": {
-  "ts": 1796413525,
+  "ts": 1796414428,
   "error": null,
-  "markets_scanned": 491,
-  "candidates": 12,
+  "markets_scanned": 509,
+  "candidates": 13,
   "rejections": {
-   "too little volume": 334,
-   "no favorite in 80-95c band": 136,
-   "spread too wide": 8,
+   "too little volume": 350,
+   "no favorite in 80-95c band": 138,
+   "spread too wide": 7,
    "nothing for sale at the ask": 1
   },
-  "opened": [
-   445,
-   446
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -26401,69 +26403,69 @@
     "label": "Will it rain in Dallas on Dec 5, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 10625.58,
-    "score": 0.6222
-   },
-   {
-    "label": "Will it rain in Louisville on Dec 5, 2026?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 33.24,
-    "volume_24h": 2491.71,
-    "score": 0.5883
+    "score": 0.6225
    },
    {
     "label": "Will it rain in Miami on Dec 5, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 1347.33,
-    "score": 0.5782
+    "score": 0.5786
+   },
+   {
+    "label": "Will it rain in Louisville on Dec 5, 2026?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 32.99,
+    "volume_24h": 2491.71,
+    "score": 0.5386
    },
    {
     "label": "Will it rain in Philadelphia on Dec 5, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 200.5,
-    "score": 0.5163
+    "score": 0.5167
    },
    {
     "label": "Will Footwear Retail Ad Spend for November 2026 be above 109.5 ? \u2014 Above 109.5",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 33.23,
+    "hours_to_close": 32.98,
     "volume_24h": 604.11,
-    "score": 0.5122
+    "score": 0.5125
    },
    {
     "label": "Will the maximum temperature be <65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 or below",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.24,
-    "volume_24h": 313.59,
-    "score": 0.4995
+    "hours_to_close": 33.99,
+    "volume_24h": 314.59,
+    "score": 0.4999
    },
    {
     "label": "Will it rain in Washington DC on Dec 5, 2026?",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 1529.38,
-    "score": 0.4524
+    "score": 0.4527
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 59.7%? \u2014 Above 59.7%",
     "side": "yes",
     "price": 0.8,
-    "hours_to_close": 19.24,
+    "hours_to_close": 18.99,
     "volume_24h": 651.23,
-    "score": 0.4443
+    "score": 0.4451
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

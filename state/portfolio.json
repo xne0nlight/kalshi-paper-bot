@@ -2,46 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 17.242,
- "fees_paid": 11.02,
+ "cash": 17.612,
+ "fees_paid": 11.05,
  "peak_equity": 109.65,
  "day": "2026-12-04",
  "day_start_equity": 89.382,
- "next_id": 438,
+ "next_id": 439,
  "open_positions": [
-  {
-   "id": 412,
-   "ticker": "KXHUANGFIFTH-26DEC04-26DEC04",
-   "event_ticker": "KXHUANGFIFTH-26DEC04",
-   "series": "KXHUANGFIFTH",
-   "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796230830,
-   "close_ts": 1796360340.0,
-   "score": 0.59,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796310029,
-     "bid": 0.8,
-     "proceeds": 3.94
-    },
-    "15": {
-     "ts": 1796310924,
-     "bid": 0.74,
-     "proceeds": 3.63
-    },
-    "20": {
-     "ts": 1796310924,
-     "bid": 0.74,
-     "proceeds": 3.63
-    }
-   }
-  },
   {
    "id": 413,
    "ticker": "KXRAIN-26DEC03-TPA",
@@ -399,7 +366,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.86,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -416,7 +383,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796454000.0,
    "score": 0.5335,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -434,6 +401,23 @@
    "close_ts": 1796412600.0,
    "score": 0.6037,
    "mark_price": 0.84,
+   "shadow": {}
+  },
+  {
+   "id": 438,
+   "ticker": "KXSHELCC-26DEC05-T96.5",
+   "event_ticker": "KXSHELCC-26DEC05",
+   "series": "KXSHELCC",
+   "label": "Will Shell Credit Card Spend for November 2026 be above 96.5 ? \u2014 Above 96.5",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1796362230,
+   "close_ts": 1796446740.0,
+   "score": 0.5936,
+   "mark_price": 0.91,
    "shadow": {}
   }
  ],
@@ -11408,6 +11392,43 @@
    "pnl": 0.23,
    "result": "NO",
    "closed_ts": 1796350525,
+   "won": true
+  },
+  {
+   "id": 412,
+   "ticker": "KXHUANGFIFTH-26DEC04-26DEC04",
+   "event_ticker": "KXHUANGFIFTH-26DEC04",
+   "series": "KXHUANGFIFTH",
+   "label": "Will it be reported by any of the Source Agencies that Jensen Huang invokes the Fifth Amendment before Dec 4, 2026? \u2014 Before Dec 4, 2026",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796230830,
+   "close_ts": 1796360340.0,
+   "score": 0.59,
+   "shadow": {
+    "10": {
+     "ts": 1796310029,
+     "bid": 0.8,
+     "proceeds": 3.94
+    },
+    "15": {
+     "ts": 1796310924,
+     "bid": 0.74,
+     "proceeds": 3.63
+    },
+    "20": {
+     "ts": 1796310924,
+     "bid": 0.74,
+     "proceeds": 3.63
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1796362230,
    "won": true
   }
  ],
@@ -25851,92 +25872,104 @@
    1796361325,
    89.612,
    93.152
+  ],
+  [
+   1796362230,
+   89.892,
+   93.192
   ]
  ],
  "last_run": {
-  "ts": 1796361325,
+  "ts": 1796362230,
   "error": null,
   "markets_scanned": 5065,
-  "candidates": 58,
+  "candidates": 65,
   "rejections": {
-   "too little volume": 4491,
+   "too little volume": 4489,
    "no favorite in 80-95c band": 445,
-   "spread too wide": 58,
-   "favorite is slipping fast": 8,
-   "nothing for sale at the ask": 5
+   "spread too wide": 56,
+   "favorite is slipping fast": 7,
+   "nothing for sale at the ask": 3
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   438
+  ],
+  "settled": [
+   412
+  ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $52,000 to 52,499.99",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,500 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 16.74,
-    "volume_24h": 7939.56,
-    "score": 0.6748
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 67432.24,
+    "score": 0.6934
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $55,500 or above",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,000 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 16.74,
-    "volume_24h": 109951.46,
-    "score": 0.6623
+    "price": 0.94,
+    "hours_to_close": 16.49,
+    "volume_24h": 168778.64,
+    "score": 0.6834
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 16.49,
+    "volume_24h": 19523.25,
+    "score": 0.6834
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $50,000 to 50,499.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 5054.8,
+    "score": 0.6712
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $52,000 to 52,499.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 16.49,
+    "volume_24h": 7928.56,
+    "score": 0.6658
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,500 to 53,999.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 3436.27,
+    "score": 0.6586
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $50,500 to 50,999.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.74,
+    "hours_to_close": 16.49,
     "volume_24h": 4227.71,
-    "score": 0.6543
+    "score": 0.6553
    },
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,000 or above",
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $51,500 to 51,999.99",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 16.74,
-    "volume_24h": 184698.64,
-    "score": 0.6423
-   },
-   {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 16.74,
-    "volume_24h": 19467.81,
-    "score": 0.6423
-   },
-   {
-    "label": "Will it rain in Trenton on Dec 4, 2026?",
-    "side": "yes",
     "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 7186.49,
-    "score": 0.6398
-   },
-   {
-    "label": "Will it rain in Springfield on Dec 4, 2026?",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 24.74,
-    "volume_24h": 10261.95,
-    "score": 0.6383
-   },
-   {
-    "label": "Will it rain in Newark on Dec 4, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 23.74,
-    "volume_24h": 4792.86,
-    "score": 0.6367
+    "hours_to_close": 16.49,
+    "volume_24h": 5425.45,
+    "score": 0.6535
    }
   ],
-  "skipped": {},
+  "skipped": {
+   "related-market cap (Crypto)": 9,
+   "related-market cap (Oil prices)": 1
+  },
   "watch_added": 4,
-  "watch_graded": 0,
+  "watch_graded": 2,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

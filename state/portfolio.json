@@ -313,7 +313,7 @@
    "opened_ts": 1796390124,
    "close_ts": 1796482800.0,
    "score": 0.5191,
-   "mark_price": 0.87,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -398,8 +398,14 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.78,
-   "shadow": {}
+   "mark_price": 0.75,
+   "shadow": {
+    "10": {
+     "ts": 1796418925,
+     "bid": 0.75,
+     "proceeds": 4.42
+    }
+   }
   },
   {
    "id": 446,
@@ -26402,18 +26408,22 @@
    1796418028,
    94.072,
    93.472
+  ],
+  [
+   1796418925,
+   94.072,
+   93.532
   ]
  ],
  "last_run": {
-  "ts": 1796418028,
+  "ts": 1796418925,
   "error": null,
   "markets_scanned": 1320,
-  "candidates": 13,
+  "candidates": 29,
   "rejections": {
-   "too little volume": 1143,
-   "no favorite in 80-95c band": 153,
-   "spread too wide": 9,
-   "nothing for sale at the ask": 2
+   "too little volume": 1098,
+   "no favorite in 80-95c band": 184,
+   "spread too wide": 9
   },
   "opened": [],
   "settled": [],
@@ -26422,70 +26432,70 @@
    {
     "label": "Will it rain in Dallas on Dec 5, 2026?",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 32.99,
-    "volume_24h": 11005.62,
-    "score": 0.6339
+    "price": 0.94,
+    "hours_to_close": 32.74,
+    "volume_24h": 12717.62,
+    "score": 0.6442
+   },
+   {
+    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,620 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 24.74,
+    "volume_24h": 6000.0,
+    "score": 0.6417
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $45,500 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 24.74,
+    "volume_24h": 1235.37,
+    "score": 0.6002
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,500 or above",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 24.74,
+    "volume_24h": 25878.53,
+    "score": 0.5883
    },
    {
     "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 31.99,
+    "hours_to_close": 31.74,
     "volume_24h": 2491.71,
-    "score": 0.58
+    "score": 0.5804
    },
    {
-    "label": "Will the maximum temperature be 73-74\u00b0 on Dec 5, 2026? \u2014 73\u00b0 to 74\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 33.99,
-    "volume_24h": 293.04,
-    "score": 0.5376
-   },
-   {
-    "label": "Will it rain in Miami on Dec 5, 2026?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 31.99,
-    "volume_24h": 1423.33,
-    "score": 0.5218
-   },
-   {
-    "label": "Will Footwear Retail Ad Spend for November 2026 be above 109.5 ? \u2014 Above 109.5",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 31.98,
-    "volume_24h": 604.11,
-    "score": 0.5139
-   },
-   {
-    "label": "Will the maximum temperature be 75-76\u00b0 on Dec 5, 2026? \u2014 75\u00b0 to 76\u00b0",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 33.99,
-    "volume_24h": 262.0,
-    "score": 0.504
-   },
-   {
-    "label": "Will the maximum temperature be <65\u00b0 on Dec 5, 2026? \u2014 64\u00b0 or below",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 32.99,
-    "volume_24h": 339.59,
-    "score": 0.5038
-   },
-   {
-    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 59.7%? \u2014 Above 59.7%",
+    "label": "Shiba Inu price range on Dec 5, 2026? \u2014 $0.000003 to 0.000003499",
     "side": "yes",
-    "price": 0.84,
-    "hours_to_close": 17.99,
-    "volume_24h": 654.23,
-    "score": 0.4888
+    "price": 0.94,
+    "hours_to_close": 24.74,
+    "volume_24h": 900.0,
+    "score": 0.5799
+   },
+   {
+    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,460 or above",
+    "side": "yes",
+    "price": 0.86,
+    "hours_to_close": 24.74,
+    "volume_24h": 8075.97,
+    "score": 0.5714
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $46,250 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 24.74,
+    "volume_24h": 2141.77,
+    "score": 0.5681
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 15,
   "watch_graded": 0,
   "api_calls": 42
  },

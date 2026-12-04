@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 15.232,
- "fees_paid": 11.42,
+ "cash": 10.732,
+ "fees_paid": 11.46,
  "peak_equity": 109.65,
  "day": "2026-12-04",
  "day_start_equity": 89.382,
- "next_id": 450,
+ "next_id": 451,
  "open_positions": [
   {
    "id": 428,
@@ -23,7 +23,7 @@
    "opened_ts": 1796318125,
    "close_ts": 1796446800.0,
    "score": 0.5967,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -74,23 +74,6 @@
    "close_ts": 1796454000.0,
    "score": 0.5205,
    "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 431,
-   "ticker": "KXNATGASW-26DEC0417-T3.499",
-   "event_ticker": "KXNATGASW-26DEC0417",
-   "series": "KXNATGASW",
-   "label": "Will the natural gas close price be above 3.499 USD/MMBtu on December 04, 2026 at 5:00 PM EST? \u2014 Above $3.499",
-   "side": "yes",
-   "contracts": 1,
-   "price": 0.9,
-   "fee": 0.01,
-   "cost": 0.91,
-   "opened_ts": 1796328038,
-   "close_ts": 1796421600.0,
-   "score": 0.4406,
-   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -258,7 +241,7 @@
    "opened_ts": 1796403629,
    "close_ts": 1796533200.0,
    "score": 0.6023,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -326,7 +309,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.74,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -366,7 +349,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796508000.0,
    "score": 0.6613,
-   "mark_price": 0.95,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -401,6 +384,23 @@
    "close_ts": 1796540400.0,
    "score": 0.5031,
    "mark_price": 0.91,
+   "shadow": {}
+  },
+  {
+   "id": 450,
+   "ticker": "KXSHIBA-26DEC0517-B0.0000032",
+   "event_ticker": "KXSHIBA-26DEC0517",
+   "series": "KXSHIBA",
+   "label": "Shiba Inu price range on Dec 5, 2026? \u2014 $0.000003 to 0.000003499",
+   "side": "yes",
+   "contracts": 6,
+   "price": 0.91,
+   "fee": 0.04,
+   "cost": 5.5,
+   "opened_ts": 1796425225,
+   "close_ts": 1796508000.0,
+   "score": 0.554,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -11714,6 +11714,27 @@
    "result": "NO",
    "closed_ts": 1796422527,
    "won": false
+  },
+  {
+   "id": 431,
+   "ticker": "KXNATGASW-26DEC0417-T3.499",
+   "event_ticker": "KXNATGASW-26DEC0417",
+   "series": "KXNATGASW",
+   "label": "Will the natural gas close price be above 3.499 USD/MMBtu on December 04, 2026 at 5:00 PM EST? \u2014 Above $3.499",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.9,
+   "fee": 0.01,
+   "cost": 0.91,
+   "opened_ts": 1796328038,
+   "close_ts": 1796421600.0,
+   "score": 0.4406,
+   "shadow": {},
+   "payout": 1.0,
+   "pnl": 0.09,
+   "result": "YES",
+   "closed_ts": 1796425225,
+   "won": true
   }
  ],
  "equity_history": [
@@ -26506,90 +26527,102 @@
    1796424325,
    93.622,
    93.612
+  ],
+  [
+   1796425225,
+   93.712,
+   93.622
   ]
  ],
  "last_run": {
-  "ts": 1796424325,
+  "ts": 1796425225,
   "error": null,
   "markets_scanned": 1320,
-  "candidates": 37,
+  "candidates": 51,
   "rejections": {
-   "too little volume": 1044,
-   "no favorite in 80-95c band": 224,
-   "spread too wide": 15
+   "too little volume": 990,
+   "no favorite in 80-95c band": 257,
+   "spread too wide": 21,
+   "nothing for sale at the ask": 1
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   450
+  ],
+  "settled": [
+   431
+  ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 23.24,
-    "volume_24h": 28628.01,
-    "score": 0.6318
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,250 or above",
+    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,620 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 23.24,
-    "volume_24h": 2762.98,
-    "score": 0.6299
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,250 or above",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 23.24,
-    "volume_24h": 27094.2,
-    "score": 0.6118
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,000 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 23.24,
-    "volume_24h": 8928.55,
-    "score": 0.6081
+    "hours_to_close": 22.99,
+    "volume_24h": 7113.49,
+    "score": 0.6613
    },
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,750 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 23.24,
-    "volume_24h": 7469.77,
-    "score": 0.5923
+    "hours_to_close": 22.99,
+    "volume_24h": 7536.83,
+    "score": 0.6432
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $40,750 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 22.99,
+    "volume_24h": 3176.24,
+    "score": 0.6151
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,000 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 22.99,
+    "volume_24h": 9093.95,
+    "score": 0.5993
+   },
+   {
+    "label": "Will it rain in Louisville on Dec 5, 2026?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 29.99,
+    "volume_24h": 2611.41,
+    "score": 0.5946
    },
    {
     "label": "Will it rain in Dallas on Dec 5, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 31.24,
+    "hours_to_close": 30.99,
     "volume_24h": 13884.85,
-    "score": 0.5864
+    "score": 0.5868
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $43,750 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 23.24,
-    "volume_24h": 6245.22,
-    "score": 0.5765
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $49,250 or above",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 22.99,
+    "volume_24h": 18417.5,
+    "score": 0.5724
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $44,500 or above",
-    "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 23.24,
-    "volume_24h": 6041.78,
-    "score": 0.5754
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 22.99,
+    "volume_24h": 7256.21,
+    "score": 0.562
    }
   ],
-  "skipped": {},
-  "watch_added": 8,
-  "watch_graded": 0,
+  "skipped": {
+   "related-market cap (Crypto)": 2
+  },
+  "watch_added": 21,
+  "watch_graded": 24,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

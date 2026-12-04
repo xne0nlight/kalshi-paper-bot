@@ -2,30 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 16.922,
- "fees_paid": 10.99,
+ "cash": 17.242,
+ "fees_paid": 11.02,
  "peak_equity": 109.65,
  "day": "2026-12-04",
  "day_start_equity": 89.382,
- "next_id": 437,
+ "next_id": 438,
  "open_positions": [
-  {
-   "id": 410,
-   "ticker": "KXWTI-26DEC0314-T90.99",
-   "event_ticker": "KXWTI-26DEC0314",
-   "series": "KXWTI",
-   "label": "Will the WTI crude oil settlement price be above 90.99 USD/Bbl on Dec 3, 2026? \u2014 Above $90.99",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1796225433,
-   "close_ts": 1796326200.0,
-   "score": 0.435,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
   {
    "id": 412,
    "ticker": "KXHUANGFIFTH-26DEC04-26DEC04",
@@ -73,7 +56,7 @@
    "opened_ts": 1796230830,
    "close_ts": 1796360400.0,
    "score": 0.4832,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -292,7 +275,7 @@
    "opened_ts": 1796321726,
    "close_ts": 1796418000.0,
    "score": 0.5709,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -360,7 +343,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.6145,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -423,6 +406,23 @@
    "close_ts": 1796454000.0,
    "score": 0.5335,
    "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 437,
+   "ticker": "KXWTI-26DEC0414-T81.99",
+   "event_ticker": "KXWTI-26DEC0414",
+   "series": "KXWTI",
+   "label": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 4, 2026? \u2014 Above $81.99",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 4.68,
+   "opened_ts": 1796350525,
+   "close_ts": 1796412600.0,
+   "score": 0.6037,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -11376,6 +11376,27 @@
    "pnl": 0.36,
    "result": "NO",
    "closed_ts": 1796336125,
+   "won": true
+  },
+  {
+   "id": 410,
+   "ticker": "KXWTI-26DEC0314-T90.99",
+   "event_ticker": "KXWTI-26DEC0314",
+   "series": "KXWTI",
+   "label": "Will the WTI crude oil settlement price be above 90.99 USD/Bbl on Dec 3, 2026? \u2014 Above $90.99",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796225433,
+   "close_ts": 1796326200.0,
+   "score": 0.435,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "NO",
+   "closed_ts": 1796350525,
    "won": true
   }
  ],
@@ -25754,92 +25775,104 @@
    1796349627,
    89.382,
    93.492
+  ],
+  [
+   1796350525,
+   89.612,
+   93.632
   ]
  ],
  "last_run": {
-  "ts": 1796349627,
+  "ts": 1796350525,
   "error": null,
   "markets_scanned": 5038,
-  "candidates": 56,
+  "candidates": 60,
   "rejections": {
-   "too little volume": 4546,
-   "no favorite in 80-95c band": 385,
-   "spread too wide": 41,
-   "favorite is slipping fast": 8,
-   "nothing for sale at the ask": 2
+   "too little volume": 4545,
+   "no favorite in 80-95c band": 394,
+   "spread too wide": 30,
+   "favorite is slipping fast": 6,
+   "nothing for sale at the ask": 3
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   437
+  ],
+  "settled": [
+   410
+  ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $57,000 or above",
+    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,500 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.99,
-    "volume_24h": 85880.89,
-    "score": 0.6708
+    "price": 0.93,
+    "hours_to_close": 19.74,
+    "volume_24h": 95645.47,
+    "score": 0.6616
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 19.99,
-    "volume_24h": 19231.41,
-    "score": 0.6608
+    "hours_to_close": 19.74,
+    "volume_24h": 19251.31,
+    "score": 0.6616
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $50,500 to 50,999.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 19.74,
+    "volume_24h": 4138.3,
+    "score": 0.6528
    },
    {
     "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,700 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 19.99,
-    "volume_24h": 10580.44,
-    "score": 0.6508
-   },
-   {
-    "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 19.99,
-    "volume_24h": 95426.52,
-    "score": 0.6508
+    "hours_to_close": 19.74,
+    "volume_24h": 10525.41,
+    "score": 0.6516
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $52,000 to 52,499.99",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 19.99,
-    "volume_24h": 6451.55,
-    "score": 0.6465
-   },
-   {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $51,500 to 51,999.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.99,
-    "volume_24h": 4668.7,
-    "score": 0.646
-   },
-   {
-    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,500 to 53,999.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.99,
-    "volume_24h": 3228.66,
-    "score": 0.634
+    "hours_to_close": 19.74,
+    "volume_24h": 7073.94,
+    "score": 0.6503
    },
    {
     "label": "Will the gold close price be above 3844.99 USD/t.oz on December 04, 2026 at 5:00 PM EST? \u2014 Above $3844.99",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.99,
+    "price": 0.95,
+    "hours_to_close": 19.74,
     "volume_24h": 3060.76,
-    "score": 0.6322
+    "score": 0.643
+   },
+   {
+    "label": "Will it rain in Springfield on Dec 4, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 27.74,
+    "volume_24h": 7412.18,
+    "score": 0.6425
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $54,000 to 54,499.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 19.74,
+    "volume_24h": 2946.74,
+    "score": 0.6418
    }
   ],
-  "skipped": {},
-  "watch_added": 1,
-  "watch_graded": 0,
+  "skipped": {
+   "related-market cap (Crypto)": 8,
+   "related-market cap (Precious metals)": 1
+  },
+  "watch_added": 3,
+  "watch_graded": 13,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

@@ -107,7 +107,7 @@
    "opened_ts": 1796328038,
    "close_ts": 1796421600.0,
    "score": 0.4406,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -124,7 +124,7 @@
    "opened_ts": 1796328926,
    "close_ts": 1796454000.0,
    "score": 0.4114,
-   "mark_price": 0.85,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -186,7 +186,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.35,
+   "mark_price": 0.2,
    "shadow": {
     "10": {
      "ts": 1796364027,
@@ -241,7 +241,7 @@
    "opened_ts": 1796350525,
    "close_ts": 1796412600.0,
    "score": 0.6037,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796372124,
@@ -26247,17 +26247,22 @@
    1796405427,
    94.072,
    93.772
+  ],
+  [
+   1796406325,
+   94.072,
+   93.802
   ]
  ],
  "last_run": {
-  "ts": 1796405427,
+  "ts": 1796406325,
   "error": null,
-  "markets_scanned": 260,
-  "candidates": 7,
+  "markets_scanned": 261,
+  "candidates": 6,
   "rejections": {
-   "too little volume": 148,
+   "too little volume": 149,
    "no favorite in 80-95c band": 100,
-   "spread too wide": 5
+   "spread too wide": 6
   },
   "opened": [],
   "settled": [],
@@ -26267,57 +26272,49 @@
     "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 2310.23,
-    "score": 0.6029
+    "score": 0.6032
    },
    {
     "label": "Will it rain in Trenton on Dec 5, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 334.0,
-    "score": 0.48
+    "score": 0.4803
    },
    {
     "label": "Will it rain in Miami on Dec 5, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 796.99,
-    "score": 0.4683
+    "score": 0.4686
    },
    {
     "label": "Will it rain in Washington DC on Dec 5, 2026?",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 1517.38,
-    "score": 0.4492
+    "score": 0.4495
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 59.7%? \u2014 Above 59.7%",
     "side": "yes",
     "price": 0.8,
-    "hours_to_close": 21.49,
+    "hours_to_close": 21.24,
     "volume_24h": 545.0,
-    "score": 0.4317
-   },
-   {
-    "label": "Will it rain in Lexington on Dec 5, 2026?",
-    "side": "no",
-    "price": 0.8,
-    "hours_to_close": 35.49,
-    "volume_24h": 1337.83,
-    "score": 0.3851
+    "score": 0.4324
    },
    {
     "label": "Will Footwear Retail Ad Spend for November 2026 be above 109.5 ? \u2014 Above 109.5",
     "side": "no",
     "price": 0.8,
-    "hours_to_close": 35.48,
+    "hours_to_close": 35.23,
     "volume_24h": 500.0,
-    "score": 0.3531
+    "score": 0.3534
    }
   ],
   "skipped": {

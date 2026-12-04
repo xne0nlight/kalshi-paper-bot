@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 49.202,
- "fees_paid": 11.1,
+ "cash": 44.432,
+ "fees_paid": 11.12,
  "peak_equity": 109.65,
  "day": "2026-12-04",
  "day_start_equity": 89.382,
- "next_id": 441,
+ "next_id": 442,
  "open_positions": [
   {
    "id": 427,
@@ -40,7 +40,7 @@
    "opened_ts": 1796318125,
    "close_ts": 1796446800.0,
    "score": 0.5967,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -57,7 +57,7 @@
    "opened_ts": 1796321726,
    "close_ts": 1796418000.0,
    "score": 0.5709,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796360426,
@@ -186,7 +186,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.57,
+   "mark_price": 0.48,
    "shadow": {
     "10": {
      "ts": 1796364027,
@@ -224,7 +224,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796454000.0,
    "score": 0.5335,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -241,7 +241,7 @@
    "opened_ts": 1796350525,
    "close_ts": 1796412600.0,
    "score": 0.6037,
-   "mark_price": 0.94,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796372124,
@@ -314,6 +314,23 @@
    "close_ts": 1796482800.0,
    "score": 0.5191,
    "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 441,
+   "ticker": "KXRAIN-26DEC05-SDF",
+   "event_ticker": "KXRAIN-26DEC05",
+   "series": "KXRAIN",
+   "label": "Will it rain in Louisville on Dec 5, 2026?",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796403629,
+   "close_ts": 1796533200.0,
+   "score": 0.6023,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -26215,33 +26232,80 @@
    1796402729,
    94.072,
    94.312
+  ],
+  [
+   1796403629,
+   94.072,
+   93.872
   ]
  ],
  "last_run": {
-  "ts": 1796402729,
+  "ts": 1796403629,
   "error": null,
-  "markets_scanned": 30,
-  "candidates": 1,
+  "markets_scanned": 260,
+  "candidates": 6,
   "rejections": {
-   "no favorite in 80-95c band": 14,
-   "too little volume": 14,
-   "spread too wide": 1
+   "too little volume": 148,
+   "no favorite in 80-95c band": 102,
+   "spread too wide": 4
   },
-  "opened": [],
+  "opened": [
+   441
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Louisville on Dec 5, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 35.99,
+    "volume_24h": 2310.23,
+    "score": 0.6023
+   },
+   {
+    "label": "Will it rain in Trenton on Dec 5, 2026?",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 334.0,
+    "score": 0.5294
+   },
+   {
+    "label": "Will it rain in Miami on Dec 5, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 35.99,
+    "volume_24h": 796.99,
+    "score": 0.4677
+   },
+   {
+    "label": "Will it rain in Washington DC on Dec 5, 2026?",
+    "side": "yes",
+    "price": 0.81,
+    "hours_to_close": 35.99,
+    "volume_24h": 1504.38,
+    "score": 0.4483
+   },
+   {
+    "label": "Will it rain in Lexington on Dec 5, 2026?",
+    "side": "no",
+    "price": 0.8,
+    "hours_to_close": 35.99,
+    "volume_24h": 1332.83,
+    "score": 0.4344
+   },
+   {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 59.7%? \u2014 Above 59.7%",
     "side": "yes",
     "price": 0.8,
-    "hours_to_close": 22.24,
+    "hours_to_close": 21.99,
     "volume_24h": 545.0,
-    "score": 0.4296
+    "score": 0.4303
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 42
  },

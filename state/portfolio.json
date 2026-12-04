@@ -2,30 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 43.202,
+ "cash": 49.202,
  "fees_paid": 11.1,
  "peak_equity": 109.65,
  "day": "2026-12-04",
  "day_start_equity": 89.382,
  "next_id": 441,
  "open_positions": [
-  {
-   "id": 413,
-   "ticker": "KXRAIN-26DEC03-TPA",
-   "event_ticker": "KXRAIN-26DEC03",
-   "series": "KXRAIN",
-   "label": "Will it rain in Tampa on Dec 3, 2026?",
-   "side": "no",
-   "contracts": 6,
-   "price": 0.88,
-   "fee": 0.05,
-   "cost": 5.33,
-   "opened_ts": 1796230830,
-   "close_ts": 1796360400.0,
-   "score": 0.4832,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
   {
    "id": 427,
    "ticker": "KXBTCD-26DEC0417-T58499.99",
@@ -107,7 +90,7 @@
    "opened_ts": 1796328038,
    "close_ts": 1796454000.0,
    "score": 0.5205,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -141,7 +124,7 @@
    "opened_ts": 1796328926,
    "close_ts": 1796454000.0,
    "score": 0.4114,
-   "mark_price": 0.88,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -158,7 +141,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.6145,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -203,7 +186,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.8,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796364027,
@@ -258,7 +241,7 @@
    "opened_ts": 1796350525,
    "close_ts": 1796412600.0,
    "score": 0.6037,
-   "mark_price": 0.62,
+   "mark_price": 0.75,
    "shadow": {
     "10": {
      "ts": 1796372124,
@@ -11538,6 +11521,27 @@
    "pnl": 0.39,
    "result": "NO",
    "closed_ts": 1796393726,
+   "won": true
+  },
+  {
+   "id": 413,
+   "ticker": "KXRAIN-26DEC03-TPA",
+   "event_ticker": "KXRAIN-26DEC03",
+   "series": "KXRAIN",
+   "label": "Will it rain in Tampa on Dec 3, 2026?",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.88,
+   "fee": 0.05,
+   "cost": 5.33,
+   "opened_ts": 1796230830,
+   "close_ts": 1796360400.0,
+   "score": 0.4832,
+   "shadow": {},
+   "payout": 6.0,
+   "pnl": 0.67,
+   "result": "NO",
+   "closed_ts": 1796394624,
    "won": true
   }
  ],
@@ -26161,20 +26165,25 @@
    1796393726,
    93.402,
    92.542
+  ],
+  [
+   1796394624,
+   94.072,
+   93.222
   ]
  ],
  "last_run": {
-  "ts": 1796393726,
+  "ts": 1796394624,
   "error": null,
   "markets_scanned": 34,
-  "candidates": 5,
+  "candidates": 4,
   "rejections": {
    "too little volume": 22,
-   "no favorite in 80-95c band": 7
+   "no favorite in 80-95c band": 8
   },
   "opened": [],
   "settled": [
-   422
+   413
   ],
   "halt": null,
   "top_candidates": [
@@ -26182,46 +26191,38 @@
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 63.0%? \u2014 Above 63.0%",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 24.74,
+    "hours_to_close": 24.49,
     "volume_24h": 4181.03,
-    "score": 0.6399
+    "score": 0.6405
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 63.9%? \u2014 Above 63.9%",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 24.74,
+    "hours_to_close": 24.49,
     "volume_24h": 407.21,
-    "score": 0.5541
-   },
-   {
-    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 65.4%? \u2014 Above 65.4%",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 24.74,
-    "volume_24h": 264.97,
-    "score": 0.5402
+    "score": 0.5547
    },
    {
     "label": "Will Trump endorse at least 1 person on Truth Social this week? \u2014 At least 1",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 24.74,
-    "volume_24h": 376.24,
-    "score": 0.5316
+    "hours_to_close": 24.49,
+    "volume_24h": 439.24,
+    "score": 0.5371
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 59.7%? \u2014 Above 59.7%",
     "side": "yes",
     "price": 0.8,
-    "hours_to_close": 24.74,
+    "hours_to_close": 24.49,
     "volume_24h": 445.0,
-    "score": 0.367
+    "score": 0.3676
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 14,
+  "watch_graded": 11,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

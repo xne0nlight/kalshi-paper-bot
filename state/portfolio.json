@@ -275,8 +275,19 @@
    "opened_ts": 1796321726,
    "close_ts": 1796418000.0,
    "score": 0.5709,
-   "mark_price": 0.92,
-   "shadow": {}
+   "mark_price": 0.79,
+   "shadow": {
+    "10": {
+     "ts": 1796360426,
+     "bid": 0.79,
+     "proceeds": 0.77
+    },
+    "15": {
+     "ts": 1796360426,
+     "bid": 0.79,
+     "proceeds": 0.77
+    }
+   }
   },
   {
    "id": 430,
@@ -343,7 +354,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.6145,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -388,7 +399,7 @@
    "opened_ts": 1796336125,
    "close_ts": 1796421600.0,
    "score": 0.5711,
-   "mark_price": 0.89,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -25830,19 +25841,24 @@
    1796359525,
    89.612,
    93.302
+  ],
+  [
+   1796360426,
+   89.612,
+   93.192
   ]
  ],
  "last_run": {
-  "ts": 1796359525,
+  "ts": 1796360426,
   "error": null,
-  "markets_scanned": 5057,
-  "candidates": 61,
+  "markets_scanned": 5065,
+  "candidates": 53,
   "rejections": {
-   "too little volume": 4495,
-   "no favorite in 80-95c band": 436,
-   "spread too wide": 54,
-   "nothing for sale at the ask": 6,
-   "favorite is slipping fast": 5
+   "too little volume": 4499,
+   "no favorite in 80-95c band": 442,
+   "spread too wide": 61,
+   "nothing for sale at the ask": 7,
+   "favorite is slipping fast": 3
   },
   "opened": [],
   "settled": [],
@@ -25852,69 +25868,69 @@
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $56,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 17.24,
-    "volume_24h": 199450.78,
-    "score": 0.6803
+    "hours_to_close": 16.99,
+    "volume_24h": 199497.22,
+    "score": 0.6813
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,000 to 53,499.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 17.24,
+    "hours_to_close": 16.99,
     "volume_24h": 19467.81,
-    "score": 0.6803
+    "score": 0.6813
    },
    {
     "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,460 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 17.24,
-    "volume_24h": 6814.98,
-    "score": 0.6679
+    "price": 0.93,
+    "hours_to_close": 16.99,
+    "volume_24h": 10850.71,
+    "score": 0.6713
    },
    {
     "label": "Bitcoin price range on Dec 4, 2026? \u2014 $50,000 to 50,499.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 17.24,
-    "volume_24h": 4364.77,
-    "score": 0.6634
+    "hours_to_close": 16.99,
+    "volume_24h": 4481.89,
+    "score": 0.6652
+   },
+   {
+    "label": "Bitcoin price range on Dec 4, 2026? \u2014 $53,500 to 53,999.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.99,
+    "volume_24h": 3447.27,
+    "score": 0.6567
    },
    {
     "label": "Bitcoin price on Dec 4, 2026? \u2014 $55,500 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 17.24,
-    "volume_24h": 144289.68,
-    "score": 0.6503
-   },
-   {
-    "label": "Will it rain in Springfield on Dec 4, 2026?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 25.24,
-    "volume_24h": 10261.95,
-    "score": 0.6472
-   },
-   {
-    "label": "Ethereum price at Dec 4, 2026 at 5pm EST? \u2014 $1,660 to 1,699.99",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 17.24,
-    "volume_24h": 14452.2,
-    "score": 0.6403
+    "hours_to_close": 16.99,
+    "volume_24h": 144552.06,
+    "score": 0.6513
    },
    {
     "label": "Will it rain in Trenton on Dec 4, 2026?",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 24.24,
+    "hours_to_close": 23.99,
     "volume_24h": 7180.49,
-    "score": 0.6387
+    "score": 0.6392
+   },
+   {
+    "label": "Will it rain in Springfield on Dec 4, 2026?",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 24.99,
+    "volume_24h": 10261.95,
+    "score": 0.6378
    }
   ],
   "skipped": {},
-  "watch_added": 3,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

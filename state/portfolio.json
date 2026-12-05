@@ -210,7 +210,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -316,7 +316,7 @@
    "opened_ts": 1796425225,
    "close_ts": 1796508000.0,
    "score": 0.554,
-   "mark_price": 0.21,
+   "mark_price": 0.25,
    "shadow": {
     "10": {
      "ts": 1796426123,
@@ -354,7 +354,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.97,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -27261,93 +27261,99 @@
    1796505324,
    95.792,
    86.202
+  ],
+  [
+   1796506223,
+   95.792,
+   86.422
   ]
  ],
  "last_run": {
-  "ts": 1796505324,
+  "ts": 1796506223,
   "error": null,
   "markets_scanned": 1628,
-  "candidates": 24,
+  "candidates": 23,
   "rejections": {
-   "too little volume": 1430,
-   "no favorite in 80-95c band": 153,
-   "spread too wide": 20,
-   "nothing for sale at the ask": 1
+   "too little volume": 1421,
+   "no favorite in 80-95c band": 164,
+   "spread too wide": 18,
+   "nothing for sale at the ask": 1,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $40,000 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 24.74,
-    "volume_24h": 4579.4,
-    "score": 0.6129
-   },
-   {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 31.73,
+    "hours_to_close": 31.48,
     "volume_24h": 6506.0,
-    "score": 0.6117
+    "score": 0.612
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $40,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 24.49,
+    "volume_24h": 6357.4,
+    "score": 0.6041
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 9.1% \u2014 Above 9.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 31.73,
+    "hours_to_close": 31.48,
     "volume_24h": 2165.44,
-    "score": 0.5758
+    "score": 0.5762
    },
    {
-    "label": "Google market share this week? \u2014 Above 18.3%",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 31.73,
-    "volume_24h": 11639.01,
-    "score": 0.5757
-   },
-   {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $39,500 or above",
+    "label": "Will Diesel Price on December 7, 2026 be above $5.46? \u2014 Above $5.46",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 24.74,
-    "volume_24h": 244.86,
-    "score": 0.5476
+    "price": 0.87,
+    "hours_to_close": 31.48,
+    "volume_24h": 10278.61,
+    "score": 0.576
+   },
+   {
+    "label": "Will it rain in West Palm Beach between Dec 5 and Dec 6, 2026?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 31.49,
+    "volume_24h": 592.49,
+    "score": 0.544
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $46,500 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 24.49,
+    "volume_24h": 737.0,
+    "score": 0.544
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 8.9% \u2014 Above 8.9%",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 31.73,
+    "hours_to_close": 31.48,
     "volume_24h": 469.56,
-    "score": 0.5361
+    "score": 0.5365
    },
    {
-    "label": "Google Vercel share of AI Gateway requests across the top labs above 8.2% \u2014 Above 8.2%",
+    "label": "Google market share this week? \u2014 Above 18.3%",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 31.73,
-    "volume_24h": 519.0,
-    "score": 0.5194
-   },
-   {
-    "label": "Will it rain in College Station on Dec 6, 2026?",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 32.74,
-    "volume_24h": 2359.05,
-    "score": 0.5172
+    "price": 0.92,
+    "hours_to_close": 31.48,
+    "volume_24h": 11639.01,
+    "score": 0.526
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 4,
+   "related-market cap (Crypto)": 3,
    "tracked only (below bet price floor)": 1
   },
-  "watch_added": 4,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

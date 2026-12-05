@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 18.422,
+ "cash": 24.422,
  "fees_paid": 11.53,
  "peak_equity": 109.65,
  "day": "2026-12-05",
@@ -131,23 +131,6 @@
    "shadow": {}
   },
   {
-   "id": 440,
-   "ticker": "KXTRUMPENDORSEMENTS-26DEC04-A1",
-   "event_ticker": "KXTRUMPENDORSEMENTS-26DEC04",
-   "series": "KXTRUMPENDORSEMENTS",
-   "label": "Will Trump endorse at least 1 person on Truth Social this week? \u2014 At least 1",
-   "side": "no",
-   "contracts": 6,
-   "price": 0.91,
-   "fee": 0.04,
-   "cost": 5.5,
-   "opened_ts": 1796390124,
-   "close_ts": 1796482800.0,
-   "score": 0.5191,
-   "mark_price": 0.95,
-   "shadow": {}
-  },
-  {
    "id": 441,
    "ticker": "KXRAIN-26DEC05-SDF",
    "event_ticker": "KXRAIN-26DEC05",
@@ -178,7 +161,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.5107,
-   "mark_price": 0.78,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1796467529,
@@ -206,7 +189,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.4895,
-   "mark_price": 0.96,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -261,7 +244,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.87,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -284,7 +267,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.83,
+   "mark_price": 0.81,
    "shadow": {}
   },
   {
@@ -390,7 +373,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.84,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -440,7 +423,7 @@
    "opened_ts": 1796476524,
    "close_ts": 1796569200.0,
    "score": 0.582,
-   "mark_price": 0.91,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -11895,6 +11878,27 @@
    "pnl": 0.48,
    "result": "NO",
    "closed_ts": 1796480124,
+   "won": true
+  },
+  {
+   "id": 440,
+   "ticker": "KXTRUMPENDORSEMENTS-26DEC04-A1",
+   "event_ticker": "KXTRUMPENDORSEMENTS-26DEC04",
+   "series": "KXTRUMPENDORSEMENTS",
+   "label": "Will Trump endorse at least 1 person on Truth Social this week? \u2014 At least 1",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.91,
+   "fee": 0.04,
+   "cost": 5.5,
+   "opened_ts": 1796390124,
+   "close_ts": 1796482800.0,
+   "score": 0.5191,
+   "shadow": {},
+   "payout": 6.0,
+   "pnl": 0.5,
+   "result": "NO",
+   "closed_ts": 1796483725,
    "won": true
   }
  ],
@@ -27008,68 +27012,75 @@
    1796482824,
    94.832,
    87.272
+  ],
+  [
+   1796483725,
+   95.332,
+   87.432
   ]
  ],
  "last_run": {
-  "ts": 1796482824,
+  "ts": 1796483725,
   "error": null,
-  "markets_scanned": 111,
+  "markets_scanned": 120,
   "candidates": 5,
   "rejections": {
-   "no favorite in 80-95c band": 52,
-   "too little volume": 48,
+   "too little volume": 58,
+   "no favorite in 80-95c band": 51,
    "spread too wide": 6
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   440
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 23.99,
-    "volume_24h": 7373.85,
-    "score": 0.6301
+    "hours_to_close": 23.74,
+    "volume_24h": 7383.86,
+    "score": 0.6307
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 23.99,
-    "volume_24h": 1896.11,
-    "score": 0.5859
+    "price": 0.94,
+    "hours_to_close": 23.74,
+    "volume_24h": 1897.11,
+    "score": 0.6065
    },
    {
     "label": "Tie is the result",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 21.99,
-    "volume_24h": 4546.13,
-    "score": 0.5393
+    "hours_to_close": 21.74,
+    "volume_24h": 3046.07,
+    "score": 0.527
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.9%? \u2014 Above 63.9%",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 23.99,
+    "hours_to_close": 23.74,
     "volume_24h": 1160.65,
-    "score": 0.5099
+    "score": 0.5105
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 62.1%? \u2014 Above 62.1%",
     "side": "yes",
     "price": 0.85,
-    "hours_to_close": 23.99,
+    "hours_to_close": 23.74,
     "volume_24h": 419.56,
-    "score": 0.4168
+    "score": 0.4174
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 1
   },
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 11,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

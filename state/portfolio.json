@@ -316,7 +316,7 @@
    "opened_ts": 1796476524,
    "close_ts": 1796569200.0,
    "score": 0.582,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -333,7 +333,7 @@
    "opened_ts": 1796490024,
    "close_ts": 1796619540.0,
    "score": 0.64,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796491830,
@@ -390,7 +390,7 @@
    "opened_ts": 1796490024,
    "close_ts": 1796619600.0,
    "score": 0.5288,
-   "mark_price": 0.93,
+   "mark_price": 0.9,
    "shadow": {
     "10": {
      "ts": 1796492725,
@@ -464,7 +464,7 @@
    "opened_ts": 1796508924,
    "close_ts": 1796623200.0,
    "score": 0.5586,
-   "mark_price": 0.89,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -27361,100 +27361,96 @@
    1796508924,
    90.702,
    79.862
+  ],
+  [
+   1796509826,
+   90.702,
+   79.792
   ]
  ],
  "last_run": {
-  "ts": 1796508924,
+  "ts": 1796509826,
   "error": null,
   "markets_scanned": 1628,
-  "candidates": 44,
+  "candidates": 46,
   "rejections": {
-   "too little volume": 1371,
-   "no favorite in 80-95c band": 190,
-   "spread too wide": 23
+   "too little volume": 1363,
+   "no favorite in 80-95c band": 195,
+   "spread too wide": 24
   },
-  "opened": [
-   458,
-   459,
-   460,
-   461
-  ],
-  "settled": [
-   447,
-   450,
-   451
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $40,000 or above",
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $39,500 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 11293.85,
-    "score": 0.6506
-   },
-   {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $47,500 or above",
-    "side": "no",
     "price": 0.95,
-    "hours_to_close": 23.74,
-    "volume_24h": 4743.19,
-    "score": 0.6463
+    "hours_to_close": 23.49,
+    "volume_24h": 7906.27,
+    "score": 0.6636
    },
    {
     "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
     "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 30.48,
+    "volume_24h": 147281.45,
+    "score": 0.6576
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $47,250 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.49,
+    "volume_24h": 5901.27,
+    "score": 0.654
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $40,000 or above",
+    "side": "yes",
     "price": 0.93,
-    "hours_to_close": 30.73,
-    "volume_24h": 143110.52,
-    "score": 0.6372
+    "hours_to_close": 23.49,
+    "volume_24h": 14583.89,
+    "score": 0.6512
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $47,000 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 23.49,
+    "volume_24h": 5524.88,
+    "score": 0.6419
    },
    {
     "label": "Google market share this week? \u2014 Above 18.3%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 30.73,
-    "volume_24h": 11639.01,
-    "score": 0.6272
-   },
-   {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $47,000 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 3353.82,
-    "score": 0.615
+    "hours_to_close": 30.48,
+    "volume_24h": 11659.9,
+    "score": 0.6276
    },
    {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 30.73,
+    "hours_to_close": 30.48,
     "volume_24h": 6506.0,
-    "score": 0.6132
+    "score": 0.6136
    },
    {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $47,250 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 23.74,
-    "volume_24h": 2065.27,
-    "score": 0.6092
-   },
-   {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $39,750 or above",
+    "label": "Will Diesel Price on December 7, 2026 be above $5.46? \u2014 Above $5.46",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 23.74,
-    "volume_24h": 1379.99,
-    "score": 0.6061
+    "price": 0.9,
+    "hours_to_close": 30.48,
+    "volume_24h": 10516.61,
+    "score": 0.6076
    }
   ],
   "skipped": {},
-  "watch_added": 16,
-  "watch_graded": 95,
-  "api_calls": 44
+  "watch_added": 4,
+  "watch_graded": 0,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

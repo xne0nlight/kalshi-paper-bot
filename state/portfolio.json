@@ -2,47 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.912,
- "fees_paid": 11.48,
+ "cash": 14.422,
+ "fees_paid": 11.53,
  "peak_equity": 109.65,
  "day": "2026-12-05",
  "day_start_equity": 93.712,
- "next_id": 452,
+ "next_id": 454,
  "open_positions": [
-  {
-   "id": 428,
-   "ticker": "KXRAIN-26DEC04-BOS",
-   "event_ticker": "KXRAIN-26DEC04",
-   "series": "KXRAIN",
-   "label": "Will it rain in Boston on Dec 4, 2026?",
-   "side": "no",
-   "contracts": 1,
-   "price": 0.95,
-   "fee": 0.01,
-   "cost": 0.96,
-   "opened_ts": 1796318125,
-   "close_ts": 1796446800.0,
-   "score": 0.5967,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 430,
-   "ticker": "KXHIGHAUS-26DEC04-B80.5",
-   "event_ticker": "KXHIGHAUS-26DEC04",
-   "series": "KXHIGHAUS",
-   "label": "Will the maximum temperature be 80-81\u00b0 on Dec 4, 2026? \u2014 80\u00b0 to 81\u00b0",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796328038,
-   "close_ts": 1796454000.0,
-   "score": 0.5205,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
   {
    "id": 432,
    "ticker": "KXHIGHTPHX-26DEC04-B64.5",
@@ -87,23 +53,6 @@
      "proceeds": 1.51
     }
    }
-  },
-  {
-   "id": 436,
-   "ticker": "KXHIGHTOKC-26DEC04-B67.5",
-   "event_ticker": "KXHIGHTOKC-26DEC04",
-   "series": "KXHIGHTOKC",
-   "label": "Will the maximum temperature be 67-68\u00b0 on Dec 4, 2026? \u2014 67\u00b0 to 68\u00b0",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796336125,
-   "close_ts": 1796454000.0,
-   "score": 0.5335,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 437,
@@ -246,7 +195,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.5107,
-   "mark_price": 0.84,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796467529,
@@ -347,7 +296,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.83,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -381,7 +330,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796540400.0,
    "score": 0.5415,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -453,7 +402,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.77,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -471,6 +420,40 @@
      "proceeds": 1.35
     }
    }
+  },
+  {
+   "id": 452,
+   "ticker": "KXTRUMPACT-26NOV29-T6",
+   "event_ticker": "KXTRUMPACT-26NOV29",
+   "series": "KXTRUMPACT",
+   "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.92,
+   "fee": 0.04,
+   "cost": 5.56,
+   "opened_ts": 1796476524,
+   "close_ts": 1796569200.0,
+   "score": 0.6262,
+   "mark_price": 0.91,
+   "shadow": {}
+  },
+  {
+   "id": 453,
+   "ticker": "KXOPENSOURCESHARE-26DEC06-T65.7",
+   "event_ticker": "KXOPENSOURCESHARE-26DEC06",
+   "series": "KXOPENSOURCESHARE",
+   "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.92,
+   "fee": 0.01,
+   "cost": 0.93,
+   "opened_ts": 1796476524,
+   "close_ts": 1796569200.0,
+   "score": 0.582,
+   "mark_price": 0.91,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -11840,6 +11823,69 @@
    "pnl": 0.04,
    "result": "NO",
    "closed_ts": 1796428827,
+   "won": true
+  },
+  {
+   "id": 428,
+   "ticker": "KXRAIN-26DEC04-BOS",
+   "event_ticker": "KXRAIN-26DEC04",
+   "series": "KXRAIN",
+   "label": "Will it rain in Boston on Dec 4, 2026?",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 0.96,
+   "opened_ts": 1796318125,
+   "close_ts": 1796446800.0,
+   "score": 0.5967,
+   "shadow": {},
+   "payout": 1.0,
+   "pnl": 0.04,
+   "result": "NO",
+   "closed_ts": 1796476524,
+   "won": true
+  },
+  {
+   "id": 430,
+   "ticker": "KXHIGHAUS-26DEC04-B80.5",
+   "event_ticker": "KXHIGHAUS-26DEC04",
+   "series": "KXHIGHAUS",
+   "label": "Will the maximum temperature be 80-81\u00b0 on Dec 4, 2026? \u2014 80\u00b0 to 81\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796328038,
+   "close_ts": 1796454000.0,
+   "score": 0.5205,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1796476524,
+   "won": true
+  },
+  {
+   "id": 436,
+   "ticker": "KXHIGHTOKC-26DEC04-B67.5",
+   "event_ticker": "KXHIGHTOKC-26DEC04",
+   "series": "KXHIGHTOKC",
+   "label": "Will the maximum temperature be 67-68\u00b0 on Dec 4, 2026? \u2014 67\u00b0 to 68\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796336125,
+   "close_ts": 1796454000.0,
+   "score": 0.5335,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1796476524,
    "won": true
   }
  ],
@@ -26913,50 +26959,64 @@
    1796475631,
    93.752,
    86.762
+  ],
+  [
+   1796476524,
+   94.352,
+   87.102
   ]
  ],
  "last_run": {
-  "ts": 1796475631,
+  "ts": 1796476524,
   "error": null,
   "markets_scanned": 103,
   "candidates": 3,
   "rejections": {
    "no favorite in 80-95c band": 54,
-   "too little volume": 32,
-   "spread too wide": 14
+   "too little volume": 35,
+   "spread too wide": 11
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   452,
+   453
+  ],
+  "settled": [
+   428,
+   430,
+   436
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 7373.85,
-    "score": 0.6257
+    "score": 0.6262
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 1896.11,
-    "score": 0.5815
+    "score": 0.582
    },
    {
     "label": "Tie is the result",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 23.99,
-    "volume_24h": 8049.55,
-    "score": 0.553
+    "hours_to_close": 23.74,
+    "volume_24h": 7874.03,
+    "score": 0.5528
    }
   ],
-  "skipped": {},
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 36,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

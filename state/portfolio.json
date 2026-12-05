@@ -318,7 +318,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.82,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -392,7 +392,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796540400.0,
    "score": 0.5031,
-   "mark_price": 0.88,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -409,7 +409,7 @@
    "opened_ts": 1796425225,
    "close_ts": 1796508000.0,
    "score": 0.554,
-   "mark_price": 0.4,
+   "mark_price": 0.42,
    "shadow": {
     "10": {
      "ts": 1796426123,
@@ -447,7 +447,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.72,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -26837,86 +26837,91 @@
    1796463024,
    93.752,
    87.552
+  ],
+  [
+   1796463930,
+   93.752,
+   87.672
   ]
  ],
  "last_run": {
-  "ts": 1796463024,
+  "ts": 1796463930,
   "error": null,
   "markets_scanned": 1402,
-  "candidates": 54,
+  "candidates": 58,
   "rejections": {
-   "too little volume": 916,
-   "no favorite in 80-95c band": 383,
-   "spread too wide": 47,
-   "nothing for sale at the ask": 2
+   "too little volume": 912,
+   "no favorite in 80-95c band": 386,
+   "spread too wide": 45,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $47,750 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 12.24,
+    "volume_24h": 96321.74,
+    "score": 0.7151
+   },
+   {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $41,000 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 12.49,
-    "volume_24h": 24475.78,
-    "score": 0.7136
+    "hours_to_close": 12.24,
+    "volume_24h": 24476.46,
+    "score": 0.7151
    },
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $40,750 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 12.49,
-    "volume_24h": 19406.14,
-    "score": 0.7136
+    "hours_to_close": 12.24,
+    "volume_24h": 23085.71,
+    "score": 0.7151
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $48,000 or above",
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $47,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 12.49,
-    "volume_24h": 125968.32,
-    "score": 0.7036
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $47,750 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 12.49,
-    "volume_24h": 94542.96,
-    "score": 0.7036
+    "hours_to_close": 12.24,
+    "volume_24h": 63021.57,
+    "score": 0.7051
    },
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $41,250 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 12.49,
-    "volume_24h": 17466.3,
-    "score": 0.7036
+    "hours_to_close": 12.24,
+    "volume_24h": 17466.55,
+    "score": 0.7051
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $47,500 or above",
+    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,300 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 12.24,
+    "volume_24h": 8338.25,
+    "score": 0.6992
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $47,250 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 12.49,
-    "volume_24h": 62893.83,
-    "score": 0.6936
+    "hours_to_close": 12.24,
+    "volume_24h": 69039.64,
+    "score": 0.6951
    },
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $41,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 12.49,
-    "volume_24h": 17483.77,
-    "score": 0.6936
-   },
-   {
-    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,300 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 12.49,
-    "volume_24h": 8338.25,
-    "score": 0.6876
+    "hours_to_close": 12.24,
+    "volume_24h": 17882.86,
+    "score": 0.6951
    }
   ],
   "skipped": {},

@@ -347,7 +347,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.85,
+   "mark_price": 0.84,
    "shadow": {}
   },
   {
@@ -364,7 +364,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796508000.0,
    "score": 0.6613,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -398,7 +398,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796540400.0,
    "score": 0.5031,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -415,7 +415,7 @@
    "opened_ts": 1796425225,
    "close_ts": 1796508000.0,
    "score": 0.554,
-   "mark_price": 0.29,
+   "mark_price": 0.2,
    "shadow": {
     "10": {
      "ts": 1796426123,
@@ -453,7 +453,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.76,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -26893,17 +26893,22 @@
    1796472029,
    93.752,
    87.122
+  ],
+  [
+   1796472925,
+   93.752,
+   86.572
   ]
  ],
  "last_run": {
-  "ts": 1796472029,
+  "ts": 1796472925,
   "error": null,
   "markets_scanned": 135,
-  "candidates": 7,
+  "candidates": 6,
   "rejections": {
-   "no favorite in 80-95c band": 62,
-   "too little volume": 50,
-   "spread too wide": 16
+   "no favorite in 80-95c band": 64,
+   "too little volume": 48,
+   "spread too wide": 17
   },
   "opened": [],
   "settled": [],
@@ -26913,57 +26918,49 @@
     "label": "Will the maximum temperature be 69-70\u00b0 on Dec 5, 2026? \u2014 69\u00b0 to 70\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.99,
-    "volume_24h": 3912.47,
-    "score": 0.6472
+    "hours_to_close": 20.74,
+    "volume_24h": 4385.48,
+    "score": 0.6517
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 68.5%? \u2014 Above 68.5%",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 26.99,
-    "volume_24h": 4117.0,
-    "score": 0.6248
+    "price": 0.95,
+    "hours_to_close": 26.74,
+    "volume_24h": 4118.0,
+    "score": 0.6352
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 26.99,
+    "hours_to_close": 26.74,
     "volume_24h": 1896.11,
-    "score": 0.5795
+    "score": 0.58
    },
    {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 26.99,
+    "hours_to_close": 26.74,
     "volume_24h": 7520.09,
-    "score": 0.5744
+    "score": 0.5749
    },
    {
     "label": "Will the maximum temperature be 46-47\u00b0 on Dec 5, 2026? \u2014 46\u00b0 to 47\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 20.99,
+    "hours_to_close": 20.74,
     "volume_24h": 529.94,
-    "score": 0.5722
-   },
-   {
-    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 57.6%? \u2014 Above 57.6%",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 26.99,
-    "volume_24h": 883.34,
-    "score": 0.5246
+    "score": 0.5729
    },
    {
     "label": "Will the minimum temperature be >42\u00b0 on Dec 5, 2026? \u2014 43\u00b0 or above",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 20.99,
-    "volume_24h": 451.98,
-    "score": 0.487
+    "hours_to_close": 20.74,
+    "volume_24h": 454.98,
+    "score": 0.4879
    }
   ],
   "skipped": {},

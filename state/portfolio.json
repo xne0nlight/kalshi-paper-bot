@@ -161,7 +161,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.5107,
-   "mark_price": 0.81,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796467529,
@@ -189,7 +189,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.4895,
-   "mark_price": 0.93,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -244,7 +244,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.86,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -267,7 +267,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.81,
+   "mark_price": 0.79,
    "shadow": {}
   },
   {
@@ -373,7 +373,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.85,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -27017,70 +27017,65 @@
    1796483725,
    95.332,
    87.432
+  ],
+  [
+   1796484624,
+   95.332,
+   87.072
   ]
  ],
  "last_run": {
-  "ts": 1796483725,
+  "ts": 1796484624,
   "error": null,
-  "markets_scanned": 120,
-  "candidates": 5,
+  "markets_scanned": 327,
+  "candidates": 4,
   "rejections": {
-   "too little volume": 58,
-   "no favorite in 80-95c band": 51,
-   "spread too wide": 6
+   "too little volume": 178,
+   "no favorite in 80-95c band": 138,
+   "spread too wide": 7
   },
   "opened": [],
-  "settled": [
-   440
-  ],
+  "settled": [],
   "halt": null,
   "top_candidates": [
-   {
-    "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 23.74,
-    "volume_24h": 7383.86,
-    "score": 0.6307
-   },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 1897.11,
-    "score": 0.6065
+    "score": 0.6071
+   },
+   {
+    "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.49,
+    "volume_24h": 7488.31,
+    "score": 0.5918
    },
    {
     "label": "Tie is the result",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 21.74,
-    "volume_24h": 3046.07,
-    "score": 0.527
+    "hours_to_close": 21.49,
+    "volume_24h": 2081.69,
+    "score": 0.5153
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.9%? \u2014 Above 63.9%",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 1160.65,
-    "score": 0.5105
-   },
-   {
-    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 62.1%? \u2014 Above 62.1%",
-    "side": "yes",
-    "price": 0.85,
-    "hours_to_close": 23.74,
-    "volume_24h": 419.56,
-    "score": 0.4174
+    "score": 0.5111
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 1
   },
   "watch_added": 0,
-  "watch_graded": 11,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

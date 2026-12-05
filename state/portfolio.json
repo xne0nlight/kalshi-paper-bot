@@ -106,7 +106,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.5107,
-   "mark_price": 0.88,
+   "mark_price": 0.03,
    "shadow": {
     "10": {
      "ts": 1796467529,
@@ -122,6 +122,11 @@
      "ts": 1796497224,
      "bid": 0.64,
      "proceeds": 3.74
+    },
+    "30": {
+     "ts": 1796499029,
+     "bid": 0.03,
+     "proceeds": 0.16
     }
    }
   },
@@ -205,7 +210,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.2,
+   "mark_price": 0.36,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -349,7 +354,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.98,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -416,7 +421,7 @@
    "opened_ts": 1796490024,
    "close_ts": 1796619540.0,
    "score": 0.64,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796491830,
@@ -473,7 +478,7 @@
    "opened_ts": 1796490024,
    "close_ts": 1796619600.0,
    "score": 0.5288,
-   "mark_price": 0.84,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796492725,
@@ -27216,17 +27221,22 @@
    1796498124,
    95.792,
    85.932
+  ],
+  [
+   1796499029,
+   95.792,
+   81.372
   ]
  ],
  "last_run": {
-  "ts": 1796498124,
+  "ts": 1796499029,
   "error": null,
   "markets_scanned": 818,
-  "candidates": 18,
+  "candidates": 16,
   "rejections": {
    "too little volume": 656,
-   "no favorite in 80-95c band": 128,
-   "spread too wide": 14,
+   "no favorite in 80-95c band": 129,
+   "spread too wide": 15,
    "nothing for sale at the ask": 1,
    "favorite is slipping fast": 1
   },
@@ -27235,73 +27245,71 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.9%? \u2014 Above 63.9%",
-    "side": "no",
+    "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
+    "side": "yes",
     "price": 0.95,
-    "hours_to_close": 19.74,
-    "volume_24h": 1209.65,
-    "score": 0.6128
+    "hours_to_close": 33.48,
+    "volume_24h": 137498.51,
+    "score": 0.6532
    },
    {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 33.73,
+    "hours_to_close": 33.48,
     "volume_24h": 6506.0,
-    "score": 0.6089
+    "score": 0.6092
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.0%? \u2014 Above 63.0%",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 19.74,
+    "hours_to_close": 19.49,
     "volume_24h": 2056.2,
-    "score": 0.5801
+    "score": 0.5809
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 9.1% \u2014 Above 9.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 33.73,
+    "hours_to_close": 33.48,
     "volume_24h": 2165.44,
-    "score": 0.573
+    "score": 0.5734
    },
    {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.74,
+    "hours_to_close": 19.49,
     "volume_24h": 6713.31,
-    "score": 0.5686
-   },
-   {
-    "label": "Will it rain in College Station on Dec 6, 2026?",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 34.74,
-    "volume_24h": 1642.76,
-    "score": 0.5627
+    "score": 0.5694
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 8.9% \u2014 Above 8.9%",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 33.73,
+    "hours_to_close": 33.48,
     "volume_24h": 469.56,
-    "score": 0.5333
+    "score": 0.5336
    },
    {
-    "label": "Google market share this week? \u2014 Above 18.3%",
-    "side": "no",
+    "label": "Will it rain in College Station on Dec 6, 2026?",
+    "side": "yes",
     "price": 0.92,
-    "hours_to_close": 33.73,
-    "volume_24h": 12601.67,
-    "score": 0.5229
+    "hours_to_close": 34.49,
+    "volume_24h": 1642.76,
+    "score": 0.513
+   },
+   {
+    "label": "Will it rain in Austin on Dec 6, 2026?",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 34.49,
+    "volume_24h": 4013.75,
+    "score": 0.5121
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 1
-  },
+  "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42

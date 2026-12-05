@@ -210,7 +210,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.4,
+   "mark_price": 0.31,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -248,7 +248,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.97,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -265,7 +265,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796508000.0,
    "score": 0.6613,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -478,7 +478,7 @@
    "opened_ts": 1796490024,
    "close_ts": 1796619600.0,
    "score": 0.5288,
-   "mark_price": 0.85,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796492725,
@@ -27236,17 +27236,22 @@
    1796500825,
    95.792,
    83.052
+  ],
+  [
+   1796501725,
+   95.792,
+   82.502
   ]
  ],
  "last_run": {
-  "ts": 1796500825,
+  "ts": 1796501725,
   "error": null,
   "markets_scanned": 833,
-  "candidates": 18,
+  "candidates": 16,
   "rejections": {
-   "too little volume": 667,
+   "too little volume": 666,
    "no favorite in 80-95c band": 132,
-   "spread too wide": 15,
+   "spread too wide": 18,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -27257,70 +27262,68 @@
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 18.99,
-    "volume_24h": 6889.46,
-    "score": 0.6219
+    "hours_to_close": 18.74,
+    "volume_24h": 6889.48,
+    "score": 0.6227
    },
    {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 32.98,
+    "hours_to_close": 32.73,
     "volume_24h": 6506.0,
-    "score": 0.6099
+    "score": 0.6102
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 9.1% \u2014 Above 9.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 32.98,
+    "hours_to_close": 32.73,
     "volume_24h": 2165.44,
-    "score": 0.5741
+    "score": 0.5744
    },
    {
     "label": "Will it rain in College Station on Dec 6, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 33.99,
-    "volume_24h": 1644.76,
-    "score": 0.5537
+    "hours_to_close": 33.74,
+    "volume_24h": 1645.76,
+    "score": 0.5541
+   },
+   {
+    "label": "Will it rain in Tampa between Dec 5 and Dec 6, 2026?",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 32.74,
+    "volume_24h": 2646.07,
+    "score": 0.5409
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 8.9% \u2014 Above 8.9%",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 32.98,
+    "hours_to_close": 32.73,
     "volume_24h": 469.56,
-    "score": 0.5343
-   },
-   {
-    "label": "Google market share this week? \u2014 Above 18.3%",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 32.98,
-    "volume_24h": 11716.24,
-    "score": 0.5239
+    "score": 0.5347
    },
    {
     "label": "Google Vercel share of AI Gateway requests across the top labs above 8.2% \u2014 Above 8.2%",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 32.98,
+    "price": 0.91,
+    "hours_to_close": 32.73,
     "volume_24h": 519.0,
-    "score": 0.5076
+    "score": 0.5179
    },
    {
-    "label": "Will it rain in Tampa between Dec 5 and Dec 6, 2026?",
+    "label": "Google Vercel share of AI Gateway requests across the top labs above 8.6% \u2014 Above 8.6%",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 32.99,
-    "volume_24h": 2617.28,
-    "score": 0.4802
+    "price": 0.89,
+    "hours_to_close": 32.73,
+    "volume_24h": 260.5,
+    "score": 0.4755
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 1
-  },
+  "skipped": {},
   "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42

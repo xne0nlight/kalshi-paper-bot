@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 31.422,
- "fees_paid": 11.53,
+ "cash": 10.362,
+ "fees_paid": 11.68,
  "peak_equity": 109.65,
  "day": "2026-12-05",
  "day_start_equity": 93.712,
- "next_id": 454,
+ "next_id": 458,
  "open_positions": [
   {
    "id": 434,
@@ -106,7 +106,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.5107,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796467529,
@@ -134,7 +134,7 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.4895,
-   "mark_price": 0.83,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1796485523,
@@ -200,7 +200,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.85,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -329,7 +329,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.88,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -380,6 +380,74 @@
    "close_ts": 1796569200.0,
    "score": 0.582,
    "mark_price": 0.97,
+   "shadow": {}
+  },
+  {
+   "id": 454,
+   "ticker": "KXAAAGASW-26DEC07-3.4700",
+   "event_ticker": "KXAAAGASW-26DEC07",
+   "series": "KXAAAGASW",
+   "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
+   "side": "yes",
+   "contracts": 6,
+   "price": 0.94,
+   "fee": 0.03,
+   "cost": 5.67,
+   "opened_ts": 1796490024,
+   "close_ts": 1796619540.0,
+   "score": 0.64,
+   "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 455,
+   "ticker": "KXOPENVREQ-06DEC26-T21P1",
+   "event_ticker": "KXOPENVREQ-06DEC26",
+   "series": "KXOPENVREQ",
+   "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.9,
+   "fee": 0.04,
+   "cost": 5.44,
+   "opened_ts": 1796490024,
+   "close_ts": 1796619540.0,
+   "score": 0.586,
+   "mark_price": 0.89,
+   "shadow": {}
+  },
+  {
+   "id": 456,
+   "ticker": "KXTOKENUSE-26DEC07-T247",
+   "event_ticker": "KXTOKENUSE-26DEC07",
+   "series": "KXTOKENUSE",
+   "label": "Will OpenRouter token usage for Nov 30\u2013Dec 6, 2026 be above 247T tokens? \u2014 Above 247T tokens",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 4.68,
+   "opened_ts": 1796490024,
+   "close_ts": 1796619540.0,
+   "score": 0.5823,
+   "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 457,
+   "ticker": "KXRAINWKND-26DEC05-TPA",
+   "event_ticker": "KXRAINWKND-26DEC05",
+   "series": "KXRAINWKND",
+   "label": "Will it rain in Tampa between Dec 5 and Dec 6, 2026?",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.87,
+   "fee": 0.05,
+   "cost": 5.27,
+   "opened_ts": 1796490024,
+   "close_ts": 1796619600.0,
+   "score": 0.5288,
+   "mark_price": 0.86,
    "shadow": {}
   }
  ],
@@ -27066,41 +27134,101 @@
    1796489124,
    95.792,
    89.002
+  ],
+  [
+   1796490024,
+   95.792,
+   89.182
   ]
  ],
  "last_run": {
-  "ts": 1796489124,
+  "ts": 1796490024,
   "error": null,
-  "markets_scanned": 93,
-  "candidates": 2,
+  "markets_scanned": 612,
+  "candidates": 11,
   "rejections": {
-   "no favorite in 80-95c band": 51,
-   "too little volume": 36,
-   "spread too wide": 4
+   "too little volume": 471,
+   "no favorite in 80-95c band": 118,
+   "spread too wide": 12
   },
-  "opened": [],
+  "opened": [
+   454,
+   455,
+   456,
+   457
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 35.98,
+    "volume_24h": 102127.51,
+    "score": 0.64
+   },
+   {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.24,
-    "volume_24h": 7514.86,
-    "score": 0.5951
+    "hours_to_close": 21.99,
+    "volume_24h": 7566.08,
+    "score": 0.5959
+   },
+   {
+    "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.98,
+    "volume_24h": 6506.0,
+    "score": 0.586
+   },
+   {
+    "label": "Will OpenRouter token usage for Nov 30\u2013Dec 6, 2026 be above 247T tokens? \u2014 Above 247T tokens",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.98,
+    "volume_24h": 2311.59,
+    "score": 0.5823
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.9%? \u2014 Above 63.9%",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 22.24,
+    "hours_to_close": 21.99,
     "volume_24h": 1146.65,
-    "score": 0.5438
+    "score": 0.5445
+   },
+   {
+    "label": "Will it rain in Tampa between Dec 5 and Dec 6, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 35.99,
+    "volume_24h": 2819.2,
+    "score": 0.5288
+   },
+   {
+    "label": "Google Vercel share of AI Gateway requests across the top labs above 8.9% \u2014 Above 8.9%",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.98,
+    "volume_24h": 469.56,
+    "score": 0.5005
+   },
+   {
+    "label": "Google Vercel share of AI Gateway requests across the top labs above 9.1% \u2014 Above 9.1%",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 35.98,
+    "volume_24h": 2165.44,
+    "score": 0.4702
    }
   ],
-  "skipped": {},
-  "watch_added": 0,
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 9,
   "watch_graded": 0,
   "api_calls": 42
  },

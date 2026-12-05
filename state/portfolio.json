@@ -390,7 +390,7 @@
    "opened_ts": 1796490024,
    "close_ts": 1796619600.0,
    "score": 0.5288,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1796492725,
@@ -413,7 +413,7 @@
    "opened_ts": 1796508924,
    "close_ts": 1796594400.0,
    "score": 0.6506,
-   "mark_price": 0.88,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -27381,17 +27381,22 @@
    1796512525,
    90.702,
    79.772
+  ],
+  [
+   1796513424,
+   90.702,
+   79.682
   ]
  ],
  "last_run": {
-  "ts": 1796512525,
+  "ts": 1796513424,
   "error": null,
   "markets_scanned": 1628,
-  "candidates": 54,
+  "candidates": 66,
   "rejections": {
-   "too little volume": 1339,
-   "no favorite in 80-95c band": 209,
-   "spread too wide": 25,
+   "too little volume": 1318,
+   "no favorite in 80-95c band": 225,
+   "spread too wide": 18,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -27399,72 +27404,72 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $38,750 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 22.74,
-    "volume_24h": 11620.04,
-    "score": 0.6631
-   },
-   {
     "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 29.73,
-    "volume_24h": 142983.48,
-    "score": 0.6588
+    "hours_to_close": 29.48,
+    "volume_24h": 140863.98,
+    "score": 0.6592
    },
    {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $39,500 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 22.74,
-    "volume_24h": 7991.12,
-    "score": 0.6358
-   },
-   {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $38,500 or above",
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $38,000 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 22.74,
-    "volume_24h": 3014.83,
+    "hours_to_close": 22.49,
+    "volume_24h": 4086.32,
+    "score": 0.6446
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $46,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 22.49,
+    "volume_24h": 2958.8,
     "score": 0.634
    },
    {
     "label": "Google market share this week? \u2014 Above 18.3%",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 29.73,
-    "volume_24h": 8270.28,
-    "score": 0.6326
+    "hours_to_close": 29.48,
+    "volume_24h": 6668.28,
+    "score": 0.626
    },
    {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $46,500 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 22.74,
-    "volume_24h": 2958.8,
-    "score": 0.6234
-   },
-   {
-    "label": "Bitcoin price on Dec 6, 2026? \u2014 $39,000 or above",
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $39,500 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 22.74,
-    "volume_24h": 3809.78,
-    "score": 0.6216
+    "price": 0.9,
+    "hours_to_close": 22.49,
+    "volume_24h": 9470.41,
+    "score": 0.6219
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $45,500 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 22.49,
+    "volume_24h": 9220.21,
+    "score": 0.6211
    },
    {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 21.1% \u2014 Above 21.1%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 29.73,
+    "hours_to_close": 29.48,
     "volume_24h": 6506.0,
+    "score": 0.6152
+   },
+   {
+    "label": "Bitcoin price on Dec 6, 2026? \u2014 $38,500 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 22.49,
+    "volume_24h": 3029.83,
     "score": 0.6148
    }
   ],
   "skipped": {},
-  "watch_added": 8,
+  "watch_added": 15,
   "watch_graded": 0,
   "api_calls": 42
  },

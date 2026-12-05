@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 24.422,
+ "cash": 29.422,
  "fees_paid": 11.53,
  "peak_equity": 109.65,
  "day": "2026-12-05",
@@ -76,44 +76,6 @@
    }
   },
   {
-   "id": 438,
-   "ticker": "KXSHELCC-26DEC05-T96.5",
-   "event_ticker": "KXSHELCC-26DEC05",
-   "series": "KXSHELCC",
-   "label": "Will Shell Credit Card Spend for November 2026 be above 96.5 ? \u2014 Above 96.5",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.92,
-   "fee": 0.03,
-   "cost": 4.63,
-   "opened_ts": 1796362230,
-   "close_ts": 1796446740.0,
-   "score": 0.5936,
-   "mark_price": 0.78,
-   "shadow": {
-    "10": {
-     "ts": 1796430624,
-     "bid": 0.61,
-     "proceeds": 2.96
-    },
-    "15": {
-     "ts": 1796430624,
-     "bid": 0.61,
-     "proceeds": 2.96
-    },
-    "20": {
-     "ts": 1796430624,
-     "bid": 0.61,
-     "proceeds": 2.96
-    },
-    "30": {
-     "ts": 1796430624,
-     "bid": 0.61,
-     "proceeds": 2.96
-    }
-   }
-  },
-  {
    "id": 439,
    "ticker": "KXOPENSOURCESHARE-26DEC05-T63.0",
    "event_ticker": "KXOPENSOURCESHARE-26DEC05",
@@ -144,7 +106,7 @@
    "opened_ts": 1796403629,
    "close_ts": 1796533200.0,
    "score": 0.6023,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -250,7 +212,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -307,7 +269,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796540400.0,
    "score": 0.5415,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -324,7 +286,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796540400.0,
    "score": 0.5031,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -379,7 +341,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.88,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -429,7 +391,7 @@
    "opened_ts": 1796476524,
    "close_ts": 1796569200.0,
    "score": 0.582,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -11905,6 +11867,48 @@
    "pnl": 0.5,
    "result": "NO",
    "closed_ts": 1796483725,
+   "won": true
+  },
+  {
+   "id": 438,
+   "ticker": "KXSHELCC-26DEC05-T96.5",
+   "event_ticker": "KXSHELCC-26DEC05",
+   "series": "KXSHELCC",
+   "label": "Will Shell Credit Card Spend for November 2026 be above 96.5 ? \u2014 Above 96.5",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1796362230,
+   "close_ts": 1796446740.0,
+   "score": 0.5936,
+   "shadow": {
+    "10": {
+     "ts": 1796430624,
+     "bid": 0.61,
+     "proceeds": 2.96
+    },
+    "15": {
+     "ts": 1796430624,
+     "bid": 0.61,
+     "proceeds": 2.96
+    },
+    "20": {
+     "ts": 1796430624,
+     "bid": 0.61,
+     "proceeds": 2.96
+    },
+    "30": {
+     "ts": 1796430624,
+     "bid": 0.61,
+     "proceeds": 2.96
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.37,
+   "result": "NO",
+   "closed_ts": 1796487325,
    "won": true
   }
  ],
@@ -27038,50 +27042,57 @@
    1796486426,
    95.332,
    87.362
+  ],
+  [
+   1796487325,
+   95.702,
+   88.472
   ]
  ],
  "last_run": {
-  "ts": 1796486426,
+  "ts": 1796487325,
   "error": null,
-  "markets_scanned": 298,
+  "markets_scanned": 105,
   "candidates": 3,
   "rejections": {
-   "too little volume": 156,
-   "no favorite in 80-95c band": 135,
+   "no favorite in 80-95c band": 57,
+   "too little volume": 41,
    "spread too wide": 4
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   438
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 22.99,
+    "price": 0.95,
+    "hours_to_close": 22.74,
     "volume_24h": 1878.11,
-    "score": 0.608
+    "score": 0.6186
    },
    {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.99,
-    "volume_24h": 7488.31,
-    "score": 0.593
+    "hours_to_close": 22.74,
+    "volume_24h": 7514.86,
+    "score": 0.5938
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.9%? \u2014 Above 63.9%",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 22.99,
+    "hours_to_close": 22.74,
     "volume_24h": 1144.65,
-    "score": 0.5119
+    "score": 0.5125
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 10,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

@@ -157,7 +157,7 @@
    "opened_ts": 1796362230,
    "close_ts": 1796446740.0,
    "score": 0.5936,
-   "mark_price": 0.63,
+   "mark_price": 0.64,
    "shadow": {
     "10": {
      "ts": 1796430624,
@@ -320,7 +320,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.3755,
-   "mark_price": 0.79,
+   "mark_price": 0.8,
    "shadow": {}
   },
   {
@@ -388,7 +388,7 @@
    "opened_ts": 1796425225,
    "close_ts": 1796508000.0,
    "score": 0.554,
-   "mark_price": 0.22,
+   "mark_price": 0.21,
    "shadow": {
     "10": {
      "ts": 1796426123,
@@ -426,8 +426,19 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.84,
-   "shadow": {}
+   "mark_price": 0.72,
+   "shadow": {
+    "10": {
+     "ts": 1796432425,
+     "bid": 0.72,
+     "proceeds": 1.41
+    },
+    "15": {
+     "ts": 1796432425,
+     "bid": 0.72,
+     "proceeds": 1.41
+    }
+   }
   }
  ],
  "closed_positions": [
@@ -26630,17 +26641,22 @@
    1796431523,
    93.752,
    87.492
+  ],
+  [
+   1796432425,
+   93.752,
+   87.302
   ]
  ],
  "last_run": {
-  "ts": 1796431523,
+  "ts": 1796432425,
   "error": null,
-  "markets_scanned": 1323,
-  "candidates": 45,
+  "markets_scanned": 1352,
+  "candidates": 36,
   "rejections": {
-   "too little volume": 919,
-   "no favorite in 80-95c band": 329,
-   "spread too wide": 27,
+   "too little volume": 926,
+   "no favorite in 80-95c band": 342,
+   "spread too wide": 45,
    "nothing for sale at the ask": 3
   },
   "opened": [],
@@ -26648,72 +26664,72 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $52,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 21.24,
-    "volume_24h": 17422.22,
-    "score": 0.6771
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,750 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.24,
-    "volume_24h": 12352.1,
-    "score": 0.6671
-   },
-   {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,500 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 21.24,
-    "volume_24h": 48123.99,
-    "score": 0.6471
+    "hours_to_close": 20.99,
+    "volume_24h": 48124.89,
+    "score": 0.6478
    },
    {
-    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,540 or above",
+    "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 21.24,
-    "volume_24h": 4584.5,
-    "score": 0.6317
-   },
-   {
-    "label": "Ethereum price at Dec 5, 2026 at 5pm EST? \u2014 $1,220 or above",
-    "side": "yes",
     "price": 0.94,
-    "hours_to_close": 21.24,
-    "volume_24h": 3168.86,
-    "score": 0.6297
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 21.24,
-    "volume_24h": 20003.17,
-    "score": 0.6271
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,500 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 21.24,
-    "volume_24h": 9744.19,
-    "score": 0.6262
+    "hours_to_close": 27.99,
+    "volume_24h": 2736.6,
+    "score": 0.6096
    },
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,750 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.24,
+    "price": 0.93,
+    "hours_to_close": 20.99,
     "volume_24h": 16312.54,
-    "score": 0.6171
+    "score": 0.6078
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,250 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 20.99,
+    "volume_24h": 41933.84,
+    "score": 0.5978
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $49,250 or above",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 20.99,
+    "volume_24h": 31886.01,
+    "score": 0.5978
+   },
+   {
+    "label": "Will it rain in Dallas on Dec 5, 2026?",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 28.99,
+    "volume_24h": 14154.41,
+    "score": 0.59
+   },
+   {
+    "label": "Will it rain in Denver on Dec 5, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 29.99,
+    "volume_24h": 1113.0,
+    "score": 0.5869
+   },
+   {
+    "label": "Will the maximum temperature be <81\u00b0 on Dec 5, 2026? \u2014 80\u00b0 or below",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 29.99,
+    "volume_24h": 1076.73,
+    "score": 0.5858
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

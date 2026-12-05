@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 10.732,
- "fees_paid": 11.46,
+ "cash": 9.912,
+ "fees_paid": 11.48,
  "peak_equity": 109.65,
- "day": "2026-12-04",
- "day_start_equity": 89.382,
- "next_id": 451,
+ "day": "2026-12-05",
+ "day_start_equity": 93.712,
+ "next_id": 452,
  "open_positions": [
   {
    "id": 428,
@@ -25,39 +25,6 @@
    "score": 0.5967,
    "mark_price": 0.97,
    "shadow": {}
-  },
-  {
-   "id": 429,
-   "ticker": "KXINX-26DEC04H1600-T7524.9999",
-   "event_ticker": "KXINX-26DEC04H1600",
-   "series": "KXINX",
-   "label": "Will the S&P 500 be above 7524.9999 on Dec 4, 2026 at 4pm EST? \u2014 7,525 or above",
-   "side": "no",
-   "contracts": 1,
-   "price": 0.95,
-   "fee": 0.01,
-   "cost": 0.96,
-   "opened_ts": 1796321726,
-   "close_ts": 1796418000.0,
-   "score": 0.5709,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796360426,
-     "bid": 0.79,
-     "proceeds": 0.77
-    },
-    "15": {
-     "ts": 1796360426,
-     "bid": 0.79,
-     "proceeds": 0.77
-    },
-    "20": {
-     "ts": 1796385631,
-     "bid": 0.74,
-     "proceeds": 0.72
-    }
-   }
   },
   {
    "id": 430,
@@ -190,7 +157,7 @@
    "opened_ts": 1796362230,
    "close_ts": 1796446740.0,
    "score": 0.5936,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -309,7 +276,7 @@
    "opened_ts": 1796413525,
    "close_ts": 1796540400.0,
    "score": 0.4352,
-   "mark_price": 0.75,
+   "mark_price": 0.72,
    "shadow": {
     "10": {
      "ts": 1796418925,
@@ -349,7 +316,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796508000.0,
    "score": 0.6613,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -383,7 +350,7 @@
    "opened_ts": 1796422527,
    "close_ts": 1796540400.0,
    "score": 0.5031,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -400,7 +367,7 @@
    "opened_ts": 1796425225,
    "close_ts": 1796508000.0,
    "score": 0.554,
-   "mark_price": 0.36,
+   "mark_price": 0.34,
    "shadow": {
     "10": {
      "ts": 1796426123,
@@ -423,6 +390,23 @@
      "proceeds": 0.96
     }
    }
+  },
+  {
+   "id": 451,
+   "ticker": "KXSOLD-26DEC0517-T61.9999",
+   "event_ticker": "KXSOLD-26DEC0517",
+   "series": "KXSOLD",
+   "label": "SOL price on Dec 5, 2026? \u2014 $62 or above",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.9,
+   "fee": 0.02,
+   "cost": 1.82,
+   "opened_ts": 1796428827,
+   "close_ts": 1796508000.0,
+   "score": 0.5132,
+   "mark_price": 0.89,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -11755,6 +11739,43 @@
    "pnl": 0.09,
    "result": "YES",
    "closed_ts": 1796425225,
+   "won": true
+  },
+  {
+   "id": 429,
+   "ticker": "KXINX-26DEC04H1600-T7524.9999",
+   "event_ticker": "KXINX-26DEC04H1600",
+   "series": "KXINX",
+   "label": "Will the S&P 500 be above 7524.9999 on Dec 4, 2026 at 4pm EST? \u2014 7,525 or above",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 0.96,
+   "opened_ts": 1796321726,
+   "close_ts": 1796418000.0,
+   "score": 0.5709,
+   "shadow": {
+    "10": {
+     "ts": 1796360426,
+     "bid": 0.79,
+     "proceeds": 0.77
+    },
+    "15": {
+     "ts": 1796360426,
+     "bid": 0.79,
+     "proceeds": 0.77
+    },
+    "20": {
+     "ts": 1796385631,
+     "bid": 0.74,
+     "proceeds": 0.72
+    }
+   },
+   "payout": 1.0,
+   "pnl": 0.04,
+   "result": "NO",
+   "closed_ts": 1796428827,
    "won": true
   }
  ],
@@ -26568,91 +26589,102 @@
    1796427924,
    93.712,
    89.962
+  ],
+  [
+   1796428827,
+   93.752,
+   89.692
   ]
  ],
  "last_run": {
-  "ts": 1796427924,
+  "ts": 1796428827,
   "error": null,
   "markets_scanned": 1320,
-  "candidates": 40,
+  "candidates": 46,
   "rejections": {
-   "too little volume": 939,
-   "no favorite in 80-95c band": 304,
-   "spread too wide": 35,
+   "too little volume": 937,
+   "no favorite in 80-95c band": 305,
+   "spread too wide": 30,
    "nothing for sale at the ask": 2
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   451
+  ],
+  "settled": [
+   429
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 5, 2026? \u2014 $52,000 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.24,
-    "volume_24h": 16022.65,
-    "score": 0.6044
+    "hours_to_close": 21.99,
+    "volume_24h": 17379.55,
+    "score": 0.655
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $40,500 or above",
-    "side": "yes",
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,500 or above",
+    "side": "no",
     "price": 0.88,
-    "hours_to_close": 22.24,
-    "volume_24h": 7823.45,
-    "score": 0.5964
+    "hours_to_close": 21.99,
+    "volume_24h": 47844.89,
+    "score": 0.605
+   },
+   {
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $52,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 21.99,
+    "volume_24h": 4938.88,
+    "score": 0.602
    },
    {
     "label": "Will it rain in Louisville on Dec 5, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 29.24,
+    "hours_to_close": 28.99,
     "volume_24h": 2621.41,
-    "score": 0.596
+    "score": 0.5964
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 22.24,
-    "volume_24h": 47695.32,
-    "score": 0.5944
-   },
-   {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,500 or above",
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 22.24,
-    "volume_24h": 9083.5,
-    "score": 0.5912
+    "hours_to_close": 21.99,
+    "volume_24h": 18617.2,
+    "score": 0.595
    },
    {
     "label": "Will it rain in Dallas on Dec 5, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 30.24,
+    "hours_to_close": 29.99,
     "volume_24h": 14033.46,
-    "score": 0.5879
+    "score": 0.5883
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $40,750 or above",
+    "label": "Will it rain in Denver on Dec 5, 2026?",
     "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 22.24,
-    "volume_24h": 5808.93,
-    "score": 0.5867
+    "price": 0.95,
+    "hours_to_close": 30.99,
+    "volume_24h": 1103.0,
+    "score": 0.585
    },
    {
-    "label": "Bitcoin price on Dec 5, 2026? \u2014 $40,000 or above",
+    "label": "Bitcoin price on Dec 5, 2026? \u2014 $40,250 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 22.24,
-    "volume_24h": 20661.04,
-    "score": 0.5744
+    "price": 0.91,
+    "hours_to_close": 21.99,
+    "volume_24h": 5390.84,
+    "score": 0.5649
    }
   ],
-  "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 0,
+  "skipped": {
+   "related-market cap (Crypto)": 2
+  },
+  "watch_added": 6,
+  "watch_graded": 8,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

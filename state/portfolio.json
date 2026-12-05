@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 29.422,
+ "cash": 31.422,
  "fees_paid": 11.53,
  "peak_equity": 109.65,
  "day": "2026-12-05",
@@ -76,23 +76,6 @@
    }
   },
   {
-   "id": 439,
-   "ticker": "KXOPENSOURCESHARE-26DEC05-T63.0",
-   "event_ticker": "KXOPENSOURCESHARE-26DEC05",
-   "series": "KXOPENSOURCESHARE",
-   "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 63.0%? \u2014 Above 63.0%",
-   "side": "no",
-   "contracts": 2,
-   "price": 0.95,
-   "fee": 0.01,
-   "cost": 1.91,
-   "opened_ts": 1796390124,
-   "close_ts": 1796482800.0,
-   "score": 0.6378,
-   "mark_price": 0.98,
-   "shadow": {}
-  },
-  {
    "id": 441,
    "ticker": "KXRAIN-26DEC05-SDF",
    "event_ticker": "KXRAIN-26DEC05",
@@ -151,12 +134,17 @@
    "opened_ts": 1796407234,
    "close_ts": 1796536800.0,
    "score": 0.4895,
-   "mark_price": 0.79,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1796485523,
      "bid": 0.81,
      "proceeds": 4.79
+    },
+    "15": {
+     "ts": 1796488231,
+     "bid": 0.76,
+     "proceeds": 4.48
     }
    }
   },
@@ -341,7 +329,7 @@
    "opened_ts": 1796428827,
    "close_ts": 1796508000.0,
    "score": 0.5132,
-   "mark_price": 0.83,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796432425,
@@ -11909,6 +11897,27 @@
    "pnl": 0.37,
    "result": "NO",
    "closed_ts": 1796487325,
+   "won": true
+  },
+  {
+   "id": 439,
+   "ticker": "KXOPENSOURCESHARE-26DEC05-T63.0",
+   "event_ticker": "KXOPENSOURCESHARE-26DEC05",
+   "series": "KXOPENSOURCESHARE",
+   "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 4, 2026 be above 63.0%? \u2014 Above 63.0%",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 1.91,
+   "opened_ts": 1796390124,
+   "close_ts": 1796482800.0,
+   "score": 0.6378,
+   "shadow": {},
+   "payout": 2.0,
+   "pnl": 0.09,
+   "result": "NO",
+   "closed_ts": 1796488231,
    "won": true
   }
  ],
@@ -27047,21 +27056,26 @@
    1796487325,
    95.702,
    88.472
+  ],
+  [
+   1796488231,
+   95.792,
+   88.392
   ]
  ],
  "last_run": {
-  "ts": 1796487325,
+  "ts": 1796488231,
   "error": null,
-  "markets_scanned": 105,
+  "markets_scanned": 93,
   "candidates": 3,
   "rejections": {
-   "no favorite in 80-95c band": 57,
-   "too little volume": 41,
+   "no favorite in 80-95c band": 50,
+   "too little volume": 36,
    "spread too wide": 4
   },
   "opened": [],
   "settled": [
-   438
+   439
   ],
   "halt": null,
   "top_candidates": [
@@ -27069,30 +27083,30 @@
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 65.7%? \u2014 Above 65.7%",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 22.74,
-    "volume_24h": 1878.11,
-    "score": 0.6186
+    "hours_to_close": 22.49,
+    "volume_24h": 1879.11,
+    "score": 0.6193
    },
    {
     "label": "Will there be at least 6 presidential actions in the week of Nov 29, 2026? \u2014 At least 6",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.74,
+    "hours_to_close": 22.49,
     "volume_24h": 7514.86,
-    "score": 0.5938
+    "score": 0.5944
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 5, 2026 be above 63.9%? \u2014 Above 63.9%",
     "side": "no",
-    "price": 0.86,
-    "hours_to_close": 22.74,
-    "volume_24h": 1144.65,
-    "score": 0.5125
+    "price": 0.89,
+    "hours_to_close": 22.49,
+    "volume_24h": 1146.65,
+    "score": 0.5432
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 10,
+  "watch_graded": 6,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

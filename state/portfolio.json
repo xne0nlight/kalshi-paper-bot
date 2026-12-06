@@ -326,7 +326,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "shadow": {}
   },
   {
@@ -27843,17 +27843,22 @@
    1796574625,
    82.662,
    81.752
+  ],
+  [
+   1796575524,
+   82.662,
+   81.702
   ]
  ],
  "last_run": {
-  "ts": 1796574625,
+  "ts": 1796575524,
   "error": null,
-  "markets_scanned": 3785,
-  "candidates": 6,
+  "markets_scanned": 3795,
+  "candidates": 5,
   "rejections": {
-   "too little volume": 3737,
-   "no favorite in 80-95c band": 32,
-   "spread too wide": 10
+   "too little volume": 3747,
+   "no favorite in 80-95c band": 34,
+   "spread too wide": 9
   },
   "opened": [],
   "settled": [],
@@ -27863,53 +27868,46 @@
     "label": "regain wins",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 774.67,
-    "score": 0.5713
+    "score": 0.5716
    },
    {
     "label": "Marsborne wins",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 327.46,
-    "score": 0.5233
+    "score": 0.5236
    },
    {
     "label": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 7, 2026? \u2014 Above $84.99",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 26.99,
+    "hours_to_close": 26.74,
     "volume_24h": 789.0,
-    "score": 0.471
+    "score": 0.4715
    },
    {
     "label": "Will the 10Y U.S. Treasury yield be above 5.09% on Dec 7, 2026? \u2014 5.1% or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 27.99,
+    "hours_to_close": 27.74,
     "volume_24h": 437.25,
-    "score": 0.4299
+    "score": 0.4304
    },
    {
-    "label": "Will the silver close price be above 47.75 USD/t.oz on December 07, 2026 at 5:00 PM EST? \u2014 Above $47.75",
-    "side": "no",
+    "label": "Will the brent crude oil close price be above 90 USD/Bbl on December 07, 2026 at 5:00 PM EST? \u2014 Above $90",
+    "side": "yes",
     "price": 0.85,
-    "hours_to_close": 29.49,
-    "volume_24h": 243.69,
-    "score": 0.3383
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 7, 2026? \u2014 Above $84.49",
-    "side": "no",
-    "price": 0.8,
-    "hours_to_close": 26.99,
-    "volume_24h": 662.88,
-    "score": 0.3253
+    "hours_to_close": 29.24,
+    "volume_24h": 939.28,
+    "score": 0.3826
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 2
+   "tracked only (below bet price floor)": 1,
+   "related-market cap (Oil prices)": 1
   },
   "watch_added": 0,
   "watch_graded": 0,

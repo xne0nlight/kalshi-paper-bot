@@ -209,7 +209,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796655600.0,
    "score": 0.6044,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -260,7 +260,7 @@
    "opened_ts": 1796563824,
    "close_ts": 1796691600.0,
    "score": 0.5399,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -356,7 +356,7 @@
    "opened_ts": 1796587225,
    "close_ts": 1796705940.0,
    "score": 0.561,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -390,7 +390,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {}
   }
  ],
@@ -28115,98 +28115,97 @@
    1796593525,
    80.332,
    81.392
+  ],
+  [
+   1796594423,
+   80.332,
+   81.382
   ]
  ],
  "last_run": {
-  "ts": 1796593525,
+  "ts": 1796594423,
   "error": null,
-  "markets_scanned": 4759,
-  "candidates": 26,
+  "markets_scanned": 4899,
+  "candidates": 25,
   "rejections": {
-   "too little volume": 4365,
-   "no favorite in 80-95c band": 353,
-   "spread too wide": 15
+   "too little volume": 4486,
+   "no favorite in 80-95c band": 369,
+   "spread too wide": 18,
+   "nothing for sale at the ask": 1
   },
-  "opened": [
-   472,
-   473
-  ],
-  "settled": [
-   469
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will it rain in Indianapolis on Dec 7, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 31.24,
+    "hours_to_close": 30.99,
     "volume_24h": 2858.13,
-    "score": 0.5756
+    "score": 0.576
    },
    {
     "label": "Will it rain in San Diego on Dec 7, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 2419.1,
-    "score": 0.566
+    "score": 0.5663
    },
    {
     "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 411.95,
-    "score": 0.5471
+    "score": 0.5474
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,500 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 23.99,
+    "volume_24h": 313.77,
+    "score": 0.5474
    },
    {
     "label": "Will the #1 Movie on Netflix have at least 21 million views? \u2014 At least 21 million",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 31.23,
+    "hours_to_close": 30.98,
     "volume_24h": 313.95,
-    "score": 0.5438
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,750 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 24.24,
-    "volume_24h": 234.0,
-    "score": 0.5373
+    "score": 0.5442
    },
    {
     "label": "regain wins",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 27.24,
-    "volume_24h": 1867.34,
-    "score": 0.5285
+    "price": 0.93,
+    "hours_to_close": 26.99,
+    "volume_24h": 1875.34,
+    "score": 0.5391
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $50,000 or above",
+    "label": "Will it rain in Louisville on Dec 7, 2026?",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 24.24,
-    "volume_24h": 307.48,
-    "score": 0.5061
+    "price": 0.84,
+    "hours_to_close": 30.99,
+    "volume_24h": 2353.48,
+    "score": 0.4997
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,500 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 24.24,
-    "volume_24h": 300.0,
-    "score": 0.5053
+    "label": "Will the maximum temperature be 39-40\u00b0 on Dec 7, 2026? \u2014 39\u00b0 to 40\u00b0",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 32.99,
+    "volume_24h": 535.64,
+    "score": 0.4986
    }
   ],
-  "skipped": {
-   "related-market cap (Crypto)": 3
-  },
+  "skipped": {},
   "watch_added": 3,
   "watch_graded": 0,
-  "api_calls": 42
+  "api_calls": 44
  },
  "shadow_since": 1791904549,
  "phase": {

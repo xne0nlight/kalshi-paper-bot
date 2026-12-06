@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 15.552,
- "fees_paid": 11.95,
+ "cash": 10.782,
+ "fees_paid": 11.97,
  "peak_equity": 109.65,
  "day": "2026-12-06",
  "day_start_equity": 90.702,
- "next_id": 469,
+ "next_id": 470,
  "open_positions": [
   {
    "id": 434,
@@ -224,7 +224,7 @@
    "opened_ts": 1796508924,
    "close_ts": 1796594400.0,
    "score": 0.6506,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -395,6 +395,23 @@
    "close_ts": 1796706000.0,
    "score": 0.532,
    "mark_price": 0.88,
+   "shadow": {}
+  },
+  {
+   "id": 469,
+   "ticker": "KXNFLDELAY-26DEC06JACCHI-Y",
+   "event_ticker": "KXNFLDELAY-26DEC06JACCHI",
+   "series": "KXNFLDELAY",
+   "label": "Jacksonville vs Chicago game to be delayed due to weather \u2014 Game to be delayed due to weather",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796577324,
+   "close_ts": 1796666400.0,
+   "score": 0.5025,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -27887,21 +27904,25 @@
    1796576426,
    82.662,
    81.592
+  ],
+  [
+   1796577324,
+   82.662,
+   81.472
   ]
  ],
  "last_run": {
-  "ts": 1796576426,
+  "ts": 1796577324,
   "error": null,
   "markets_scanned": 4144,
-  "candidates": 8,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 3810,
-   "no favorite in 80-95c band": 319,
+   "too little volume": 3806,
+   "no favorite in 80-95c band": 322,
    "spread too wide": 7
   },
   "opened": [
-   467,
-   468
+   469
   ],
   "settled": [],
   "halt": null,
@@ -27910,72 +27931,69 @@
     "label": "regain wins",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 31.99,
-    "volume_24h": 774.67,
-    "score": 0.572
+    "hours_to_close": 31.74,
+    "volume_24h": 1174.72,
+    "score": 0.5859
    },
    {
     "label": "Will the #1 Movie on Netflix have at least 21 million views? \u2014 At least 21 million",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.98,
+    "hours_to_close": 35.73,
     "volume_24h": 535.95,
-    "score": 0.5548
+    "score": 0.5551
    },
    {
     "label": "Will it rain in Indianapolis on Dec 7, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.99,
-    "volume_24h": 1685.61,
-    "score": 0.532
+    "hours_to_close": 35.74,
+    "volume_24h": 2262.61,
+    "score": 0.5419
    },
    {
     "label": "Marsborne wins",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 31.99,
+    "hours_to_close": 31.74,
     "volume_24h": 327.46,
-    "score": 0.524
+    "score": 0.5244
    },
    {
     "label": "Will it rain in Tampa on Dec 7, 2026?",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 35.99,
-    "volume_24h": 973.52,
-    "score": 0.4842
+    "price": 0.94,
+    "hours_to_close": 35.74,
+    "volume_24h": 1043.52,
+    "score": 0.5167
+   },
+   {
+    "label": "Jacksonville vs Chicago game to be delayed due to weather \u2014 Game to be delayed due to weather",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 24.74,
+    "volume_24h": 1326.6,
+    "score": 0.5025
    },
    {
     "label": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 7, 2026? \u2014 Above $84.99",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 26.49,
+    "hours_to_close": 26.24,
     "volume_24h": 789.0,
-    "score": 0.472
+    "score": 0.4725
    },
    {
     "label": "Will the 10Y U.S. Treasury yield be above 5.09% on Dec 7, 2026? \u2014 5.1% or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 27.49,
+    "hours_to_close": 27.24,
     "volume_24h": 437.25,
-    "score": 0.4308
-   },
-   {
-    "label": "Will the brent crude oil close price be above 90 USD/Bbl on December 07, 2026 at 5:00 PM EST? \u2014 Above $90",
-    "side": "yes",
-    "price": 0.85,
-    "hours_to_close": 28.99,
-    "volume_24h": 939.28,
-    "score": 0.383
+    "score": 0.4313
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 1,
-   "related-market cap (Oil prices)": 1
-  },
-  "watch_added": 3,
+  "skipped": {},
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

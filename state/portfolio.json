@@ -254,7 +254,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796655600.0,
    "score": 0.6044,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -288,7 +288,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.81,
+   "mark_price": 0.8,
    "shadow": {}
   },
   {
@@ -305,7 +305,7 @@
    "opened_ts": 1796563824,
    "close_ts": 1796691600.0,
    "score": 0.5399,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -322,7 +322,7 @@
    "opened_ts": 1796570124,
    "close_ts": 1796655600.0,
    "score": 0.5006,
-   "mark_price": 0.72,
+   "mark_price": 0.75,
    "shadow": {
     "10": {
      "ts": 1796579124,
@@ -384,7 +384,7 @@
    "opened_ts": 1796577324,
    "close_ts": 1796666400.0,
    "score": 0.5025,
-   "mark_price": 0.38,
+   "mark_price": 0.52,
    "shadow": {
     "10": {
      "ts": 1796578226,
@@ -27955,90 +27955,94 @@
    1796579124,
    79.942,
    78.012
+  ],
+  [
+   1796580025,
+   79.942,
+   78.752
   ]
  ],
  "last_run": {
-  "ts": 1796579124,
+  "ts": 1796580025,
   "error": null,
-  "markets_scanned": 4165,
-  "candidates": 10,
+  "markets_scanned": 4302,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 3828,
-   "no favorite in 80-95c band": 319,
-   "spread too wide": 8
+   "too little volume": 3943,
+   "no favorite in 80-95c band": 332,
+   "spread too wide": 18
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "regain wins",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 31.24,
-    "volume_24h": 1227.24,
-    "score": 0.5881
-   },
-   {
     "label": "Will the #1 Movie on Netflix have at least 21 million views? \u2014 At least 21 million",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.23,
+    "hours_to_close": 34.98,
     "volume_24h": 535.95,
-    "score": 0.5557
+    "score": 0.556
+   },
+   {
+    "label": "regain wins",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 30.99,
+    "volume_24h": 1447.49,
+    "score": 0.5438
    },
    {
     "label": "Will it rain in Indianapolis on Dec 7, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 2262.61,
-    "score": 0.5425
+    "score": 0.5428
    },
    {
     "label": "Will it rain in Tampa on Dec 7, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 1045.63,
-    "score": 0.5174
+    "score": 0.5177
    },
    {
     "label": "Will it rain in Miami on Dec 7, 2026?",
     "side": "no",
-    "price": 0.8,
-    "hours_to_close": 35.24,
+    "price": 0.81,
+    "hours_to_close": 34.99,
     "volume_24h": 5232.83,
-    "score": 0.4798
+    "score": 0.4901
    },
    {
     "label": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 7, 2026? \u2014 Above $84.99",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 25.74,
+    "hours_to_close": 25.49,
     "volume_24h": 789.0,
-    "score": 0.4735
+    "score": 0.474
    },
    {
     "label": "Will the 10Y U.S. Treasury yield be above 5.07% on Dec 7, 2026? \u2014 5.08% or above",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 26.74,
+    "hours_to_close": 26.49,
     "volume_24h": 834.18,
-    "score": 0.4733
+    "score": 0.4738
    },
    {
     "label": "Marsborne wins",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 31.24,
+    "hours_to_close": 30.99,
     "volume_24h": 332.76,
-    "score": 0.4456
+    "score": 0.446
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 1,
-   "related-market cap (Oil prices)": 1
+   "tracked only (below bet price floor)": 1
   },
   "watch_added": 0,
   "watch_graded": 0,

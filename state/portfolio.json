@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.412,
- "fees_paid": 12.02,
+ "cash": 8.822,
+ "fees_paid": 12.06,
  "peak_equity": 109.65,
  "day": "2026-12-06",
  "day_start_equity": 90.702,
- "next_id": 472,
+ "next_id": 474,
  "open_positions": [
   {
    "id": 437,
@@ -209,7 +209,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796655600.0,
    "score": 0.6044,
-   "mark_price": 0.91,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -226,7 +226,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796675400.0,
    "score": 0.4385,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -326,44 +326,6 @@
    "shadow": {}
   },
   {
-   "id": 469,
-   "ticker": "KXNFLDELAY-26DEC06JACCHI-Y",
-   "event_ticker": "KXNFLDELAY-26DEC06JACCHI",
-   "series": "KXNFLDELAY",
-   "label": "Jacksonville vs Chicago game to be delayed due to weather \u2014 Game to be delayed due to weather",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1796577324,
-   "close_ts": 1796666400.0,
-   "score": 0.5025,
-   "mark_price": 0.9,
-   "shadow": {
-    "10": {
-     "ts": 1796578226,
-     "bid": 0.5,
-     "proceeds": 2.41
-    },
-    "15": {
-     "ts": 1796578226,
-     "bid": 0.5,
-     "proceeds": 2.41
-    },
-    "20": {
-     "ts": 1796578226,
-     "bid": 0.5,
-     "proceeds": 2.41
-    },
-    "30": {
-     "ts": 1796578226,
-     "bid": 0.5,
-     "proceeds": 2.41
-    }
-   }
-  },
-  {
    "id": 470,
    "ticker": "KXHIGHAUS-26DEC07-B62.5",
    "event_ticker": "KXHIGHAUS-26DEC07",
@@ -377,7 +339,7 @@
    "opened_ts": 1796584525,
    "close_ts": 1796713200.0,
    "score": 0.4579,
-   "mark_price": 0.84,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -394,7 +356,41 @@
    "opened_ts": 1796587225,
    "close_ts": 1796705940.0,
    "score": 0.561,
-   "mark_price": 0.86,
+   "mark_price": 0.88,
+   "shadow": {}
+  },
+  {
+   "id": 472,
+   "ticker": "KXHIGHTSFO-26DEC07-B62.5",
+   "event_ticker": "KXHIGHTSFO-26DEC07",
+   "series": "KXHIGHTSFO",
+   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 0.96,
+   "opened_ts": 1796593525,
+   "close_ts": 1796720400.0,
+   "score": 0.5471,
+   "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 473,
+   "ticker": "KXHIGHDEN-26DEC07-T44",
+   "event_ticker": "KXHIGHDEN-26DEC07",
+   "series": "KXHIGHDEN",
+   "label": "Will the maximum temperature be >44\u00b0 on Dec 7, 2026? \u2014 45\u00b0 or above",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.9,
+   "fee": 0.03,
+   "cost": 3.63,
+   "opened_ts": 1796593525,
+   "close_ts": 1796716800.0,
+   "score": 0.4807,
+   "mark_price": 0.89,
    "shadow": {}
   }
  ],
@@ -12349,6 +12345,48 @@
    "pnl": 0.09,
    "result": "YES",
    "closed_ts": 1796584525,
+   "won": true
+  },
+  {
+   "id": 469,
+   "ticker": "KXNFLDELAY-26DEC06JACCHI-Y",
+   "event_ticker": "KXNFLDELAY-26DEC06JACCHI",
+   "series": "KXNFLDELAY",
+   "label": "Jacksonville vs Chicago game to be delayed due to weather \u2014 Game to be delayed due to weather",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796577324,
+   "close_ts": 1796666400.0,
+   "score": 0.5025,
+   "shadow": {
+    "10": {
+     "ts": 1796578226,
+     "bid": 0.5,
+     "proceeds": 2.41
+    },
+    "15": {
+     "ts": 1796578226,
+     "bid": 0.5,
+     "proceeds": 2.41
+    },
+    "20": {
+     "ts": 1796578226,
+     "bid": 0.5,
+     "proceeds": 2.41
+    },
+    "30": {
+     "ts": 1796578226,
+     "bid": 0.5,
+     "proceeds": 2.41
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "NO",
+   "closed_ts": 1796593525,
    "won": true
   }
  ],
@@ -28072,94 +28110,101 @@
    1796592626,
    80.102,
    80.832
+  ],
+  [
+   1796593525,
+   80.332,
+   81.392
   ]
  ],
  "last_run": {
-  "ts": 1796592626,
+  "ts": 1796593525,
   "error": null,
-  "markets_scanned": 4760,
-  "candidates": 21,
+  "markets_scanned": 4759,
+  "candidates": 26,
   "rejections": {
-   "too little volume": 4371,
-   "no favorite in 80-95c band": 349,
-   "spread too wide": 18,
-   "nothing for sale at the ask": 1
+   "too little volume": 4365,
+   "no favorite in 80-95c band": 353,
+   "spread too wide": 15
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   472,
+   473
+  ],
+  "settled": [
+   469
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will it rain in Indianapolis on Dec 7, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 31.49,
-    "volume_24h": 2764.06,
-    "score": 0.5741
+    "hours_to_close": 31.24,
+    "volume_24h": 2858.13,
+    "score": 0.5756
    },
    {
     "label": "Will it rain in San Diego on Dec 7, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.49,
-    "volume_24h": 2379.1,
-    "score": 0.5651
+    "hours_to_close": 34.24,
+    "volume_24h": 2419.1,
+    "score": 0.566
    },
    {
     "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 411.95,
-    "score": 0.5468
+    "score": 0.5471
    },
    {
     "label": "Will the #1 Movie on Netflix have at least 21 million views? \u2014 At least 21 million",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 31.48,
+    "hours_to_close": 31.23,
     "volume_24h": 313.95,
-    "score": 0.5434
+    "score": 0.5438
    },
    {
-    "label": "Will the maximum temperature be 39-40\u00b0 on Dec 7, 2026? \u2014 39\u00b0 to 40\u00b0",
-    "side": "no",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,750 or above",
+    "side": "yes",
     "price": 0.94,
-    "hours_to_close": 33.49,
-    "volume_24h": 414.58,
-    "score": 0.5396
+    "hours_to_close": 24.24,
+    "volume_24h": 234.0,
+    "score": 0.5373
    },
    {
     "label": "regain wins",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 27.49,
+    "hours_to_close": 27.24,
     "volume_24h": 1867.34,
-    "score": 0.5281
+    "score": 0.5285
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $50,000 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 24.24,
+    "volume_24h": 307.48,
+    "score": 0.5061
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 24.49,
+    "hours_to_close": 24.24,
     "volume_24h": 300.0,
-    "score": 0.5048
-   },
-   {
-    "label": "Will it rain in Cleveland on Dec 7, 2026?",
-    "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 31.49,
-    "volume_24h": 574.89,
-    "score": 0.483
+    "score": 0.5053
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 1,
-   "related-market cap (Oil prices)": 1,
-   "tracked only (below bet price floor)": 3
+   "related-market cap (Crypto)": 3
   },
-  "watch_added": 2,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

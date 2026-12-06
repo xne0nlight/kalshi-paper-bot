@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 17.252,
+ "cash": 23.252,
  "fees_paid": 11.85,
  "peak_equity": 109.65,
  "day": "2026-12-06",
@@ -112,23 +112,6 @@
      "proceeds": 0.11
     }
    }
-  },
-  {
-   "id": 446,
-   "ticker": "KXHIGHTPHX-26DEC05-B62.5",
-   "event_ticker": "KXHIGHTPHX-26DEC05",
-   "series": "KXHIGHTPHX",
-   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 5, 2026? \u2014 62\u00b0 to 63\u00b0",
-   "side": "no",
-   "contracts": 6,
-   "price": 0.85,
-   "fee": 0.06,
-   "cost": 5.16,
-   "opened_ts": 1796413525,
-   "close_ts": 1796540400.0,
-   "score": 0.3755,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 452,
@@ -377,7 +360,7 @@
    "opened_ts": 1796563824,
    "close_ts": 1796691600.0,
    "score": 0.5399,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -12195,6 +12178,27 @@
    "pnl": 0.44,
    "result": "NO",
    "closed_ts": 1796562925,
+   "won": true
+  },
+  {
+   "id": 446,
+   "ticker": "KXHIGHTPHX-26DEC05-B62.5",
+   "event_ticker": "KXHIGHTPHX-26DEC05",
+   "series": "KXHIGHTPHX",
+   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 5, 2026? \u2014 62\u00b0 to 63\u00b0",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.85,
+   "fee": 0.06,
+   "cost": 5.16,
+   "opened_ts": 1796413525,
+   "close_ts": 1796540400.0,
+   "score": 0.3755,
+   "shadow": {},
+   "payout": 6.0,
+   "pnl": 0.84,
+   "result": "NO",
+   "closed_ts": 1796566525,
    "won": true
   }
  ],
@@ -27768,85 +27772,92 @@
    1796565628,
    81.382,
    81.522
+  ],
+  [
+   1796566525,
+   82.222,
+   81.632
   ]
  ],
  "last_run": {
-  "ts": 1796565628,
+  "ts": 1796566525,
   "error": null,
   "markets_scanned": 4413,
-  "candidates": 12,
+  "candidates": 11,
   "rejections": {
    "too little volume": 4323,
-   "no favorite in 80-95c band": 63,
+   "no favorite in 80-95c band": 64,
    "spread too wide": 15
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   446
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 6, 2026 be above 64.6%? \u2014 Above 64.6%",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 1501.0,
-    "score": 0.606
+    "score": 0.6066
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 6, 2026 be above 58.2%? \u2014 Above 58.2%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 1556.0,
-    "score": 0.5972
+    "score": 0.5977
    },
    {
     "label": "Violent Night 2 Rotten Tomatoes score? \u2014 Above 42",
     "side": "yes",
     "price": 0.84,
-    "hours_to_close": 24.99,
-    "volume_24h": 11730.29,
-    "score": 0.5578
+    "hours_to_close": 24.74,
+    "volume_24h": 11704.58,
+    "score": 0.5583
    },
    {
     "label": "regain wins",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.99,
+    "price": 0.95,
+    "hours_to_close": 34.74,
     "volume_24h": 453.24,
-    "score": 0.5405
+    "score": 0.5508
    },
    {
     "label": "Will the WTI crude oil settlement price be above 81.49 USD/Bbl on Dec 7, 2026? \u2014 Above $81.49",
     "side": "yes",
     "price": 0.89,
-    "hours_to_close": 29.49,
+    "hours_to_close": 29.24,
     "volume_24h": 222.4,
-    "score": 0.4753
+    "score": 0.4758
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 6, 2026 be above 62.7%? \u2014 Above 62.7%",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 1301.16,
-    "score": 0.4714
+    "score": 0.4719
    },
    {
     "label": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 7, 2026? \u2014 Above $84.99",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 29.49,
+    "hours_to_close": 29.24,
     "volume_24h": 851.0,
-    "score": 0.469
+    "score": 0.4694
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 7, 2026? \u2014 Above $81.99",
-    "side": "yes",
-    "price": 0.81,
-    "hours_to_close": 29.49,
-    "volume_24h": 1170.14,
-    "score": 0.4493
+    "label": "Will the 10Y U.S. Treasury yield be above 5.07% on Dec 7, 2026? \u2014 5.08% or above",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 30.24,
+    "volume_24h": 843.18,
+    "score": 0.4674
    }
   ],
   "skipped": {
@@ -27854,7 +27865,7 @@
    "related-market cap (Oil prices)": 1
   },
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 7,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

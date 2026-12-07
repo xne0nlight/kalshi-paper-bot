@@ -373,7 +373,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -390,7 +390,7 @@
    "opened_ts": 1796595326,
    "close_ts": 1796680800.0,
    "score": 0.6579,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -28315,91 +28315,95 @@
    1796615125,
    75.932,
    78.532
+  ],
+  [
+   1796616025,
+   75.932,
+   78.662
   ]
  ],
  "last_run": {
-  "ts": 1796615125,
+  "ts": 1796616025,
   "error": null,
-  "markets_scanned": 5727,
-  "candidates": 89,
+  "markets_scanned": 5729,
+  "candidates": 94,
   "rejections": {
-   "too little volume": 5075,
-   "no favorite in 80-95c band": 514,
-   "spread too wide": 45,
-   "nothing for sale at the ask": 3,
-   "favorite is slipping fast": 1
+   "too little volume": 5076,
+   "no favorite in 80-95c band": 515,
+   "spread too wide": 42,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,000 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 18.24,
-    "volume_24h": 7465.99,
-    "score": 0.6671
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,250 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 18.24,
-    "volume_24h": 5209.14,
-    "score": 0.6654
-   },
-   {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,500 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 18.24,
-    "volume_24h": 6311.22,
-    "score": 0.6616
+    "price": 0.95,
+    "hours_to_close": 17.99,
+    "volume_24h": 6364.86,
+    "score": 0.6728
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,000 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 18.24,
-    "volume_24h": 4548.78,
-    "score": 0.641
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,750 or above",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,250 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 18.24,
-    "volume_24h": 3352.72,
-    "score": 0.641
+    "hours_to_close": 17.99,
+    "volume_24h": 5206.29,
+    "score": 0.6563
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,500 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 18.24,
+    "price": 0.92,
+    "hours_to_close": 17.99,
     "volume_24h": 7245.3,
-    "score": 0.6361
+    "score": 0.647
+   },
+   {
+    "label": "Ethereum price at Dec 7, 2026 at 5pm EST? \u2014 $1,360 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 17.99,
+    "volume_24h": 2158.02,
+    "score": 0.6376
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 17.99,
+    "volume_24h": 1979.62,
+    "score": 0.6348
    },
    {
     "label": "Will there be more than 330 transit calls through the Suez Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 330",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 11342.12,
-    "score": 0.6309
+    "score": 0.6312
    },
    {
-    "label": "Ethereum price at Dec 7, 2026 at 5pm EST? \u2014 $1,360 or above",
+    "label": "Will there be more than 185 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 18.24,
-    "volume_24h": 2158.02,
-    "score": 0.6267
+    "hours_to_close": 34.99,
+    "volume_24h": 6006.84,
+    "score": 0.6246
+   },
+   {
+    "label": "Ethereum price at Dec 7, 2026 at 5pm EST? \u2014 $1,560 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 17.99,
+    "volume_24h": 2643.55,
+    "score": 0.6242
    }
   ],
   "skipped": {},
-  "watch_added": 4,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 42
  },

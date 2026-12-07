@@ -146,7 +146,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796675400.0,
    "score": 0.4385,
-   "mark_price": 0.95,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -242,7 +242,7 @@
    "opened_ts": 1796587225,
    "close_ts": 1796705940.0,
    "score": 0.561,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -265,7 +265,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796720400.0,
    "score": 0.5471,
-   "mark_price": 0.95,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -282,7 +282,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.81,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796655628,
@@ -322,7 +322,7 @@
    "opened_ts": 1796608825,
    "close_ts": 1796705940.0,
    "score": 0.593,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1796619626,
@@ -28661,17 +28661,22 @@
    1796659229,
    77.642,
    79.892
+  ],
+  [
+   1796660125,
+   77.642,
+   80.132
   ]
  ],
  "last_run": {
-  "ts": 1796659229,
+  "ts": 1796660125,
   "error": null,
   "markets_scanned": 828,
-  "candidates": 3,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 774,
-   "no favorite in 80-95c band": 43,
-   "spread too wide": 8
+   "too little volume": 777,
+   "no favorite in 80-95c band": 42,
+   "spread too wide": 7
   },
   "opened": [],
   "settled": [],
@@ -28681,25 +28686,17 @@
     "label": "Will there be more than 330 transit calls through the Suez Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 330",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.99,
+    "hours_to_close": 22.74,
     "volume_24h": 8704.24,
-    "score": 0.6479
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 84.99 USD/Bbl on Dec 8, 2026? \u2014 Above $84.99",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 27.49,
-    "volume_24h": 260.03,
-    "score": 0.484
+    "score": 0.6485
    },
    {
     "label": "Will the WTI crude oil settlement price be above 81.49 USD/Bbl on Dec 8, 2026? \u2014 Above $81.49",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 27.49,
-    "volume_24h": 417.58,
-    "score": 0.3193
+    "hours_to_close": 27.24,
+    "volume_24h": 473.58,
+    "score": 0.3739
    }
   ],
   "skipped": {},

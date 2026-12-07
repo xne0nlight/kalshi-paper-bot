@@ -180,7 +180,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796720400.0,
    "score": 0.5471,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -197,7 +197,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1796655628,
@@ -237,7 +237,7 @@
    "opened_ts": 1796608825,
    "close_ts": 1796705940.0,
    "score": 0.593,
-   "mark_price": 0.95,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1796619626,
@@ -299,8 +299,19 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.92,
-   "shadow": {}
+   "mark_price": 0.74,
+   "shadow": {
+    "10": {
+     "ts": 1796668224,
+     "bid": 0.74,
+     "proceeds": 2.9
+    },
+    "15": {
+     "ts": 1796668224,
+     "bid": 0.74,
+     "proceeds": 2.9
+    }
+   }
   },
   {
    "id": 479,
@@ -401,7 +412,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.86,
+   "mark_price": 0.84,
    "shadow": {}
   }
  ],
@@ -28811,21 +28822,24 @@
    1796667326,
    78.702,
    80.552
+  ],
+  [
+   1796668224,
+   78.702,
+   79.842
   ]
  ],
  "last_run": {
-  "ts": 1796667326,
+  "ts": 1796668224,
   "error": null,
   "markets_scanned": 739,
-  "candidates": 11,
+  "candidates": 10,
   "rejections": {
-   "too little volume": 676,
-   "no favorite in 80-95c band": 40,
-   "spread too wide": 12
+   "too little volume": 675,
+   "no favorite in 80-95c band": 39,
+   "spread too wide": 15
   },
-  "opened": [
-   484
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -28833,71 +28847,69 @@
     "label": "Will it rain in Miami on Dec 8, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 34.74,
+    "hours_to_close": 34.49,
     "volume_24h": 1319.13,
-    "score": 0.5756
+    "score": 0.5759
    },
    {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 34.73,
+    "hours_to_close": 34.48,
     "volume_24h": 891.57,
-    "score": 0.5029
+    "score": 0.5032
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 8, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 34.74,
-    "volume_24h": 548.14,
-    "score": 0.497
+    "hours_to_close": 34.49,
+    "volume_24h": 555.14,
+    "score": 0.4977
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 8, 2026? \u2014 Above $83.99",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 24.99,
+    "volume_24h": 374.56,
+    "score": 0.4909
    },
    {
     "label": "Will the maximum temperature be 47-48\u00b0 on Dec 8, 2026? \u2014 47\u00b0 to 48\u00b0",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.74,
+    "hours_to_close": 35.49,
     "volume_24h": 533.63,
-    "score": 0.4849
+    "score": 0.4852
    },
    {
     "label": "Will it rain in Houston on Dec 8, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.74,
+    "hours_to_close": 35.49,
     "volume_24h": 519.43,
-    "score": 0.484
+    "score": 0.4843
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 8, 2026? \u2014 Above $83.99",
+    "label": "Will the maximum temperature be 83-84\u00b0 on Dec 8, 2026? \u2014 83\u00b0 to 84\u00b0",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 25.24,
-    "volume_24h": 374.56,
-    "score": 0.4803
-   },
-   {
-    "label": "Will the maximum temperature be >63\u00b0 on Dec 8, 2026? \u2014 64\u00b0 or above",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 35.74,
-    "volume_24h": 453.92,
-    "score": 0.4697
+    "price": 0.91,
+    "hours_to_close": 35.49,
+    "volume_24h": 238.91,
+    "score": 0.4391
    },
    {
     "label": "Northern Iowa wins",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 24.74,
+    "hours_to_close": 24.49,
     "volume_24h": 2842.82,
-    "score": 0.4274
+    "score": 0.4279
    }
   ],
-  "skipped": {
-   "related-market cap (Oil prices)": 1
-  },
-  "watch_added": 3,
+  "skipped": {},
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42
  },

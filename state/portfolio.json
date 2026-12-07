@@ -261,7 +261,7 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1796668224,
@@ -306,7 +306,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -368,7 +368,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.84,
+   "mark_price": 0.81,
    "shadow": {}
   },
   {
@@ -385,7 +385,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.78,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -28920,18 +28920,22 @@
    1796679025,
    79.022,
    80.122
+  ],
+  [
+   1796679934,
+   79.022,
+   80.122
   ]
  ],
  "last_run": {
-  "ts": 1796679025,
+  "ts": 1796679934,
   "error": null,
   "markets_scanned": 4136,
-  "candidates": 23,
+  "candidates": 24,
   "rejections": {
-   "too little volume": 4010,
-   "no favorite in 80-95c band": 85,
-   "spread too wide": 16,
-   "nothing for sale at the ask": 1,
+   "too little volume": 4005,
+   "no favorite in 80-95c band": 86,
+   "spread too wide": 20,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -28942,69 +28946,69 @@
     "label": "Will it rain in Miami on Dec 8, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 31.49,
+    "hours_to_close": 31.24,
     "volume_24h": 2063.25,
-    "score": 0.5846
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 8, 2026? \u2014 Above $83.49",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 21.99,
-    "volume_24h": 1363.0,
-    "score": 0.5701
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 8, 2026? \u2014 Above $78.99",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 21.99,
-    "volume_24h": 525.22,
-    "score": 0.5691
+    "score": 0.535
    },
    {
     "label": "Will the maximum temperature be 70-71\u00b0 on Dec 8, 2026? \u2014 70\u00b0 to 71\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 1734.06,
-    "score": 0.5336
+    "score": 0.5339
    },
    {
     "label": "Will the Reserve Bank of New Zealand hike 1-25bps at the December Monetary Policy Review meeting? \u2014 Hike 1-25bps",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 28.48,
+    "hours_to_close": 28.22,
     "volume_24h": 846.29,
-    "score": 0.5305
+    "score": 0.531
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 8, 2026? \u2014 Above $78.99",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 21.74,
+    "volume_24h": 525.22,
+    "score": 0.5298
    },
    {
     "label": "Will the maximum temperature be 83-84\u00b0 on Dec 8, 2026? \u2014 83\u00b0 to 84\u00b0",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 32.49,
-    "volume_24h": 482.84,
-    "score": 0.5159
+    "hours_to_close": 32.24,
+    "volume_24h": 522.84,
+    "score": 0.5189
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 82.99 USD/Bbl on Dec 8, 2026? \u2014 Above $82.99",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 21.74,
+    "volume_24h": 2096.23,
+    "score": 0.5148
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 8, 2026?",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 31.49,
+    "hours_to_close": 31.24,
     "volume_24h": 1236.14,
-    "score": 0.5079
+    "score": 0.5083
    },
    {
     "label": "Will it rain in San Antonio on Dec 8, 2026?",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 32.49,
-    "volume_24h": 1632.92,
-    "score": 0.5055
+    "hours_to_close": 32.24,
+    "volume_24h": 1664.38,
+    "score": 0.5065
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 4,
   "watch_graded": 1,
   "api_calls": 42
  },

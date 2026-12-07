@@ -209,7 +209,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796675400.0,
    "score": 0.4385,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -226,7 +226,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -254,7 +254,7 @@
    "opened_ts": 1796570124,
    "close_ts": 1796655600.0,
    "score": 0.5006,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1796579124,
@@ -356,7 +356,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796720400.0,
    "score": 0.5471,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -28446,17 +28446,22 @@
    1796636724,
    75.932,
    79.852
+  ],
+  [
+   1796637625,
+   75.932,
+   80.012
   ]
  ],
  "last_run": {
-  "ts": 1796636724,
+  "ts": 1796637625,
   "error": null,
-  "markets_scanned": 5498,
-  "candidates": 84,
+  "markets_scanned": 5738,
+  "candidates": 79,
   "rejections": {
-   "too little volume": 4756,
+   "too little volume": 4994,
    "no favorite in 80-95c band": 610,
-   "spread too wide": 47,
+   "spread too wide": 54,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -28464,72 +28469,72 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $45,000 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 12.24,
-    "volume_24h": 12198.48,
-    "score": 0.7151
-   },
-   {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,250 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 12.24,
+    "price": 0.95,
+    "hours_to_close": 11.99,
     "volume_24h": 11438.66,
-    "score": 0.7051
+    "score": 0.7167
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $45,000 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 11.99,
+    "volume_24h": 12980.88,
+    "score": 0.7067
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,000 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 11.99,
+    "volume_24h": 19760.03,
+    "score": 0.6967
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $45,250 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 12.24,
+    "hours_to_close": 11.99,
     "volume_24h": 6591.08,
-    "score": 0.6915
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,000 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 12.24,
-    "volume_24h": 19009.03,
-    "score": 0.6851
+    "score": 0.6931
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $45,500 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 12.24,
-    "volume_24h": 13367.71,
-    "score": 0.6851
+    "hours_to_close": 11.99,
+    "volume_24h": 13367.96,
+    "score": 0.6867
+   },
+   {
+    "label": "Will it rain in Lexington on Dec 7, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 18.99,
+    "volume_24h": 23394.09,
+    "score": 0.684
    },
    {
     "label": "Will it rain in Atlanta on Dec 7, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 15871.85,
-    "score": 0.6832
-   },
-   {
-    "label": "Will it rain in Detroit on Dec 7, 2026?",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 7181.33,
-    "score": 0.6724
+    "hours_to_close": 18.99,
+    "volume_24h": 15878.85,
+    "score": 0.684
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $50,750 or above",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 12.24,
-    "volume_24h": 12850.06,
-    "score": 0.6651
+    "price": 0.91,
+    "hours_to_close": 11.99,
+    "volume_24h": 13946.06,
+    "score": 0.6767
    }
   ],
   "skipped": {},
-  "watch_added": 4,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 44
  },

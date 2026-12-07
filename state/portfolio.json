@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.052,
- "fees_paid": 12.08,
+ "cash": 8.092,
+ "fees_paid": 12.09,
  "peak_equity": 109.65,
  "day": "2026-12-07",
  "day_start_equity": 80.652,
- "next_id": 475,
+ "next_id": 476,
  "open_positions": [
   {
    "id": 437,
@@ -226,7 +226,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.9,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -237,44 +237,6 @@
      "ts": 1796602524,
      "bid": 0.68,
      "proceeds": 3.32
-    }
-   }
-  },
-  {
-   "id": 465,
-   "ticker": "KXCS2GAME-26DEC052000REGAINMAR-REGAIN",
-   "event_ticker": "KXCS2GAME-26DEC052000REGAINMAR",
-   "series": "KXCS2GAME",
-   "label": "regain wins",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796563824,
-   "close_ts": 1796691600.0,
-   "score": 0.5399,
-   "mark_price": 0.53,
-   "shadow": {
-    "10": {
-     "ts": 1796599825,
-     "bid": 0.84,
-     "proceeds": 4.15
-    },
-    "15": {
-     "ts": 1796600724,
-     "bid": 0.72,
-     "proceeds": 3.52
-    },
-    "20": {
-     "ts": 1796600724,
-     "bid": 0.72,
-     "proceeds": 3.52
-    },
-    "30": {
-     "ts": 1796607024,
-     "bid": 0.53,
-     "proceeds": 2.56
     }
    }
   },
@@ -371,7 +333,7 @@
    "opened_ts": 1796587225,
    "close_ts": 1796705940.0,
    "score": 0.561,
-   "mark_price": 0.88,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -428,6 +390,23 @@
    "opened_ts": 1796595326,
    "close_ts": 1796680800.0,
    "score": 0.6579,
+   "mark_price": 0.95,
+   "shadow": {}
+  },
+  {
+   "id": 475,
+   "ticker": "KXNETFLIXRANKSHOWGLOBAL2-26DEC07-PRI",
+   "event_ticker": "KXNETFLIXRANKSHOWGLOBAL2-26DEC07",
+   "series": "KXNETFLIXRANKSHOWGLOBAL2",
+   "label": "Will Pride and Prejudice: Limited Series: Season 1 be #2 Global Netflix Show on Dec 7, 2026?",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 0.96,
+   "opened_ts": 1796608825,
+   "close_ts": 1796705940.0,
+   "score": 0.593,
    "mark_price": 0.94,
    "shadow": {}
   }
@@ -12447,6 +12426,48 @@
    "result": "YES",
    "closed_ts": 1796595326,
    "won": true
+  },
+  {
+   "id": 465,
+   "ticker": "KXCS2GAME-26DEC052000REGAINMAR-REGAIN",
+   "event_ticker": "KXCS2GAME-26DEC052000REGAINMAR",
+   "series": "KXCS2GAME",
+   "label": "regain wins",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796563824,
+   "close_ts": 1796691600.0,
+   "score": 0.5399,
+   "shadow": {
+    "10": {
+     "ts": 1796599825,
+     "bid": 0.84,
+     "proceeds": 4.15
+    },
+    "15": {
+     "ts": 1796600724,
+     "bid": 0.72,
+     "proceeds": 3.52
+    },
+    "20": {
+     "ts": 1796600724,
+     "bid": 0.72,
+     "proceeds": 3.52
+    },
+    "30": {
+     "ts": 1796607024,
+     "bid": 0.53,
+     "proceeds": 2.56
+    }
+   },
+   "payout": 0.0,
+   "pnl": -4.72,
+   "result": "YES",
+   "closed_ts": 1796608825,
+   "won": false
   }
  ],
  "equity_history": [
@@ -28254,91 +28275,100 @@
    1796607925,
    80.652,
    80.932
+  ],
+  [
+   1796608825,
+   75.932,
+   78.132
   ]
  ],
  "last_run": {
-  "ts": 1796607925,
+  "ts": 1796608825,
   "error": null,
-  "markets_scanned": 5210,
-  "candidates": 67,
+  "markets_scanned": 5208,
+  "candidates": 58,
   "rejections": {
-   "too little volume": 4696,
-   "no favorite in 80-95c band": 418,
-   "spread too wide": 25,
-   "favorite is slipping fast": 3,
-   "nothing for sale at the ask": 1
+   "too little volume": 4693,
+   "no favorite in 80-95c band": 425,
+   "spread too wide": 30,
+   "nothing for sale at the ask": 1,
+   "favorite is slipping fast": 1
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   475
+  ],
+  "settled": [
+   465
+  ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $40,500 or above",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,500 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 20.24,
-    "volume_24h": 11817.58,
-    "score": 0.68
+    "price": 0.9,
+    "hours_to_close": 19.99,
+    "volume_24h": 5043.17,
+    "score": 0.6085
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,000 or above",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,250 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 20.24,
-    "volume_24h": 9541.61,
-    "score": 0.6785
+    "price": 0.91,
+    "hours_to_close": 19.99,
+    "volume_24h": 3640.61,
+    "score": 0.6079
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,250 or above",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,000 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 20.24,
-    "volume_24h": 9005.87,
-    "score": 0.6766
+    "price": 0.93,
+    "hours_to_close": 19.99,
+    "volume_24h": 7216.73,
+    "score": 0.6002
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.24,
+    "hours_to_close": 19.99,
     "volume_24h": 3687.85,
-    "score": 0.6475
+    "score": 0.5983
+   },
+   {
+    "label": "Will Pride and Prejudice: Limited Series: Season 1 be #2 Global Netflix Show on Dec 7, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 26.98,
+    "volume_24h": 1139.47,
+    "score": 0.593
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $50,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 20.24,
-    "volume_24h": 7292.93,
-    "score": 0.6397
+    "hours_to_close": 19.99,
+    "volume_24h": 7303.37,
+    "score": 0.5906
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,750 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 20.24,
-    "volume_24h": 2071.14,
-    "score": 0.6188
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,000 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 20.24,
-    "volume_24h": 3219.68,
-    "score": 0.6131
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,000 or above",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,250 or above",
     "side": "yes",
     "price": 0.89,
-    "hours_to_close": 20.24,
-    "volume_24h": 7216.73,
-    "score": 0.6094
+    "hours_to_close": 19.99,
+    "volume_24h": 3447.65,
+    "score": 0.5861
+   },
+   {
+    "label": "Will it rain in San Diego on Dec 7, 2026?",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 29.99,
+    "volume_24h": 2500.19,
+    "score": 0.5832
    }
   ],
   "skipped": {},
-  "watch_added": 5,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

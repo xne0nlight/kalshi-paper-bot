@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 15.462,
- "fees_paid": 12.29,
+ "cash": 11.072,
+ "fees_paid": 12.33,
  "peak_equity": 109.65,
  "day": "2026-12-07",
  "day_start_equity": 80.652,
- "next_id": 484,
+ "next_id": 485,
  "open_positions": [
   {
    "id": 437,
@@ -140,7 +140,7 @@
    "opened_ts": 1796584525,
    "close_ts": 1796713200.0,
    "score": 0.4579,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -180,7 +180,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796720400.0,
    "score": 0.5471,
-   "mark_price": 0.93,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -197,7 +197,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796655628,
@@ -282,7 +282,7 @@
    "opened_ts": 1796649324,
    "close_ts": 1796742000.0,
    "score": 0.6357,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -333,7 +333,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -384,6 +384,23 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
+   "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 484,
+   "ticker": "KXHIGHTATL-26DEC08-T63",
+   "event_ticker": "KXHIGHTATL-26DEC08",
+   "series": "KXHIGHTATL",
+   "label": "Will the maximum temperature be >63\u00b0 on Dec 8, 2026? \u2014 64\u00b0 or above",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.87,
+   "fee": 0.04,
+   "cost": 4.39,
+   "opened_ts": 1796667326,
+   "close_ts": 1796796000.0,
+   "score": 0.4697,
    "mark_price": 0.86,
    "shadow": {}
   }
@@ -28789,95 +28806,99 @@
    1796666429,
    78.702,
    80.512
+  ],
+  [
+   1796667326,
+   78.702,
+   80.552
   ]
  ],
  "last_run": {
-  "ts": 1796666429,
+  "ts": 1796667326,
   "error": null,
   "markets_scanned": 739,
-  "candidates": 8,
+  "candidates": 11,
   "rejections": {
-   "too little volume": 680,
-   "no favorite in 80-95c band": 37,
-   "spread too wide": 14
+   "too little volume": 676,
+   "no favorite in 80-95c band": 40,
+   "spread too wide": 12
   },
   "opened": [
-   483
+   484
   ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
-    "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 34.98,
-    "volume_24h": 891.57,
-    "score": 0.5025
-   },
-   {
     "label": "Will it rain in Miami on Dec 8, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 34.99,
-    "volume_24h": 583.13,
-    "score": 0.4987
+    "hours_to_close": 34.74,
+    "volume_24h": 1319.13,
+    "score": 0.5756
+   },
+   {
+    "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 34.73,
+    "volume_24h": 891.57,
+    "score": 0.5029
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 8, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 548.14,
-    "score": 0.4967
+    "score": 0.497
+   },
+   {
+    "label": "Will the maximum temperature be 47-48\u00b0 on Dec 8, 2026? \u2014 47\u00b0 to 48\u00b0",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.74,
+    "volume_24h": 533.63,
+    "score": 0.4849
    },
    {
     "label": "Will it rain in Houston on Dec 8, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 519.43,
-    "score": 0.4837
-   },
-   {
-    "label": "Will the maximum temperature be 47-48\u00b0 on Dec 8, 2026? \u2014 47\u00b0 to 48\u00b0",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 35.99,
-    "volume_24h": 407.63,
-    "score": 0.4659
+    "score": 0.484
    },
    {
     "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 8, 2026? \u2014 Above $83.99",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 25.49,
+    "price": 0.87,
+    "hours_to_close": 25.24,
     "volume_24h": 374.56,
-    "score": 0.4598
+    "score": 0.4803
+   },
+   {
+    "label": "Will the maximum temperature be >63\u00b0 on Dec 8, 2026? \u2014 64\u00b0 or above",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 35.74,
+    "volume_24h": 453.92,
+    "score": 0.4697
    },
    {
     "label": "Northern Iowa wins",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 24.99,
-    "volume_24h": 3095.4,
-    "score": 0.4296
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 8, 2026? \u2014 Above $83.49",
-    "side": "no",
-    "price": 0.84,
-    "hours_to_close": 25.49,
-    "volume_24h": 322.73,
-    "score": 0.3449
+    "hours_to_close": 24.74,
+    "volume_24h": 2842.82,
+    "score": 0.4274
    }
   ],
   "skipped": {
-   "related-market cap (Oil prices)": 1,
-   "tracked only (below bet price floor)": 1
+   "related-market cap (Oil prices)": 1
   },
-  "watch_added": 2,
-  "watch_graded": 1,
+  "watch_added": 3,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

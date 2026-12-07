@@ -225,7 +225,7 @@
    "opened_ts": 1796584525,
    "close_ts": 1796713200.0,
    "score": 0.4579,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -265,7 +265,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796720400.0,
    "score": 0.5471,
-   "mark_price": 0.95,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -282,7 +282,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {
     "10": {
      "ts": 1796655628,
@@ -28681,50 +28681,55 @@
    1796662825,
    77.642,
    80.292
+  ],
+  [
+   1796663726,
+   77.642,
+   80.352
   ]
  ],
  "last_run": {
-  "ts": 1796662825,
+  "ts": 1796663726,
   "error": null,
   "markets_scanned": 619,
   "candidates": 3,
   "rejections": {
-   "too little volume": 573,
+   "too little volume": 572,
    "no favorite in 80-95c band": 26,
-   "spread too wide": 17
+   "spread too wide": 18
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Miami on Dec 8, 2026?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.74,
+    "volume_24h": 575.13,
+    "score": 0.5073
+   },
+   {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 35.98,
+    "hours_to_close": 35.73,
     "volume_24h": 966.57,
-    "score": 0.504
-   },
-   {
-    "label": "Will it rain in Miami on Dec 8, 2026?",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 35.99,
-    "volume_24h": 575.13,
-    "score": 0.497
+    "score": 0.5043
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 8, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 548.14,
-    "score": 0.4455
+    "score": 0.4458
    }
   ],
   "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 0,
+  "watch_added": 0,
+  "watch_graded": 7,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

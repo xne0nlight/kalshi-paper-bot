@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 10.352,
- "fees_paid": 12.12,
+ "cash": 12.612,
+ "fees_paid": 12.14,
  "peak_equity": 109.65,
  "day": "2026-12-07",
  "day_start_equity": 80.652,
- "next_id": 478,
+ "next_id": 479,
  "open_positions": [
   {
    "id": 437,
@@ -44,29 +44,6 @@
      "ts": 1796384724,
      "bid": 0.61,
      "proceeds": 2.96
-    }
-   }
-  },
-  {
-   "id": 454,
-   "ticker": "KXAAAGASW-26DEC07-3.4700",
-   "event_ticker": "KXAAAGASW-26DEC07",
-   "series": "KXAAAGASW",
-   "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
-   "side": "yes",
-   "contracts": 6,
-   "price": 0.94,
-   "fee": 0.03,
-   "cost": 5.67,
-   "opened_ts": 1796490024,
-   "close_ts": 1796619540.0,
-   "score": 0.64,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796491830,
-     "bid": 0.82,
-     "proceeds": 4.85
     }
    }
   },
@@ -276,7 +253,7 @@
    "opened_ts": 1796584525,
    "close_ts": 1796713200.0,
    "score": 0.4579,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -413,6 +390,23 @@
    "close_ts": 1796742000.0,
    "score": 0.6357,
    "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 478,
+   "ticker": "KXSUEZWEEKLY-26DEC06-T330",
+   "event_ticker": "KXSUEZWEEKLY-26DEC06",
+   "series": "KXSUEZWEEKLY",
+   "label": "Will there be more than 330 transit calls through the Suez Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 330",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1796652925,
+   "close_ts": 1796742000.0,
+   "score": 0.5983,
+   "mark_price": 0.91,
    "shadow": {}
   }
  ],
@@ -12520,6 +12514,33 @@
    "pnl": 0.73,
    "result": "NO",
    "closed_ts": 1796649324,
+   "won": true
+  },
+  {
+   "id": 454,
+   "ticker": "KXAAAGASW-26DEC07-3.4700",
+   "event_ticker": "KXAAAGASW-26DEC07",
+   "series": "KXAAAGASW",
+   "label": "Will average **gas prices** be above $3.4700? \u2014 Above 3.4700",
+   "side": "yes",
+   "contracts": 6,
+   "price": 0.94,
+   "fee": 0.03,
+   "cost": 5.67,
+   "opened_ts": 1796490024,
+   "close_ts": 1796619540.0,
+   "score": 0.64,
+   "shadow": {
+    "10": {
+     "ts": 1796491830,
+     "bid": 0.82,
+     "proceeds": 4.85
+    }
+   },
+   "payout": 6.0,
+   "pnl": 0.33,
+   "result": "YES",
+   "closed_ts": 1796652925,
    "won": true
   }
  ],
@@ -28573,90 +28594,99 @@
    1796652029,
    76.752,
    80.042
+  ],
+  [
+   1796652925,
+   77.082,
+   80.052
   ]
  ],
  "last_run": {
-  "ts": 1796652029,
+  "ts": 1796652925,
   "error": null,
   "markets_scanned": 1134,
-  "candidates": 15,
+  "candidates": 13,
   "rejections": {
-   "too little volume": 1033,
+   "too little volume": 1034,
    "no favorite in 80-95c band": 74,
-   "spread too wide": 12
+   "spread too wide": 13
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   478
+  ],
+  "settled": [
+   454
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will there be more than 175 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 175",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 5602.43,
-    "score": 0.6489
+    "score": 0.6494
    },
    {
     "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 170",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 24.99,
-    "volume_24h": 5244.69,
-    "score": 0.6467
+    "hours_to_close": 24.74,
+    "volume_24h": 5234.69,
+    "score": 0.6472
    },
    {
     "label": "Will there be more than 185 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 5335.54,
-    "score": 0.6373
+    "score": 0.6379
    },
    {
     "label": "Will there be more than 210 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 210",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 4208.04,
-    "score": 0.6296
+    "score": 0.6301
    },
    {
     "label": "Will there be more than 330 transit calls through the Suez Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 330",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 12704.24,
-    "score": 0.5978
+    "score": 0.5983
    },
    {
     "label": "Will December 3 be the day with the most transit calls through the Strait of Hormuz (11/30 - 12/6)?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 791.0,
-    "score": 0.5752
+    "score": 0.5757
    },
    {
     "label": "Will there be more than 185 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 3137.0,
-    "score": 0.56
+    "score": 0.5606
    },
    {
     "label": "Will there be more than 197 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 197",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 2623.24,
-    "score": 0.5442
+    "score": 0.5447
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 4,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

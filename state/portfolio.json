@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 18.102,
- "fees_paid": 12.26,
+ "cash": 15.462,
+ "fees_paid": 12.29,
  "peak_equity": 109.65,
  "day": "2026-12-07",
  "day_start_equity": 80.652,
- "next_id": 483,
+ "next_id": 484,
  "open_positions": [
   {
    "id": 437,
@@ -197,7 +197,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.9,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1796655628,
@@ -333,7 +333,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.89,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -368,6 +368,23 @@
    "close_ts": 1796756400.0,
    "score": 0.4325,
    "mark_price": 0.82,
+   "shadow": {}
+  },
+  {
+   "id": 483,
+   "ticker": "KXHIGHNY-26DEC08-B47.5",
+   "event_ticker": "KXHIGHNY-26DEC08",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 47-48\u00b0 on Dec 8, 2026? \u2014 47\u00b0 to 48\u00b0",
+   "side": "no",
+   "contracts": 3,
+   "price": 0.87,
+   "fee": 0.03,
+   "cost": 2.64,
+   "opened_ts": 1796666429,
+   "close_ts": 1796796000.0,
+   "score": 0.4659,
+   "mark_price": 0.86,
    "shadow": {}
   }
  ],
@@ -28767,77 +28784,100 @@
    1796665525,
    78.702,
    80.242
+  ],
+  [
+   1796666429,
+   78.702,
+   80.512
   ]
  ],
  "last_run": {
-  "ts": 1796665525,
+  "ts": 1796666429,
   "error": null,
-  "markets_scanned": 619,
-  "candidates": 6,
+  "markets_scanned": 739,
+  "candidates": 8,
   "rejections": {
-   "too little volume": 574,
-   "no favorite in 80-95c band": 27,
-   "spread too wide": 12
+   "too little volume": 680,
+   "no favorite in 80-95c band": 37,
+   "spread too wide": 14
   },
-  "opened": [],
+  "opened": [
+   483
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will it rain in Miami on Dec 8, 2026?",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 35.24,
-    "volume_24h": 583.13,
-    "score": 0.5084
-   },
-   {
     "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 35.23,
+    "hours_to_close": 34.98,
     "volume_24h": 891.57,
-    "score": 0.5022
+    "score": 0.5025
+   },
+   {
+    "label": "Will it rain in Miami on Dec 8, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 34.99,
+    "volume_24h": 583.13,
+    "score": 0.4987
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 8, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 548.14,
-    "score": 0.4964
+    "score": 0.4967
+   },
+   {
+    "label": "Will it rain in Houston on Dec 8, 2026?",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.99,
+    "volume_24h": 519.43,
+    "score": 0.4837
+   },
+   {
+    "label": "Will the maximum temperature be 47-48\u00b0 on Dec 8, 2026? \u2014 47\u00b0 to 48\u00b0",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 35.99,
+    "volume_24h": 407.63,
+    "score": 0.4659
    },
    {
     "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 8, 2026? \u2014 Above $83.99",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 25.74,
+    "hours_to_close": 25.49,
     "volume_24h": 374.56,
-    "score": 0.4593
+    "score": 0.4598
    },
    {
     "label": "Northern Iowa wins",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 25.24,
+    "hours_to_close": 24.99,
     "volume_24h": 3095.4,
-    "score": 0.429
+    "score": 0.4296
    },
    {
     "label": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 8, 2026? \u2014 Above $83.49",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 25.74,
-    "volume_24h": 312.73,
-    "score": 0.3934
+    "hours_to_close": 25.49,
+    "volume_24h": 322.73,
+    "score": 0.3449
    }
   ],
   "skipped": {
    "related-market cap (Oil prices)": 1,
    "tracked only (below bet price floor)": 1
   },
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 2,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

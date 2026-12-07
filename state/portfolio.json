@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.092,
- "fees_paid": 12.09,
+ "cash": 8.132,
+ "fees_paid": 12.1,
  "peak_equity": 109.65,
  "day": "2026-12-07",
  "day_start_equity": 80.652,
- "next_id": 476,
+ "next_id": 477,
  "open_positions": [
   {
    "id": 437,
@@ -162,23 +162,6 @@
    "shadow": {}
   },
   {
-   "id": 461,
-   "ticker": "KXRAIN-26DEC06-CLL",
-   "event_ticker": "KXRAIN-26DEC06",
-   "series": "KXRAIN",
-   "label": "Will it rain in College Station on Dec 6, 2026?",
-   "side": "yes",
-   "contracts": 1,
-   "price": 0.9,
-   "fee": 0.01,
-   "cost": 0.91,
-   "opened_ts": 1796508924,
-   "close_ts": 1796623200.0,
-   "score": 0.5586,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 462,
    "ticker": "KXOPENSOURCESHARE-26DEC07-T64.6",
    "event_ticker": "KXOPENSOURCESHARE-26DEC07",
@@ -226,7 +209,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -316,7 +299,7 @@
    "opened_ts": 1796584525,
    "close_ts": 1796713200.0,
    "score": 0.4579,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -333,7 +316,7 @@
    "opened_ts": 1796587225,
    "close_ts": 1796705940.0,
    "score": 0.561,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -420,6 +403,23 @@
      "proceeds": 0.78
     }
    }
+  },
+  {
+   "id": 476,
+   "ticker": "KXBABELMANDEBWEEKLY-26DEC06-T175",
+   "event_ticker": "KXBABELMANDEBWEEKLY-26DEC06",
+   "series": "KXBABELMANDEBWEEKLY",
+   "label": "Will there be more than 175 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 175",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 0.96,
+   "opened_ts": 1796648428,
+   "close_ts": 1796742000.0,
+   "score": 0.6468,
+   "mark_price": 0.94,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -12479,6 +12479,27 @@
    "result": "YES",
    "closed_ts": 1796608825,
    "won": false
+  },
+  {
+   "id": 461,
+   "ticker": "KXRAIN-26DEC06-CLL",
+   "event_ticker": "KXRAIN-26DEC06",
+   "series": "KXRAIN",
+   "label": "Will it rain in College Station on Dec 6, 2026?",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.9,
+   "fee": 0.01,
+   "cost": 0.91,
+   "opened_ts": 1796508924,
+   "close_ts": 1796623200.0,
+   "score": 0.5586,
+   "shadow": {},
+   "payout": 1.0,
+   "pnl": 0.09,
+   "result": "YES",
+   "closed_ts": 1796648428,
+   "won": true
   }
  ],
  "equity_history": [
@@ -28506,90 +28527,99 @@
    1796647525,
    75.932,
    80.222
+  ],
+  [
+   1796648428,
+   76.022,
+   80.302
   ]
  ],
  "last_run": {
-  "ts": 1796647525,
+  "ts": 1796648428,
   "error": null,
   "markets_scanned": 1127,
   "candidates": 14,
   "rejections": {
    "too little volume": 1027,
-   "no favorite in 80-95c band": 72,
-   "spread too wide": 14
+   "no favorite in 80-95c band": 73,
+   "spread too wide": 13
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   476
+  ],
+  "settled": [
+   461
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will there be more than 175 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 175",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 5602.43,
-    "score": 0.6463
+    "score": 0.6468
    },
    {
     "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 170",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 5240.69,
-    "score": 0.6441
+    "score": 0.6446
    },
    {
     "label": "Will there be more than 185 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 5335.54,
-    "score": 0.6347
+    "score": 0.6352
    },
    {
     "label": "Will there be more than 210 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 210",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 4208.04,
-    "score": 0.6269
+    "score": 0.6275
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 7, 2026 be above 59.2%? \u2014 Above 59.2%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 4122.4,
-    "score": 0.6263
+    "score": 0.6268
+   },
+   {
+    "label": "Will there be more than 330 transit calls through the Suez Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 330",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 25.99,
+    "volume_24h": 12711.24,
+    "score": 0.5956
    },
    {
     "label": "Will December 3 be the day with the most transit calls through the Strait of Hormuz (11/30 - 12/6)?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 791.0,
-    "score": 0.5725
+    "score": 0.573
    },
    {
     "label": "Will there be more than 185 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 3137.0,
-    "score": 0.5574
-   },
-   {
-    "label": "Will there be more than 197 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 197",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 26.24,
-    "volume_24h": 2623.24,
-    "score": 0.5416
+    "score": 0.5579
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 14,
   "api_calls": 44
  },
  "shadow_since": 1791904549,

@@ -226,7 +226,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.95,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -299,7 +299,7 @@
    "opened_ts": 1796576426,
    "close_ts": 1796706000.0,
    "score": 0.532,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -407,7 +407,7 @@
    "opened_ts": 1796608825,
    "close_ts": 1796705940.0,
    "score": 0.593,
-   "mark_price": 0.81,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1796619626,
@@ -28371,17 +28371,22 @@
    1796623228,
    75.932,
    78.992
+  ],
+  [
+   1796624125,
+   75.932,
+   78.962
   ]
  ],
  "last_run": {
-  "ts": 1796623228,
+  "ts": 1796624125,
   "error": null,
-  "markets_scanned": 5276,
-  "candidates": 79,
+  "markets_scanned": 5429,
+  "candidates": 81,
   "rejections": {
-   "too little volume": 4608,
-   "no favorite in 80-95c band": 541,
-   "spread too wide": 46,
+   "too little volume": 4746,
+   "no favorite in 80-95c band": 553,
+   "spread too wide": 47,
    "nothing for sale at the ask": 1,
    "favorite is slipping fast": 1
   },
@@ -28390,72 +28395,72 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,750 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 15.99,
-    "volume_24h": 5279.56,
-    "score": 0.6747
-   },
-   {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $44,250 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 15.99,
+    "price": 0.95,
+    "hours_to_close": 15.74,
     "volume_24h": 5185.47,
-    "score": 0.6641
+    "score": 0.6752
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $44,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 15.74,
+    "volume_24h": 4368.37,
+    "score": 0.6696
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $45,000 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 15.74,
+    "volume_24h": 11111.94,
+    "score": 0.6666
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,750 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 15.74,
+    "volume_24h": 5279.56,
+    "score": 0.6658
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $44,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 15.99,
+    "hours_to_close": 15.74,
     "volume_24h": 5617.53,
-    "score": 0.6567
-   },
-   {
-    "label": "Will it rain in New Orleans on Dec 7, 2026?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 23.99,
-    "volume_24h": 8910.82,
-    "score": 0.6563
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $45,000 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 15.99,
-    "volume_24h": 9771.42,
-    "score": 0.6547
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $43,750 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 15.99,
-    "volume_24h": 2781.88,
-    "score": 0.6538
+    "score": 0.6578
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 15.99,
-    "volume_24h": 6782.96,
-    "score": 0.6528
+    "hours_to_close": 15.74,
+    "volume_24h": 7324.05,
+    "score": 0.6564
    },
    {
-    "label": "Will it rain in Louisville on Dec 7, 2026?",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $44,750 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 15.74,
+    "volume_24h": 5204.82,
+    "score": 0.6453
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,500 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.99,
-    "volume_24h": 16183.73,
-    "score": 0.6524
+    "hours_to_close": 15.74,
+    "volume_24h": 2944.85,
+    "score": 0.6368
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 8,
   "watch_graded": 0,
   "api_calls": 43
  },

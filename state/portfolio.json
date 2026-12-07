@@ -192,7 +192,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796655600.0,
    "score": 0.6044,
-   "mark_price": 0.89,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -226,7 +226,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.68,
+   "mark_price": 0.7,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -254,7 +254,7 @@
    "opened_ts": 1796563824,
    "close_ts": 1796691600.0,
    "score": 0.5399,
-   "mark_price": 0.79,
+   "mark_price": 0.66,
    "shadow": {
     "10": {
      "ts": 1796599825,
@@ -332,7 +332,7 @@
    "opened_ts": 1796576426,
    "close_ts": 1796706000.0,
    "score": 0.532,
-   "mark_price": 0.95,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -423,7 +423,7 @@
    "opened_ts": 1796595326,
    "close_ts": 1796680800.0,
    "score": 0.6579,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   }
  ],
@@ -28219,91 +28219,95 @@
    1796602524,
    80.652,
    80.882
+  ],
+  [
+   1796603423,
+   80.652,
+   80.552
   ]
  ],
  "last_run": {
-  "ts": 1796602524,
+  "ts": 1796603423,
   "error": null,
-  "markets_scanned": 5042,
-  "candidates": 61,
+  "markets_scanned": 5045,
+  "candidates": 60,
   "rejections": {
-   "too little volume": 4541,
-   "no favorite in 80-95c band": 414,
-   "spread too wide": 22,
-   "nothing for sale at the ask": 2,
-   "favorite is slipping fast": 2
+   "too little volume": 4550,
+   "no favorite in 80-95c band": 409,
+   "spread too wide": 25,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,250 or above",
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,500 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 21.74,
-    "volume_24h": 7785.67,
-    "score": 0.6675
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,000 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 21.74,
-    "volume_24h": 6703.41,
-    "score": 0.6627
+    "hours_to_close": 21.49,
+    "volume_24h": 2292.5,
+    "score": 0.6284
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 21.74,
-    "volume_24h": 2815.27,
-    "score": 0.6244
+    "hours_to_close": 21.49,
+    "volume_24h": 2816.27,
+    "score": 0.6251
+   },
+   {
+    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,000 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 21.49,
+    "volume_24h": 2440.09,
+    "score": 0.6205
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,250 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 21.74,
+    "hours_to_close": 21.49,
     "volume_24h": 3269.69,
-    "score": 0.6193
-   },
-   {
-    "label": "Ethereum price at Dec 7, 2026 at 5pm EST? \u2014 $1,560 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 21.74,
-    "volume_24h": 1741.91,
-    "score": 0.6188
-   },
-   {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $42,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 21.74,
-    "volume_24h": 2440.09,
-    "score": 0.6098
+    "score": 0.62
    },
    {
     "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,750 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 21.74,
+    "hours_to_close": 21.49,
     "volume_24h": 1795.86,
-    "score": 0.6098
+    "score": 0.6105
    },
    {
-    "label": "Bitcoin price on Dec 7, 2026? \u2014 $41,500 or above",
+    "label": "Will the gold close price be above 3719 USD/t.oz on December 07, 2026 at 5:00 PM EST? \u2014 Above $3719",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 21.74,
-    "volume_24h": 2270.5,
-    "score": 0.6074
+    "price": 0.95,
+    "hours_to_close": 21.49,
+    "volume_24h": 859.42,
+    "score": 0.5965
+   },
+   {
+    "label": "Ethereum price at Dec 7, 2026 at 5pm EST? \u2014 $1,280 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 21.49,
+    "volume_24h": 851.85,
+    "score": 0.5962
+   },
+   {
+    "label": "Will Pride and Prejudice: Limited Series: Season 1 be #2 Global Netflix Show on Dec 7, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 28.48,
+    "volume_24h": 1144.47,
+    "score": 0.5903
    }
   ],
   "skipped": {},
-  "watch_added": 5,
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 42
  },

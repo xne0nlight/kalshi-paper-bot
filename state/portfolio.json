@@ -199,7 +199,7 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796668224,
@@ -323,7 +323,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.84,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -346,7 +346,7 @@
    "opened_ts": 1796669125,
    "close_ts": 1796796000.0,
    "score": 0.5285,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -28998,103 +28998,98 @@
    1796681725,
    80.272,
    80.072
+  ],
+  [
+   1796682624,
+   80.272,
+   80.032
   ]
  ],
  "last_run": {
-  "ts": 1796681725,
+  "ts": 1796682624,
   "error": null,
   "markets_scanned": 4276,
-  "candidates": 32,
+  "candidates": 33,
   "rejections": {
-   "too little volume": 4105,
-   "no favorite in 80-95c band": 115,
-   "spread too wide": 20,
-   "nothing for sale at the ask": 3,
+   "too little volume": 4097,
+   "no favorite in 80-95c band": 122,
+   "spread too wide": 21,
+   "nothing for sale at the ask": 2,
    "favorite is slipping fast": 1
   },
-  "opened": [
-   486,
-   487,
-   488
-  ],
-  "settled": [
-   463,
-   464,
-   474
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "Bitcoin price on Dec 8, 2026? \u2014 $51,000 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.49,
+    "volume_24h": 2076.33,
+    "score": 0.62
+   },
    {
     "label": "Ethereum price at Dec 8, 2026 at 5pm EST? \u2014 $1,340 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 1249.92,
-    "score": 0.6029
+    "score": 0.6035
    },
    {
     "label": "Will it rain in Miami on Dec 8, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.74,
-    "volume_24h": 2063.25,
-    "score": 0.5958
+    "hours_to_close": 30.49,
+    "volume_24h": 2068.54,
+    "score": 0.5962
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $50,500 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 2508.0,
-    "score": 0.5856
+    "score": 0.5862
    },
    {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,250 or above",
+    "label": "Will the Reserve Bank of New Zealand hike 1-25bps at the December Monetary Policy Review meeting? \u2014 Hike 1-25bps",
     "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 27.48,
+    "volume_24h": 830.6,
+    "score": 0.5717
+   },
+   {
+    "label": "Will the maximum temperature be 60-61\u00b0 on Dec 8, 2026? \u2014 60\u00b0 to 61\u00b0",
+    "side": "no",
     "price": 0.95,
-    "hours_to_close": 23.74,
-    "volume_24h": 473.87,
-    "score": 0.5713
+    "hours_to_close": 32.49,
+    "volume_24h": 597.92,
+    "score": 0.5629
    },
    {
     "label": "Ethereum price at Dec 8, 2026 at 5pm EST? \u2014 $1,540 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 23.74,
-    "volume_24h": 975.37,
-    "score": 0.5548
+    "hours_to_close": 23.49,
+    "volume_24h": 1000.37,
+    "score": 0.5562
    },
    {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,750 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 368.31,
-    "score": 0.5432
-   },
-   {
-    "label": "Will the Reserve Bank of New Zealand hike 1-25bps at the December Monetary Policy Review meeting? \u2014 Hike 1-25bps",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 27.73,
-    "volume_24h": 830.6,
-    "score": 0.5313
-   },
-   {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $45,000 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 23.74,
-    "volume_24h": 381.94,
-    "score": 0.5143
+    "label": "Bitcoin price on Dec 8, 2026? \u2014 $50,000 or above",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 23.49,
+    "volume_24h": 2487.3,
+    "score": 0.5459
    }
   ],
-  "skipped": {
-   "related-market cap (Crypto)": 7
-  },
-  "watch_added": 11,
-  "watch_graded": 106,
-  "api_calls": 44
+  "skipped": {},
+  "watch_added": 3,
+  "watch_graded": 0,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

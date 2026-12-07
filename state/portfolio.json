@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.132,
- "fees_paid": 12.1,
+ "cash": 10.352,
+ "fees_paid": 12.12,
  "peak_equity": 109.65,
  "day": "2026-12-07",
  "day_start_equity": 80.652,
- "next_id": 477,
+ "next_id": 478,
  "open_positions": [
   {
    "id": 437,
@@ -105,29 +105,6 @@
    "shadow": {}
   },
   {
-   "id": 457,
-   "ticker": "KXRAINWKND-26DEC05-TPA",
-   "event_ticker": "KXRAINWKND-26DEC05",
-   "series": "KXRAINWKND",
-   "label": "Will it rain in Tampa between Dec 5 and Dec 6, 2026?",
-   "side": "no",
-   "contracts": 6,
-   "price": 0.87,
-   "fee": 0.05,
-   "cost": 5.27,
-   "opened_ts": 1796490024,
-   "close_ts": 1796619600.0,
-   "score": 0.5288,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796492725,
-     "bid": 0.76,
-     "proceeds": 4.48
-    }
-   }
-  },
-  {
    "id": 459,
    "ticker": "KXGOOGSHARE-26DEC07-18.3",
    "event_ticker": "KXGOOGSHARE-26DEC07",
@@ -209,7 +186,7 @@
    "opened_ts": 1796562925,
    "close_ts": 1796680800.0,
    "score": 0.3433,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796598025,
@@ -237,7 +214,7 @@
    "opened_ts": 1796570124,
    "close_ts": 1796655600.0,
    "score": 0.5006,
-   "mark_price": 0.97,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796579124,
@@ -356,7 +333,7 @@
    "opened_ts": 1796593525,
    "close_ts": 1796716800.0,
    "score": 0.4807,
-   "mark_price": 0.92,
+   "mark_price": 0.84,
    "shadow": {}
   },
   {
@@ -419,6 +396,23 @@
    "close_ts": 1796742000.0,
    "score": 0.6468,
    "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 477,
+   "ticker": "KXPANAMAWEEKLY-26DEC06-T185",
+   "event_ticker": "KXPANAMAWEEKLY-26DEC06",
+   "series": "KXPANAMAWEEKLY",
+   "label": "Will there be more than 185 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
+   "side": "yes",
+   "contracts": 4,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 3.78,
+   "opened_ts": 1796649324,
+   "close_ts": 1796742000.0,
+   "score": 0.6357,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -12499,6 +12493,33 @@
    "pnl": 0.09,
    "result": "YES",
    "closed_ts": 1796648428,
+   "won": true
+  },
+  {
+   "id": 457,
+   "ticker": "KXRAINWKND-26DEC05-TPA",
+   "event_ticker": "KXRAINWKND-26DEC05",
+   "series": "KXRAINWKND",
+   "label": "Will it rain in Tampa between Dec 5 and Dec 6, 2026?",
+   "side": "no",
+   "contracts": 6,
+   "price": 0.87,
+   "fee": 0.05,
+   "cost": 5.27,
+   "opened_ts": 1796490024,
+   "close_ts": 1796619600.0,
+   "score": 0.5288,
+   "shadow": {
+    "10": {
+     "ts": 1796492725,
+     "bid": 0.76,
+     "proceeds": 4.48
+    }
+   },
+   "payout": 6.0,
+   "pnl": 0.73,
+   "result": "NO",
+   "closed_ts": 1796649324,
    "won": true
   }
  ],
@@ -28532,23 +28553,28 @@
    1796648428,
    76.022,
    80.302
+  ],
+  [
+   1796649324,
+   76.752,
+   80.032
   ]
  ],
  "last_run": {
-  "ts": 1796648428,
+  "ts": 1796649324,
   "error": null,
-  "markets_scanned": 1127,
-  "candidates": 14,
+  "markets_scanned": 1128,
+  "candidates": 15,
   "rejections": {
-   "too little volume": 1027,
-   "no favorite in 80-95c band": 73,
-   "spread too wide": 13
+   "too little volume": 1028,
+   "no favorite in 80-95c band": 71,
+   "spread too wide": 14
   },
   "opened": [
-   476
+   477
   ],
   "settled": [
-   461
+   457
   ],
   "halt": null,
   "top_candidates": [
@@ -28556,71 +28582,71 @@
     "label": "Will there be more than 175 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 175",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 5602.43,
-    "score": 0.6468
+    "score": 0.6473
    },
    {
     "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 170",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 5240.69,
-    "score": 0.6446
+    "hours_to_close": 25.74,
+    "volume_24h": 5244.69,
+    "score": 0.6451
    },
    {
     "label": "Will there be more than 185 transit calls through the Panama Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 5335.54,
-    "score": 0.6352
+    "score": 0.6357
    },
    {
     "label": "Will there be more than 210 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 210",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 4208.04,
-    "score": 0.6275
+    "score": 0.628
    },
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 7, 2026 be above 59.2%? \u2014 Above 59.2%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 4122.4,
-    "score": 0.6268
+    "score": 0.6273
    },
    {
     "label": "Will there be more than 330 transit calls through the Suez Canal from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 330",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 12711.24,
-    "score": 0.5956
+    "score": 0.5962
    },
    {
     "label": "Will December 3 be the day with the most transit calls through the Strait of Hormuz (11/30 - 12/6)?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 791.0,
-    "score": 0.573
+    "score": 0.5736
    },
    {
     "label": "Will there be more than 185 transit calls through the Bab el-Mandeb Strait from Nov 30, 2026 to Dec 6, 2026? \u2014 Above 185",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 3137.0,
-    "score": 0.5579
+    "score": 0.5584
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 14,
-  "api_calls": 44
+  "watch_graded": 31,
+  "api_calls": 43
  },
  "shadow_since": 1791904549,
  "phase": {

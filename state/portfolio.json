@@ -136,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.82,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -174,7 +174,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.82,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -29523,17 +29523,22 @@
    1796751934,
    78.342,
    79.232
+  ],
+  [
+   1796752829,
+   78.342,
+   79.462
   ]
  ],
  "last_run": {
-  "ts": 1796751934,
+  "ts": 1796752829,
   "error": null,
-  "markets_scanned": 792,
-  "candidates": 2,
+  "markets_scanned": 912,
+  "candidates": 4,
   "rejections": {
-   "too little volume": 755,
-   "no favorite in 80-95c band": 33,
-   "spread too wide": 2
+   "too little volume": 860,
+   "no favorite in 80-95c band": 45,
+   "spread too wide": 3
   },
   "opened": [],
   "settled": [],
@@ -29543,22 +29548,38 @@
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 1519.09,
-    "score": 0.5496
+    "score": 0.5499
+   },
+   {
+    "label": "Will it rain in Houston on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.99,
+    "volume_24h": 690.33,
+    "score": 0.493
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
-    "price": 0.8,
-    "hours_to_close": 35.24,
+    "price": 0.81,
+    "hours_to_close": 34.99,
     "volume_24h": 1878.23,
-    "score": 0.4465
+    "score": 0.4568
+   },
+   {
+    "label": "Will it rain in Minneapolis on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 35.99,
+    "volume_24h": 2116.9,
+    "score": 0.4495
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 2,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

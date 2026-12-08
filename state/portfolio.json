@@ -246,7 +246,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796781540.0,
    "score": 0.5313,
-   "mark_price": 0.96,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -291,7 +291,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -331,7 +331,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -348,7 +348,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.82,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -365,7 +365,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -399,7 +399,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.83,
+   "mark_price": 0.8,
    "shadow": {}
   },
   {
@@ -29668,94 +29668,96 @@
    1796760029,
    78.342,
    76.612
+  ],
+  [
+   1796760927,
+   78.342,
+   76.512
   ]
  ],
  "last_run": {
-  "ts": 1796760029,
+  "ts": 1796760927,
   "error": null,
   "markets_scanned": 1039,
-  "candidates": 12,
+  "candidates": 11,
   "rejections": {
-   "too little volume": 971,
-   "no favorite in 80-95c band": 55,
-   "spread too wide": 1
+   "too little volume": 964,
+   "no favorite in 80-95c band": 61,
+   "spread too wide": 3
   },
-  "opened": [
-   495,
-   496
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Indianapolis on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 32.74,
+    "volume_24h": 5479.0,
+    "score": 0.6146
+   },
+   {
     "label": "Will it rain in Tampa on Dec 9, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 32.99,
+    "hours_to_close": 32.74,
     "volume_24h": 1028.43,
-    "score": 0.5698
+    "score": 0.5701
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 23.49,
+    "hours_to_close": 23.24,
     "volume_24h": 1062.66,
-    "score": 0.5682
+    "score": 0.5688
    },
    {
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 32.99,
-    "volume_24h": 1741.47,
-    "score": 0.5469
-   },
-   {
-    "label": "Will it rain in Indianapolis on Dec 9, 2026?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 32.99,
-    "volume_24h": 3477.0,
-    "score": 0.5095
-   },
-   {
-    "label": "Will the maximum temperature be 45-46\u00b0 on Dec 9, 2026? \u2014 45\u00b0 to 46\u00b0",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 34.99,
-    "volume_24h": 481.98,
-    "score": 0.4725
+    "price": 0.89,
+    "hours_to_close": 32.74,
+    "volume_24h": 1866.47,
+    "score": 0.5395
    },
    {
     "label": "Will the maximum temperature be 50-51\u00b0 on Dec 9, 2026? \u2014 50\u00b0 to 51\u00b0",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 33.99,
-    "volume_24h": 384.59,
-    "score": 0.4465
+    "hours_to_close": 33.74,
+    "volume_24h": 419.02,
+    "score": 0.4996
+   },
+   {
+    "label": "Will the maximum temperature be 45-46\u00b0 on Dec 9, 2026? \u2014 45\u00b0 to 46\u00b0",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 34.74,
+    "volume_24h": 497.31,
+    "score": 0.4739
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
-    "price": 0.82,
-    "hours_to_close": 32.99,
-    "volume_24h": 2154.7,
-    "score": 0.4239
+    "price": 0.81,
+    "hours_to_close": 32.74,
+    "volume_24h": 2158.7,
+    "score": 0.4643
    },
    {
-    "label": "Will it rain in Atlanta on Dec 9, 2026?",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 32.99,
-    "volume_24h": 464.61,
-    "score": 0.404
+    "label": "Will it rain in Minneapolis on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 33.74,
+    "volume_24h": 4145.6,
+    "score": 0.4042
    }
   ],
   "skipped": {
    "related-market cap (Oil prices)": 1
   },
-  "watch_added": 3,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42
  },

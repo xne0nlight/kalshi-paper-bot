@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 11.562,
- "fees_paid": 12.44,
+ "cash": 16.792,
+ "fees_paid": 12.46,
  "peak_equity": 109.65,
  "day": "2026-12-08",
  "day_start_equity": 80.272,
- "next_id": 490,
+ "next_id": 491,
  "open_positions": [
   {
    "id": 467,
@@ -24,40 +24,6 @@
    "close_ts": 1796705940.0,
    "score": 0.5548,
    "mark_price": 0.96,
-   "shadow": {}
-  },
-  {
-   "id": 468,
-   "ticker": "KXRAIN-26DEC07-IND",
-   "event_ticker": "KXRAIN-26DEC07",
-   "series": "KXRAIN",
-   "label": "Will it rain in Indianapolis on Dec 7, 2026?",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.89,
-   "fee": 0.04,
-   "cost": 4.49,
-   "opened_ts": 1796576426,
-   "close_ts": 1796706000.0,
-   "score": 0.532,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 470,
-   "ticker": "KXHIGHAUS-26DEC07-B62.5",
-   "event_ticker": "KXHIGHAUS-26DEC07",
-   "series": "KXHIGHAUS",
-   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.88,
-   "fee": 0.04,
-   "cost": 4.44,
-   "opened_ts": 1796584525,
-   "close_ts": 1796713200.0,
-   "score": 0.4579,
-   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -182,7 +148,7 @@
    "opened_ts": 1796649324,
    "close_ts": 1796742000.0,
    "score": 0.6357,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -199,7 +165,7 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {
     "10": {
      "ts": 1796668224,
@@ -299,7 +265,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.67,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -360,7 +326,7 @@
    "opened_ts": 1796669125,
    "close_ts": 1796796000.0,
    "score": 0.5285,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -439,7 +405,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.81,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -447,6 +413,23 @@
      "proceeds": 4.1
     }
    }
+  },
+  {
+   "id": 490,
+   "ticker": "KXOPENSOURCESHARE-26DEC09-T62.5",
+   "event_ticker": "KXOPENSOURCESHARE-26DEC09",
+   "series": "KXOPENSOURCESHARE",
+   "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 8, 2026 be above 62.5%? \u2014 Above 62.5%",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796735735,
+   "close_ts": 1796828400.0,
+   "score": 0.613,
+   "mark_price": 0.94,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -12854,6 +12837,48 @@
    "pnl": -0.15,
    "result": "SCALAR",
    "closed_ts": 1796699731,
+   "won": true
+  },
+  {
+   "id": 468,
+   "ticker": "KXRAIN-26DEC07-IND",
+   "event_ticker": "KXRAIN-26DEC07",
+   "series": "KXRAIN",
+   "label": "Will it rain in Indianapolis on Dec 7, 2026?",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.89,
+   "fee": 0.04,
+   "cost": 4.49,
+   "opened_ts": 1796576426,
+   "close_ts": 1796706000.0,
+   "score": 0.532,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.51,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "id": 470,
+   "ticker": "KXHIGHAUS-26DEC07-B62.5",
+   "event_ticker": "KXHIGHAUS-26DEC07",
+   "series": "KXHIGHAUS",
+   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.88,
+   "fee": 0.04,
+   "cost": 4.44,
+   "opened_ts": 1796584525,
+   "close_ts": 1796713200.0,
+   "score": 0.4579,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.56,
+   "result": "NO",
+   "closed_ts": 1796735735,
    "won": true
   }
  ],
@@ -29362,10 +29387,15 @@
    1796734829,
    80.122,
    79.602
+  ],
+  [
+   1796735735,
+   81.192,
+   79.662
   ]
  ],
  "last_run": {
-  "ts": 1796734829,
+  "ts": 1796735735,
   "error": null,
   "markets_scanned": 996,
   "candidates": 1,
@@ -29374,22 +29404,27 @@
    "no favorite in 80-95c band": 39,
    "spread too wide": 5
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   490
+  ],
+  "settled": [
+   468,
+   470
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 8, 2026 be above 62.5%? \u2014 Above 62.5%",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 25.99,
-    "volume_24h": 1951.79,
-    "score": 0.5324
+    "price": 0.95,
+    "hours_to_close": 25.74,
+    "volume_24h": 1952.79,
+    "score": 0.613
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 42,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

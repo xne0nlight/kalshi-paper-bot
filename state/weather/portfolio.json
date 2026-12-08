@@ -2,87 +2,11 @@
  "version": 1,
  "created_ts": 1792431793,
  "starting_bankroll": 100.0,
- "cash": 11.0732,
+ "cash": 53.0732,
  "fees_paid": 0.0,
  "next_id": 3555,
  "orders": [],
  "positions": [
-  {
-   "ticker": "KXHIGHPHIL-26DEC07-T66",
-   "event_ticker": "KXHIGHPHIL-26DEC07",
-   "series": "KXHIGHPHIL",
-   "kind": "high",
-   "code": "PHL",
-   "date": "2026-12-07",
-   "label": "PHL high \u226465\u00b0 12-07",
-   "side": "no",
-   "strategy": "favorite",
-   "close_ts": 1796709600.0,
-   "q_model": 0.9621,
-   "id": 3258,
-   "contracts": 12.0,
-   "cost": 10.32,
-   "opened_ts": 1796572826,
-   "mark_price": 0.99,
-   "avg_price": 0.86
-  },
-  {
-   "ticker": "KXLOWTEWR-26DEC07-B39.5",
-   "event_ticker": "KXLOWTEWR-26DEC07",
-   "series": "KXLOWTEWR",
-   "kind": "low",
-   "code": "EWR",
-   "date": "2026-12-07",
-   "label": "EWR low 39\u201340\u00b0 12-07",
-   "side": "yes",
-   "strategy": "edge",
-   "close_ts": 1796709600.0,
-   "q_model": 0.2712,
-   "id": 3267,
-   "contracts": 0.02,
-   "cost": 0.0018,
-   "opened_ts": 1796573723,
-   "mark_price": 0.01,
-   "avg_price": 0.09
-  },
-  {
-   "ticker": "KXHIGHTHOU-26DEC07-T60",
-   "event_ticker": "KXHIGHTHOU-26DEC07",
-   "series": "KXHIGHTHOU",
-   "kind": "high",
-   "code": "HOU",
-   "date": "2026-12-07",
-   "label": "HOU high \u226459\u00b0 12-07",
-   "side": "no",
-   "strategy": "favorite",
-   "close_ts": 1796713200.0,
-   "q_model": 0.9681,
-   "id": 3274,
-   "contracts": 1.0,
-   "cost": 0.88,
-   "opened_ts": 1796576426,
-   "mark_price": 0.99,
-   "avg_price": 0.88
-  },
-  {
-   "ticker": "KXLOWTMIN-26DEC07-T27",
-   "event_ticker": "KXLOWTMIN-26DEC07",
-   "series": "KXLOWTMIN",
-   "kind": "low",
-   "code": "MSP",
-   "date": "2026-12-07",
-   "label": "MSP low \u226528\u00b0 12-07",
-   "side": "yes",
-   "strategy": "edge",
-   "close_ts": 1796713200.0,
-   "q_model": 0.5664,
-   "id": 3283,
-   "contracts": 1.0,
-   "cost": 0.21,
-   "opened_ts": 1796577324,
-   "mark_price": 0.13,
-   "avg_price": 0.21
-  },
   {
    "ticker": "KXHIGHDEN-26DEC07-T44",
    "event_ticker": "KXHIGHDEN-26DEC07",
@@ -120,25 +44,6 @@
    "opened_ts": 1796584525,
    "mark_price": 0.01,
    "avg_price": 0.34
-  },
-  {
-   "ticker": "KXHIGHTATL-26DEC07-T66",
-   "event_ticker": "KXHIGHTATL-26DEC07",
-   "series": "KXHIGHTATL",
-   "kind": "high",
-   "code": "ATL",
-   "date": "2026-12-07",
-   "label": "ATL high \u226465\u00b0 12-07",
-   "side": "no",
-   "strategy": "longshot",
-   "close_ts": 1796709600.0,
-   "q_model": 0.9911,
-   "id": 3329,
-   "contracts": 10.0,
-   "cost": 9.8,
-   "opened_ts": 1796589025,
-   "mark_price": 0.99,
-   "avg_price": 0.98
   },
   {
    "ticker": "KXLOWTNYC-26DEC07-B38.5",
@@ -179,63 +84,6 @@
    "avg_price": 0.57
   },
   {
-   "ticker": "KXLOWTATL-26DEC07-T43",
-   "event_ticker": "KXLOWTATL-26DEC07",
-   "series": "KXLOWTATL",
-   "kind": "low",
-   "code": "ATL",
-   "date": "2026-12-07",
-   "label": "ATL low \u226442\u00b0 12-07",
-   "side": "no",
-   "strategy": "longshot",
-   "close_ts": 1796709600.0,
-   "q_model": 0.9929,
-   "id": 3360,
-   "contracts": 8.0,
-   "cost": 7.6,
-   "opened_ts": 1796598925,
-   "mark_price": 0.99,
-   "avg_price": 0.95
-  },
-  {
-   "ticker": "KXLOWTNOLA-26DEC07-T56",
-   "event_ticker": "KXLOWTNOLA-26DEC07",
-   "series": "KXLOWTNOLA",
-   "kind": "low",
-   "code": "MSY",
-   "date": "2026-12-07",
-   "label": "MSY low \u226557\u00b0 12-07",
-   "side": "yes",
-   "strategy": "edge",
-   "close_ts": 1796713200.0,
-   "q_model": 0.4605,
-   "id": 3371,
-   "contracts": 3.0,
-   "cost": 0.36,
-   "opened_ts": 1796604324,
-   "mark_price": 0.01,
-   "avg_price": 0.12
-  },
-  {
-   "ticker": "KXLOWTDC-26DEC07-B36.5",
-   "event_ticker": "KXLOWTDC-26DEC07",
-   "series": "KXLOWTDC",
-   "kind": "low",
-   "code": "DCA",
-   "date": "2026-12-07",
-   "label": "DCA low 36\u201337\u00b0 12-07",
-   "side": "no",
-   "strategy": "longshot",
-   "close_ts": 1796709600.0,
-   "q_model": 0.9933,
-   "id": 3328,
-   "contracts": 11.0,
-   "cost": 10.78,
-   "opened_ts": 1796607024,
-   "mark_price": 0.99,
-   "avg_price": 0.98
-  },
-  {
    "ticker": "KXHIGHTSAN-26DEC07-B71.5",
    "event_ticker": "KXHIGHTSAN-26DEC07",
    "series": "KXHIGHTSAN",
@@ -274,25 +122,6 @@
    "avg_price": 0.43
   },
   {
-   "ticker": "KXHIGHTATL-26DEC07-B68.5",
-   "event_ticker": "KXHIGHTATL-26DEC07",
-   "series": "KXHIGHTATL",
-   "kind": "high",
-   "code": "ATL",
-   "date": "2026-12-07",
-   "label": "ATL high 68\u201369\u00b0 12-07",
-   "side": "no",
-   "strategy": "edge",
-   "close_ts": 1796709600.0,
-   "q_model": 0.655,
-   "id": 3403,
-   "contracts": 2.0,
-   "cost": 0.6,
-   "opened_ts": 1796613324,
-   "mark_price": 0.01,
-   "avg_price": 0.3
-  },
-  {
    "ticker": "KXLOWTNYC-26DEC07-T38",
    "event_ticker": "KXLOWTNYC-26DEC07",
    "series": "KXLOWTNYC",
@@ -329,25 +158,6 @@
    "opened_ts": 1796624125,
    "mark_price": 0.99,
    "avg_price": 0.98
-  },
-  {
-   "ticker": "KXHIGHAUS-26DEC07-B62.5",
-   "event_ticker": "KXHIGHAUS-26DEC07",
-   "series": "KXHIGHAUS",
-   "kind": "high",
-   "code": "AUS",
-   "date": "2026-12-07",
-   "label": "AUS high 62\u201363\u00b0 12-07",
-   "side": "yes",
-   "strategy": "edge",
-   "close_ts": 1796713200.0,
-   "q_model": 0.2164,
-   "id": 3431,
-   "contracts": 1.0,
-   "cost": 0.08,
-   "opened_ts": 1796633125,
-   "mark_price": 0.01,
-   "avg_price": 0.08
   },
   {
    "ticker": "KXLOWTLAX-26DEC07-B46.5",
@@ -403,7 +213,7 @@
    "contracts": 4.0,
    "cost": 3.24,
    "opened_ts": 1796659229,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "avg_price": 0.81
   },
   {
@@ -422,7 +232,7 @@
    "contracts": 1.0,
    "cost": 0.42,
    "opened_ts": 1796659229,
-   "mark_price": 0.42,
+   "mark_price": 0.39,
    "avg_price": 0.42
   },
   {
@@ -441,7 +251,7 @@
    "contracts": 13.0,
    "cost": 10.79,
    "opened_ts": 1796661930,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "avg_price": 0.83
   },
   {
@@ -536,7 +346,7 @@
    "contracts": 1.0,
    "cost": 0.42,
    "opened_ts": 1796668224,
-   "mark_price": 0.63,
+   "mark_price": 0.57,
    "avg_price": 0.42
   },
   {
@@ -555,7 +365,7 @@
    "contracts": 2.0,
    "cost": 0.74,
    "opened_ts": 1796680825,
-   "mark_price": 0.92,
+   "mark_price": 0.76,
    "avg_price": 0.37
   },
   {
@@ -593,7 +403,7 @@
    "contracts": 1.0,
    "cost": 0.27,
    "opened_ts": 1796687124,
-   "mark_price": 0.41,
+   "mark_price": 0.37,
    "avg_price": 0.27
   },
   {
@@ -631,7 +441,7 @@
    "contracts": 1.0,
    "cost": 0.15,
    "opened_ts": 1796695223,
-   "mark_price": 0.07,
+   "mark_price": 0.06,
    "avg_price": 0.15
   },
   {
@@ -11880,6 +11690,236 @@
    "pnl": -0.48,
    "result": "YES",
    "closed_ts": 1796656524,
+   "won": false
+  },
+  {
+   "ticker": "KXHIGHPHIL-26DEC07-T66",
+   "event_ticker": "KXHIGHPHIL-26DEC07",
+   "series": "KXHIGHPHIL",
+   "kind": "high",
+   "code": "PHL",
+   "date": "2026-12-07",
+   "label": "PHL high \u226465\u00b0 12-07",
+   "side": "no",
+   "strategy": "favorite",
+   "close_ts": 1796709600.0,
+   "q_model": 0.9621,
+   "id": 3258,
+   "contracts": 12.0,
+   "cost": 10.32,
+   "opened_ts": 1796572826,
+   "avg_price": 0.86,
+   "payout": 12.0,
+   "pnl": 1.68,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "ticker": "KXLOWTEWR-26DEC07-B39.5",
+   "event_ticker": "KXLOWTEWR-26DEC07",
+   "series": "KXLOWTEWR",
+   "kind": "low",
+   "code": "EWR",
+   "date": "2026-12-07",
+   "label": "EWR low 39\u201340\u00b0 12-07",
+   "side": "yes",
+   "strategy": "edge",
+   "close_ts": 1796709600.0,
+   "q_model": 0.2712,
+   "id": 3267,
+   "contracts": 0.02,
+   "cost": 0.0018,
+   "opened_ts": 1796573723,
+   "avg_price": 0.09,
+   "payout": 0.0,
+   "pnl": -0.0018,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": false
+  },
+  {
+   "ticker": "KXHIGHTHOU-26DEC07-T60",
+   "event_ticker": "KXHIGHTHOU-26DEC07",
+   "series": "KXHIGHTHOU",
+   "kind": "high",
+   "code": "HOU",
+   "date": "2026-12-07",
+   "label": "HOU high \u226459\u00b0 12-07",
+   "side": "no",
+   "strategy": "favorite",
+   "close_ts": 1796713200.0,
+   "q_model": 0.9681,
+   "id": 3274,
+   "contracts": 1.0,
+   "cost": 0.88,
+   "opened_ts": 1796576426,
+   "avg_price": 0.88,
+   "payout": 1.0,
+   "pnl": 0.12,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "ticker": "KXLOWTMIN-26DEC07-T27",
+   "event_ticker": "KXLOWTMIN-26DEC07",
+   "series": "KXLOWTMIN",
+   "kind": "low",
+   "code": "MSP",
+   "date": "2026-12-07",
+   "label": "MSP low \u226528\u00b0 12-07",
+   "side": "yes",
+   "strategy": "edge",
+   "close_ts": 1796713200.0,
+   "q_model": 0.5664,
+   "id": 3283,
+   "contracts": 1.0,
+   "cost": 0.21,
+   "opened_ts": 1796577324,
+   "avg_price": 0.21,
+   "payout": 0.0,
+   "pnl": -0.21,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": false
+  },
+  {
+   "ticker": "KXHIGHTATL-26DEC07-T66",
+   "event_ticker": "KXHIGHTATL-26DEC07",
+   "series": "KXHIGHTATL",
+   "kind": "high",
+   "code": "ATL",
+   "date": "2026-12-07",
+   "label": "ATL high \u226465\u00b0 12-07",
+   "side": "no",
+   "strategy": "longshot",
+   "close_ts": 1796709600.0,
+   "q_model": 0.9911,
+   "id": 3329,
+   "contracts": 10.0,
+   "cost": 9.8,
+   "opened_ts": 1796589025,
+   "avg_price": 0.98,
+   "payout": 10.0,
+   "pnl": 0.2,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "ticker": "KXLOWTATL-26DEC07-T43",
+   "event_ticker": "KXLOWTATL-26DEC07",
+   "series": "KXLOWTATL",
+   "kind": "low",
+   "code": "ATL",
+   "date": "2026-12-07",
+   "label": "ATL low \u226442\u00b0 12-07",
+   "side": "no",
+   "strategy": "longshot",
+   "close_ts": 1796709600.0,
+   "q_model": 0.9929,
+   "id": 3360,
+   "contracts": 8.0,
+   "cost": 7.6,
+   "opened_ts": 1796598925,
+   "avg_price": 0.95,
+   "payout": 8.0,
+   "pnl": 0.4,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "ticker": "KXLOWTNOLA-26DEC07-T56",
+   "event_ticker": "KXLOWTNOLA-26DEC07",
+   "series": "KXLOWTNOLA",
+   "kind": "low",
+   "code": "MSY",
+   "date": "2026-12-07",
+   "label": "MSY low \u226557\u00b0 12-07",
+   "side": "yes",
+   "strategy": "edge",
+   "close_ts": 1796713200.0,
+   "q_model": 0.4605,
+   "id": 3371,
+   "contracts": 3.0,
+   "cost": 0.36,
+   "opened_ts": 1796604324,
+   "avg_price": 0.12,
+   "payout": 0.0,
+   "pnl": -0.36,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": false
+  },
+  {
+   "ticker": "KXLOWTDC-26DEC07-B36.5",
+   "event_ticker": "KXLOWTDC-26DEC07",
+   "series": "KXLOWTDC",
+   "kind": "low",
+   "code": "DCA",
+   "date": "2026-12-07",
+   "label": "DCA low 36\u201337\u00b0 12-07",
+   "side": "no",
+   "strategy": "longshot",
+   "close_ts": 1796709600.0,
+   "q_model": 0.9933,
+   "id": 3328,
+   "contracts": 11.0,
+   "cost": 10.78,
+   "opened_ts": 1796607024,
+   "avg_price": 0.98,
+   "payout": 11.0,
+   "pnl": 0.22,
+   "result": "NO",
+   "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "ticker": "KXHIGHTATL-26DEC07-B68.5",
+   "event_ticker": "KXHIGHTATL-26DEC07",
+   "series": "KXHIGHTATL",
+   "kind": "high",
+   "code": "ATL",
+   "date": "2026-12-07",
+   "label": "ATL high 68\u201369\u00b0 12-07",
+   "side": "no",
+   "strategy": "edge",
+   "close_ts": 1796709600.0,
+   "q_model": 0.655,
+   "id": 3403,
+   "contracts": 2.0,
+   "cost": 0.6,
+   "opened_ts": 1796613324,
+   "avg_price": 0.3,
+   "payout": 0.0,
+   "pnl": -0.6,
+   "result": "YES",
+   "closed_ts": 1796735735,
+   "won": false
+  },
+  {
+   "ticker": "KXHIGHAUS-26DEC07-B62.5",
+   "event_ticker": "KXHIGHAUS-26DEC07",
+   "series": "KXHIGHAUS",
+   "kind": "high",
+   "code": "AUS",
+   "date": "2026-12-07",
+   "label": "AUS high 62\u201363\u00b0 12-07",
+   "side": "yes",
+   "strategy": "edge",
+   "close_ts": 1796713200.0,
+   "q_model": 0.2164,
+   "id": 3431,
+   "contracts": 1.0,
+   "cost": 0.08,
+   "opened_ts": 1796633125,
+   "avg_price": 0.08,
+   "payout": 0.0,
+   "pnl": -0.08,
+   "result": "NO",
+   "closed_ts": 1796735735,
    "won": false
   }
  ],
@@ -23203,6 +23243,11 @@
    1796734829,
    110.5533,
    116.4849
+  ],
+  [
+   1796735735,
+   111.9215,
+   116.0847
   ]
  ],
  "forecast_log": {
@@ -29677,42 +29722,6 @@
     "kind": "high",
     "close_ts": 1796716800.0
    },
-   "KXLOWTSATX-26DEC07-T46": {
-    "q": 0.44644239788288953,
-    "mkt": 0.085,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTSATX-26DEC07-T39": {
-    "q": 0.0036999515011502497,
-    "mkt": 0.01,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTSATX-26DEC07-B45.5": {
-    "q": 0.2502333443719877,
-    "mkt": 0.42000000000000004,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTSATX-26DEC07-B43.5": {
-    "q": 0.19031112562788932,
-    "mkt": 0.395,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTSATX-26DEC07-B41.5": {
-    "q": 0.08716742196433135,
-    "mkt": 0.12,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTSATX-26DEC07-B39.5": {
-    "q": 0.022145758651752858,
-    "mkt": 0.034999999999999996,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
    "KXLOWTPHX-26DEC07-T44": {
     "q": 0.6306512285296484,
     "mkt": 0.88,
@@ -29747,294 +29756,6 @@
     "q": 0.0011834826916312232,
     "mkt": 0.005,
     "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTOKC-26DEC07-T32": {
-    "q": 0.18519067896290892,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTOKC-26DEC07-T25": {
-    "q": 0.04825705679714844,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTOKC-26DEC07-B31.5": {
-    "q": 0.19736059849807008,
-    "mkt": 0.115,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTOKC-26DEC07-B29.5": {
-    "q": 0.2378467138500772,
-    "mkt": 0.355,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTOKC-26DEC07-B27.5": {
-    "q": 0.21051592286183485,
-    "mkt": 0.425,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTOKC-26DEC07-B25.5": {
-    "q": 0.12082902902996141,
-    "mkt": 0.125,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTNOLA-26DEC07-T56": {
-    "q": 0.4400386866670092,
-    "mkt": 0.14500000000000002,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTNOLA-26DEC07-T49": {
-    "q": 0.004068967495113034,
-    "mkt": 0.01,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTNOLA-26DEC07-B55.5": {
-    "q": 0.271423897257794,
-    "mkt": 0.5249999999999999,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTNOLA-26DEC07-B53.5": {
-    "q": 0.1874323464679865,
-    "mkt": 0.24,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTNOLA-26DEC07-B51.5": {
-    "q": 0.07687503939434835,
-    "mkt": 0.09,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTNOLA-26DEC07-B49.5": {
-    "q": 0.020161062717749714,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTMIN-26DEC07-T27": {
-    "q": 0.6639254483920437,
-    "mkt": 0.195,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTMIN-26DEC07-T20": {
-    "q": 0.000264317004989439,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTMIN-26DEC07-B26.5": {
-    "q": 0.20069868391398923,
-    "mkt": 0.49,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTMIN-26DEC07-B24.5": {
-    "q": 0.10364593466194788,
-    "mkt": 0.275,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTMIN-26DEC07-B22.5": {
-    "q": 0.027784556528941476,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTMIN-26DEC07-B20.5": {
-    "q": 0.0036810594980895327,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTHOU-26DEC07-T51": {
-    "q": 0.20834425569537612,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTHOU-26DEC07-T44": {
-    "q": 0.002020814680466012,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTHOU-26DEC07-B50.5": {
-    "q": 0.26361476461117617,
-    "mkt": 0.48,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTHOU-26DEC07-B48.5": {
-    "q": 0.3274539969812288,
-    "mkt": 0.45499999999999996,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTHOU-26DEC07-B46.5": {
-    "q": 0.17045245206291773,
-    "mkt": 0.055,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTHOU-26DEC07-B44.5": {
-    "q": 0.028113715968836182,
-    "mkt": 0.02,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTDAL-26DEC07-T42": {
-    "q": 0.1557805378016567,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTDAL-26DEC07-T35": {
-    "q": 0.03243125839236251,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTDAL-26DEC07-B41.5": {
-    "q": 0.22256578320730538,
-    "mkt": 0.28,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTDAL-26DEC07-B39.5": {
-    "q": 0.26937950839806885,
-    "mkt": 0.435,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTDAL-26DEC07-B37.5": {
-    "q": 0.2137162362500173,
-    "mkt": 0.15500000000000003,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTDAL-26DEC07-B35.5": {
-    "q": 0.10612667595059005,
-    "mkt": 0.03,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTCHI-26DEC07-T33": {
-    "q": 0.37425198296607376,
-    "mkt": 0.155,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTCHI-26DEC07-T26": {
-    "q": 0.00021780951245719768,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTCHI-26DEC07-B32.5": {
-    "q": 0.37775512362629166,
-    "mkt": 0.545,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTCHI-26DEC07-B30.5": {
-    "q": 0.19654106153785744,
-    "mkt": 0.275,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTCHI-26DEC07-B28.5": {
-    "q": 0.046256236951016556,
-    "mkt": 0.030000000000000002,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTCHI-26DEC07-B26.5": {
-    "q": 0.004977785406304358,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTAUS-26DEC07-T45": {
-    "q": 0.22756956900369776,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTAUS-26DEC07-T38": {
-    "q": 0.047077692082850224,
-    "mkt": 0.09,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTAUS-26DEC07-B44.5": {
-    "q": 0.2018841974388087,
-    "mkt": 0.065,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTAUS-26DEC07-B42.5": {
-    "q": 0.22090819773928344,
-    "mkt": 0.225,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTAUS-26DEC07-B40.5": {
-    "q": 0.18898646071562594,
-    "mkt": 0.33499999999999996,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTAUS-26DEC07-B38.5": {
-    "q": 0.11357388301973478,
-    "mkt": 0.23500000000000001,
-    "kind": "low",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTSATX-26DEC07-T67": {
-    "q": 0.005253706921981671,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTSATX-26DEC07-T60": {
-    "q": 0.06944137323582793,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTSATX-26DEC07-B66.5": {
-    "q": 0.05300139356233245,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTSATX-26DEC07-B64.5": {
-    "q": 0.15688047322750004,
-    "mkt": 0.045,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTSATX-26DEC07-B62.5": {
-    "q": 0.4630969582105665,
-    "mkt": 0.495,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTSATX-26DEC07-B60.5": {
-    "q": 0.2523260948417923,
-    "mkt": 0.405,
-    "kind": "high",
     "close_ts": 1796713200.0
    },
    "KXHIGHTPHX-26DEC07-T72": {
@@ -30073,366 +29794,6 @@
     "kind": "high",
     "close_ts": 1796713200.0
    },
-   "KXHIGHTOKC-26DEC07-T51": {
-    "q": 0.03453858408703066,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTOKC-26DEC07-T44": {
-    "q": 0.024309761923994498,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTOKC-26DEC07-B50.5": {
-    "q": 0.1442449918768503,
-    "mkt": 0.135,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTOKC-26DEC07-B48.5": {
-    "q": 0.329365245573833,
-    "mkt": 0.645,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTOKC-26DEC07-B46.5": {
-    "q": 0.33095214493162056,
-    "mkt": 0.20500000000000002,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTOKC-26DEC07-B44.5": {
-    "q": 0.13658927160667192,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTNOLA-26DEC07-T72": {
-    "q": 0.01010303506116443,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTNOLA-26DEC07-T65": {
-    "q": 0.004784518836523537,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTNOLA-26DEC07-B71.5": {
-    "q": 0.16892964512061182,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTNOLA-26DEC07-B69.5": {
-    "q": 0.4636866185957924,
-    "mkt": 0.55,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTNOLA-26DEC07-B67.5": {
-    "q": 0.2871037095102194,
-    "mkt": 0.36,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTNOLA-26DEC07-B65.5": {
-    "q": 0.06539247287568907,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTMIN-26DEC07-T48": {
-    "q": 0.006641935424107259,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTMIN-26DEC07-T41": {
-    "q": 0.05079558989278834,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTMIN-26DEC07-B47.5": {
-    "q": 0.06522938512533785,
-    "mkt": 0.035,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTMIN-26DEC07-B45.5": {
-    "q": 0.25974101844760755,
-    "mkt": 0.535,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTMIN-26DEC07-B43.5": {
-    "q": 0.3936701244455949,
-    "mkt": 0.355,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTMIN-26DEC07-B41.5": {
-    "q": 0.22392194666456514,
-    "mkt": 0.045,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTHOU-26DEC07-T67": {
-    "q": 0.08465904944730075,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTHOU-26DEC07-T60": {
-    "q": 0.0363335768083533,
-    "mkt": 0.255,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTHOU-26DEC07-B66.5": {
-    "q": 0.1296354700229423,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTHOU-26DEC07-B64.5": {
-    "q": 0.26759747629297054,
-    "mkt": 0.035,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTHOU-26DEC07-B62.5": {
-    "q": 0.32064993457861907,
-    "mkt": 0.185,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTHOU-26DEC07-B60.5": {
-    "q": 0.16112449284981484,
-    "mkt": 0.525,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTDAL-26DEC07-T57": {
-    "q": 0.12163122810763596,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTDAL-26DEC07-T50": {
-    "q": 0.011097264161692206,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTDAL-26DEC07-B56.5": {
-    "q": 0.22042492959588605,
-    "mkt": 0.195,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTDAL-26DEC07-B54.5": {
-    "q": 0.3344213677407032,
-    "mkt": 0.645,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTDAL-26DEC07-B52.5": {
-    "q": 0.23849787600695269,
-    "mkt": 0.10500000000000001,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHTDAL-26DEC07-B50.5": {
-    "q": 0.0739273343871308,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHCHI-26DEC07-T46": {
-    "q": 0.007384170788246761,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHCHI-26DEC07-T39": {
-    "q": 0.02311800579335583,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHCHI-26DEC07-B45.5": {
-    "q": 0.0785450060248715,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHCHI-26DEC07-B43.5": {
-    "q": 0.31462762379101744,
-    "mkt": 0.39,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHCHI-26DEC07-B41.5": {
-    "q": 0.4120829329797592,
-    "mkt": 0.565,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHCHI-26DEC07-B39.5": {
-    "q": 0.1642422606227498,
-    "mkt": 0.045,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHAUS-26DEC07-T65": {
-    "q": 0.011277655646795975,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHAUS-26DEC07-T58": {
-    "q": 0.051574193355804446,
-    "mkt": 0.025,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHAUS-26DEC07-B64.5": {
-    "q": 0.07110907496979496,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHAUS-26DEC07-B62.5": {
-    "q": 0.2146702929673868,
-    "mkt": 0.08499999999999999,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHAUS-26DEC07-B60.5": {
-    "q": 0.4727045962132573,
-    "mkt": 0.665,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXHIGHAUS-26DEC07-B58.5": {
-    "q": 0.1786641868469613,
-    "mkt": 0.24,
-    "kind": "high",
-    "close_ts": 1796713200.0
-   },
-   "KXLOWTTTN-26DEC07-T39": {
-    "q": 0.13213187260608444,
-    "mkt": 0.46499999999999997,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTTTN-26DEC07-T32": {
-    "q": 0.06502653682323997,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTTTN-26DEC07-B38.5": {
-    "q": 0.17509625135498133,
-    "mkt": 0.34,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTTTN-26DEC07-B36.5": {
-    "q": 0.24811310224754166,
-    "mkt": 0.155,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTTTN-26DEC07-B34.5": {
-    "q": 0.23886554235683555,
-    "mkt": 0.02,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTTTN-26DEC07-B32.5": {
-    "q": 0.14076669461131797,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTSDF-26DEC07-T37": {
-    "q": 0.3764797153995379,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTSDF-26DEC07-T30": {
-    "q": 0.0038051374005694206,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTSDF-26DEC07-B36.5": {
-    "q": 0.2766761965657902,
-    "mkt": 0.26,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTSDF-26DEC07-B34.5": {
-    "q": 0.2188911452770516,
-    "mkt": 0.46499999999999997,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTSDF-26DEC07-B32.5": {
-    "q": 0.09960852172675258,
-    "mkt": 0.21000000000000002,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTSDF-26DEC07-B30.5": {
-    "q": 0.024539283630299235,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTPHIL-26DEC07-T42": {
-    "q": 0.22568219951521137,
-    "mkt": 0.375,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTPHIL-26DEC07-T35": {
-    "q": 0.00011249500958074256,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTPHIL-26DEC07-B41.5": {
-    "q": 0.37076566798026006,
-    "mkt": 0.395,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTPHIL-26DEC07-B39.5": {
-    "q": 0.31079960561990716,
-    "mkt": 0.165,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTPHIL-26DEC07-B37.5": {
-    "q": 0.08626091069465634,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTPHIL-26DEC07-B35.5": {
-    "q": 0.006379121180385269,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
    "KXLOWTNYC-26DEC07-T45": {
     "q": 0.0805537062897465,
     "mkt": 0.015,
@@ -30467,510 +29828,6 @@
     "q": 0.009924007717433854,
     "mkt": 0.055,
     "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTMIA-26DEC07-T76": {
-    "q": 0.3278787613373933,
-    "mkt": 0.03,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTMIA-26DEC07-T69": {
-    "q": 7.251362533557518e-05,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTMIA-26DEC07-B75.5": {
-    "q": 0.4642878057102378,
-    "mkt": 0.575,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTMIA-26DEC07-B73.5": {
-    "q": 0.19060421717220155,
-    "mkt": 0.315,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTMIA-26DEC07-B71.5": {
-    "q": 0.015619630302586753,
-    "mkt": 0.030000000000000002,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTMIA-26DEC07-B69.5": {
-    "q": 0.001537071852245685,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTEWR-26DEC07-T44": {
-    "q": 0.030031858467929242,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTEWR-26DEC07-T37": {
-    "q": 0.07639242202980764,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTEWR-26DEC07-B43.5": {
-    "q": 0.12259719211464473,
-    "mkt": 0.32999999999999996,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTEWR-26DEC07-B41.5": {
-    "q": 0.27008127113027597,
-    "mkt": 0.405,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTEWR-26DEC07-B39.5": {
-    "q": 0.3089692199866289,
-    "mkt": 0.155,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTEWR-26DEC07-B37.5": {
-    "q": 0.1919280362707144,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTDC-26DEC07-T43": {
-    "q": 0.20991349187347488,
-    "mkt": 0.315,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTDC-26DEC07-T36": {
-    "q": 7.114759359041712e-05,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTDC-26DEC07-B42.5": {
-    "q": 0.278624957401484,
-    "mkt": 0.355,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTDC-26DEC07-B40.5": {
-    "q": 0.3509994463604407,
-    "mkt": 0.195,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTDC-26DEC07-B38.5": {
-    "q": 0.15004392118495127,
-    "mkt": 0.060000000000000005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTDC-26DEC07-B36.5": {
-    "q": 0.010347035586059745,
-    "mkt": 0.04,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTBOS-26DEC07-T44": {
-    "q": 0.04026760702246689,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTBOS-26DEC07-T37": {
-    "q": 0.0016737810010181368,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTBOS-26DEC07-B43.5": {
-    "q": 0.23464883227235903,
-    "mkt": 0.385,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTBOS-26DEC07-B41.5": {
-    "q": 0.41071757943779474,
-    "mkt": 0.48,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTBOS-26DEC07-B39.5": {
-    "q": 0.26810444547356604,
-    "mkt": 0.065,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTBOS-26DEC07-B37.5": {
-    "q": 0.04458775479279622,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTATL-26DEC07-T50": {
-    "q": 0.09713147696808533,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTATL-26DEC07-T43": {
-    "q": 0.009288755623961144,
-    "mkt": 0.045,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTATL-26DEC07-B49.5": {
-    "q": 0.2220970851199234,
-    "mkt": 0.055,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTATL-26DEC07-B47.5": {
-    "q": 0.18731672815580408,
-    "mkt": 0.28500000000000003,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTATL-26DEC07-B45.5": {
-    "q": 0.3238791562395936,
-    "mkt": 0.395,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXLOWTATL-26DEC07-B43.5": {
-    "q": 0.16028679789263325,
-    "mkt": 0.175,
-    "kind": "low",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTTTN-26DEC07-T72": {
-    "q": 0.0003602415700777145,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTTTN-26DEC07-T65": {
-    "q": 0.15838931533836698,
-    "mkt": 0.16,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTTTN-26DEC07-B71.5": {
-    "q": 0.005164916565426332,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTTTN-26DEC07-B69.5": {
-    "q": 0.07008272414194805,
-    "mkt": 0.045000000000000005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTTTN-26DEC07-B67.5": {
-    "q": 0.37321554882366087,
-    "mkt": 0.18,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTTTN-26DEC07-B65.5": {
-    "q": 0.392787253560521,
-    "mkt": 0.56,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTSDF-26DEC07-T61": {
-    "q": 0.0068609101162179905,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTSDF-26DEC07-T54": {
-    "q": 0.08609817444544157,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTSDF-26DEC07-B60.5": {
-    "q": 0.07463723074214042,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTSDF-26DEC07-B58.5": {
-    "q": 0.2629210022626186,
-    "mkt": 0.065,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTSDF-26DEC07-B56.5": {
-    "q": 0.3519839180911808,
-    "mkt": 0.575,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTSDF-26DEC07-B54.5": {
-    "q": 0.21749876434240148,
-    "mkt": 0.305,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTEWR-26DEC07-T73": {
-    "q": 0.004599372446835402,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTEWR-26DEC07-T66": {
-    "q": 0.19200204282237568,
-    "mkt": 0.12000000000000001,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTEWR-26DEC07-B72.5": {
-    "q": 0.037121576635993685,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTEWR-26DEC07-B70.5": {
-    "q": 0.15292472658358305,
-    "mkt": 0.025,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTEWR-26DEC07-B68.5": {
-    "q": 0.30914270045972836,
-    "mkt": 0.32,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTEWR-26DEC07-B66.5": {
-    "q": 0.30420958105148455,
-    "mkt": 0.5449999999999999,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTDC-26DEC07-T73": {
-    "q": 0.00017848918272316493,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTDC-26DEC07-T66": {
-    "q": 0.3319460400387884,
-    "mkt": 0.385,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTDC-26DEC07-B72.5": {
-    "q": 0.005285988658595634,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTDC-26DEC07-B70.5": {
-    "q": 0.05390457071738785,
-    "mkt": 0.04,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTDC-26DEC07-B68.5": {
-    "q": 0.2223627826963234,
-    "mkt": 0.14,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTDC-26DEC07-B66.5": {
-    "q": 0.38632212870618204,
-    "mkt": 0.45499999999999996,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTBOS-26DEC07-T70": {
-    "q": 0.09404930482769686,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTBOS-26DEC07-T63": {
-    "q": 0.06364620716308125,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTBOS-26DEC07-B69.5": {
-    "q": 0.21576139330834593,
-    "mkt": 0.06,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTBOS-26DEC07-B67.5": {
-    "q": 0.29907196480135734,
-    "mkt": 0.4,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTBOS-26DEC07-B65.5": {
-    "q": 0.22320791554135577,
-    "mkt": 0.44999999999999996,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTBOS-26DEC07-B63.5": {
-    "q": 0.10426321435816387,
-    "mkt": 0.065,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTATL-26DEC07-T73": {
-    "q": 0.023271436285001546,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTATL-26DEC07-T66": {
-    "q": 0.021299944605334103,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTATL-26DEC07-B72.5": {
-    "q": 0.14080851515273807,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTATL-26DEC07-B70.5": {
-    "q": 0.31475075483028453,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTATL-26DEC07-B68.5": {
-    "q": 0.3457369618288387,
-    "mkt": 0.64,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHTATL-26DEC07-B66.5": {
-    "q": 0.15413238729780376,
-    "mkt": 0.33499999999999996,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHPHIL-26DEC07-T73": {
-    "q": 7.649945039807536e-05,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHPHIL-26DEC07-T66": {
-    "q": 0.18643801095495735,
-    "mkt": 0.225,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHPHIL-26DEC07-B72.5": {
-    "q": 0.0017430382815149569,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHPHIL-26DEC07-B70.5": {
-    "q": 0.04177383010292973,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHPHIL-26DEC07-B68.5": {
-    "q": 0.3217752536261363,
-    "mkt": 0.16999999999999998,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHPHIL-26DEC07-B66.5": {
-    "q": 0.4481933675840645,
-    "mkt": 0.6,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHNY-26DEC07-T73": {
-    "q": 0.0001456590059628701,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHNY-26DEC07-T66": {
-    "q": 0.5281926016298656,
-    "mkt": 0.485,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHNY-26DEC07-B72.5": {
-    "q": 0.002889903887617266,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHNY-26DEC07-B70.5": {
-    "q": 0.027630688185392424,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHNY-26DEC07-B68.5": {
-    "q": 0.1331287582387601,
-    "mkt": 0.060000000000000005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHNY-26DEC07-B66.5": {
-    "q": 0.3080123890524026,
-    "mkt": 0.44,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHMIA-26DEC07-T89": {
-    "q": 0.025257766511732033,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHMIA-26DEC07-T82": {
-    "q": 0.00034219213854388937,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHMIA-26DEC07-B88.5": {
-    "q": 0.08833530627130083,
-    "mkt": 0.045,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHMIA-26DEC07-B86.5": {
-    "q": 0.43549402188961384,
-    "mkt": 0.515,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHMIA-26DEC07-B84.5": {
-    "q": 0.41014037045648205,
-    "mkt": 0.42,
-    "kind": "high",
-    "close_ts": 1796709600.0
-   },
-   "KXHIGHMIA-26DEC07-B82.5": {
-    "q": 0.0404303427323283,
-    "mkt": 0.015,
-    "kind": "high",
     "close_ts": 1796709600.0
    },
    "KXLOWTSFO-26DEC08-T48": {
@@ -32704,28 +31561,69 @@
   },
   "totals": {
    "all": {
-    "n": 6618,
-    "model": 864.4887541103527,
-    "market": 632.7384250000076
+    "n": 6816,
+    "model": 888.3820588629573,
+    "market": 652.1250000000101
    },
    "low": {
-    "n": 3312,
-    "model": 453.5648509833924,
-    "market": 332.4881499999992
+    "n": 3408,
+    "model": 465.85493572275175,
+    "market": 341.1836749999992
    },
    "high": {
-    "n": 3306,
-    "model": 410.9239031269596,
-    "market": 300.2502749999982
+    "n": 3408,
+    "model": 422.52712314020454,
+    "market": 310.9413249999983
    }
   }
  },
  "last_run": {
-  "ts": 1796734829,
+  "ts": 1796735735,
   "error": null,
   "errors": [],
   "fills": [],
-  "settled": [],
+  "settled": [
+   {
+    "ticker": "KXHIGHPHIL-26DEC07-T66",
+    "pnl": 1.68
+   },
+   {
+    "ticker": "KXLOWTEWR-26DEC07-B39.5",
+    "pnl": -0.0018
+   },
+   {
+    "ticker": "KXHIGHTHOU-26DEC07-T60",
+    "pnl": 0.12
+   },
+   {
+    "ticker": "KXLOWTMIN-26DEC07-T27",
+    "pnl": -0.21
+   },
+   {
+    "ticker": "KXHIGHTATL-26DEC07-T66",
+    "pnl": 0.2
+   },
+   {
+    "ticker": "KXLOWTATL-26DEC07-T43",
+    "pnl": 0.4
+   },
+   {
+    "ticker": "KXLOWTNOLA-26DEC07-T56",
+    "pnl": -0.36
+   },
+   {
+    "ticker": "KXLOWTDC-26DEC07-B36.5",
+    "pnl": 0.22
+   },
+   {
+    "ticker": "KXHIGHTATL-26DEC07-B68.5",
+    "pnl": -0.6
+   },
+   {
+    "ticker": "KXHIGHAUS-26DEC07-B62.5",
+    "pnl": -0.08
+   }
+  ],
   "cancelled": [],
   "placed": [],
   "markets": 0,
@@ -32733,7 +31631,7 @@
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 13.9
+  "seconds": 21.5
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

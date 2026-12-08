@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 12.092,
- "fees_paid": 12.41,
+ "cash": 11.562,
+ "fees_paid": 12.44,
  "peak_equity": 109.65,
  "day": "2026-12-08",
  "day_start_equity": 80.272,
- "next_id": 489,
+ "next_id": 490,
  "open_positions": [
   {
    "id": 467,
@@ -199,7 +199,7 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.84,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796668224,
@@ -254,7 +254,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -284,23 +284,6 @@
      "proceeds": 0.69
     }
    }
-  },
-  {
-   "id": 482,
-   "ticker": "KXNCAAWBGAME-26DEC06UNINDSU-UNI",
-   "event_ticker": "KXNCAAWBGAME-26DEC06UNINDSU",
-   "series": "KXNCAAWBGAME",
-   "label": "Northern Iowa wins",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.85,
-   "fee": 0.05,
-   "cost": 4.3,
-   "opened_ts": 1796664624,
-   "close_ts": 1796756400.0,
-   "score": 0.4325,
-   "mark_price": 0.82,
-   "shadow": {}
   },
   {
    "id": 483,
@@ -339,7 +322,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.85,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -413,7 +396,24 @@
    "opened_ts": 1796681725,
    "close_ts": 1796758200.0,
    "score": 0.5022,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 489,
+   "ticker": "KXHIGHAUS-26DEC08-B58.5",
+   "event_ticker": "KXHIGHAUS-26DEC08",
+   "series": "KXHIGHAUS",
+   "label": "Will the maximum temperature be 58-59\u00b0 on Dec 8, 2026? \u2014 58\u00b0 to 59\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 4.68,
+   "opened_ts": 1796699731,
+   "close_ts": 1796799600.0,
+   "score": 0.54,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -12801,6 +12801,27 @@
    "pnl": 0.23,
    "result": "YES",
    "closed_ts": 1796681725,
+   "won": true
+  },
+  {
+   "id": 482,
+   "ticker": "KXNCAAWBGAME-26DEC06UNINDSU-UNI",
+   "event_ticker": "KXNCAAWBGAME-26DEC06UNINDSU",
+   "series": "KXNCAAWBGAME",
+   "label": "Northern Iowa wins",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.85,
+   "fee": 0.05,
+   "cost": 4.3,
+   "opened_ts": 1796664624,
+   "close_ts": 1796756400.0,
+   "score": 0.4325,
+   "shadow": {},
+   "payout": 4.15,
+   "pnl": -0.15,
+   "result": "SCALAR",
+   "closed_ts": 1796699731,
    "won": true
   }
  ],
@@ -29109,91 +29130,103 @@
    1796698825,
    80.272,
    80.422
+  ],
+  [
+   1796699731,
+   80.122,
+   80.522
   ]
  ],
  "last_run": {
-  "ts": 1796698825,
+  "ts": 1796699731,
   "error": null,
-  "markets_scanned": 4531,
-  "candidates": 55,
+  "markets_scanned": 4526,
+  "candidates": 56,
   "rejections": {
-   "too little volume": 4218,
-   "no favorite in 80-95c band": 209,
+   "too little volume": 4200,
+   "no favorite in 80-95c band": 222,
    "spread too wide": 43,
    "nothing for sale at the ask": 3,
-   "favorite is slipping fast": 3
+   "favorite is slipping fast": 2
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   489
+  ],
+  "settled": [
+   482
+  ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $50,250 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 18.99,
-    "volume_24h": 21000.68,
-    "score": 0.684
-   },
-   {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $50,000 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 18.99,
-    "volume_24h": 18224.28,
-    "score": 0.674
+    "price": 0.95,
+    "hours_to_close": 18.74,
+    "volume_24h": 18291.34,
+    "score": 0.6849
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $43,250 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 18.99,
+    "hours_to_close": 18.74,
     "volume_24h": 7035.54,
-    "score": 0.6726
-   },
-   {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $43,750 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 18.99,
-    "volume_24h": 7733.07,
-    "score": 0.6557
-   },
-   {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,000 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 18.99,
-    "volume_24h": 14581.26,
-    "score": 0.654
+    "score": 0.6734
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $49,750 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 18.99,
-    "volume_24h": 6480.39,
-    "score": 0.6499
+    "price": 0.94,
+    "hours_to_close": 18.74,
+    "volume_24h": 6548.11,
+    "score": 0.6611
+   },
+   {
+    "label": "Bitcoin price on Dec 8, 2026? \u2014 $43,750 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 18.74,
+    "volume_24h": 7791.69,
+    "score": 0.6468
    },
    {
     "label": "Ethereum price at Dec 8, 2026 at 5pm EST? \u2014 $1,340 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 18.99,
-    "volume_24h": 5468.1,
-    "score": 0.6444
+    "hours_to_close": 18.74,
+    "volume_24h": 5478.1,
+    "score": 0.6453
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 18.99,
-    "volume_24h": 3338.48,
-    "score": 0.6383
+    "hours_to_close": 18.74,
+    "volume_24h": 3348.48,
+    "score": 0.6393
+   },
+   {
+    "label": "Bitcoin price on Dec 8, 2026? \u2014 $49,500 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 18.74,
+    "volume_24h": 6160.1,
+    "score": 0.6391
+   },
+   {
+    "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,000 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 18.74,
+    "volume_24h": 17858.88,
+    "score": 0.6349
    }
   ],
-  "skipped": {},
-  "watch_added": 2,
+  "skipped": {
+   "related-market cap (Crypto)": 12,
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

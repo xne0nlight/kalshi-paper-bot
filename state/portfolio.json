@@ -136,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.82,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -197,7 +197,7 @@
    "opened_ts": 1796669125,
    "close_ts": 1796796000.0,
    "score": 0.5285,
-   "mark_price": 0.94,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -276,7 +276,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -29513,17 +29513,22 @@
    1796750133,
    78.342,
    78.982
+  ],
+  [
+   1796751025,
+   78.342,
+   79.462
   ]
  ],
  "last_run": {
-  "ts": 1796750133,
+  "ts": 1796751025,
   "error": null,
   "markets_scanned": 792,
   "candidates": 3,
   "rejections": {
    "too little volume": 756,
-   "no favorite in 80-95c band": 31,
-   "spread too wide": 2
+   "no favorite in 80-95c band": 32,
+   "spread too wide": 1
   },
   "opened": [],
   "settled": [],
@@ -29533,30 +29538,28 @@
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 35.74,
+    "hours_to_close": 35.49,
     "volume_24h": 1519.09,
-    "score": 0.549
-   },
-   {
-    "label": "Will Bitcoin be above $50,000 by Dec 9, 2026 at 11:59 PM ET? \u2014 By Dec 9, 2026",
-    "side": "no",
-    "price": 0.82,
-    "hours_to_close": 35.72,
-    "volume_24h": 7085.56,
-    "score": 0.5091
+    "score": 0.5493
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
-    "price": 0.81,
-    "hours_to_close": 35.74,
-    "volume_24h": 1745.72,
-    "score": 0.4035
+    "price": 0.8,
+    "hours_to_close": 35.49,
+    "volume_24h": 1873.72,
+    "score": 0.4461
+   },
+   {
+    "label": "Will it rain in Atlanta on Dec 9, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 35.49,
+    "volume_24h": 456.4,
+    "score": 0.4101
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 1
-  },
+  "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42

@@ -108,7 +108,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792340.0,
    "score": 0.5046,
-   "mark_price": 0.95,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796672016,
@@ -136,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -174,7 +174,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.58,
+   "mark_price": 0.43,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -190,6 +190,11 @@
      "ts": 1796753727,
      "bid": 0.65,
      "proceeds": 3.17
+    },
+    "30": {
+     "ts": 1796755526,
+     "bid": 0.43,
+     "proceeds": 2.06
     }
    }
   },
@@ -29548,18 +29553,22 @@
    1796754625,
    78.342,
    78.592
+  ],
+  [
+   1796755526,
+   78.342,
+   77.842
   ]
  ],
  "last_run": {
-  "ts": 1796754625,
+  "ts": 1796755526,
   "error": null,
   "markets_scanned": 912,
-  "candidates": 4,
+  "candidates": 3,
   "rejections": {
    "too little volume": 859,
    "no favorite in 80-95c band": 46,
-   "spread too wide": 2,
-   "nothing for sale at the ask": 1
+   "spread too wide": 4
   },
   "opened": [],
   "settled": [],
@@ -29569,33 +29578,25 @@
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.49,
-    "volume_24h": 1519.09,
-    "score": 0.5505
+    "hours_to_close": 34.24,
+    "volume_24h": 1524.09,
+    "score": 0.5509
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
     "price": 0.81,
-    "hours_to_close": 34.49,
+    "hours_to_close": 34.24,
     "volume_24h": 1891.7,
-    "score": 0.4576
+    "score": 0.458
    },
    {
     "label": "Will it rain in Houston on Dec 9, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.49,
-    "volume_24h": 690.33,
-    "score": 0.4436
-   },
-   {
-    "label": "Will it rain in Atlanta on Dec 9, 2026?",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 34.49,
-    "volume_24h": 456.4,
-    "score": 0.4114
+    "hours_to_close": 35.24,
+    "volume_24h": 695.77,
+    "score": 0.4441
    }
   ],
   "skipped": {},

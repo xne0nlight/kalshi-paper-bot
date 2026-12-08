@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 30.792,
- "fees_paid": 12.46,
+ "cash": 26.212,
+ "fees_paid": 12.49,
  "peak_equity": 109.65,
  "day": "2026-12-08",
  "day_start_equity": 80.272,
- "next_id": 491,
+ "next_id": 492,
  "open_positions": [
   {
    "id": 467,
@@ -136,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.83,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -174,7 +174,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -276,7 +276,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -300,6 +300,23 @@
    "close_ts": 1796828400.0,
    "score": 0.613,
    "mark_price": 0.98,
+   "shadow": {}
+  },
+  {
+   "id": 491,
+   "ticker": "KXRAIN-26DEC09-LEX",
+   "event_ticker": "KXRAIN-26DEC09",
+   "series": "KXRAIN",
+   "label": "Will it rain in Lexington on Dec 9, 2026?",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.91,
+   "fee": 0.03,
+   "cost": 4.58,
+   "opened_ts": 1796749230,
+   "close_ts": 1796878800.0,
+   "score": 0.5486,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -29486,25 +29503,67 @@
    1796748332,
    78.342,
    79.542
+  ],
+  [
+   1796749230,
+   78.342,
+   79.372
   ]
  ],
  "last_run": {
-  "ts": 1796748332,
+  "ts": 1796749230,
   "error": null,
-  "markets_scanned": 977,
-  "candidates": 0,
+  "markets_scanned": 792,
+  "candidates": 4,
   "rejections": {
-   "too little volume": 945,
-   "no favorite in 80-95c band": 31,
+   "too little volume": 757,
+   "no favorite in 80-95c band": 30,
    "spread too wide": 1
   },
-  "opened": [],
+  "opened": [
+   491
+  ],
   "settled": [],
   "halt": null,
-  "top_candidates": [],
-  "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 1,
+  "top_candidates": [
+   {
+    "label": "Will it rain in Lexington on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 35.99,
+    "volume_24h": 1518.0,
+    "score": 0.5486
+   },
+   {
+    "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.8,
+    "hours_to_close": 35.99,
+    "volume_24h": 1720.65,
+    "score": 0.4427
+   },
+   {
+    "label": "Will Bitcoin be above $50,000 by Dec 9, 2026 at 11:59 PM ET? \u2014 By Dec 9, 2026",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 35.98,
+    "volume_24h": 7076.1,
+    "score": 0.4188
+   },
+   {
+    "label": "Will it rain in Atlanta on Dec 9, 2026?",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 35.99,
+    "volume_24h": 377.04,
+    "score": 0.3933
+   }
+  ],
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 4,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

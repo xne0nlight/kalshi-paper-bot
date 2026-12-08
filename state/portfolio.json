@@ -91,7 +91,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -108,7 +108,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792340.0,
    "score": 0.5046,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796672016,
@@ -136,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.98,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -174,7 +174,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.41,
+   "mark_price": 0.32,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -263,7 +263,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796758200.0,
    "score": 0.5022,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -348,7 +348,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.85,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -365,7 +365,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {}
   }
  ],
@@ -29597,85 +29597,97 @@
    1796756429,
    78.342,
    77.502
+  ],
+  [
+   1796757325,
+   78.342,
+   76.992
   ]
  ],
  "last_run": {
-  "ts": 1796756429,
+  "ts": 1796757325,
   "error": null,
   "markets_scanned": 1022,
-  "candidates": 7,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 961,
-   "no favorite in 80-95c band": 52,
+   "too little volume": 957,
+   "no favorite in 80-95c band": 54,
    "spread too wide": 2
   },
-  "opened": [
-   492,
-   493
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Indianapolis on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 33.74,
+    "volume_24h": 2867.0,
+    "score": 0.6022
+   },
+   {
     "label": "Will it rain in Tampa on Dec 9, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 33.99,
-    "volume_24h": 714.13,
-    "score": 0.5566
+    "hours_to_close": 33.74,
+    "volume_24h": 1028.43,
+    "score": 0.5688
    },
    {
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 33.99,
+    "hours_to_close": 33.74,
     "volume_24h": 1524.09,
-    "score": 0.5513
-   },
-   {
-    "label": "Will it rain in Houston on Dec 9, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 34.99,
-    "volume_24h": 695.77,
-    "score": 0.4845
-   },
-   {
-    "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
-    "side": "no",
-    "price": 0.81,
-    "hours_to_close": 33.99,
-    "volume_24h": 1891.7,
-    "score": 0.4583
-   },
-   {
-    "label": "Will the maximum temperature be 62-63\u00b0 on Dec 9, 2026? \u2014 62\u00b0 to 63\u00b0",
-    "side": "no",
-    "price": 0.86,
-    "hours_to_close": 35.99,
-    "volume_24h": 296.06,
-    "score": 0.4455
+    "score": 0.5516
    },
    {
     "label": "Will the maximum temperature be 50-51\u00b0 on Dec 9, 2026? \u2014 50\u00b0 to 51\u00b0",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 384.59,
-    "score": 0.4452
+    "score": 0.4955
+   },
+   {
+    "label": "Will it rain in Houston on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 34.74,
+    "volume_24h": 696.77,
+    "score": 0.4848
    },
    {
     "label": "Will it rain in Atlanta on Dec 9, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 33.99,
+    "hours_to_close": 33.74,
     "volume_24h": 464.61,
-    "score": 0.4126
+    "score": 0.4629
+   },
+   {
+    "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.82,
+    "hours_to_close": 33.74,
+    "volume_24h": 1891.7,
+    "score": 0.4186
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 80.99 USD/Bbl on Dec 9, 2026? \u2014 Above $80.99",
+    "side": "yes",
+    "price": 0.81,
+    "hours_to_close": 24.24,
+    "volume_24h": 1018.19,
+    "score": 0.4051
    }
   ],
-  "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 1,
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 2,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

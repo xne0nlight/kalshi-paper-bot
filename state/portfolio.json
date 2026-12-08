@@ -199,7 +199,7 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1796668224,
@@ -237,7 +237,7 @@
    "opened_ts": 1796656524,
    "close_ts": 1796742000.0,
    "score": 0.578,
-   "mark_price": 0.98,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -299,7 +299,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.6,
+   "mark_price": 0.48,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -315,6 +315,11 @@
      "ts": 1796711425,
      "bid": 0.65,
      "proceeds": 1.9
+    },
+    "30": {
+     "ts": 1796733934,
+     "bid": 0.48,
+     "proceeds": 1.38
     }
    }
   },
@@ -332,7 +337,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.86,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -29347,17 +29352,22 @@
    1796733026,
    80.122,
    79.742
+  ],
+  [
+   1796733934,
+   80.122,
+   79.152
   ]
  ],
  "last_run": {
-  "ts": 1796733026,
+  "ts": 1796733934,
   "error": null,
   "markets_scanned": 1024,
   "candidates": 1,
   "rejections": {
-   "too little volume": 977,
+   "too little volume": 978,
    "no favorite in 80-95c band": 40,
-   "spread too wide": 6
+   "spread too wide": 5
   },
   "opened": [],
   "settled": [],
@@ -29367,9 +29377,9 @@
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 8, 2026 be above 62.5%? \u2014 Above 62.5%",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 26.49,
+    "hours_to_close": 26.24,
     "volume_24h": 1951.79,
-    "score": 0.5314
+    "score": 0.5319
    }
   ],
   "skipped": {},

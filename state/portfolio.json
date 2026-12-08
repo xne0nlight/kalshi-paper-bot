@@ -299,7 +299,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.63,
+   "mark_price": 0.64,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -332,7 +332,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.84,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -355,7 +355,7 @@
    "opened_ts": 1796669125,
    "close_ts": 1796796000.0,
    "score": 0.5285,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -372,7 +372,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796767200.0,
    "score": 0.6029,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -406,12 +406,17 @@
    "opened_ts": 1796681725,
    "close_ts": 1796758200.0,
    "score": 0.5022,
-   "mark_price": 0.82,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796716826,
      "bid": 0.8,
      "proceeds": 3.94
+    },
+    "15": {
+     "ts": 1796729424,
+     "bid": 0.79,
+     "proceeds": 3.89
     }
    }
   },
@@ -429,7 +434,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.81,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -29317,22 +29322,36 @@
    1796728528,
    80.122,
    79.352
+  ],
+  [
+   1796729424,
+   80.122,
+   79.232
   ]
  ],
  "last_run": {
-  "ts": 1796728528,
+  "ts": 1796729424,
   "error": null,
-  "markets_scanned": 1022,
-  "candidates": 0,
+  "markets_scanned": 1024,
+  "candidates": 1,
   "rejections": {
-   "too little volume": 975,
+   "too little volume": 977,
    "no favorite in 80-95c band": 39,
-   "spread too wide": 8
+   "spread too wide": 7
   },
   "opened": [],
   "settled": [],
   "halt": null,
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 8, 2026 be above 62.5%? \u2014 Above 62.5%",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 27.49,
+    "volume_24h": 1951.79,
+    "score": 0.5695
+   }
+  ],
   "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,

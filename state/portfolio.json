@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 15.542,
- "fees_paid": 12.6,
+ "cash": 8.542,
+ "fees_paid": 12.68,
  "peak_equity": 109.65,
  "day": "2026-12-08",
  "day_start_equity": 80.272,
- "next_id": 495,
+ "next_id": 497,
  "open_positions": [
   {
    "id": 467,
@@ -136,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.94,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -291,7 +291,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -331,7 +331,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.9,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -348,7 +348,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.86,
+   "mark_price": 0.82,
    "shadow": {}
   },
   {
@@ -365,7 +365,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -382,7 +382,41 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.87,
+   "mark_price": 0.86,
+   "shadow": {}
+  },
+  {
+   "id": 495,
+   "ticker": "KXHIGHDEN-26DEC09-B49.5",
+   "event_ticker": "KXHIGHDEN-26DEC09",
+   "series": "KXHIGHDEN",
+   "label": "Will the maximum temperature be 49-50\u00b0 on Dec 9, 2026? \u2014 49\u00b0 to 50\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.85,
+   "fee": 0.05,
+   "cost": 4.3,
+   "opened_ts": 1796760029,
+   "close_ts": 1796889600.0,
+   "score": 0.385,
+   "mark_price": 0.83,
+   "shadow": {}
+  },
+  {
+   "id": 496,
+   "ticker": "KXHIGHTHOU-26DEC09-T57",
+   "event_ticker": "KXHIGHTHOU-26DEC09",
+   "series": "KXHIGHTHOU",
+   "label": "Will the maximum temperature be <57\u00b0 on Dec 9, 2026? \u2014 56\u00b0 or below",
+   "side": "no",
+   "contracts": 3,
+   "price": 0.89,
+   "fee": 0.03,
+   "cost": 2.7,
+   "opened_ts": 1796760029,
+   "close_ts": 1796886000.0,
+   "score": 0.3674,
+   "mark_price": 0.86,
    "shadow": {}
   }
  ],
@@ -29629,90 +29663,99 @@
    1796759126,
    78.342,
    77.102
+  ],
+  [
+   1796760029,
+   78.342,
+   76.612
   ]
  ],
  "last_run": {
-  "ts": 1796759126,
+  "ts": 1796760029,
   "error": null,
-  "markets_scanned": 1022,
-  "candidates": 9,
+  "markets_scanned": 1039,
+  "candidates": 12,
   "rejections": {
-   "too little volume": 957,
-   "no favorite in 80-95c band": 56
+   "too little volume": 971,
+   "no favorite in 80-95c band": 55,
+   "spread too wide": 1
   },
   "opened": [
-   494
+   495,
+   496
   ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will it rain in Indianapolis on Dec 9, 2026?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 33.24,
-    "volume_24h": 3477.0,
-    "score": 0.6091
-   },
-   {
     "label": "Will it rain in Tampa on Dec 9, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 1028.43,
-    "score": 0.5695
+    "score": 0.5698
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 23.49,
+    "volume_24h": 1062.66,
+    "score": 0.5682
    },
    {
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 33.24,
+    "price": 0.9,
+    "hours_to_close": 32.99,
     "volume_24h": 1741.47,
-    "score": 0.5566
+    "score": 0.5469
+   },
+   {
+    "label": "Will it rain in Indianapolis on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 32.99,
+    "volume_24h": 3477.0,
+    "score": 0.5095
+   },
+   {
+    "label": "Will the maximum temperature be 45-46\u00b0 on Dec 9, 2026? \u2014 45\u00b0 to 46\u00b0",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 34.99,
+    "volume_24h": 481.98,
+    "score": 0.4725
    },
    {
     "label": "Will the maximum temperature be 50-51\u00b0 on Dec 9, 2026? \u2014 50\u00b0 to 51\u00b0",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 384.59,
-    "score": 0.4961
-   },
-   {
-    "label": "Will the maximum temperature be 45-46\u00b0 on Dec 9, 2026? \u2014 45\u00b0 to 46\u00b0",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 35.24,
-    "volume_24h": 481.98,
-    "score": 0.4822
+    "score": 0.4465
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
     "price": 0.82,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 2154.7,
-    "score": 0.4735
+    "score": 0.4239
    },
    {
-    "label": "Will the maximum temperature be 62-63\u00b0 on Dec 9, 2026? \u2014 62\u00b0 to 63\u00b0",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 35.24,
-    "volume_24h": 327.58,
-    "score": 0.4597
-   },
-   {
-    "label": "Will it rain in Houston on Dec 9, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 34.24,
-    "volume_24h": 705.93,
-    "score": 0.4359
+    "label": "Will it rain in Atlanta on Dec 9, 2026?",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 32.99,
+    "volume_24h": 464.61,
+    "score": 0.404
    }
   ],
-  "skipped": {},
-  "watch_added": 1,
+  "skipped": {
+   "related-market cap (Oil prices)": 1
+  },
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

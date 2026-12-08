@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 29.792,
+ "cash": 30.792,
  "fees_paid": 12.46,
  "peak_equity": 109.65,
  "day": "2026-12-08",
@@ -48,23 +48,6 @@
      "proceeds": 0.77
     }
    }
-  },
-  {
-   "id": 472,
-   "ticker": "KXHIGHTSFO-26DEC07-B62.5",
-   "event_ticker": "KXHIGHTSFO-26DEC07",
-   "series": "KXHIGHTSFO",
-   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
-   "side": "no",
-   "contracts": 1,
-   "price": 0.95,
-   "fee": 0.01,
-   "cost": 0.96,
-   "opened_ts": 1796593525,
-   "close_ts": 1796720400.0,
-   "score": 0.5471,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 475,
@@ -153,7 +136,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.77,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -191,7 +174,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.88,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -214,7 +197,7 @@
    "opened_ts": 1796669125,
    "close_ts": 1796796000.0,
    "score": 0.5285,
-   "mark_price": 0.88,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -293,7 +276,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.87,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -316,7 +299,7 @@
    "opened_ts": 1796735735,
    "close_ts": 1796828400.0,
    "score": 0.613,
-   "mark_price": 0.95,
+   "mark_price": 0.97,
    "shadow": {}
   }
  ],
@@ -12899,6 +12882,27 @@
    "pnl": 0.22,
    "result": "NO",
    "closed_ts": 1796742031,
+   "won": true
+  },
+  {
+   "id": 472,
+   "ticker": "KXHIGHTSFO-26DEC07-B62.5",
+   "event_ticker": "KXHIGHTSFO-26DEC07",
+   "series": "KXHIGHTSFO",
+   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 7, 2026? \u2014 62\u00b0 to 63\u00b0",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 0.96,
+   "opened_ts": 1796593525,
+   "close_ts": 1796720400.0,
+   "score": 0.5471,
+   "shadow": {},
+   "payout": 1.0,
+   "pnl": 0.04,
+   "result": "NO",
+   "closed_ts": 1796742924,
    "won": true
   }
  ],
@@ -29447,41 +29451,32 @@
    1796742031,
    78.302,
    77.902
+  ],
+  [
+   1796742924,
+   78.342,
+   78.352
   ]
  ],
  "last_run": {
-  "ts": 1796742031,
+  "ts": 1796742924,
   "error": null,
-  "markets_scanned": 1028,
-  "candidates": 1,
+  "markets_scanned": 1023,
+  "candidates": 0,
   "rejections": {
-   "too little volume": 983,
-   "no favorite in 80-95c band": 41,
+   "too little volume": 984,
+   "no favorite in 80-95c band": 36,
    "spread too wide": 3
   },
   "opened": [],
   "settled": [
-   476,
-   477,
-   478,
-   479
+   472
   ],
   "halt": null,
-  "top_candidates": [
-   {
-    "label": "Sariyer wins",
-    "side": "no",
-    "price": 0.81,
-    "hours_to_close": 22.99,
-    "volume_24h": 862.78,
-    "score": 0.4527
-   }
-  ],
-  "skipped": {
-   "tracked only (below bet price floor)": 1
-  },
+  "top_candidates": [],
+  "skipped": {},
   "watch_added": 0,
-  "watch_graded": 18,
+  "watch_graded": 8,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

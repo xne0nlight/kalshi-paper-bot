@@ -199,7 +199,7 @@
    "opened_ts": 1796652925,
    "close_ts": 1796742000.0,
    "score": 0.5983,
-   "mark_price": 0.75,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1796668224,
@@ -299,7 +299,7 @@
    "opened_ts": 1796666429,
    "close_ts": 1796796000.0,
    "score": 0.4659,
-   "mark_price": 0.77,
+   "mark_price": 0.74,
    "shadow": {
     "10": {
      "ts": 1796695223,
@@ -322,7 +322,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.86,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -379,7 +379,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796781540.0,
    "score": 0.5313,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -396,7 +396,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796758200.0,
    "score": 0.5022,
-   "mark_price": 0.93,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -29175,92 +29175,97 @@
    1796706929,
    80.122,
    80.512
+  ],
+  [
+   1796707823,
+   80.122,
+   80.392
   ]
  ],
  "last_run": {
-  "ts": 1796706929,
+  "ts": 1796707823,
   "error": null,
   "markets_scanned": 4760,
-  "candidates": 56,
+  "candidates": 60,
   "rejections": {
-   "too little volume": 4403,
-   "no favorite in 80-95c band": 258,
-   "spread too wide": 38,
-   "nothing for sale at the ask": 3,
-   "favorite is slipping fast": 2
+   "too little volume": 4399,
+   "no favorite in 80-95c band": 261,
+   "spread too wide": 37,
+   "nothing for sale at the ask": 2,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price range on Dec 8, 2026? \u2014 $47,500 to 47,749.99",
-    "side": "no",
+    "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,250 or above",
+    "side": "yes",
     "price": 0.95,
-    "hours_to_close": 16.74,
-    "volume_24h": 24397.37,
-    "score": 0.6923
+    "hours_to_close": 16.49,
+    "volume_24h": 14989.55,
+    "score": 0.6934
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $50,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.74,
+    "hours_to_close": 16.49,
     "volume_24h": 21904.36,
-    "score": 0.6823
+    "score": 0.6834
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 16.74,
-    "volume_24h": 26249.76,
-    "score": 0.6723
+    "hours_to_close": 16.49,
+    "volume_24h": 26967.35,
+    "score": 0.6734
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $49,750 or above",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 16.74,
-    "volume_24h": 8874.38,
-    "score": 0.6485
+    "price": 0.92,
+    "hours_to_close": 16.49,
+    "volume_24h": 9624.38,
+    "score": 0.6621
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $44,750 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 16.74,
+    "price": 0.92,
+    "hours_to_close": 16.49,
     "volume_24h": 8682.19,
-    "score": 0.6477
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 8, 2026? \u2014 Above $83.49",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 14.24,
-    "volume_24h": 1566.0,
-    "score": 0.6334
+    "score": 0.6588
    },
    {
     "label": "Bitcoin price on Dec 8, 2026? \u2014 $45,000 or above",
     "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 16.74,
+    "price": 0.9,
+    "hours_to_close": 16.49,
     "volume_24h": 37858.09,
-    "score": 0.6323
+    "score": 0.6434
    },
    {
-    "label": "Bitcoin price on Dec 8, 2026? \u2014 $49,500 or above",
+    "label": "Bitcoin price range on Dec 8, 2026? \u2014 $47,500 to 47,749.99",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 16.74,
-    "volume_24h": 8128.05,
-    "score": 0.6256
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 24431.37,
+    "score": 0.6434
+   },
+   {
+    "label": "Bitcoin price range on Dec 8, 2026? \u2014 $46,500 to 46,749.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 1883.5,
+    "score": 0.639
    }
   ],
   "skipped": {},
   "watch_added": 1,
-  "watch_graded": 2,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

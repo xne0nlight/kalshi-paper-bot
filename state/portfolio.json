@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 16.792,
+ "cash": 20.792,
  "fees_paid": 12.46,
  "peak_equity": 109.65,
  "day": "2026-12-08",
@@ -65,29 +65,6 @@
    "score": 0.5471,
    "mark_price": 0.99,
    "shadow": {}
-  },
-  {
-   "id": 473,
-   "ticker": "KXHIGHDEN-26DEC07-T44",
-   "event_ticker": "KXHIGHDEN-26DEC07",
-   "series": "KXHIGHDEN",
-   "label": "Will the maximum temperature be >44\u00b0 on Dec 7, 2026? \u2014 45\u00b0 or above",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.9,
-   "fee": 0.03,
-   "cost": 3.63,
-   "opened_ts": 1796593525,
-   "close_ts": 1796716800.0,
-   "score": 0.4807,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796655628,
-     "bid": 0.78,
-     "proceeds": 3.07
-    }
-   }
   },
   {
    "id": 475,
@@ -220,7 +197,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -326,7 +303,7 @@
    "opened_ts": 1796669125,
    "close_ts": 1796796000.0,
    "score": 0.5285,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -377,7 +354,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796758200.0,
    "score": 0.5022,
-   "mark_price": 0.86,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -405,7 +382,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.8,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -12879,6 +12856,33 @@
    "pnl": 0.56,
    "result": "NO",
    "closed_ts": 1796735735,
+   "won": true
+  },
+  {
+   "id": 473,
+   "ticker": "KXHIGHDEN-26DEC07-T44",
+   "event_ticker": "KXHIGHDEN-26DEC07",
+   "series": "KXHIGHDEN",
+   "label": "Will the maximum temperature be >44\u00b0 on Dec 7, 2026? \u2014 45\u00b0 or above",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.9,
+   "fee": 0.03,
+   "cost": 3.63,
+   "opened_ts": 1796593525,
+   "close_ts": 1796716800.0,
+   "score": 0.4807,
+   "shadow": {
+    "10": {
+     "ts": 1796655628,
+     "bid": 0.78,
+     "proceeds": 3.07
+    }
+   },
+   "payout": 4.0,
+   "pnl": 0.37,
+   "result": "NO",
+   "closed_ts": 1796739325,
    "won": true
   }
  ],
@@ -29407,34 +29411,51 @@
    1796738429,
    81.192,
    77.062
+  ],
+  [
+   1796739325,
+   81.562,
+   77.602
   ]
  ],
  "last_run": {
-  "ts": 1796738429,
+  "ts": 1796739325,
   "error": null,
   "markets_scanned": 996,
-  "candidates": 1,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 951,
-   "no favorite in 80-95c band": 39,
-   "spread too wide": 5
+   "too little volume": 952,
+   "no favorite in 80-95c band": 38,
+   "spread too wide": 4
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   473
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 8, 2026 be above 62.5%? \u2014 Above 62.5%",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 1952.79,
-    "score": 0.6146
+    "score": 0.6151
+   },
+   {
+    "label": "Sariyer wins",
+    "side": "no",
+    "price": 0.81,
+    "hours_to_close": 23.74,
+    "volume_24h": 3221.8,
+    "score": 0.4937
    }
   ],
-  "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 1,
+  "watch_graded": 10,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

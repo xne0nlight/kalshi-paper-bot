@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.402,
- "fees_paid": 12.74,
+ "cash": 7.962,
+ "fees_paid": 12.79,
  "peak_equity": 109.65,
  "day": "2026-12-08",
  "day_start_equity": 80.272,
- "next_id": 499,
+ "next_id": 501,
  "open_positions": [
   {
    "id": 480,
@@ -148,23 +148,6 @@
    "shadow": {}
   },
   {
-   "id": 486,
-   "ticker": "KXETHD-26DEC0817-T1339.99",
-   "event_ticker": "KXETHD-26DEC0817",
-   "series": "KXETHD",
-   "label": "Ethereum price at Dec 8, 2026 at 5pm EST? \u2014 $1,340 or above",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1796681725,
-   "close_ts": 1796767200.0,
-   "score": 0.6029,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 487,
    "ticker": "KXCBDECISIONNZ-26DEC08-H25",
    "event_ticker": "KXCBDECISIONNZ-26DEC08",
@@ -280,7 +263,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.84,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -314,7 +297,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.83,
+   "mark_price": 0.82,
    "shadow": {}
   },
   {
@@ -348,7 +331,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796886000.0,
    "score": 0.3674,
-   "mark_price": 0.83,
+   "mark_price": 0.82,
    "shadow": {}
   },
   {
@@ -382,7 +365,41 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.85,
+   "mark_price": 0.82,
+   "shadow": {}
+  },
+  {
+   "id": 499,
+   "ticker": "KXBTCD-26DEC0917-T44999.99",
+   "event_ticker": "KXBTCD-26DEC0917",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 9, 2026? \u2014 $45,000 or above",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.89,
+   "fee": 0.04,
+   "cost": 4.49,
+   "opened_ts": 1796768124,
+   "close_ts": 1796853600.0,
+   "score": 0.5691,
+   "mark_price": 0.88,
+   "shadow": {}
+  },
+  {
+   "id": 500,
+   "ticker": "KXHIGHTLV-26DEC09-T61",
+   "event_ticker": "KXHIGHTLV-26DEC09",
+   "series": "KXHIGHTLV",
+   "label": "Will the maximum temperature be <61\u00b0 on Dec 9, 2026? \u2014 60\u00b0 or below",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.94,
+   "fee": 0.01,
+   "cost": 0.95,
+   "opened_ts": 1796768124,
+   "close_ts": 1796893200.0,
+   "score": 0.5205,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -13066,6 +13083,27 @@
    "pnl": 0.04,
    "result": "YES",
    "closed_ts": 1796763626,
+   "won": true
+  },
+  {
+   "id": 486,
+   "ticker": "KXETHD-26DEC0817-T1339.99",
+   "event_ticker": "KXETHD-26DEC0817",
+   "series": "KXETHD",
+   "label": "Ethereum price at Dec 8, 2026 at 5pm EST? \u2014 $1,340 or above",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796681725,
+   "close_ts": 1796767200.0,
+   "score": 0.6029,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "YES",
+   "closed_ts": 1796768124,
    "won": true
   }
  ],
@@ -29754,94 +29792,104 @@
    1796767225,
    78.682,
    76.462
+  ],
+  [
+   1796768124,
+   78.912,
+   76.212
   ]
  ],
  "last_run": {
-  "ts": 1796767225,
+  "ts": 1796768124,
   "error": null,
   "markets_scanned": 4449,
-  "candidates": 25,
+  "candidates": 33,
   "rejections": {
-   "too little volume": 4322,
-   "no favorite in 80-95c band": 95,
-   "spread too wide": 7
+   "too little volume": 4297,
+   "no favorite in 80-95c band": 111,
+   "spread too wide": 8
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   499,
+   500
+  ],
+  "settled": [
+   486
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 21.49,
+    "hours_to_close": 21.24,
     "volume_24h": 1062.66,
-    "score": 0.5934
+    "score": 0.5941
    },
    {
     "label": "Will it rain in Indianapolis on Dec 9, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 30.99,
-    "volume_24h": 8424.75,
-    "score": 0.5912
+    "hours_to_close": 30.74,
+    "volume_24h": 8430.75,
+    "score": 0.5916
+   },
+   {
+    "label": "Bitcoin price on Dec 9, 2026? \u2014 $45,000 or above",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 23.74,
+    "volume_24h": 2794.34,
+    "score": 0.5691
+   },
+   {
+    "label": "Bitcoin price range on Dec 9, 2026? \u2014 $47,000 to 47,249.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.74,
+    "volume_24h": 314.5,
+    "score": 0.558
    },
    {
     "label": "Will the Swiss National Bank hike 1-25bps at the December monetary policy assessment? \u2014 Hike 1-25bps",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 34.48,
+    "hours_to_close": 34.23,
     "volume_24h": 5066.65,
-    "score": 0.5497
+    "score": 0.5501
    },
    {
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 30.99,
-    "volume_24h": 2848.17,
-    "score": 0.5459
+    "hours_to_close": 30.74,
+    "volume_24h": 2859.18,
+    "score": 0.5464
    },
    {
     "label": "Will the Swiss National Bank maintain the current rate at the December monetary policy assessment? \u2014 Maintain current rate",
     "side": "yes",
     "price": 0.86,
-    "hours_to_close": 34.48,
+    "hours_to_close": 34.23,
     "volume_24h": 5552.18,
-    "score": 0.5427
+    "score": 0.543
    },
    {
     "label": "Will it rain in Houston on Dec 9, 2026?",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 31.99,
-    "volume_24h": 813.89,
-    "score": 0.5236
-   },
-   {
-    "label": "Will the maximum temperature be <61\u00b0 on Dec 9, 2026? \u2014 60\u00b0 or below",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.99,
-    "volume_24h": 238.38,
-    "score": 0.5197
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $45,000 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 23.99,
-    "volume_24h": 238.14,
-    "score": 0.5084
+    "hours_to_close": 31.74,
+    "volume_24h": 834.41,
+    "score": 0.5248
    }
   ],
   "skipped": {
    "related-market cap (Oil prices)": 1,
    "related-market cap (Crypto)": 2,
-   "tracked only (below bet price floor)": 6
+   "tracked only (below bet price floor)": 7
   },
-  "watch_added": 3,
-  "watch_graded": 8,
+  "watch_added": 9,
+  "watch_graded": 60,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

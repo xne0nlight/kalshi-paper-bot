@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 26.212,
- "fees_paid": 12.49,
+ "cash": 17.322,
+ "fees_paid": 12.58,
  "peak_equity": 109.65,
  "day": "2026-12-08",
  "day_start_equity": 80.272,
- "next_id": 492,
+ "next_id": 494,
  "open_positions": [
   {
    "id": 467,
@@ -91,7 +91,7 @@
    "opened_ts": 1796664624,
    "close_ts": 1796792400.0,
    "score": 0.5081,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -174,7 +174,7 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.43,
+   "mark_price": 0.41,
    "shadow": {
     "10": {
      "ts": 1796675426,
@@ -291,7 +291,7 @@
    "opened_ts": 1796699731,
    "close_ts": 1796799600.0,
    "score": 0.54,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796716826,
@@ -332,6 +332,40 @@
    "close_ts": 1796878800.0,
    "score": 0.5486,
    "mark_price": 0.9,
+   "shadow": {}
+  },
+  {
+   "id": 492,
+   "ticker": "KXHIGHTDAL-26DEC09-B62.5",
+   "event_ticker": "KXHIGHTDAL-26DEC09",
+   "series": "KXHIGHTDAL",
+   "label": "Will the maximum temperature be 62-63\u00b0 on Dec 9, 2026? \u2014 62\u00b0 to 63\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.86,
+   "fee": 0.05,
+   "cost": 4.35,
+   "opened_ts": 1796756429,
+   "close_ts": 1796886000.0,
+   "score": 0.4455,
+   "mark_price": 0.85,
+   "shadow": {}
+  },
+  {
+   "id": 493,
+   "ticker": "KXHIGHPHIL-26DEC09-B50.5",
+   "event_ticker": "KXHIGHPHIL-26DEC09",
+   "series": "KXHIGHPHIL",
+   "label": "Will the maximum temperature be 50-51\u00b0 on Dec 9, 2026? \u2014 50\u00b0 to 51\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.9,
+   "fee": 0.04,
+   "cost": 4.54,
+   "opened_ts": 1796756429,
+   "close_ts": 1796882400.0,
+   "score": 0.4452,
+   "mark_price": 0.88,
    "shadow": {}
   }
  ],
@@ -29558,50 +29592,90 @@
    1796755526,
    78.342,
    77.842
+  ],
+  [
+   1796756429,
+   78.342,
+   77.502
   ]
  ],
  "last_run": {
-  "ts": 1796755526,
+  "ts": 1796756429,
   "error": null,
-  "markets_scanned": 912,
-  "candidates": 3,
+  "markets_scanned": 1022,
+  "candidates": 7,
   "rejections": {
-   "too little volume": 859,
-   "no favorite in 80-95c band": 46,
-   "spread too wide": 4
+   "too little volume": 961,
+   "no favorite in 80-95c band": 52,
+   "spread too wide": 2
   },
-  "opened": [],
+  "opened": [
+   492,
+   493
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Tampa on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 33.99,
+    "volume_24h": 714.13,
+    "score": 0.5566
+   },
+   {
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 1524.09,
-    "score": 0.5509
+    "score": 0.5513
+   },
+   {
+    "label": "Will it rain in Houston on Dec 9, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 34.99,
+    "volume_24h": 695.77,
+    "score": 0.4845
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
     "price": 0.81,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 1891.7,
-    "score": 0.458
+    "score": 0.4583
    },
    {
-    "label": "Will it rain in Houston on Dec 9, 2026?",
+    "label": "Will the maximum temperature be 62-63\u00b0 on Dec 9, 2026? \u2014 62\u00b0 to 63\u00b0",
     "side": "no",
-    "price": 0.88,
-    "hours_to_close": 35.24,
-    "volume_24h": 695.77,
-    "score": 0.4441
+    "price": 0.86,
+    "hours_to_close": 35.99,
+    "volume_24h": 296.06,
+    "score": 0.4455
+   },
+   {
+    "label": "Will the maximum temperature be 50-51\u00b0 on Dec 9, 2026? \u2014 50\u00b0 to 51\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 34.99,
+    "volume_24h": 384.59,
+    "score": 0.4452
+   },
+   {
+    "label": "Will it rain in Atlanta on Dec 9, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 33.99,
+    "volume_24h": 464.61,
+    "score": 0.4126
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 3,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

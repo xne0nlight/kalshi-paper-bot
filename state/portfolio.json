@@ -174,12 +174,22 @@
    "opened_ts": 1796667326,
    "close_ts": 1796796000.0,
    "score": 0.4697,
-   "mark_price": 0.77,
+   "mark_price": 0.65,
    "shadow": {
     "10": {
      "ts": 1796675426,
      "bid": 0.75,
      "proceeds": 3.68
+    },
+    "15": {
+     "ts": 1796753727,
+     "bid": 0.65,
+     "proceeds": 3.17
+    },
+    "20": {
+     "ts": 1796753727,
+     "bid": 0.65,
+     "proceeds": 3.17
     }
    }
   },
@@ -214,7 +224,7 @@
    "opened_ts": 1796681725,
    "close_ts": 1796767200.0,
    "score": 0.6029,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -29528,17 +29538,22 @@
    1796752829,
    78.342,
    79.462
+  ],
+  [
+   1796753727,
+   78.342,
+   78.912
   ]
  ],
  "last_run": {
-  "ts": 1796752829,
+  "ts": 1796753727,
   "error": null,
   "markets_scanned": 912,
-  "candidates": 4,
+  "candidates": 5,
   "rejections": {
-   "too little volume": 860,
-   "no favorite in 80-95c band": 45,
-   "spread too wide": 3
+   "too little volume": 859,
+   "no favorite in 80-95c band": 46,
+   "spread too wide": 2
   },
   "opened": [],
   "settled": [],
@@ -29548,38 +29563,46 @@
     "label": "Will it rain in Lexington on Dec 9, 2026?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 1519.09,
-    "score": 0.5499
+    "score": 0.5502
    },
    {
     "label": "Will it rain in Houston on Dec 9, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 690.33,
-    "score": 0.493
+    "score": 0.4933
+   },
+   {
+    "label": "Will it rain in Atlanta on Dec 9, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 34.74,
+    "volume_24h": 456.4,
+    "score": 0.4611
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 9, 2026?",
     "side": "no",
     "price": 0.81,
-    "hours_to_close": 34.99,
-    "volume_24h": 1878.23,
-    "score": 0.4568
+    "hours_to_close": 34.74,
+    "volume_24h": 1891.7,
+    "score": 0.4573
    },
    {
     "label": "Will it rain in Minneapolis on Dec 9, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 35.99,
-    "volume_24h": 2116.9,
-    "score": 0.4495
+    "hours_to_close": 35.74,
+    "volume_24h": 2494.06,
+    "score": 0.4551
    }
   ],
   "skipped": {},
-  "watch_added": 2,
-  "watch_graded": 1,
+  "watch_added": 0,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

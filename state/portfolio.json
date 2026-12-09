@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 12.892,
- "fees_paid": 12.96,
+ "cash": 8.202,
+ "fees_paid": 12.99,
  "peak_equity": 109.65,
  "day": "2026-12-09",
  "day_start_equity": 78.912,
- "next_id": 508,
+ "next_id": 510,
  "open_positions": [
   {
    "id": 491,
@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.76,
+   "mark_price": 0.72,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -90,7 +90,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.98,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -107,7 +107,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.58,
+   "mark_price": 0.41,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -123,6 +123,11 @@
      "ts": 1796837432,
      "bid": 0.65,
      "proceeds": 3.17
+    },
+    "30": {
+     "ts": 1796839227,
+     "bid": 0.41,
+     "proceeds": 1.96
     }
    }
   },
@@ -248,7 +253,7 @@
    "opened_ts": 1796781628,
    "close_ts": 1796844600.0,
    "score": 0.6265,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -282,7 +287,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.93,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -316,7 +321,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965200.0,
    "score": 0.5777,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -334,6 +339,40 @@
    "close_ts": 1796965140.0,
    "score": 0.5304,
    "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 508,
+   "ticker": "KXHIGHTATL-26DEC10-B60.5",
+   "event_ticker": "KXHIGHTATL-26DEC10",
+   "series": "KXHIGHTATL",
+   "label": "Will the maximum temperature be 60-61\u00b0 on Dec 10, 2026? \u2014 60\u00b0 to 61\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 3.78,
+   "opened_ts": 1796839227,
+   "close_ts": 1796968800.0,
+   "score": 0.4691,
+   "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 509,
+   "ticker": "KXHIGHNY-26DEC10-B53.5",
+   "event_ticker": "KXHIGHNY-26DEC10",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.9,
+   "fee": 0.01,
+   "cost": 0.91,
+   "opened_ts": 1796839227,
+   "close_ts": 1796968800.0,
+   "score": 0.4568,
+   "mark_price": 0.88,
    "shadow": {}
   }
  ],
@@ -30380,19 +30419,27 @@
    1796838327,
    76.792,
    76.382
+  ],
+  [
+   1796839227,
+   76.792,
+   75.022
   ]
  ],
  "last_run": {
-  "ts": 1796838327,
+  "ts": 1796839227,
   "error": null,
-  "markets_scanned": 698,
-  "candidates": 10,
+  "markets_scanned": 819,
+  "candidates": 13,
   "rejections": {
-   "too little volume": 651,
-   "no favorite in 80-95c band": 31,
-   "spread too wide": 6
+   "too little volume": 757,
+   "no favorite in 80-95c band": 41,
+   "spread too wide": 8
   },
-  "opened": [],
+  "opened": [
+   508,
+   509
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -30400,65 +30447,65 @@
     "label": "Open source share of spend above 27.3% \u2014 Above 27.3%",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.23,
+    "hours_to_close": 34.98,
     "volume_24h": 1176.58,
-    "score": 0.5313
+    "score": 0.5316
    },
    {
     "label": "Will it rain in Miami on Dec 10, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.24,
-    "volume_24h": 1399.44,
-    "score": 0.5269
+    "hours_to_close": 34.99,
+    "volume_24h": 1527.44,
+    "score": 0.53
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 35.24,
-    "volume_24h": 2052.0,
-    "score": 0.5193
-   },
-   {
-    "label": "Will it rain in Detroit on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 35.24,
-    "volume_24h": 2657.52,
-    "score": 0.5078
+    "price": 0.86,
+    "hours_to_close": 34.99,
+    "volume_24h": 2065.0,
+    "score": 0.5099
    },
    {
     "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
-    "price": 0.86,
-    "hours_to_close": 35.24,
+    "price": 0.87,
+    "hours_to_close": 34.99,
     "volume_24h": 3283.28,
-    "score": 0.4747
+    "score": 0.485
+   },
+   {
+    "label": "Will it rain in Detroit on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 34.99,
+    "volume_24h": 2657.52,
+    "score": 0.4781
    },
    {
     "label": "Will it rain in Lexington on Dec 10, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 345.78,
-    "score": 0.4714
+    "score": 0.4717
    },
    {
     "label": "Will it rain in Cleveland on Dec 10, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 436.67,
-    "score": 0.469
+    "score": 0.4693
    },
    {
-    "label": "Will it rain in Columbus on Dec 10, 2026?",
+    "label": "Will the maximum temperature be 60-61\u00b0 on Dec 10, 2026? \u2014 60\u00b0 to 61\u00b0",
     "side": "no",
-    "price": 0.82,
-    "hours_to_close": 35.24,
-    "volume_24h": 1542.84,
-    "score": 0.4601
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 243.46,
+    "score": 0.4691
    }
   ],
   "skipped": {},

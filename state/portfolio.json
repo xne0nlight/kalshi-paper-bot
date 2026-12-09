@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.71,
+   "mark_price": 0.7,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -90,12 +90,22 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.75,
+   "mark_price": 0.64,
    "shadow": {
     "10": {
      "ts": 1796848226,
      "bid": 0.77,
      "proceeds": 1.51
+    },
+    "15": {
+     "ts": 1796850026,
+     "bid": 0.64,
+     "proceeds": 1.24
+    },
+    "20": {
+     "ts": 1796850026,
+     "bid": 0.64,
+     "proceeds": 1.24
     }
    }
   },
@@ -113,7 +123,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -185,7 +195,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -225,7 +235,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796893200.0,
    "score": 0.5205,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -293,7 +303,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796921940.0,
    "score": 0.4718,
-   "mark_price": 0.92,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -30523,96 +30533,94 @@
    1796849126,
    77.252,
    78.372
+  ],
+  [
+   1796850026,
+   77.252,
+   78.432
   ]
  ],
  "last_run": {
-  "ts": 1796849126,
+  "ts": 1796850026,
   "error": null,
-  "markets_scanned": 1063,
+  "markets_scanned": 4167,
   "candidates": 28,
   "rejections": {
-   "too little volume": 933,
-   "no favorite in 80-95c band": 93,
-   "spread too wide": 9
+   "too little volume": 4028,
+   "no favorite in 80-95c band": 101,
+   "spread too wide": 10
   },
-  "opened": [
-   510,
-   511
-  ],
-  "settled": [
-   504
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 32.24,
+    "hours_to_close": 31.99,
     "volume_24h": 3866.46,
-    "score": 0.624
+    "score": 0.6243
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 10, 2026? \u2014 Above $79.49",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 22.74,
+    "price": 0.95,
+    "hours_to_close": 22.49,
     "volume_24h": 1568.95,
-    "score": 0.6028
+    "score": 0.5634
    },
    {
     "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 10, 2026? \u2014 Above $83.99",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 22.74,
+    "price": 0.89,
+    "hours_to_close": 22.49,
     "volume_24h": 1461.56,
-    "score": 0.5604
-   },
-   {
-    "label": "Will it rain in Miami on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 32.24,
-    "volume_24h": 3169.72,
-    "score": 0.5475
-   },
-   {
-    "label": "Will it rain in Newark on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 32.24,
-    "volume_24h": 3327.28,
-    "score": 0.5391
+    "score": 0.5511
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 32.24,
-    "volume_24h": 2191.87,
-    "score": 0.5355
+    "hours_to_close": 31.99,
+    "volume_24h": 2443.97,
+    "score": 0.5394
+   },
+   {
+    "label": "Will it rain in Newark on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 31.99,
+    "volume_24h": 3327.28,
+    "score": 0.5394
+   },
+   {
+    "label": "Will it rain in Miami on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 31.99,
+    "volume_24h": 3191.72,
+    "score": 0.5381
    },
    {
     "label": "Will it rain in Tampa on Dec 10, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 32.24,
-    "volume_24h": 574.44,
-    "score": 0.5319
+    "hours_to_close": 31.99,
+    "volume_24h": 630.19,
+    "score": 0.5353
    },
    {
     "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 834.84,
-    "score": 0.5227
+    "score": 0.523
    }
   ],
-  "skipped": {
-   "related-market cap (Oil prices)": 5
-  },
-  "watch_added": 10,
+  "skipped": {},
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 42
  },

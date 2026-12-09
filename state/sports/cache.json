@@ -1,15 +1,15 @@
 {
  "odds": {
   "basketball_nba": {
-   "ts": 1796822126,
+   "ts": 1796837432,
    "events": [
     {
      "start_ts": 1796947800.0,
      "home": "Charlotte Hornets",
      "away": "New York Knicks",
      "fair": {
-      "Charlotte Hornets": 0.3396,
-      "New York Knicks": 0.6604
+      "Charlotte Hornets": 0.3418,
+      "New York Knicks": 0.6582
      },
      "books": 5,
      "sharp": true
@@ -19,8 +19,8 @@
      "home": "Washington Wizards",
      "away": "Indiana Pacers",
      "fair": {
-      "Indiana Pacers": 0.6256,
-      "Washington Wizards": 0.3744
+      "Indiana Pacers": 0.6268,
+      "Washington Wizards": 0.3732
      },
      "books": 5,
      "sharp": true
@@ -30,8 +30,8 @@
      "home": "Brooklyn Nets",
      "away": "New Orleans Pelicans",
      "fair": {
-      "Brooklyn Nets": 0.5124,
-      "New Orleans Pelicans": 0.4876
+      "Brooklyn Nets": 0.5137,
+      "New Orleans Pelicans": 0.4863
      },
      "books": 5,
      "sharp": true
@@ -41,8 +41,8 @@
      "home": "Phoenix Suns",
      "away": "Oklahoma City Thunder",
      "fair": {
-      "Oklahoma City Thunder": 0.5728,
-      "Phoenix Suns": 0.4272
+      "Oklahoma City Thunder": 0.5723,
+      "Phoenix Suns": 0.4277
      },
      "books": 5,
      "sharp": true
@@ -52,8 +52,8 @@
      "home": "Los Angeles Clippers",
      "away": "Houston Rockets",
      "fair": {
-      "Houston Rockets": 0.7682,
-      "Los Angeles Clippers": 0.2318
+      "Houston Rockets": 0.7687,
+      "Los Angeles Clippers": 0.2313
      },
      "books": 5,
      "sharp": true
@@ -63,10 +63,10 @@
      "home": "Boston Celtics",
      "away": "San Antonio Spurs",
      "fair": {
-      "Boston Celtics": 0.4189,
-      "San Antonio Spurs": 0.5811
+      "Boston Celtics": 0.4278,
+      "San Antonio Spurs": 0.5722
      },
-     "books": 4,
+     "books": 5,
      "sharp": true
     }
    ]
@@ -110,15 +110,15 @@
    ]
   },
   "icehockey_nhl": {
-   "ts": 1796822126,
+   "ts": 1796837432,
    "events": [
     {
      "start_ts": 1796861400.0,
      "home": "New Jersey Devils",
      "away": "Detroit Red Wings",
      "fair": {
-      "Detroit Red Wings": 0.3351,
-      "New Jersey Devils": 0.6649
+      "Detroit Red Wings": 0.3628,
+      "New Jersey Devils": 0.6372
      },
      "books": 8,
      "sharp": true
@@ -128,8 +128,8 @@
      "home": "Dallas Stars",
      "away": "Toronto Maple Leafs",
      "fair": {
-      "Dallas Stars": 0.6308,
-      "Toronto Maple Leafs": 0.3692
+      "Dallas Stars": 0.63,
+      "Toronto Maple Leafs": 0.37
      },
      "books": 8,
      "sharp": true
@@ -139,24 +139,145 @@
      "home": "Los Angeles Kings",
      "away": "San Jose Sharks",
      "fair": {
-      "Los Angeles Kings": 0.6551,
-      "San Jose Sharks": 0.3449
+      "Los Angeles Kings": 0.6571,
+      "San Jose Sharks": 0.3429
      },
      "books": 8,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Montr\u00e9al Canadiens",
+     "away": "Anaheim Ducks",
+     "fair": {
+      "Anaheim Ducks": 0.4096,
+      "Montr\u00e9al Canadiens": 0.5904
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Tampa Bay Lightning",
+     "away": "Boston Bruins",
+     "fair": {
+      "Boston Bruins": 0.4473,
+      "Tampa Bay Lightning": 0.5527
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Buffalo Sabres",
+     "away": "Edmonton Oilers",
+     "fair": {
+      "Buffalo Sabres": 0.4744,
+      "Edmonton Oilers": 0.5256
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "New York Islanders",
+     "away": "Calgary Flames",
+     "fair": {
+      "Calgary Flames": 0.3965,
+      "New York Islanders": 0.6035
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Winnipeg Jets",
+     "away": "Chicago Blackhawks",
+     "fair": {
+      "Chicago Blackhawks": 0.3282,
+      "Winnipeg Jets": 0.6718
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Columbus Blue Jackets",
+     "away": "Minnesota Wild",
+     "fair": {
+      "Columbus Blue Jackets": 0.4099,
+      "Minnesota Wild": 0.5901
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Florida Panthers",
+     "away": "Pittsburgh Penguins",
+     "fair": {
+      "Florida Panthers": 0.6177,
+      "Pittsburgh Penguins": 0.3823
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796947800.0,
+     "home": "Ottawa Senators",
+     "away": "Vegas Golden Knights",
+     "fair": {
+      "Ottawa Senators": 0.5352,
+      "Vegas Golden Knights": 0.4648
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796955000.0,
+     "home": "Vancouver Canucks",
+     "away": "Nashville Predators",
+     "fair": {
+      "Nashville Predators": 0.6572,
+      "Vancouver Canucks": 0.3428
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796955000.0,
+     "home": "Utah Mammoth",
+     "away": "St Louis Blues",
+     "fair": {
+      "St Louis Blues": 0.4572,
+      "Utah Mammoth": 0.5428
+     },
+     "books": 4,
+     "sharp": true
+    },
+    {
+     "start_ts": 1796956800.0,
+     "home": "Seattle Kraken",
+     "away": "Washington Capitals",
+     "fair": {
+      "Seattle Kraken": 0.3792,
+      "Washington Capitals": 0.6208
+     },
+     "books": 4,
      "sharp": true
     }
    ]
   },
   "americanfootball_nfl": {
-   "ts": 1796822126,
+   "ts": 1796837432,
    "events": [
     {
      "start_ts": 1796951700.0,
      "home": "New England Patriots",
      "away": "Minnesota Vikings",
      "fair": {
-      "Minnesota Vikings": 0.6737,
-      "New England Patriots": 0.3263
+      "Minnesota Vikings": 0.6832,
+      "New England Patriots": 0.3168
      },
      "books": 9,
      "sharp": true
@@ -166,8 +287,8 @@
      "home": "Cleveland Browns",
      "away": "Atlanta Falcons",
      "fair": {
-      "Atlanta Falcons": 0.3507,
-      "Cleveland Browns": 0.6493
+      "Atlanta Falcons": 0.3706,
+      "Cleveland Browns": 0.6294
      },
      "books": 9,
      "sharp": true
@@ -177,8 +298,8 @@
      "home": "Baltimore Ravens",
      "away": "Tampa Bay Buccaneers",
      "fair": {
-      "Baltimore Ravens": 0.5536,
-      "Tampa Bay Buccaneers": 0.4464
+      "Baltimore Ravens": 0.5548,
+      "Tampa Bay Buccaneers": 0.4452
      },
      "books": 9,
      "sharp": true
@@ -188,8 +309,8 @@
      "home": "Carolina Panthers",
      "away": "New Orleans Saints",
      "fair": {
-      "Carolina Panthers": 0.6851,
-      "New Orleans Saints": 0.3149
+      "Carolina Panthers": 0.6865,
+      "New Orleans Saints": 0.3135
      },
      "books": 8,
      "sharp": true
@@ -199,8 +320,8 @@
      "home": "Miami Dolphins",
      "away": "Chicago Bears",
      "fair": {
-      "Chicago Bears": 0.9183,
-      "Miami Dolphins": 0.0817
+      "Chicago Bears": 0.9159,
+      "Miami Dolphins": 0.0841
      },
      "books": 9,
      "sharp": true
@@ -210,8 +331,8 @@
      "home": "Cincinnati Bengals",
      "away": "Kansas City Chiefs",
      "fair": {
-      "Cincinnati Bengals": 0.4179,
-      "Kansas City Chiefs": 0.5821
+      "Cincinnati Bengals": 0.4191,
+      "Kansas City Chiefs": 0.5809
      },
      "books": 9,
      "sharp": true
@@ -221,8 +342,8 @@
      "home": "New York Jets",
      "away": "Denver Broncos",
      "fair": {
-      "Denver Broncos": 0.5721,
-      "New York Jets": 0.4279
+      "Denver Broncos": 0.5724,
+      "New York Jets": 0.4276
      },
      "books": 9,
      "sharp": true
@@ -232,8 +353,8 @@
      "home": "Detroit Lions",
      "away": "Tennessee Titans",
      "fair": {
-      "Detroit Lions": 0.7792,
-      "Tennessee Titans": 0.2208
+      "Detroit Lions": 0.7982,
+      "Tennessee Titans": 0.2018
      },
      "books": 9,
      "sharp": true
@@ -243,8 +364,8 @@
      "home": "Washington Commanders",
      "away": "Houston Texans",
      "fair": {
-      "Houston Texans": 0.5799,
-      "Washington Commanders": 0.4201
+      "Houston Texans": 0.5794,
+      "Washington Commanders": 0.4206
      },
      "books": 9,
      "sharp": true
@@ -254,8 +375,8 @@
      "home": "Philadelphia Eagles",
      "away": "Indianapolis Colts",
      "fair": {
-      "Indianapolis Colts": 0.4321,
-      "Philadelphia Eagles": 0.5679
+      "Indianapolis Colts": 0.4322,
+      "Philadelphia Eagles": 0.5678
      },
      "books": 9,
      "sharp": true
@@ -276,8 +397,8 @@
      "home": "San Francisco 49ers",
      "away": "Los Angeles Rams",
      "fair": {
-      "Los Angeles Rams": 0.3001,
-      "San Francisco 49ers": 0.6999
+      "Los Angeles Rams": 0.3038,
+      "San Francisco 49ers": 0.6962
      },
      "books": 9,
      "sharp": true
@@ -287,8 +408,8 @@
      "home": "Seattle Seahawks",
      "away": "New York Giants",
      "fair": {
-      "New York Giants": 0.2537,
-      "Seattle Seahawks": 0.7463
+      "New York Giants": 0.2557,
+      "Seattle Seahawks": 0.7443
      },
      "books": 8,
      "sharp": true
@@ -298,8 +419,8 @@
      "home": "Green Bay Packers",
      "away": "Buffalo Bills",
      "fair": {
-      "Buffalo Bills": 0.5655,
-      "Green Bay Packers": 0.4345
+      "Buffalo Bills": 0.5682,
+      "Green Bay Packers": 0.4318
      },
      "books": 8,
      "sharp": true
@@ -309,8 +430,8 @@
      "home": "Jacksonville Jaguars",
      "away": "Pittsburgh Steelers",
      "fair": {
-      "Jacksonville Jaguars": 0.7209,
-      "Pittsburgh Steelers": 0.2791
+      "Jacksonville Jaguars": 0.7228,
+      "Pittsburgh Steelers": 0.2772
      },
      "books": 9,
      "sharp": true
@@ -375,8 +496,8 @@
      "home": "Carolina Panthers",
      "away": "Cincinnati Bengals",
      "fair": {
-      "Carolina Panthers": 0.3787,
-      "Cincinnati Bengals": 0.6213
+      "Carolina Panthers": 0.3732,
+      "Cincinnati Bengals": 0.6268
      },
      "books": 2,
      "sharp": false
@@ -408,8 +529,8 @@
      "home": "Houston Texans",
      "away": "Jacksonville Jaguars",
      "fair": {
-      "Houston Texans": 0.4818,
-      "Jacksonville Jaguars": 0.5182
+      "Houston Texans": 0.4824,
+      "Jacksonville Jaguars": 0.5176
      },
      "books": 2,
      "sharp": false
@@ -2132,8 +2253,8 @@
    "2026-12-06": 16,
    "2026-12-07": 16,
    "2026-12-08": 13,
-   "2026-12-09": 10
+   "2026-12-09": 13
   },
-  "remaining": 388
+  "remaining": 385
  }
 }

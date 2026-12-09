@@ -229,7 +229,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -246,7 +246,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.91,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -331,7 +331,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.82,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -354,7 +354,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796853600.0,
    "score": 0.5691,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -388,7 +388,7 @@
    "opened_ts": 1796778924,
    "close_ts": 1796882400.0,
    "score": 0.6049,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -405,7 +405,7 @@
    "opened_ts": 1796781628,
    "close_ts": 1796844600.0,
    "score": 0.6265,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -30111,17 +30111,23 @@
    1796814030,
    79.422,
    77.802
+  ],
+  [
+   1796814924,
+   79.422,
+   78.212
   ]
  ],
  "last_run": {
-  "ts": 1796814030,
+  "ts": 1796814924,
   "error": null,
   "markets_scanned": 1477,
-  "candidates": 40,
+  "candidates": 41,
   "rejections": {
-   "too little volume": 1308,
+   "too little volume": 1306,
    "no favorite in 80-95c band": 122,
-   "spread too wide": 7
+   "spread too wide": 7,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -30131,71 +30137,71 @@
     "label": "Will the maximum temperature be 72-73\u00b0 on Dec 9, 2026? \u2014 72\u00b0 to 73\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 21.99,
+    "hours_to_close": 21.74,
     "volume_24h": 6159.12,
-    "score": 0.6592
+    "score": 0.6599
    },
    {
     "label": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026? \u2014 Above 3.5%",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 26.48,
+    "hours_to_close": 26.23,
     "volume_24h": 15249.32,
-    "score": 0.6247
+    "score": 0.6252
    },
    {
     "label": "Will the maximum temperature be 63-64\u00b0 on Dec 9, 2026? \u2014 63\u00b0 to 64\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.99,
-    "volume_24h": 1396.4,
-    "score": 0.6167
+    "hours_to_close": 19.74,
+    "volume_24h": 1415.88,
+    "score": 0.6179
    },
    {
     "label": "Will the rate of core CPI inflation be above 2.7% for the year ending in November 2026? \u2014 Above 2.7%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 26.41,
+    "hours_to_close": 26.16,
     "volume_24h": 3065.29,
-    "score": 0.6163
+    "score": 0.6168
    },
    {
     "label": "Will the maximum temperature be 49-50\u00b0 on Dec 9, 2026? \u2014 49\u00b0 to 50\u00b0",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 19.99,
-    "volume_24h": 2155.62,
-    "score": 0.6108
+    "hours_to_close": 19.74,
+    "volume_24h": 2366.87,
+    "score": 0.6147
+   },
+   {
+    "label": "Will the maximum temperature be >69\u00b0 on Dec 9, 2026? \u2014 70\u00b0 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 19.74,
+    "volume_24h": 1061.29,
+    "score": 0.6085
    },
    {
     "label": "Will the maximum temperature be <57\u00b0 on Dec 9, 2026? \u2014 56\u00b0 or below",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.99,
+    "hours_to_close": 19.74,
     "volume_24h": 1055.75,
-    "score": 0.6076
+    "score": 0.6084
    },
    {
-    "label": "Will the maximum temperature be <61\u00b0 on Dec 9, 2026? \u2014 60\u00b0 or below",
+    "label": "Will the maximum temperature be 71-72\u00b0 on Dec 9, 2026? \u2014 71\u00b0 to 72\u00b0",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.99,
-    "volume_24h": 712.09,
-    "score": 0.579
-   },
-   {
-    "label": "Will the maximum temperature be 52-53\u00b0 on Dec 9, 2026? \u2014 52\u00b0 to 53\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.99,
-    "volume_24h": 679.84,
-    "score": 0.5775
+    "price": 0.93,
+    "hours_to_close": 19.74,
+    "volume_24h": 1058.19,
+    "score": 0.5884
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 7
+   "tracked only (below bet price floor)": 8
   },
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 43
  },

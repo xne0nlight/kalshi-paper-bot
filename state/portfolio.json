@@ -73,7 +73,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.99,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -107,7 +107,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.91,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -179,7 +179,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -219,7 +219,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796893200.0,
    "score": 0.5205,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -304,7 +304,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796921940.0,
    "score": 0.4718,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -338,7 +338,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.88,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -372,7 +372,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {}
   }
  ],
@@ -30459,92 +30459,96 @@
    1796845525,
    76.792,
    78.302
+  ],
+  [
+   1796846427,
+   76.792,
+   78.652
   ]
  ],
  "last_run": {
-  "ts": 1796845525,
+  "ts": 1796846427,
   "error": null,
-  "markets_scanned": 932,
-  "candidates": 14,
+  "markets_scanned": 988,
+  "candidates": 16,
   "rejections": {
-   "too little volume": 840,
-   "no favorite in 80-95c band": 69,
-   "spread too wide": 8,
-   "favorite is slipping fast": 1
+   "too little volume": 888,
+   "no favorite in 80-95c band": 77,
+   "spread too wide": 7
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will it rain in Miami on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 33.24,
-    "volume_24h": 2267.0,
-    "score": 0.5552
-   },
-   {
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 3786.46,
-    "score": 0.5519
+    "score": 0.6022
+   },
+   {
+    "label": "Will it rain in Miami on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 32.99,
+    "volume_24h": 2377.0,
+    "score": 0.5571
    },
    {
     "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 3284.28,
-    "score": 0.5473
+    "score": 0.5476
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 2139.87,
-    "score": 0.5333
+    "score": 0.5337
    },
    {
     "label": "Will it rain in Tampa on Dec 10, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 543.75,
-    "score": 0.5287
+    "score": 0.5291
+   },
+   {
+    "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 33.99,
+    "volume_24h": 834.84,
+    "score": 0.5117
    },
    {
     "label": "Will it rain in Columbus on Dec 10, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 33.24,
-    "volume_24h": 2246.04,
-    "score": 0.5049
+    "hours_to_close": 32.99,
+    "volume_24h": 2248.36,
+    "score": 0.5053
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 10, 2026? \u2014 Above $83.49",
+    "label": "Will it rain in Cleveland on Dec 10, 2026?",
     "side": "no",
-    "price": 0.84,
-    "hours_to_close": 23.74,
-    "volume_24h": 508.43,
-    "score": 0.4636
-   },
-   {
-    "label": "Will the maximum temperature be 44-45\u00b0 on Dec 10, 2026? \u2014 44\u00b0 to 45\u00b0",
-    "side": "no",
-    "price": 0.86,
-    "hours_to_close": 34.24,
-    "volume_24h": 241.0,
-    "score": 0.441
+    "price": 0.93,
+    "hours_to_close": 32.99,
+    "volume_24h": 508.33,
+    "score": 0.4869
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 2
   },
-  "watch_added": 2,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

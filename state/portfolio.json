@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.77,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -56,7 +56,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.9,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -107,7 +107,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.65,
+   "mark_price": 0.58,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -248,7 +248,7 @@
    "opened_ts": 1796781628,
    "close_ts": 1796844600.0,
    "score": 0.6265,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -282,7 +282,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.91,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -316,7 +316,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965200.0,
    "score": 0.5777,
-   "mark_price": 0.87,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -30375,17 +30375,22 @@
    1796837432,
    76.792,
    76.472
+  ],
+  [
+   1796838327,
+   76.792,
+   76.382
   ]
  ],
  "last_run": {
-  "ts": 1796837432,
+  "ts": 1796838327,
   "error": null,
   "markets_scanned": 698,
-  "candidates": 8,
+  "candidates": 10,
   "rejections": {
-   "too little volume": 652,
+   "too little volume": 651,
    "no favorite in 80-95c band": 31,
-   "spread too wide": 7
+   "spread too wide": 6
   },
   "opened": [],
   "settled": [],
@@ -30395,69 +30400,69 @@
     "label": "Open source share of spend above 27.3% \u2014 Above 27.3%",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.47,
+    "hours_to_close": 35.23,
     "volume_24h": 1176.58,
-    "score": 0.531
-   },
-   {
-    "label": "Will it rain in New York City on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 35.49,
-    "volume_24h": 2042.0,
-    "score": 0.5289
+    "score": 0.5313
    },
    {
     "label": "Will it rain in Miami on Dec 10, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.49,
-    "volume_24h": 1372.44,
-    "score": 0.5259
+    "hours_to_close": 35.24,
+    "volume_24h": 1399.44,
+    "score": 0.5269
+   },
+   {
+    "label": "Will it rain in New York City on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 35.24,
+    "volume_24h": 2052.0,
+    "score": 0.5193
    },
    {
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 2657.52,
-    "score": 0.5075
+    "score": 0.5078
    },
    {
     "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 3283.28,
-    "score": 0.4743
+    "score": 0.4747
    },
    {
     "label": "Will it rain in Lexington on Dec 10, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 345.78,
-    "score": 0.4711
+    "score": 0.4714
+   },
+   {
+    "label": "Will it rain in Cleveland on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 35.24,
+    "volume_24h": 436.67,
+    "score": 0.469
    },
    {
     "label": "Will it rain in Columbus on Dec 10, 2026?",
     "side": "no",
     "price": 0.82,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 1542.84,
-    "score": 0.4598
-   },
-   {
-    "label": "Open source share of spend above 23.2% \u2014 Above 23.2%",
-    "side": "no",
-    "price": 0.84,
-    "hours_to_close": 35.47,
-    "volume_24h": 923.0,
-    "score": 0.4131
+    "score": 0.4601
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -201,7 +201,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.8,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -263,7 +263,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -280,7 +280,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.88,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -314,7 +314,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -405,7 +405,7 @@
    "opened_ts": 1796781628,
    "close_ts": 1796844600.0,
    "score": 0.6265,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   }
  ],
@@ -30126,89 +30126,94 @@
    1796816725,
    79.422,
    78.172
+  ],
+  [
+   1796817638,
+   79.422,
+   77.952
   ]
  ],
  "last_run": {
-  "ts": 1796816725,
+  "ts": 1796817638,
   "error": null,
-  "markets_scanned": 1477,
-  "candidates": 38,
+  "markets_scanned": 1284,
+  "candidates": 14,
   "rejections": {
-   "too little volume": 1305,
-   "no favorite in 80-95c band": 123,
-   "spread too wide": 11
+   "too little volume": 1214,
+   "no favorite in 80-95c band": 53,
+   "spread too wide": 3
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 9, 2026? \u2014 72\u00b0 to 73\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 21.24,
-    "volume_24h": 6243.0,
-    "score": 0.6617
-   },
-   {
     "label": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026? \u2014 Above 3.5%",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 25.73,
+    "hours_to_close": 25.47,
     "volume_24h": 15249.32,
-    "score": 0.6262
-   },
-   {
-    "label": "Will the maximum temperature be 63-64\u00b0 on Dec 9, 2026? \u2014 63\u00b0 to 64\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 1691.49,
-    "score": 0.6253
+    "score": 0.6267
    },
    {
     "label": "Will the rate of core CPI inflation be above 2.7% for the year ending in November 2026? \u2014 Above 2.7%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.66,
+    "hours_to_close": 25.41,
     "volume_24h": 3065.29,
-    "score": 0.6178
+    "score": 0.6184
    },
    {
-    "label": "Will the maximum temperature be >69\u00b0 on Dec 9, 2026? \u2014 70\u00b0 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 1061.29,
-    "score": 0.6102
-   },
-   {
-    "label": "Will the maximum temperature be <57\u00b0 on Dec 9, 2026? \u2014 56\u00b0 or below",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 1055.75,
-    "score": 0.61
-   },
-   {
-    "label": "Will the maximum temperature be >77\u00b0 on Dec 9, 2026? \u2014 78\u00b0 or above",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 21.24,
-    "volume_24h": 7111.29,
-    "score": 0.586
-   },
-   {
-    "label": "Will the maximum temperature be <61\u00b0 on Dec 9, 2026? \u2014 60\u00b0 or below",
-    "side": "no",
+    "label": "Will CPI rise more than -0.3% in November 2026? \u2014 Above -0.3%",
+    "side": "yes",
     "price": 0.94,
-    "hours_to_close": 21.24,
-    "volume_24h": 727.09,
-    "score": 0.5817
+    "hours_to_close": 25.47,
+    "volume_24h": 4168.08,
+    "score": 0.5782
+   },
+   {
+    "label": "CPI year-over-year in Nov 2026? \u2014 Exactly 3.5%",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 25.47,
+    "volume_24h": 2001.9,
+    "score": 0.5443
+   },
+   {
+    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 9, 2026 be above 64.2%? \u2014 Above 64.2%",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 26.99,
+    "volume_24h": 332.0,
+    "score": 0.5328
+   },
+   {
+    "label": "Will Kevin Warsh say Trump at his Dec 2026 press conference?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 26.99,
+    "volume_24h": 756.95,
+    "score": 0.5296
+   },
+   {
+    "label": "Will CPI Core rise more than 0.1% in November? \u2014 Above 0.1%",
+    "side": "yes",
+    "price": 0.83,
+    "hours_to_close": 25.41,
+    "volume_24h": 5059.94,
+    "score": 0.5247
+   },
+   {
+    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 28.97,
+    "volume_24h": 1559.82,
+    "score": 0.5095
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 5
+   "tracked only (below bet price floor)": 3
   },
   "watch_added": 0,
   "watch_graded": 0,

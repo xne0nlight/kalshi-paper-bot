@@ -201,7 +201,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.79,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -263,7 +263,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.84,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -331,7 +331,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.81,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -30106,91 +30106,96 @@
    1796813131,
    79.422,
    77.682
+  ],
+  [
+   1796814030,
+   79.422,
+   77.802
   ]
  ],
  "last_run": {
-  "ts": 1796813131,
+  "ts": 1796814030,
   "error": null,
-  "markets_scanned": 1597,
-  "candidates": 46,
+  "markets_scanned": 1477,
+  "candidates": 40,
   "rejections": {
-   "too little volume": 1372,
-   "no favorite in 80-95c band": 165,
-   "spread too wide": 14
+   "too little volume": 1308,
+   "no favorite in 80-95c band": 122,
+   "spread too wide": 7
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will it rain in Minneapolis on Dec 9, 2026?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.24,
-    "volume_24h": 16243.43,
-    "score": 0.6732
-   },
-   {
-    "label": "Will the maximum temperature be 48-49\u00b0 on Dec 9, 2026? \u2014 48\u00b0 to 49\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 6126.29,
-    "score": 0.6672
-   },
-   {
     "label": "Will the maximum temperature be 72-73\u00b0 on Dec 9, 2026? \u2014 72\u00b0 to 73\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 22.24,
-    "volume_24h": 5926.1,
-    "score": 0.6573
+    "hours_to_close": 21.99,
+    "volume_24h": 6159.12,
+    "score": 0.6592
    },
    {
     "label": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026? \u2014 Above 3.5%",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 26.72,
+    "hours_to_close": 26.48,
     "volume_24h": 15249.32,
-    "score": 0.6242
+    "score": 0.6247
    },
    {
     "label": "Will the maximum temperature be 63-64\u00b0 on Dec 9, 2026? \u2014 63\u00b0 to 64\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.24,
+    "hours_to_close": 19.99,
     "volume_24h": 1396.4,
-    "score": 0.6159
+    "score": 0.6167
    },
    {
     "label": "Will the rate of core CPI inflation be above 2.7% for the year ending in November 2026? \u2014 Above 2.7%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 26.66,
+    "hours_to_close": 26.41,
     "volume_24h": 3065.29,
-    "score": 0.6158
+    "score": 0.6163
    },
    {
     "label": "Will the maximum temperature be 49-50\u00b0 on Dec 9, 2026? \u2014 49\u00b0 to 50\u00b0",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 20.24,
+    "hours_to_close": 19.99,
     "volume_24h": 2155.62,
-    "score": 0.6101
+    "score": 0.6108
    },
    {
     "label": "Will the maximum temperature be <57\u00b0 on Dec 9, 2026? \u2014 56\u00b0 or below",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.24,
+    "hours_to_close": 19.99,
     "volume_24h": 1055.75,
-    "score": 0.6068
+    "score": 0.6076
+   },
+   {
+    "label": "Will the maximum temperature be <61\u00b0 on Dec 9, 2026? \u2014 60\u00b0 or below",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 21.99,
+    "volume_24h": 712.09,
+    "score": 0.579
+   },
+   {
+    "label": "Will the maximum temperature be 52-53\u00b0 on Dec 9, 2026? \u2014 52\u00b0 to 53\u00b0",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 21.99,
+    "volume_24h": 679.84,
+    "score": 0.5775
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 8
+   "tracked only (below bet price floor)": 7
   },
-  "watch_added": 4,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 43
  },

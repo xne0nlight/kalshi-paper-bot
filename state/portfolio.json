@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.202,
- "fees_paid": 12.99,
+ "cash": 7.902,
+ "fees_paid": 13.04,
  "peak_equity": 109.65,
  "day": "2026-12-09",
  "day_start_equity": 78.912,
- "next_id": 510,
+ "next_id": 512,
  "open_positions": [
   {
    "id": 491,
@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.76,
+   "mark_price": 0.71,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -90,7 +90,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.77,
+   "mark_price": 0.75,
    "shadow": {
     "10": {
      "ts": 1796848226,
@@ -113,7 +113,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -168,7 +168,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -185,7 +185,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.93,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -280,23 +280,6 @@
    "shadow": {}
   },
   {
-   "id": 504,
-   "ticker": "KXFEDMENTION-26DEC-TRUM",
-   "event_ticker": "KXFEDMENTION-26DEC",
-   "series": "KXFEDMENTION",
-   "label": "Will Kevin Warsh say Trump at his Dec 2026 press conference?",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.9,
-   "fee": 0.04,
-   "cost": 4.54,
-   "opened_ts": 1796822126,
-   "close_ts": 1796914800.0,
-   "score": 0.5321,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 505,
    "ticker": "KX30YMORTW-26DEC10-T7.18",
    "event_ticker": "KX30YMORTW-26DEC10",
@@ -310,7 +293,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796921940.0,
    "score": 0.4718,
-   "mark_price": 0.98,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -378,7 +361,41 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
+   "shadow": {}
+  },
+  {
+   "id": 510,
+   "ticker": "KXHIGHCHI-26DEC10-B44.5",
+   "event_ticker": "KXHIGHCHI-26DEC10",
+   "series": "KXHIGHCHI",
+   "label": "Will the maximum temperature be 44-45\u00b0 on Dec 10, 2026? \u2014 44\u00b0 to 45\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.88,
+   "fee": 0.04,
+   "cost": 4.44,
+   "opened_ts": 1796849126,
+   "close_ts": 1796972400.0,
+   "score": 0.4777,
+   "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 511,
+   "ticker": "KXGOOGVREQ-10DEC26-T7P9",
+   "event_ticker": "KXGOOGVREQ-10DEC26",
+   "series": "KXGOOGVREQ",
+   "label": "Google Vercel share of AI Gateway requests across the top labs above 7.9% \u2014 Above 7.9%",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.85,
+   "fee": 0.01,
+   "cost": 0.86,
+   "opened_ts": 1796849126,
+   "close_ts": 1796965140.0,
+   "score": 0.4505,
+   "mark_price": 0.83,
    "shadow": {}
   }
  ],
@@ -13342,6 +13359,27 @@
    "pnl": 0.23,
    "result": "NO",
    "closed_ts": 1796830227,
+   "won": true
+  },
+  {
+   "id": 504,
+   "ticker": "KXFEDMENTION-26DEC-TRUM",
+   "event_ticker": "KXFEDMENTION-26DEC",
+   "series": "KXFEDMENTION",
+   "label": "Will Kevin Warsh say Trump at his Dec 2026 press conference?",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.9,
+   "fee": 0.04,
+   "cost": 4.54,
+   "opened_ts": 1796822126,
+   "close_ts": 1796914800.0,
+   "score": 0.5321,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.46,
+   "result": "NO",
+   "closed_ts": 1796849126,
    "won": true
   }
  ],
@@ -30480,92 +30518,101 @@
    1796848226,
    76.792,
    78.712
+  ],
+  [
+   1796849126,
+   77.252,
+   78.372
   ]
  ],
  "last_run": {
-  "ts": 1796848226,
+  "ts": 1796849126,
   "error": null,
   "markets_scanned": 1063,
-  "candidates": 19,
+  "candidates": 28,
   "rejections": {
-   "too little volume": 946,
-   "no favorite in 80-95c band": 88,
-   "spread too wide": 10
+   "too little volume": 933,
+   "no favorite in 80-95c band": 93,
+   "spread too wide": 9
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   510,
+   511
+  ],
+  "settled": [
+   504
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 3866.46,
-    "score": 0.6236
+    "score": 0.624
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 10, 2026? \u2014 Above $79.49",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 22.99,
-    "volume_24h": 1282.74,
-    "score": 0.5856
+    "price": 0.94,
+    "hours_to_close": 22.74,
+    "volume_24h": 1568.95,
+    "score": 0.6028
    },
    {
-    "label": "Will it rain in Newark on Dec 10, 2026?",
+    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 10, 2026? \u2014 Above $83.99",
     "side": "no",
-    "price": 0.88,
-    "hours_to_close": 32.49,
-    "volume_24h": 3284.28,
-    "score": 0.5483
+    "price": 0.9,
+    "hours_to_close": 22.74,
+    "volume_24h": 1461.56,
+    "score": 0.5604
    },
    {
     "label": "Will it rain in Miami on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 32.49,
-    "volume_24h": 3017.72,
-    "score": 0.5455
+    "hours_to_close": 32.24,
+    "volume_24h": 3169.72,
+    "score": 0.5475
    },
    {
-    "label": "Will the gold close price be above 3880 USD/t.oz on December 10, 2026 at 5:00 PM EST? \u2014 Above $3880",
+    "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 25.49,
-    "volume_24h": 250.0,
-    "score": 0.5367
+    "price": 0.87,
+    "hours_to_close": 32.24,
+    "volume_24h": 3327.28,
+    "score": 0.5391
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 32.49,
-    "volume_24h": 2139.87,
-    "score": 0.5343
+    "hours_to_close": 32.24,
+    "volume_24h": 2191.87,
+    "score": 0.5355
    },
    {
     "label": "Will it rain in Tampa on Dec 10, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 574.44,
-    "score": 0.5316
+    "score": 0.5319
    },
    {
-    "label": "Will the gold close price be above 3870 USD/t.oz on December 10, 2026 at 5:00 PM EST? \u2014 Above $3870",
+    "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 25.49,
-    "volume_24h": 250.0,
-    "score": 0.5267
+    "price": 0.9,
+    "hours_to_close": 33.24,
+    "volume_24h": 834.84,
+    "score": 0.5227
    }
   ],
   "skipped": {
-   "related-market cap (Oil prices)": 2,
-   "tracked only (below bet price floor)": 1
+   "related-market cap (Oil prices)": 5
   },
-  "watch_added": 1,
+  "watch_added": 10,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.73,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -56,7 +56,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.92,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -107,12 +107,17 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.72,
+   "mark_price": 0.67,
    "shadow": {
     "10": {
      "ts": 1796834724,
      "bid": 0.75,
      "proceeds": 3.68
+    },
+    "15": {
+     "ts": 1796836525,
+     "bid": 0.67,
+     "proceeds": 3.27
     }
    }
   },
@@ -147,7 +152,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -272,7 +277,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -306,7 +311,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965200.0,
    "score": 0.5777,
-   "mark_price": 0.93,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -30355,92 +30360,94 @@
    1796835627,
    76.792,
    76.672
+  ],
+  [
+   1796836525,
+   76.792,
+   76.482
   ]
  ],
  "last_run": {
-  "ts": 1796835627,
+  "ts": 1796836525,
   "error": null,
   "markets_scanned": 698,
   "candidates": 8,
   "rejections": {
-   "too little volume": 653,
-   "no favorite in 80-95c band": 32,
-   "spread too wide": 5
+   "too little volume": 652,
+   "no favorite in 80-95c band": 31,
+   "spread too wide": 7
   },
-  "opened": [
-   506,
-   507
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
-    "side": "yes",
+    "label": "Open source share of spend above 27.3% \u2014 Above 27.3%",
+    "side": "no",
     "price": 0.95,
-    "hours_to_close": 23.98,
-    "volume_24h": 1581.43,
-    "score": 0.61
+    "hours_to_close": 35.73,
+    "volume_24h": 1176.58,
+    "score": 0.5307
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 35.99,
-    "volume_24h": 1474.0,
-    "score": 0.5777
-   },
-   {
-    "label": "Will it rain in Newark on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 35.99,
-    "volume_24h": 3283.28,
-    "score": 0.5337
-   },
-   {
-    "label": "Open source share of spend above 27.3% \u2014 Above 27.3%",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 35.98,
-    "volume_24h": 1176.58,
-    "score": 0.5304
+    "price": 0.88,
+    "hours_to_close": 35.74,
+    "volume_24h": 2012.0,
+    "score": 0.5281
    },
    {
     "label": "Will it rain in Miami on Dec 10, 2026?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 1372.44,
-    "score": 0.5253
+    "score": 0.5256
+   },
+   {
+    "label": "Will it rain in Detroit on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.74,
+    "volume_24h": 2657.52,
+    "score": 0.5072
+   },
+   {
+    "label": "Will it rain in Newark on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 35.74,
+    "volume_24h": 3283.28,
+    "score": 0.474
    },
    {
     "label": "Will it rain in Lexington on Dec 10, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 345.78,
-    "score": 0.4705
+    "score": 0.4708
    },
    {
     "label": "Will it rain in Columbus on Dec 10, 2026?",
     "side": "no",
     "price": 0.82,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 1542.84,
-    "score": 0.4592
+    "score": 0.4595
    },
    {
     "label": "Open source share of spend above 23.2% \u2014 Above 23.2%",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 35.98,
+    "hours_to_close": 35.73,
     "volume_24h": 923.0,
-    "score": 0.4125
+    "score": 0.4128
    }
   ],
   "skipped": {},
-  "watch_added": 7,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

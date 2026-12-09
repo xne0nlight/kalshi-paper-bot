@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 7.962,
- "fees_paid": 12.79,
+ "cash": 8.242,
+ "fees_paid": 12.81,
  "peak_equity": 109.65,
  "day": "2026-12-09",
  "day_start_equity": 78.912,
- "next_id": 501,
+ "next_id": 502,
  "open_positions": [
   {
    "id": 480,
@@ -148,23 +148,6 @@
    "shadow": {}
   },
   {
-   "id": 487,
-   "ticker": "KXCBDECISIONNZ-26DEC08-H25",
-   "event_ticker": "KXCBDECISIONNZ-26DEC08",
-   "series": "KXCBDECISIONNZ",
-   "label": "Will the Reserve Bank of New Zealand hike 1-25bps at the December Monetary Policy Review meeting? \u2014 Hike 1-25bps",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1796681725,
-   "close_ts": 1796781540.0,
-   "score": 0.5313,
-   "mark_price": 0.95,
-   "shadow": {}
-  },
-  {
    "id": 488,
    "ticker": "KXWTI-26DEC0814-T83.49",
    "event_ticker": "KXWTI-26DEC0814",
@@ -246,7 +229,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -280,7 +263,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -297,7 +280,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -406,6 +389,23 @@
    "close_ts": 1796893200.0,
    "score": 0.5205,
    "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 501,
+   "ticker": "KXHIGHNY-26DEC09-B48.5",
+   "event_ticker": "KXHIGHNY-26DEC09",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 48-49\u00b0 on Dec 9, 2026? \u2014 48\u00b0 to 49\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796778924,
+   "close_ts": 1796882400.0,
+   "score": 0.6049,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -13110,6 +13110,27 @@
    "pnl": 0.23,
    "result": "YES",
    "closed_ts": 1796768124,
+   "won": true
+  },
+  {
+   "id": 487,
+   "ticker": "KXCBDECISIONNZ-26DEC08-H25",
+   "event_ticker": "KXCBDECISIONNZ-26DEC08",
+   "series": "KXCBDECISIONNZ",
+   "label": "Will the Reserve Bank of New Zealand hike 1-25bps at the December Monetary Policy Review meeting? \u2014 Hike 1-25bps",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796681725,
+   "close_ts": 1796781540.0,
+   "score": 0.5313,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "YES",
+   "closed_ts": 1796778924,
    "won": true
   }
  ],
@@ -29858,95 +29879,103 @@
    1796778028,
    78.912,
    76.772
+  ],
+  [
+   1796778924,
+   79.142,
+   76.832
   ]
  ],
  "last_run": {
-  "ts": 1796778028,
+  "ts": 1796778924,
   "error": null,
-  "markets_scanned": 4646,
-  "candidates": 54,
+  "markets_scanned": 4661,
+  "candidates": 55,
   "rejections": {
-   "too little volume": 4374,
-   "no favorite in 80-95c band": 208,
-   "spread too wide": 7,
-   "nothing for sale at the ask": 2,
+   "too little volume": 4382,
+   "no favorite in 80-95c band": 213,
+   "spread too wide": 10,
    "favorite is slipping fast": 1
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   501
+  ],
+  "settled": [
+   487
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $50,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 20.99,
-    "volume_24h": 7166.07,
-    "score": 0.637
+    "hours_to_close": 20.74,
+    "volume_24h": 7270.52,
+    "score": 0.6381
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $50,250 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 20.99,
+    "hours_to_close": 20.74,
     "volume_24h": 3106.51,
-    "score": 0.6297
+    "score": 0.6305
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $44,250 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 20.99,
-    "volume_24h": 2761.97,
-    "score": 0.6259
+    "hours_to_close": 20.74,
+    "volume_24h": 2815.97,
+    "score": 0.6273
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $44,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 20.99,
+    "hours_to_close": 20.74,
     "volume_24h": 2836.82,
-    "score": 0.6168
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 18.49,
-    "volume_24h": 1969.69,
-    "score": 0.6128
+    "score": 0.6175
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $45,000 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 20.99,
-    "volume_24h": 6248.27,
-    "score": 0.6125
-   },
-   {
-    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 9, 2026? \u2014 72\u00b0 to 73\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 31.99,
-    "volume_24h": 2869.05,
-    "score": 0.6046
+    "hours_to_close": 20.74,
+    "volume_24h": 6273.93,
+    "score": 0.6133
    },
    {
     "label": "Will the maximum temperature be 48-49\u00b0 on Dec 9, 2026? \u2014 48\u00b0 to 49\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.99,
-    "volume_24h": 2407.45,
-    "score": 0.6036
+    "hours_to_close": 28.74,
+    "volume_24h": 2471.45,
+    "score": 0.6049
+   },
+   {
+    "label": "Bitcoin price range on Dec 9, 2026? \u2014 $46,750 to 46,999.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 20.74,
+    "volume_24h": 1031.93,
+    "score": 0.6046
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 18.24,
+    "volume_24h": 1969.69,
+    "score": 0.6037
    }
   ],
   "skipped": {
-   "related-market cap (Oil prices)": 4,
    "related-market cap (Crypto)": 5,
-   "tracked only (below bet price floor)": 7
+   "related-market cap (Oil prices)": 4,
+   "tracked only (below bet price floor)": 4
   },
-  "watch_added": 3,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

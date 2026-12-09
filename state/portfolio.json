@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.65,
+   "mark_price": 0.67,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -56,7 +56,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -90,7 +90,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -107,8 +107,14 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.77,
-   "shadow": {}
+   "mark_price": 0.75,
+   "shadow": {
+    "10": {
+     "ts": 1796834724,
+     "bid": 0.75,
+     "proceeds": 3.68
+    }
+   }
   },
   {
    "id": 496,
@@ -232,7 +238,7 @@
    "opened_ts": 1796781628,
    "close_ts": 1796844600.0,
    "score": 0.6265,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -266,7 +272,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -283,7 +289,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796921940.0,
    "score": 0.4718,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -30305,16 +30311,21 @@
    1796833827,
    76.792,
    76.632
+  ],
+  [
+   1796834724,
+   76.792,
+   76.562
   ]
  ],
  "last_run": {
-  "ts": 1796833827,
+  "ts": 1796834724,
   "error": null,
   "markets_scanned": 597,
   "candidates": 1,
   "rejections": {
-   "too little volume": 581,
-   "no favorite in 80-95c band": 13,
+   "too little volume": 582,
+   "no favorite in 80-95c band": 12,
    "spread too wide": 2
   },
   "opened": [],
@@ -30324,10 +30335,10 @@
    {
     "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 24.48,
+    "price": 0.95,
+    "hours_to_close": 24.23,
     "volume_24h": 1581.43,
-    "score": 0.5989
+    "score": 0.6094
    }
   ],
   "skipped": {},

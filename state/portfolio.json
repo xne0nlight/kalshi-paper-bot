@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.69,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -178,7 +178,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.92,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -337,7 +337,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -30543,17 +30543,22 @@
    1796850928,
    77.252,
    79.042
+  ],
+  [
+   1796851837,
+   77.252,
+   79.502
   ]
  ],
  "last_run": {
-  "ts": 1796850928,
+  "ts": 1796851837,
   "error": null,
   "markets_scanned": 4147,
-  "candidates": 32,
+  "candidates": 33,
   "rejections": {
-   "too little volume": 4008,
-   "no favorite in 80-95c band": 100,
-   "spread too wide": 7
+   "too little volume": 3999,
+   "no favorite in 80-95c band": 107,
+   "spread too wide": 8
   },
   "opened": [],
   "settled": [],
@@ -30563,69 +30568,69 @@
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.74,
+    "hours_to_close": 31.49,
     "volume_24h": 4101.38,
-    "score": 0.6166
+    "score": 0.617
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $47,000 or above",
+    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 10, 2026? \u2014 Above $84.49",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 21.99,
+    "volume_24h": 667.86,
+    "score": 0.5569
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 10, 2026?",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 24.74,
-    "volume_24h": 249.9,
-    "score": 0.5483
+    "price": 0.93,
+    "hours_to_close": 31.49,
+    "volume_24h": 630.19,
+    "score": 0.546
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 31.74,
+    "hours_to_close": 31.49,
     "volume_24h": 2443.97,
-    "score": 0.5398
-   },
-   {
-    "label": "Will it rain in Newark on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 31.74,
-    "volume_24h": 3327.28,
-    "score": 0.5398
+    "score": 0.5401
    },
    {
     "label": "Will it rain in Miami on Dec 10, 2026?",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 31.74,
-    "volume_24h": 3191.72,
-    "score": 0.5385
+    "hours_to_close": 31.49,
+    "volume_24h": 3200.72,
+    "score": 0.5389
    },
    {
-    "label": "Will it rain in Tampa on Dec 10, 2026?",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 31.74,
-    "volume_24h": 630.19,
-    "score": 0.5357
+    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 10, 2026? \u2014 Above $83.99",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 21.99,
+    "volume_24h": 1594.97,
+    "score": 0.5353
    },
    {
     "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 32.74,
+    "hours_to_close": 32.49,
     "volume_24h": 834.84,
-    "score": 0.5334
+    "score": 0.5337
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 10, 2026? \u2014 Above $79.99",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 22.24,
-    "volume_24h": 344.7,
-    "score": 0.5148
+    "label": "Will it rain in Newark on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 31.49,
+    "volume_24h": 3369.28,
+    "score": 0.5306
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 42
  },

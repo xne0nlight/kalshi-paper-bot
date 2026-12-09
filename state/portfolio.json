@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.83,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -107,7 +107,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.89,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -162,7 +162,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -179,7 +179,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -202,7 +202,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796853600.0,
    "score": 0.5691,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -287,7 +287,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.9,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -304,7 +304,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796921940.0,
    "score": 0.4718,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -338,7 +338,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -30449,15 +30449,20 @@
    1796843726,
    76.792,
    78.252
+  ],
+  [
+   1796844627,
+   76.792,
+   78.242
   ]
  ],
  "last_run": {
-  "ts": 1796843726,
+  "ts": 1796844627,
   "error": null,
-  "markets_scanned": 930,
-  "candidates": 12,
+  "markets_scanned": 932,
+  "candidates": 13,
   "rejections": {
-   "too little volume": 844,
+   "too little volume": 845,
    "no favorite in 80-95c band": 63,
    "spread too wide": 11
   },
@@ -30468,73 +30473,73 @@
    {
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 33.74,
+    "price": 0.93,
+    "hours_to_close": 33.49,
     "volume_24h": 3690.46,
-    "score": 0.5904
+    "score": 0.5507
    },
    {
     "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.74,
+    "hours_to_close": 33.49,
     "volume_24h": 3284.28,
-    "score": 0.5466
+    "score": 0.5469
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.74,
+    "hours_to_close": 33.49,
     "volume_24h": 2139.87,
-    "score": 0.5326
+    "score": 0.533
    },
    {
     "label": "Will it rain in Tampa on Dec 10, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 33.74,
+    "hours_to_close": 33.49,
     "volume_24h": 543.75,
-    "score": 0.5281
+    "score": 0.5284
+   },
+   {
+    "label": "Will it rain in Miami on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 33.49,
+    "volume_24h": 1979.0,
+    "score": 0.5204
    },
    {
     "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 34.74,
+    "hours_to_close": 34.49,
     "volume_24h": 672.84,
-    "score": 0.5137
+    "score": 0.514
    },
    {
     "label": "Will it rain in Columbus on Dec 10, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 33.74,
-    "volume_24h": 1547.84,
-    "score": 0.4921
-   },
-   {
-    "label": "Will it rain in Miami on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 33.74,
-    "volume_24h": 1903.0,
-    "score": 0.4788
+    "hours_to_close": 33.49,
+    "volume_24h": 2056.04,
+    "score": 0.5017
    },
    {
     "label": "Will it rain in Lexington on Dec 10, 2026?",
     "side": "yes",
     "price": 0.86,
-    "hours_to_close": 33.74,
+    "hours_to_close": 33.49,
     "volume_24h": 346.8,
-    "score": 0.4534
+    "score": 0.4538
    }
   ],
   "skipped": {
    "tracked only (below bet price floor)": 1
   },
   "watch_added": 1,
-  "watch_graded": 2,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

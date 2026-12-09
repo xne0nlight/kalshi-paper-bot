@@ -11674,6 +11674,11 @@
     1796801425,
     99.5945,
     99.5945
+   ],
+   [
+    1796802330,
+    99.5945,
+    99.5945
    ]
   ]
  },
@@ -23350,6 +23355,11 @@
     1796801425,
     99.07,
     99.07
+   ],
+   [
+    1796802330,
+    99.07,
+    99.07
    ]
   ]
  },
@@ -23535,18 +23545,6 @@
  "next_id": 4,
  "scorecard": {
   "pending": {
-   "KXNBAGAME-26DEC08SASMEM-SAS": {
-    "q": 0.7728,
-    "mkt": 0.775,
-    "league": "NBA",
-    "start_ts": 1796784000.0
-   },
-   "KXNBAGAME-26DEC08SASMEM-MEM": {
-    "q": 0.2272,
-    "mkt": 0.215,
-    "league": "NBA",
-    "start_ts": 1796784000.0
-   },
    "KXNHLGAME-26DEC08SEASJ-SJ": {
     "q": 0.568,
     "mkt": 0.585,
@@ -23573,7 +23571,7 @@
    },
    "KXNHLGAME-26DEC09TORDAL-TOR": {
     "q": 0.3728,
-    "mkt": 0.365,
+    "mkt": 0.36,
     "league": "NHL",
     "start_ts": 1796863200.0
    },
@@ -23585,7 +23583,7 @@
    },
    "KXNHLGAME-26DEC09DETNJ-NJ": {
     "q": 0.6575,
-    "mkt": 0.655,
+    "mkt": 0.665,
     "league": "NHL",
     "start_ts": 1796861400.0
    },
@@ -23598,9 +23596,9 @@
   },
   "totals": {
    "all": {
-    "n": 1066,
-    "books": 219.61402082000043,
-    "kalshi": 218.22492499999902
+    "n": 1068,
+    "books": 219.71726050000044,
+    "kalshi": 218.321774999999
    },
    "NHL": {
     "n": 380,
@@ -23613,9 +23611,9 @@
     "kalshi": 21.307724999999994
    },
    "NBA": {
-    "n": 336,
-    "books": 64.69681822,
-    "kalshi": 63.934475000000056
+    "n": 338,
+    "books": 64.8000579,
+    "kalshi": 64.03132500000005
    },
    "NCAAF": {
     "n": 236,
@@ -23625,7 +23623,7 @@
   }
  },
  "last_run": {
-  "ts": 1796801425,
+  "ts": 1796802330,
   "error": null,
   "errors": [],
   "fills": [],
@@ -23638,13 +23636,13 @@
     "team": "New Jersey",
     "opp": "Detroit",
     "start_ts": 1796861400.0,
-    "bid": 0.65,
-    "ask": 0.66,
-    "mid": 0.655,
+    "bid": 0.66,
+    "ask": 0.67,
+    "mid": 0.665,
     "q": 0.6575,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 2.2,
+    "odds_age_h": 2.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23665,7 +23663,7 @@
     "q": 0.3425,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 2.2,
+    "odds_age_h": 2.5,
     "price": 0.33,
     "edge": 0.0125,
     "ok": true,
@@ -23680,13 +23678,13 @@
     "team": "Toronto",
     "opp": "Dallas",
     "start_ts": 1796863200.0,
-    "bid": 0.36,
+    "bid": 0.35,
     "ask": 0.37,
-    "mid": 0.365,
+    "mid": 0.36,
     "q": 0.3728,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 2.2,
+    "odds_age_h": 2.5,
     "price": 0.36,
     "edge": 0.0128,
     "ok": true,
@@ -23707,7 +23705,7 @@
     "q": 0.6272,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 2.2,
+    "odds_age_h": 2.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23728,7 +23726,7 @@
     "q": 0.3471,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 2.2,
+    "odds_age_h": 2.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23749,7 +23747,7 @@
     "q": 0.6529,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 2.2,
+    "odds_age_h": 2.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23765,8 +23763,14 @@
    "today": 4,
    "has_key": true
   },
-  "health": {},
-  "seconds": 0.7
+  "health": {
+   "espn": {
+    "ok": 2,
+    "fail": 0,
+    "last_error": null
+   }
+  },
+  "seconds": 1.5
  },
  "phase": {
   "name": "Sports v2: 1pt edge, 30-85% legs",

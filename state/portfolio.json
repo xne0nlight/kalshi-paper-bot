@@ -201,7 +201,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.79,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -224,7 +224,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.85,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -241,7 +241,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.84,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -258,7 +258,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "shadow": {}
   },
   {
@@ -275,7 +275,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.84,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -326,7 +326,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.84,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -29946,18 +29946,24 @@
    1796785226,
    79.422,
    75.642
+  ],
+  [
+   1796786124,
+   79.422,
+   75.932
   ]
  ],
  "last_run": {
-  "ts": 1796785226,
+  "ts": 1796786124,
   "error": null,
   "markets_scanned": 5407,
-  "candidates": 72,
+  "candidates": 73,
   "rejections": {
    "too little volume": 5043,
-   "no favorite in 80-95c band": 275,
-   "spread too wide": 16,
-   "nothing for sale at the ask": 1
+   "no favorite in 80-95c band": 276,
+   "spread too wide": 12,
+   "nothing for sale at the ask": 2,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
@@ -29967,73 +29973,73 @@
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $50,000 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 18.99,
-    "volume_24h": 12051.34,
-    "score": 0.684
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $44,000 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 18.99,
-    "volume_24h": 16808.7,
-    "score": 0.674
+    "hours_to_close": 18.74,
+    "volume_24h": 12119.34,
+    "score": 0.6849
    },
    {
     "label": "Will it rain in Indianapolis on Dec 9, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 25.99,
-    "volume_24h": 12753.97,
-    "score": 0.6556
+    "hours_to_close": 25.74,
+    "volume_24h": 12836.97,
+    "score": 0.6562
+   },
+   {
+    "label": "Bitcoin price on Dec 9, 2026? \u2014 $44,250 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 18.74,
+    "volume_24h": 4561.65,
+    "score": 0.6493
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $49,500 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 18.99,
+    "hours_to_close": 18.74,
     "volume_24h": 7661.19,
-    "score": 0.6454
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $44,250 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 18.99,
-    "volume_24h": 4561.39,
-    "score": 0.6385
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $49,750 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 18.99,
-    "volume_24h": 3250.14,
-    "score": 0.6374
+    "score": 0.6462
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $44,500 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 18.99,
-    "volume_24h": 4168.14,
-    "score": 0.6255
+    "hours_to_close": 18.74,
+    "volume_24h": 4842.14,
+    "score": 0.6313
+   },
+   {
+    "label": "Bitcoin price on Dec 9, 2026? \u2014 $49,750 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 18.74,
+    "volume_24h": 3313.84,
+    "score": 0.6289
    },
    {
     "label": "Bitcoin price on Dec 9, 2026? \u2014 $49,250 or above",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 18.99,
+    "hours_to_close": 18.74,
     "volume_24h": 7235.52,
-    "score": 0.6235
+    "score": 0.6243
+   },
+   {
+    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 9, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 29.74,
+    "volume_24h": 3433.7,
+    "score": 0.6239
    }
   ],
   "skipped": {
    "related-market cap (Crypto)": 8,
-   "related-market cap (Oil prices)": 1,
-   "tracked only (below bet price floor)": 13
+   "related-market cap (Oil prices)": 2,
+   "tracked only (below bet price floor)": 11
   },
-  "watch_added": 6,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42
  },

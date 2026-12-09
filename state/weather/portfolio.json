@@ -745,7 +745,7 @@
    "contracts": 1.0,
    "cost": 0.23,
    "opened_ts": 1796796925,
-   "mark_price": 0.25,
+   "mark_price": 0.26,
    "avg_price": 0.23
   },
   {
@@ -783,7 +783,7 @@
    "contracts": 1.0,
    "cost": 0.11,
    "opened_ts": 1796803225,
-   "mark_price": 0.19,
+   "mark_price": 0.37,
    "avg_price": 0.11
   },
   {
@@ -802,7 +802,7 @@
    "contracts": 5.0,
    "cost": 4.3,
    "opened_ts": 1796807726,
-   "mark_price": 0.84,
+   "mark_price": 0.74,
    "avg_price": 0.86
   },
   {
@@ -821,7 +821,7 @@
    "contracts": 1.0,
    "cost": 0.84,
    "opened_ts": 1796807726,
-   "mark_price": 0.79,
+   "mark_price": 0.78,
    "avg_price": 0.84
   },
   {
@@ -24183,6 +24183,11 @@
    1796811324,
    112.2997,
    116.9153
+  ],
+  [
+   1796812225,
+   112.2997,
+   116.5953
   ]
  ],
  "forecast_log": {
@@ -33701,44 +33706,19 @@
   }
  },
  "last_run": {
-  "ts": 1796811324,
+  "ts": 1796812225,
   "error": null,
   "errors": [],
-  "fills": [
-   {
-    "ticker": "KXLOWTDEN-26DEC09-T26",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.86,
-    "strategy": "favorite"
-   }
-  ],
+  "fills": [],
   "settled": [],
-  "cancelled": [
-   {
-    "ticker": "KXLOWTDEN-26DEC09-T26",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTSATX-26DEC09-B43.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTNYC-26DEC09-B39.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXHIGHTDAL-26DEC09-B62.5",
-    "reason": "no longer qualifies"
-   }
-  ],
+  "cancelled": [],
   "placed": [],
   "markets": 0,
   "events": [],
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 12.2
+  "seconds": 20.1
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.8,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -90,7 +90,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.97,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -107,7 +107,7 @@
    "opened_ts": 1796760029,
    "close_ts": 1796889600.0,
    "score": 0.385,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1796834724,
@@ -179,7 +179,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.94,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -287,7 +287,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.88,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -372,7 +372,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.89,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -30454,91 +30454,97 @@
    1796844627,
    76.792,
    78.242
+  ],
+  [
+   1796845525,
+   76.792,
+   78.302
   ]
  ],
  "last_run": {
-  "ts": 1796844627,
+  "ts": 1796845525,
   "error": null,
   "markets_scanned": 932,
-  "candidates": 13,
+  "candidates": 14,
   "rejections": {
-   "too little volume": 845,
-   "no favorite in 80-95c band": 63,
-   "spread too wide": 11
+   "too little volume": 840,
+   "no favorite in 80-95c band": 69,
+   "spread too wide": 8,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Miami on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 33.24,
+    "volume_24h": 2267.0,
+    "score": 0.5552
+   },
+   {
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 33.49,
-    "volume_24h": 3690.46,
-    "score": 0.5507
+    "hours_to_close": 33.24,
+    "volume_24h": 3786.46,
+    "score": 0.5519
    },
    {
     "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.49,
+    "hours_to_close": 33.24,
     "volume_24h": 3284.28,
-    "score": 0.5469
+    "score": 0.5473
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.49,
+    "hours_to_close": 33.24,
     "volume_24h": 2139.87,
-    "score": 0.533
+    "score": 0.5333
    },
    {
     "label": "Will it rain in Tampa on Dec 10, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 33.49,
+    "hours_to_close": 33.24,
     "volume_24h": 543.75,
-    "score": 0.5284
-   },
-   {
-    "label": "Will it rain in Miami on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 33.49,
-    "volume_24h": 1979.0,
-    "score": 0.5204
-   },
-   {
-    "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 34.49,
-    "volume_24h": 672.84,
-    "score": 0.514
+    "score": 0.5287
    },
    {
     "label": "Will it rain in Columbus on Dec 10, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 33.49,
-    "volume_24h": 2056.04,
-    "score": 0.5017
+    "hours_to_close": 33.24,
+    "volume_24h": 2246.04,
+    "score": 0.5049
    },
    {
-    "label": "Will it rain in Lexington on Dec 10, 2026?",
-    "side": "yes",
+    "label": "Will the WTI crude oil settlement price be above 83.49 USD/Bbl on Dec 10, 2026? \u2014 Above $83.49",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 23.74,
+    "volume_24h": 508.43,
+    "score": 0.4636
+   },
+   {
+    "label": "Will the maximum temperature be 44-45\u00b0 on Dec 10, 2026? \u2014 44\u00b0 to 45\u00b0",
+    "side": "no",
     "price": 0.86,
-    "hours_to_close": 33.49,
-    "volume_24h": 346.8,
-    "score": 0.4538
+    "hours_to_close": 34.24,
+    "volume_24h": 241.0,
+    "score": 0.441
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 1
+   "tracked only (below bet price floor)": 2
   },
-  "watch_added": 1,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

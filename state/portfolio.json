@@ -2,41 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 14.492,
+ "cash": 15.492,
  "fees_paid": 12.92,
  "peak_equity": 109.65,
  "day": "2026-12-09",
  "day_start_equity": 78.912,
  "next_id": 506,
  "open_positions": [
-  {
-   "id": 481,
-   "ticker": "KXOPENVREQ-08DEC26-T16P7",
-   "event_ticker": "KXOPENVREQ-08DEC26",
-   "series": "KXOPENVREQ",
-   "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
-   "side": "yes",
-   "contracts": 1,
-   "price": 0.88,
-   "fee": 0.01,
-   "cost": 0.89,
-   "opened_ts": 1796664624,
-   "close_ts": 1796792340.0,
-   "score": 0.5046,
-   "mark_price": 0.98,
-   "shadow": {
-    "10": {
-     "ts": 1796672016,
-     "bid": 0.71,
-     "proceeds": 0.69
-    },
-    "15": {
-     "ts": 1796672016,
-     "bid": 0.71,
-     "proceeds": 0.69
-    }
-   }
-  },
   {
    "id": 490,
    "ticker": "KXOPENSOURCESHARE-26DEC09-T62.5",
@@ -68,7 +40,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.68,
+   "mark_price": 0.62,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -118,7 +90,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.9,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -135,7 +107,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -203,7 +175,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -226,7 +198,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796853600.0,
    "score": 0.5691,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -260,7 +232,7 @@
    "opened_ts": 1796778924,
    "close_ts": 1796882400.0,
    "score": 0.6049,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -294,7 +266,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796909340.0,
    "score": 0.6302,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -311,7 +283,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -13239,6 +13211,38 @@
    "pnl": 0.32,
    "result": "NO",
    "closed_ts": 1796822126,
+   "won": true
+  },
+  {
+   "id": 481,
+   "ticker": "KXOPENVREQ-08DEC26-T16P7",
+   "event_ticker": "KXOPENVREQ-08DEC26",
+   "series": "KXOPENVREQ",
+   "label": "OpenAI Vercel share of AI Gateway requests across the top labs above 16.7% \u2014 Above 16.7%",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.88,
+   "fee": 0.01,
+   "cost": 0.89,
+   "opened_ts": 1796664624,
+   "close_ts": 1796792340.0,
+   "score": 0.5046,
+   "shadow": {
+    "10": {
+     "ts": 1796672016,
+     "bid": 0.71,
+     "proceeds": 0.69
+    },
+    "15": {
+     "ts": 1796672016,
+     "bid": 0.71,
+     "proceeds": 0.69
+    }
+   },
+   "payout": 1.0,
+   "pnl": 0.11,
+   "result": "YES",
+   "closed_ts": 1796829335,
    "won": true
   }
  ],
@@ -30267,82 +30271,81 @@
    1796828434,
    76.452,
    76.372
+  ],
+  [
+   1796829335,
+   76.562,
+   76.482
   ]
  ],
  "last_run": {
-  "ts": 1796828434,
+  "ts": 1796829335,
   "error": null,
-  "markets_scanned": 857,
-  "candidates": 7,
+  "markets_scanned": 866,
+  "candidates": 6,
   "rejections": {
-   "too little volume": 826,
-   "no favorite in 80-95c band": 23,
-   "spread too wide": 1
+   "too little volume": 833,
+   "no favorite in 80-95c band": 25,
+   "spread too wide": 2
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   481
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.97,
-    "volume_24h": 1569.82,
-    "score": 0.5954
+    "hours_to_close": 25.72,
+    "volume_24h": 1570.87,
+    "score": 0.5959
    },
    {
     "label": "Will Kevin Warsh say Trump at his Dec 2026 press conference?",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.99,
+    "price": 0.94,
+    "hours_to_close": 23.74,
     "volume_24h": 1442.13,
-    "score": 0.537
+    "score": 0.5476
    },
    {
     "label": "Will Kevin Warsh say Dissent at his Dec 2026 press conference?",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 23.99,
-    "volume_24h": 601.12,
-    "score": 0.5185
-   },
-   {
-    "label": "Will Kevin Warsh say Risk Management at his Dec 2026 press conference?",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 23.99,
-    "volume_24h": 256.93,
-    "score": 0.5009
-   },
-   {
-    "label": "Will Kevin Warsh say Consumer Confidence at his Dec 2026 press conference?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.99,
-    "volume_24h": 652.89,
-    "score": 0.4612
-   },
-   {
-    "label": "Will Kevin Warsh say Diesel at his Dec 2026 press conference?",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 23.99,
-    "volume_24h": 275.09,
-    "score": 0.4031
+    "hours_to_close": 23.74,
+    "volume_24h": 602.76,
+    "score": 0.5192
    },
    {
     "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.19%? \u2014 Above 7.19%",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 25.97,
+    "hours_to_close": 25.72,
     "volume_24h": 245.81,
-    "score": 0.3951
+    "score": 0.4956
+   },
+   {
+    "label": "Will Kevin Warsh say Consumer Confidence at his Dec 2026 press conference?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.74,
+    "volume_24h": 696.43,
+    "score": 0.4639
+   },
+   {
+    "label": "Will Kevin Warsh say Diesel at his Dec 2026 press conference?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 23.74,
+    "volume_24h": 275.09,
+    "score": 0.4537
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 21,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

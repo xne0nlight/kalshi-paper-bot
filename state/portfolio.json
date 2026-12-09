@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.8,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -56,7 +56,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796886000.0,
    "score": 0.4455,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -90,7 +90,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -162,7 +162,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.86,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -202,7 +202,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796853600.0,
    "score": 0.5691,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -287,7 +287,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -304,7 +304,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796921940.0,
    "score": 0.4718,
-   "mark_price": 0.91,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -321,7 +321,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965200.0,
    "score": 0.5777,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -338,7 +338,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.93,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -355,7 +355,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -30444,17 +30444,22 @@
    1796842836,
    76.792,
    78.012
+  ],
+  [
+   1796843726,
+   76.792,
+   78.252
   ]
  ],
  "last_run": {
-  "ts": 1796842836,
+  "ts": 1796843726,
   "error": null,
   "markets_scanned": 930,
-  "candidates": 13,
+  "candidates": 12,
   "rejections": {
-   "too little volume": 850,
-   "no favorite in 80-95c band": 58,
-   "spread too wide": 9
+   "too little volume": 844,
+   "no favorite in 80-95c band": 63,
+   "spread too wide": 11
   },
   "opened": [],
   "settled": [],
@@ -30464,70 +30469,72 @@
     "label": "Will it rain in Detroit on Dec 10, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 33.99,
+    "hours_to_close": 33.74,
     "volume_24h": 3690.46,
-    "score": 0.5901
-   },
-   {
-    "label": "Open source share of spend above 27.3% \u2014 Above 27.3%",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 33.97,
-    "volume_24h": 1176.58,
-    "score": 0.5329
-   },
-   {
-    "label": "Will it rain in Tampa on Dec 10, 2026?",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 33.99,
-    "volume_24h": 543.75,
-    "score": 0.5277
-   },
-   {
-    "label": "Will the maximum temperature be 60-61\u00b0 on Dec 10, 2026? \u2014 60\u00b0 to 61\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.99,
-    "volume_24h": 243.46,
-    "score": 0.5203
-   },
-   {
-    "label": "Will it rain in Miami on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 33.99,
-    "volume_24h": 1903.0,
-    "score": 0.5185
-   },
-   {
-    "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 34.99,
-    "volume_24h": 603.84,
-    "score": 0.5099
+    "score": 0.5904
    },
    {
     "label": "Will it rain in Newark on Dec 10, 2026?",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 33.99,
+    "price": 0.88,
+    "hours_to_close": 33.74,
     "volume_24h": 3284.28,
-    "score": 0.4863
+    "score": 0.5466
    },
    {
     "label": "Will it rain in New York City on Dec 10, 2026?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.99,
-    "volume_24h": 2094.87,
-    "score": 0.4816
+    "hours_to_close": 33.74,
+    "volume_24h": 2139.87,
+    "score": 0.5326
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 10, 2026?",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 33.74,
+    "volume_24h": 543.75,
+    "score": 0.5281
+   },
+   {
+    "label": "Will the maximum temperature be 53-54\u00b0 on Dec 10, 2026? \u2014 53\u00b0 to 54\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 34.74,
+    "volume_24h": 672.84,
+    "score": 0.5137
+   },
+   {
+    "label": "Will it rain in Columbus on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 33.74,
+    "volume_24h": 1547.84,
+    "score": 0.4921
+   },
+   {
+    "label": "Will it rain in Miami on Dec 10, 2026?",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 33.74,
+    "volume_24h": 1903.0,
+    "score": 0.4788
+   },
+   {
+    "label": "Will it rain in Lexington on Dec 10, 2026?",
+    "side": "yes",
+    "price": 0.86,
+    "hours_to_close": 33.74,
+    "volume_24h": 346.8,
+    "score": 0.4534
    }
   ],
-  "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 1,
+  "watch_graded": 2,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

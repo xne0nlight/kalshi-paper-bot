@@ -11634,6 +11634,11 @@
     1796794225,
     99.5945,
     99.5945
+   ],
+   [
+    1796795126,
+    99.5945,
+    99.5945
    ]
   ]
  },
@@ -23270,6 +23275,11 @@
     1796794225,
     99.07,
     99.07
+   ],
+   [
+    1796795126,
+    99.07,
+    99.07
    ]
   ]
  },
@@ -23515,18 +23525,6 @@
     "league": "NHL",
     "start_ts": 1796778540.0
    },
-   "KXNHLGAME-26DEC08CHIPIT-PIT": {
-    "q": 0.665,
-    "mkt": 0.695,
-    "league": "NHL",
-    "start_ts": 1796776800.0
-   },
-   "KXNHLGAME-26DEC08CHIPIT-CHI": {
-    "q": 0.335,
-    "mkt": 0.305,
-    "league": "NHL",
-    "start_ts": 1796776800.0
-   },
    "KXNHLGAME-26DEC09SJLA-SJ": {
     "q": 0.3471,
     "mkt": 0.335,
@@ -23566,14 +23564,14 @@
   },
   "totals": {
    "all": {
-    "n": 1058,
-    "books": 217.50873044000045,
-    "kalshi": 216.10994999999897
+    "n": 1060,
+    "books": 217.73318044000044,
+    "kalshi": 216.295999999999
    },
    "NHL": {
-    "n": 372,
-    "books": 81.82549086000006,
-    "kalshi": 81.67949999999993
+    "n": 374,
+    "books": 82.04994086000005,
+    "kalshi": 81.86554999999993
    },
    "NFL": {
     "n": 114,
@@ -23593,7 +23591,7 @@
   }
  },
  "last_run": {
-  "ts": 1796794225,
+  "ts": 1796795126,
   "error": null,
   "errors": [],
   "fills": [],
@@ -23606,13 +23604,13 @@
     "team": "San Jose",
     "opp": "Seattle",
     "start_ts": 1796785800.0,
-    "bid": 0.56,
-    "ask": 0.57,
-    "mid": 0.565,
+    "bid": 0.52,
+    "ask": 0.53,
+    "mid": 0.525,
     "q": 0.1745,
     "books": 6,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23627,13 +23625,13 @@
     "team": "Seattle",
     "opp": "San Jose",
     "start_ts": 1796785800.0,
-    "bid": 0.43,
-    "ask": 0.44,
-    "mid": 0.435,
+    "bid": 0.46,
+    "ask": 0.47,
+    "mid": 0.465,
     "q": 0.8255,
     "books": 6,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23654,7 +23652,7 @@
     "q": 0.6575,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23675,7 +23673,7 @@
     "q": 0.3425,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": 0.33,
     "edge": 0.0125,
     "ok": true,
@@ -23696,7 +23694,7 @@
     "q": 0.3728,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": 0.36,
     "edge": 0.0128,
     "ok": true,
@@ -23717,7 +23715,7 @@
     "q": 0.6272,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23738,7 +23736,7 @@
     "q": 0.3471,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": 0.33,
     "edge": 0.0171,
     "ok": true,
@@ -23759,7 +23757,7 @@
     "q": 0.6529,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 0.2,
+    "odds_age_h": 0.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23775,8 +23773,14 @@
    "today": 4,
    "has_key": true
   },
-  "health": {},
-  "seconds": 0.8
+  "health": {
+   "espn": {
+    "ok": 2,
+    "fail": 0,
+    "last_error": null
+   }
+  },
+  "seconds": 1.7
  },
  "phase": {
   "name": "Sports v2: 1pt edge, 30-85% legs",

@@ -246,7 +246,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -263,7 +263,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.84,
+   "mark_price": 0.8,
    "shadow": {}
   },
   {
@@ -354,7 +354,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796853600.0,
    "score": 0.5691,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -30091,94 +30091,96 @@
    1796810428,
    79.422,
    77.842
+  ],
+  [
+   1796811324,
+   79.422,
+   77.762
   ]
  ],
  "last_run": {
-  "ts": 1796810428,
+  "ts": 1796811324,
   "error": null,
-  "markets_scanned": 5561,
-  "candidates": 86,
+  "markets_scanned": 1597,
+  "candidates": 41,
   "rejections": {
-   "too little volume": 5103,
-   "no favorite in 80-95c band": 345,
-   "spread too wide": 25,
-   "nothing for sale at the ask": 2
+   "too little volume": 1375,
+   "no favorite in 80-95c band": 161,
+   "spread too wide": 20
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $51,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 11.99,
-    "volume_24h": 12422.17,
-    "score": 0.7167
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $45,250 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 11.99,
-    "volume_24h": 7125.59,
-    "score": 0.7057
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $50,750 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 11.99,
-    "volume_24h": 8723.13,
-    "score": 0.7023
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 11.99,
-    "volume_24h": 9653.31,
-    "score": 0.6856
-   },
-   {
-    "label": "Bitcoin price on Dec 9, 2026? \u2014 $45,750 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 11.99,
-    "volume_24h": 9115.64,
-    "score": 0.6837
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 9, 2026? \u2014 Above $83.99",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 9.49,
-    "volume_24h": 2733.35,
-    "score": 0.6733
-   },
-   {
     "label": "Will it rain in Minneapolis on Dec 9, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 19.99,
-    "volume_24h": 15548.81,
-    "score": 0.6708
+    "hours_to_close": 19.74,
+    "volume_24h": 15894.12,
+    "score": 0.6716
    },
    {
-    "label": "Bitcoin price range on Dec 9, 2026? \u2014 $47,500 to 47,749.99",
+    "label": "Will the maximum temperature be 48-49\u00b0 on Dec 9, 2026? \u2014 48\u00b0 to 49\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 11.99,
-    "volume_24h": 2300.89,
-    "score": 0.6689
+    "hours_to_close": 19.74,
+    "volume_24h": 5750.43,
+    "score": 0.6636
+   },
+   {
+    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 9, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 22.74,
+    "volume_24h": 5926.1,
+    "score": 0.656
+   },
+   {
+    "label": "Will CPI rise more than -0.3% in November 2026? \u2014 Above -0.3%",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 27.23,
+    "volume_24h": 4163.08,
+    "score": 0.6247
+   },
+   {
+    "label": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026? \u2014 Above 3.5%",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 27.23,
+    "volume_24h": 15260.23,
+    "score": 0.6232
+   },
+   {
+    "label": "Will the rate of core CPI inflation be above 2.7% for the year ending in November 2026? \u2014 Above 2.7%",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 27.16,
+    "volume_24h": 3065.29,
+    "score": 0.6148
+   },
+   {
+    "label": "Will the maximum temperature be 63-64\u00b0 on Dec 9, 2026? \u2014 63\u00b0 to 64\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 20.74,
+    "volume_24h": 1396.4,
+    "score": 0.6144
+   },
+   {
+    "label": "Will the maximum temperature be 49-50\u00b0 on Dec 9, 2026? \u2014 49\u00b0 to 50\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 20.74,
+    "volume_24h": 2155.62,
+    "score": 0.6086
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 10,
-   "related-market cap (Oil prices)": 1,
-   "tracked only (below bet price floor)": 13
+   "tracked only (below bet price floor)": 6
   },
-  "watch_added": 1,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 43
  },

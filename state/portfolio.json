@@ -68,7 +68,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.77,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -79,6 +79,11 @@
      "ts": 1796788824,
      "bid": 0.76,
      "proceeds": 3.73
+    },
+    "20": {
+     "ts": 1796828434,
+     "bid": 0.68,
+     "proceeds": 3.32
     }
    }
   },
@@ -113,7 +118,7 @@
    "opened_ts": 1796756429,
    "close_ts": 1796882400.0,
    "score": 0.4452,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -130,7 +135,7 @@
    "opened_ts": 1796759126,
    "close_ts": 1796886000.0,
    "score": 0.4822,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -198,7 +203,7 @@
    "opened_ts": 1796763626,
    "close_ts": 1796893200.0,
    "score": 0.5438,
-   "mark_price": 0.86,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1796771725,
@@ -238,7 +243,7 @@
    "opened_ts": 1796768124,
    "close_ts": 1796893200.0,
    "score": 0.5205,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -306,7 +311,7 @@
    "opened_ts": 1796822126,
    "close_ts": 1796914800.0,
    "score": 0.5321,
-   "mark_price": 0.89,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -30257,16 +30262,21 @@
    1796827524,
    76.452,
    76.682
+  ],
+  [
+   1796828434,
+   76.452,
+   76.372
   ]
  ],
  "last_run": {
-  "ts": 1796827524,
+  "ts": 1796828434,
   "error": null,
-  "markets_scanned": 1299,
-  "candidates": 16,
+  "markets_scanned": 857,
+  "candidates": 7,
   "rejections": {
-   "too little volume": 1228,
-   "no favorite in 80-95c band": 54,
+   "too little volume": 826,
+   "no favorite in 80-95c band": 23,
    "spread too wide": 1
   },
   "opened": [],
@@ -30274,75 +30284,64 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will the rate of CPI inflation be above 3.5% for the year ending in November 2026? \u2014 Above 3.5%",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 22.73,
-    "volume_24h": 16675.53,
-    "score": 0.6331
-   },
-   {
-    "label": "Will the rate of core CPI inflation be above 2.7% for the year ending in November 2026? \u2014 Above 2.7%",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 22.66,
-    "volume_24h": 3065.29,
-    "score": 0.6248
-   },
-   {
-    "label": "CPI year-over-year in Nov 2026? \u2014 Exactly 3.5%",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 22.73,
-    "volume_24h": 2023.9,
-    "score": 0.6011
-   },
-   {
     "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 26.23,
-    "volume_24h": 1578.82,
-    "score": 0.5951
-   },
-   {
-    "label": "Will CPI rise more than -0.3% in November 2026? \u2014 Above -0.3%",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 22.73,
-    "volume_24h": 1752.02,
-    "score": 0.5564
-   },
-   {
-    "label": "Will CPI Core rise more than 0.1% in November? \u2014 Above 0.1%",
-    "side": "yes",
-    "price": 0.84,
-    "hours_to_close": 22.66,
-    "volume_24h": 6773.85,
-    "score": 0.5506
+    "hours_to_close": 25.97,
+    "volume_24h": 1569.82,
+    "score": 0.5954
    },
    {
     "label": "Will Kevin Warsh say Trump at his Dec 2026 press conference?",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 24.24,
-    "volume_24h": 993.05,
-    "score": 0.5442
+    "price": 0.93,
+    "hours_to_close": 23.99,
+    "volume_24h": 1442.13,
+    "score": 0.537
    },
    {
-    "label": "Will the rate of core CPI inflation be above 2.9% for the year ending in November 2026? \u2014 Above 2.9%",
+    "label": "Will Kevin Warsh say Dissent at his Dec 2026 press conference?",
     "side": "no",
-    "price": 0.85,
-    "hours_to_close": 22.66,
-    "volume_24h": 1410.28,
-    "score": 0.5095
+    "price": 0.89,
+    "hours_to_close": 23.99,
+    "volume_24h": 601.12,
+    "score": 0.5185
+   },
+   {
+    "label": "Will Kevin Warsh say Risk Management at his Dec 2026 press conference?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.99,
+    "volume_24h": 256.93,
+    "score": 0.5009
+   },
+   {
+    "label": "Will Kevin Warsh say Consumer Confidence at his Dec 2026 press conference?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.99,
+    "volume_24h": 652.89,
+    "score": 0.4612
+   },
+   {
+    "label": "Will Kevin Warsh say Diesel at his Dec 2026 press conference?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 23.99,
+    "volume_24h": 275.09,
+    "score": 0.4031
+   },
+   {
+    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.19%? \u2014 Above 7.19%",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 25.97,
+    "volume_24h": 245.81,
+    "score": 0.3951
    }
   ],
-  "skipped": {
-   "related-market cap (Inflation reports)": 4,
-   "tracked only (below bet price floor)": 4
-  },
-  "watch_added": 2,
+  "skipped": {},
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42
  },

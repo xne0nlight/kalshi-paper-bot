@@ -11654,6 +11654,11 @@
     1796797824,
     99.5945,
     99.5945
+   ],
+   [
+    1796798733,
+    99.5945,
+    99.5945
    ]
   ]
  },
@@ -23310,6 +23315,11 @@
     1796797824,
     99.07,
     99.07
+   ],
+   [
+    1796798733,
+    99.07,
+    99.07
    ]
   ]
  },
@@ -23521,7 +23531,7 @@
    },
    "KXNHLGAME-26DEC09SJLA-SJ": {
     "q": 0.3471,
-    "mkt": 0.335,
+    "mkt": 0.345,
     "league": "NHL",
     "start_ts": 1796870400.0
    },
@@ -23539,7 +23549,7 @@
    },
    "KXNHLGAME-26DEC09TORDAL-DAL": {
     "q": 0.6272,
-    "mkt": 0.645,
+    "mkt": 0.64,
     "league": "NHL",
     "start_ts": 1796863200.0
    },
@@ -23585,7 +23595,7 @@
   }
  },
  "last_run": {
-  "ts": 1796797824,
+  "ts": 1796798733,
   "error": null,
   "errors": [],
   "fills": [],
@@ -23604,7 +23614,7 @@
     "q": 0.6575,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.2,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23625,7 +23635,7 @@
     "q": 0.3425,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.2,
+    "odds_age_h": 1.5,
     "price": 0.33,
     "edge": 0.0125,
     "ok": true,
@@ -23646,7 +23656,7 @@
     "q": 0.3728,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.2,
+    "odds_age_h": 1.5,
     "price": 0.36,
     "edge": 0.0128,
     "ok": true,
@@ -23661,13 +23671,13 @@
     "team": "Dallas",
     "opp": "Toronto",
     "start_ts": 1796863200.0,
-    "bid": 0.64,
+    "bid": 0.63,
     "ask": 0.65,
-    "mid": 0.645,
+    "mid": 0.64,
     "q": 0.6272,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.2,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23682,17 +23692,17 @@
     "team": "San Jose",
     "opp": "Los Angeles",
     "start_ts": 1796870400.0,
-    "bid": 0.33,
-    "ask": 0.34,
-    "mid": 0.335,
+    "bid": 0.34,
+    "ask": 0.35,
+    "mid": 0.345,
     "q": 0.3471,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.2,
-    "price": 0.33,
-    "edge": 0.0171,
-    "ok": true,
-    "why": "eligible",
+    "odds_age_h": 1.5,
+    "price": null,
+    "edge": null,
+    "ok": false,
+    "why": "no edge vs Kalshi",
     "record": "14-17-3",
     "state": "pre"
    },
@@ -23709,7 +23719,7 @@
     "q": 0.6529,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.2,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -23719,20 +23729,14 @@
    }
   ],
   "games": 3,
-  "eligible": 3,
+  "eligible": 2,
   "budget": {
    "remaining": 394,
    "today": 4,
    "has_key": true
   },
-  "health": {
-   "espn": {
-    "ok": 2,
-    "fail": 0,
-    "last_error": null
-   }
-  },
-  "seconds": 1.1
+  "health": {},
+  "seconds": 0.8
  },
  "phase": {
   "name": "Sports v2: 1pt edge, 30-85% legs",

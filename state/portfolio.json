@@ -199,7 +199,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -361,7 +361,7 @@
    "opened_ts": 1796913032,
    "close_ts": 1797026400.0,
    "score": 0.4925,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -378,7 +378,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.55,
+   "mark_price": 0.48,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -416,7 +416,7 @@
    "opened_ts": 1796922925,
    "close_ts": 1797051540.0,
    "score": 0.4231,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -484,7 +484,7 @@
    "opened_ts": 1796926525,
    "close_ts": 1797051540.0,
    "score": 0.5355,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -31481,18 +31481,24 @@
    1796938225,
    82.952,
    80.402
+  ],
+  [
+   1796939130,
+   82.952,
+   80.102
   ]
  ],
  "last_run": {
-  "ts": 1796938225,
+  "ts": 1796939130,
   "error": null,
-  "markets_scanned": 4639,
-  "candidates": 36,
+  "markets_scanned": 4563,
+  "candidates": 37,
   "rejections": {
-   "too little volume": 4392,
-   "no favorite in 80-95c band": 187,
-   "spread too wide": 17,
-   "favorite is slipping fast": 7
+   "too little volume": 4310,
+   "no favorite in 80-95c band": 189,
+   "spread too wide": 20,
+   "favorite is slipping fast": 6,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -31502,70 +31508,70 @@
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 24.49,
+    "hours_to_close": 24.24,
     "volume_24h": 14316.4,
-    "score": 0.6689
+    "score": 0.6694
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 24.49,
+    "price": 0.95,
+    "hours_to_close": 24.24,
     "volume_24h": 24818.9,
-    "score": 0.6589
+    "score": 0.6694
    },
    {
     "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,540 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 24.49,
+    "price": 0.94,
+    "hours_to_close": 24.24,
     "volume_24h": 13091.79,
-    "score": 0.6389
+    "score": 0.6594
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 24.49,
-    "volume_24h": 30165.81,
-    "score": 0.6389
+    "hours_to_close": 24.24,
+    "volume_24h": 30702.14,
+    "score": 0.6394
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 24.49,
-    "volume_24h": 18619.92,
-    "score": 0.6389
+    "hours_to_close": 24.24,
+    "volume_24h": 18672.14,
+    "score": 0.6394
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 24.49,
-    "volume_24h": 6394.87,
-    "score": 0.6243
+    "hours_to_close": 24.24,
+    "volume_24h": 6393.31,
+    "score": 0.6249
    },
    {
     "label": "Will the natural gas close price be above 3.299 USD/MMBtu on December 11, 2026 at 5:00 PM EST? \u2014 Above $3.299",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 24.49,
+    "hours_to_close": 24.24,
     "volume_24h": 3364.2,
-    "score": 0.6234
+    "score": 0.624
    },
    {
-    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,000 to 49,499.99",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $49,500 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 24.49,
-    "volume_24h": 1719.24,
-    "score": 0.6015
+    "price": 0.88,
+    "hours_to_close": 24.24,
+    "volume_24h": 21748.83,
+    "score": 0.5994
    }
   ],
   "skipped": {},
   "watch_added": 2,
-  "watch_graded": 0,
+  "watch_graded": 21,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

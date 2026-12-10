@@ -341,7 +341,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -358,7 +358,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.94,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -375,7 +375,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796972400.0,
    "score": 0.4777,
-   "mark_price": 0.62,
+   "mark_price": 0.6,
    "shadow": {
     "10": {
      "ts": 1796874330,
@@ -446,7 +446,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.71,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -30955,89 +30955,96 @@
    1796900426,
    78.042,
    74.452
+  ],
+  [
+   1796901333,
+   78.042,
+   74.612
   ]
  ],
  "last_run": {
-  "ts": 1796900426,
+  "ts": 1796901333,
   "error": null,
   "markets_scanned": 1586,
-  "candidates": 41,
+  "candidates": 37,
   "rejections": {
-   "too little volume": 1385,
-   "no favorite in 80-95c band": 146,
-   "spread too wide": 14
+   "too little volume": 1384,
+   "no favorite in 80-95c band": 147,
+   "spread too wide": 15,
+   "nothing for sale at the ask": 2,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,000 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 34.99,
-    "volume_24h": 25324.38,
-    "score": 0.6512
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $42,500 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 34.99,
-    "volume_24h": 7970.03,
-    "score": 0.6438
+    "price": 0.94,
+    "hours_to_close": 34.74,
+    "volume_24h": 13237.71,
+    "score": 0.6415
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $52,000 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.99,
-    "volume_24h": 23911.71,
-    "score": 0.6412
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
-    "side": "yes",
     "price": 0.93,
-    "hours_to_close": 34.99,
-    "volume_24h": 13237.71,
-    "score": 0.6312
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 34.99,
-    "volume_24h": 17434.85,
-    "score": 0.6212
+    "hours_to_close": 34.74,
+    "volume_24h": 24635.71,
+    "score": 0.6315
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 34.99,
+    "price": 0.93,
+    "hours_to_close": 34.74,
     "volume_24h": 13512.4,
-    "score": 0.6212
+    "score": 0.6315
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 34.74,
+    "volume_24h": 11627.14,
+    "score": 0.6215
    },
    {
     "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 28.99,
+    "hours_to_close": 28.74,
     "volume_24h": 4518.95,
-    "score": 0.6141
+    "score": 0.6146
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 34.99,
-    "volume_24h": 11627.14,
-    "score": 0.6012
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $50,000 to 50,499.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 34.74,
+    "volume_24h": 4141.55,
+    "score": 0.6128
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,500 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 34.74,
+    "volume_24h": 17434.85,
+    "score": 0.6115
+   },
+   {
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,500 to 49,999.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 34.74,
+    "volume_24h": 3679.99,
+    "score": 0.599
    }
   ],
   "skipped": {},
-  "watch_added": 6,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 43
  },

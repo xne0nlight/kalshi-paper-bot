@@ -112,7 +112,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796972400.0,
    "score": 0.4777,
-   "mark_price": 0.43,
+   "mark_price": 0.37,
    "shadow": {
     "10": {
      "ts": 1796874330,
@@ -188,7 +188,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.8,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -350,7 +350,7 @@
    "opened_ts": 1796913032,
    "close_ts": 1797026400.0,
    "score": 0.4925,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -367,7 +367,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.54,
+   "mark_price": 0.55,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -31339,23 +31339,26 @@
    1796923825,
    82.952,
    75.722
+  ],
+  [
+   1796924734,
+   82.952,
+   75.602
   ]
  ],
  "last_run": {
-  "ts": 1796923825,
+  "ts": 1796924734,
   "error": null,
   "markets_scanned": 1661,
-  "candidates": 29,
+  "candidates": 32,
   "rejections": {
-   "too little volume": 1459,
-   "no favorite in 80-95c band": 153,
-   "spread too wide": 14,
-   "favorite is slipping fast": 4,
+   "too little volume": 1458,
+   "no favorite in 80-95c band": 155,
+   "spread too wide": 11,
+   "favorite is slipping fast": 3,
    "nothing for sale at the ask": 2
   },
-  "opened": [
-   523
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -31363,74 +31366,75 @@
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 28.49,
-    "volume_24h": 15160.25,
-    "score": 0.6609
+    "hours_to_close": 28.24,
+    "volume_24h": 15172.62,
+    "score": 0.6613
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.49,
-    "volume_24h": 29385.36,
-    "score": 0.6509
+    "hours_to_close": 28.24,
+    "volume_24h": 29102.82,
+    "score": 0.6513
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 28.49,
-    "volume_24h": 20561.84,
-    "score": 0.6409
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 28.49,
-    "volume_24h": 17992.22,
-    "score": 0.6209
+    "price": 0.94,
+    "hours_to_close": 28.24,
+    "volume_24h": 21409.2,
+    "score": 0.6513
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 28.49,
-    "volume_24h": 22991.97,
-    "score": 0.6209
+    "hours_to_close": 28.24,
+    "volume_24h": 21125.02,
+    "score": 0.6213
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 28.49,
+    "hours_to_close": 28.24,
     "volume_24h": 4888.44,
-    "score": 0.6076
+    "score": 0.608
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,000 to 49,499.99",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 28.49,
+    "hours_to_close": 28.24,
     "volume_24h": 1673.94,
-    "score": 0.5827
+    "score": 0.5831
    },
    {
-    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,540 or above",
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,500 to 49,999.99",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 28.49,
-    "volume_24h": 10203.81,
-    "score": 0.5809
+    "price": 0.95,
+    "hours_to_close": 28.24,
+    "volume_24h": 3660.7,
+    "score": 0.5786
+   },
+   {
+    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,380 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 28.24,
+    "volume_24h": 1350.73,
+    "score": 0.5761
    }
   ],
   "skipped": {
    "related-market cap (Crypto)": 14,
-   "related-market cap (Precious metals)": 4,
-   "tracked only (below bet price floor)": 4,
-   "related-market cap (Oil prices)": 2
+   "related-market cap (Precious metals)": 5,
+   "tracked only (below bet price floor)": 5,
+   "related-market cap (Oil prices)": 2,
+   "related-market cap (Stock indexes)": 1
   },
-  "watch_added": 2,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

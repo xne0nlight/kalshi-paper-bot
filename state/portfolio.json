@@ -199,7 +199,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.85,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -378,7 +378,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.62,
+   "mark_price": 0.63,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -433,7 +433,7 @@
    "opened_ts": 1796923825,
    "close_ts": 1797051540.0,
    "score": 0.4337,
-   "mark_price": 0.84,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -484,7 +484,7 @@
    "opened_ts": 1796926525,
    "close_ts": 1797051540.0,
    "score": 0.5355,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   }
  ],
@@ -31451,87 +31451,92 @@
    1796932827,
    82.952,
    80.182
+  ],
+  [
+   1796933727,
+   82.952,
+   80.252
   ]
  ],
  "last_run": {
-  "ts": 1796932827,
+  "ts": 1796933727,
   "error": null,
   "markets_scanned": 1861,
-  "candidates": 38,
+  "candidates": 35,
   "rejections": {
-   "too little volume": 1628,
-   "no favorite in 80-95c band": 177,
-   "spread too wide": 15,
-   "nothing for sale at the ask": 2,
-   "favorite is slipping fast": 1
+   "too little volume": 1621,
+   "no favorite in 80-95c band": 185,
+   "spread too wide": 14,
+   "favorite is slipping fast": 4,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,000 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 25.74,
+    "volume_24h": 20658.86,
+    "score": 0.6662
+   },
+   {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.99,
-    "volume_24h": 24934.94,
-    "score": 0.6556
+    "hours_to_close": 25.74,
+    "volume_24h": 24262.44,
+    "score": 0.6562
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 25.99,
-    "volume_24h": 14605.47,
-    "score": 0.6456
+    "hours_to_close": 25.74,
+    "volume_24h": 14354.23,
+    "score": 0.6462
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 25.74,
+    "volume_24h": 19570.51,
+    "score": 0.6362
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,500 to 49,999.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 3645.7,
-    "score": 0.6328
+    "hours_to_close": 25.74,
+    "volume_24h": 3315.8,
+    "score": 0.6302
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 25.99,
-    "volume_24h": 19062.51,
-    "score": 0.6256
-   },
-   {
-    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,540 or above",
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 25.99,
-    "volume_24h": 10228.04,
-    "score": 0.6056
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,000 or above",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 25.99,
-    "volume_24h": 31387.24,
-    "score": 0.6056
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $45,000 or above",
-    "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 25.99,
-    "volume_24h": 26223.47,
-    "score": 0.5956
+    "price": 0.92,
+    "hours_to_close": 25.74,
+    "volume_24h": 6410.5,
+    "score": 0.6217
    },
    {
     "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,380 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 25.99,
-    "volume_24h": 2067.76,
-    "score": 0.5943
+    "price": 0.94,
+    "hours_to_close": 25.74,
+    "volume_24h": 3067.76,
+    "score": 0.6177
+   },
+   {
+    "label": "Will the next government funding bill become law before Dec 12, 2026? \u2014 Before Dec 12, 2026",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 32.73,
+    "volume_24h": 8288.0,
+    "score": 0.6081
    }
   ],
   "skipped": {},

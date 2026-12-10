@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.122,
- "fees_paid": 13.06,
+ "cash": 10.342,
+ "fees_paid": 13.08,
  "peak_equity": 109.65,
  "day": "2026-12-10",
  "day_start_equity": 77.762,
- "next_id": 513,
+ "next_id": 514,
  "open_positions": [
   {
    "id": 491,
@@ -178,7 +178,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.98,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -235,23 +235,6 @@
    "opened_ts": 1796778924,
    "close_ts": 1796882400.0,
    "score": 0.6049,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 502,
-   "ticker": "KXWTI-26DEC0914-T79.99",
-   "event_ticker": "KXWTI-26DEC0914",
-   "series": "KXWTI",
-   "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796781628,
-   "close_ts": 1796844600.0,
-   "score": 0.6265,
    "mark_price": 0.99,
    "shadow": {}
   },
@@ -337,7 +320,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -371,7 +354,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796972400.0,
    "score": 0.4777,
-   "mark_price": 0.84,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -388,7 +371,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796965140.0,
    "score": 0.4505,
-   "mark_price": 0.57,
+   "mark_price": 0.28,
    "shadow": {
     "10": {
      "ts": 1796860825,
@@ -426,7 +409,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.81,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -434,6 +417,23 @@
      "proceeds": 3.19
     }
    }
+  },
+  {
+   "id": 513,
+   "ticker": "KXWTI-26DEC1014-T79.49",
+   "event_ticker": "KXWTI-26DEC1014",
+   "series": "KXWTI",
+   "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 10, 2026? \u2014 Above $79.49",
+   "side": "yes",
+   "contracts": 4,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 3.78,
+   "opened_ts": 1796868924,
+   "close_ts": 1796931000.0,
+   "score": 0.6285,
+   "mark_price": 0.93,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -13438,6 +13438,27 @@
    "pnl": 0.51,
    "result": "YES",
    "closed_ts": 1796854525,
+   "won": true
+  },
+  {
+   "id": 502,
+   "ticker": "KXWTI-26DEC0914-T79.99",
+   "event_ticker": "KXWTI-26DEC0914",
+   "series": "KXWTI",
+   "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 9, 2026? \u2014 Above $79.99",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796781628,
+   "close_ts": 1796844600.0,
+   "score": 0.6265,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "YES",
+   "closed_ts": 1796868924,
    "won": true
   }
  ],
@@ -30686,90 +30707,99 @@
    1796868027,
    77.762,
    79.952
+  ],
+  [
+   1796868924,
+   78.042,
+   79.622
   ]
  ],
  "last_run": {
-  "ts": 1796868027,
+  "ts": 1796868924,
   "error": null,
   "markets_scanned": 4495,
-  "candidates": 68,
+  "candidates": 58,
   "rejections": {
-   "too little volume": 4087,
-   "no favorite in 80-95c band": 284,
-   "spread too wide": 56
+   "too little volume": 4082,
+   "no favorite in 80-95c band": 296,
+   "spread too wide": 59
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   513
+  ],
+  "settled": [
+   502
+  ],
   "halt": null,
   "top_candidates": [
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,250 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.99,
-    "volume_24h": 9592.89,
-    "score": 0.6794
-   },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 19.99,
-    "volume_24h": 27656.17,
-    "score": 0.6708
+    "hours_to_close": 19.74,
+    "volume_24h": 28715.89,
+    "score": 0.6716
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,750 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 19.99,
+    "price": 0.92,
+    "hours_to_close": 19.74,
     "volume_24h": 17157.78,
-    "score": 0.6608
+    "score": 0.6516
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,000 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 19.99,
+    "price": 0.93,
+    "hours_to_close": 19.74,
     "volume_24h": 7017.4,
-    "score": 0.6393
+    "score": 0.65
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,750 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 19.99,
+    "price": 0.94,
+    "hours_to_close": 19.74,
     "volume_24h": 4801.36,
-    "score": 0.6369
+    "score": 0.6477
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,500 or above",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 19.99,
+    "price": 0.91,
+    "hours_to_close": 19.74,
     "volume_24h": 20514.62,
-    "score": 0.6308
+    "score": 0.6416
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 10, 2026? \u2014 Above $78.99",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,250 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 17.49,
-    "volume_24h": 1315.01,
-    "score": 0.6233
+    "price": 0.91,
+    "hours_to_close": 19.74,
+    "volume_24h": 13570.54,
+    "score": 0.6416
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,250 or above",
+    "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 10, 2026? \u2014 Above $79.49",
     "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 17.24,
+    "volume_24h": 2033.12,
+    "score": 0.6285
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 84.49 USD/Bbl on Dec 10, 2026? \u2014 Above $84.49",
+    "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.99,
-    "volume_24h": 1707.6,
-    "score": 0.6232
+    "hours_to_close": 17.24,
+    "volume_24h": 1186.96,
+    "score": 0.621
    }
   ],
   "skipped": {},
-  "watch_added": 13,
-  "watch_graded": 0,
+  "watch_added": 3,
+  "watch_graded": 6,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

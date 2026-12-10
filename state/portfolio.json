@@ -23,7 +23,7 @@
    "opened_ts": 1796749230,
    "close_ts": 1796878800.0,
    "score": 0.5486,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1796780723,
@@ -320,7 +320,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.87,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -354,7 +354,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -426,8 +426,14 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.86,
-   "shadow": {}
+   "mark_price": 0.81,
+   "shadow": {
+    "10": {
+     "ts": 1796868027,
+     "bid": 0.81,
+     "proceeds": 3.19
+    }
+   }
   }
  ],
  "closed_positions": [
@@ -30675,19 +30681,22 @@
    1796867125,
    77.762,
    80.132
+  ],
+  [
+   1796868027,
+   77.762,
+   79.952
   ]
  ],
  "last_run": {
-  "ts": 1796867125,
+  "ts": 1796868027,
   "error": null,
-  "markets_scanned": 4485,
-  "candidates": 57,
+  "markets_scanned": 4495,
+  "candidates": 68,
   "rejections": {
-   "too little volume": 4090,
-   "no favorite in 80-95c band": 279,
-   "spread too wide": 57,
-   "nothing for sale at the ask": 1,
-   "favorite is slipping fast": 1
+   "too little volume": 4087,
+   "no favorite in 80-95c band": 284,
+   "spread too wide": 56
   },
   "opened": [],
   "settled": [],
@@ -30696,70 +30705,70 @@
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,250 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 20.24,
+    "price": 0.95,
+    "hours_to_close": 19.99,
     "volume_24h": 9592.89,
-    "score": 0.6687
+    "score": 0.6794
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,000 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 20.24,
-    "volume_24h": 26799.64,
-    "score": 0.66
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,250 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 20.24,
-    "volume_24h": 10192.83,
-    "score": 0.65
+    "price": 0.94,
+    "hours_to_close": 19.99,
+    "volume_24h": 27656.17,
+    "score": 0.6708
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,750 or above",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 20.24,
-    "volume_24h": 16307.53,
-    "score": 0.64
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,500 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 20.24,
-    "volume_24h": 10780.01,
-    "score": 0.64
+    "price": 0.93,
+    "hours_to_close": 19.99,
+    "volume_24h": 17157.78,
+    "score": 0.6608
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,000 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 20.24,
-    "volume_24h": 4730.89,
-    "score": 0.6356
+    "price": 0.92,
+    "hours_to_close": 19.99,
+    "volume_24h": 7017.4,
+    "score": 0.6393
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 10, 2026? \u2014 Above $78.99",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,750 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 17.74,
-    "volume_24h": 1315.01,
-    "score": 0.6124
+    "price": 0.93,
+    "hours_to_close": 19.99,
+    "volume_24h": 4801.36,
+    "score": 0.6369
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,500 or above",
     "side": "no",
-    "price": 0.88,
-    "hours_to_close": 20.24,
-    "volume_24h": 19593.22,
-    "score": 0.61
+    "price": 0.9,
+    "hours_to_close": 19.99,
+    "volume_24h": 20514.62,
+    "score": 0.6308
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 10, 2026? \u2014 Above $78.99",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 17.49,
+    "volume_24h": 1315.01,
+    "score": 0.6233
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,250 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 19.99,
+    "volume_24h": 1707.6,
+    "score": 0.6232
    }
   ],
   "skipped": {},
-  "watch_added": 9,
+  "watch_added": 13,
   "watch_graded": 0,
   "api_calls": 42
  },

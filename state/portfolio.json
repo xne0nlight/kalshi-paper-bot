@@ -303,7 +303,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.02,
+   "mark_price": 0.06,
    "shadow": {
     "10": {
      "ts": 1796896826,
@@ -341,7 +341,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.98,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -358,7 +358,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.89,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -408,7 +408,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796965140.0,
    "score": 0.4505,
-   "mark_price": 0.03,
+   "mark_price": 0.09,
    "shadow": {
     "10": {
      "ts": 1796860825,
@@ -446,7 +446,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.63,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -484,7 +484,7 @@
    "opened_ts": 1796868924,
    "close_ts": 1796931000.0,
    "score": 0.6285,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1796895925,
@@ -30935,91 +30935,96 @@
    1796896826,
    78.042,
    74.222
+  ],
+  [
+   1796897730,
+   78.042,
+   74.612
   ]
  ],
  "last_run": {
-  "ts": 1796896826,
+  "ts": 1796897730,
   "error": null,
-  "markets_scanned": 5252,
-  "candidates": 43,
+  "markets_scanned": 1586,
+  "candidates": 36,
   "rejections": {
-   "too little volume": 4574,
-   "no favorite in 80-95c band": 506,
-   "spread too wide": 127,
-   "favorite is slipping fast": 1,
-   "nothing for sale at the ask": 1
+   "too little volume": 1384,
+   "no favorite in 80-95c band": 141,
+   "spread too wide": 20,
+   "nothing for sale at the ask": 4,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $50,250 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $53,000 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 11.99,
-    "volume_24h": 43184.28,
-    "score": 0.7067
+    "price": 0.95,
+    "hours_to_close": 35.74,
+    "volume_24h": 38486.97,
+    "score": 0.6503
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,000 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,000 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 11.99,
-    "volume_24h": 6871.74,
-    "score": 0.7045
+    "hours_to_close": 35.74,
+    "volume_24h": 26103.12,
+    "score": 0.6503
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,500 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $42,500 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 11.99,
-    "volume_24h": 11104.37,
-    "score": 0.6767
+    "price": 0.95,
+    "hours_to_close": 35.74,
+    "volume_24h": 8042.21,
+    "score": 0.6432
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,750 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 11.99,
-    "volume_24h": 16400.48,
-    "score": 0.6667
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $50,000 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $52,500 or above",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 11.99,
-    "volume_24h": 23602.3,
-    "score": 0.6567
+    "price": 0.94,
+    "hours_to_close": 35.74,
+    "volume_24h": 20192.52,
+    "score": 0.6403
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,250 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 11.99,
-    "volume_24h": 2665.89,
-    "score": 0.6537
+    "hours_to_close": 35.74,
+    "volume_24h": 13725.03,
+    "score": 0.6303
    },
    {
-    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 10, 2026? \u2014 Above $83.99",
+    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 29.74,
+    "volume_24h": 4339.95,
+    "score": 0.6216
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $52,000 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 35.74,
+    "volume_24h": 23816.09,
+    "score": 0.6203
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,500 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 9.49,
-    "volume_24h": 2473.86,
-    "score": 0.6501
-   },
-   {
-    "label": "Will it rain in Columbus on Dec 10, 2026?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 18.99,
-    "volume_24h": 5677.94,
-    "score": 0.6456
+    "hours_to_close": 35.74,
+    "volume_24h": 15465.62,
+    "score": 0.6103
    }
   ],
   "skipped": {},
-  "watch_added": 10,
+  "watch_added": 27,
   "watch_graded": 0,
   "api_calls": 43
  },

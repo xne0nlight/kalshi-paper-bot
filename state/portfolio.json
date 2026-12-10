@@ -286,7 +286,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965200.0,
    "score": 0.5777,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -303,8 +303,29 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.87,
-   "shadow": {}
+   "mark_price": 0.02,
+   "shadow": {
+    "10": {
+     "ts": 1796896826,
+     "bid": 0.02,
+     "proceeds": 0.07
+    },
+    "15": {
+     "ts": 1796896826,
+     "bid": 0.02,
+     "proceeds": 0.07
+    },
+    "20": {
+     "ts": 1796896826,
+     "bid": 0.02,
+     "proceeds": 0.07
+    },
+    "30": {
+     "ts": 1796896826,
+     "bid": 0.02,
+     "proceeds": 0.07
+    }
+   }
   },
   {
    "id": 508,
@@ -320,7 +341,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -337,7 +358,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.85,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -387,7 +408,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796965140.0,
    "score": 0.4505,
-   "mark_price": 0.01,
+   "mark_price": 0.03,
    "shadow": {
     "10": {
      "ts": 1796860825,
@@ -425,7 +446,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.5,
+   "mark_price": 0.63,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -463,7 +484,7 @@
    "opened_ts": 1796868924,
    "close_ts": 1796931000.0,
    "score": 0.6285,
-   "mark_price": 0.7,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1796895925,
@@ -30909,73 +30930,96 @@
    1796895925,
    78.042,
    75.842
+  ],
+  [
+   1796896826,
+   78.042,
+   74.222
   ]
  ],
  "last_run": {
-  "ts": 1796895925,
+  "ts": 1796896826,
   "error": null,
-  "markets_scanned": 4475,
-  "candidates": 6,
+  "markets_scanned": 5252,
+  "candidates": 43,
   "rejections": {
-   "too little volume": 3955,
-   "no favorite in 80-95c band": 382,
-   "spread too wide": 132
+   "too little volume": 4574,
+   "no favorite in 80-95c band": 506,
+   "spread too wide": 127,
+   "favorite is slipping fast": 1,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will the maximum temperature be 89-90\u00b0 on Dec 10, 2026? \u2014 89\u00b0 to 90\u00b0",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $50,250 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 20.24,
-    "volume_24h": 1535.32,
-    "score": 0.619
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 10, 2026? \u2014 Above $79.99",
-    "side": "yes",
     "price": 0.94,
-    "hours_to_close": 9.74,
-    "volume_24h": 503.32,
-    "score": 0.5761
+    "hours_to_close": 11.99,
+    "volume_24h": 43184.28,
+    "score": 0.7067
    },
    {
-    "label": "Will the President's approval rating be between 38.6 and 38.8 according to RealClearPolitics? \u2014 38.6 to 38.8",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 11.99,
+    "volume_24h": 6871.74,
+    "score": 0.7045
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,500 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 11.99,
+    "volume_24h": 11104.37,
+    "score": 0.6767
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,750 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 11.99,
+    "volume_24h": 16400.48,
+    "score": 0.6667
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $50,000 or above",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 11.99,
+    "volume_24h": 23602.3,
+    "score": 0.6567
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,250 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 11.99,
+    "volume_24h": 2665.89,
+    "score": 0.6537
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 83.99 USD/Bbl on Dec 10, 2026? \u2014 Above $83.99",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 9.49,
+    "volume_24h": 2473.86,
+    "score": 0.6501
+   },
+   {
+    "label": "Will it rain in Columbus on Dec 10, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 30.24,
-    "volume_24h": 745.44,
-    "score": 0.5534
-   },
-   {
-    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 30.24,
-    "volume_24h": 4339.15,
-    "score": 0.5208
-   },
-   {
-    "label": "Petrojet wins",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 29.24,
-    "volume_24h": 2139.46,
-    "score": 0.4594
-   },
-   {
-    "label": "Will the maximum temperature be 49-50\u00b0 on Dec 10, 2026? \u2014 49\u00b0 to 50\u00b0",
-    "side": "no",
-    "price": 0.8,
-    "hours_to_close": 20.24,
-    "volume_24h": 5080.0,
-    "score": 0.458
+    "hours_to_close": 18.99,
+    "volume_24h": 5677.94,
+    "score": 0.6456
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 10,
   "watch_graded": 0,
   "api_calls": 43
  },

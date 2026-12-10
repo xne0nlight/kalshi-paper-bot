@@ -2,30 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 25.422,
- "fees_paid": 13.32,
+ "cash": 25.122,
+ "fees_paid": 13.37,
  "peak_equity": 109.65,
  "day": "2026-12-10",
  "day_start_equity": 77.762,
- "next_id": 522,
+ "next_id": 523,
  "open_positions": [
-  {
-   "id": 505,
-   "ticker": "KX30YMORTW-26DEC10-T7.18",
-   "event_ticker": "KX30YMORTW-26DEC10",
-   "series": "KX30YMORTW",
-   "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
-   "side": "yes",
-   "contracts": 4,
-   "price": 0.92,
-   "fee": 0.03,
-   "cost": 3.71,
-   "opened_ts": 1796822126,
-   "close_ts": 1796921940.0,
-   "score": 0.4718,
-   "mark_price": 0.98,
-   "shadow": {}
-  },
   {
    "id": 506,
    "ticker": "KXRAIN-26DEC10-NYC",
@@ -95,7 +78,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.96,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -129,7 +112,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796972400.0,
    "score": 0.4777,
-   "mark_price": 0.58,
+   "mark_price": 0.53,
    "shadow": {
     "10": {
      "ts": 1796874330,
@@ -316,7 +299,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797001140.0,
    "score": 0.546,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -333,7 +316,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797022800.0,
    "score": 0.4689,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -384,7 +367,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.52,
+   "mark_price": 0.53,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -407,6 +390,23 @@
      "proceeds": 2.36
     }
    }
+  },
+  {
+   "id": 522,
+   "ticker": "KXHIGHNY-26DEC11-B47.5",
+   "event_ticker": "KXHIGHNY-26DEC11",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 47-48\u00b0 on Dec 11, 2026? \u2014 47\u00b0 to 48\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.85,
+   "fee": 0.05,
+   "cost": 4.3,
+   "opened_ts": 1796922925,
+   "close_ts": 1797051540.0,
+   "score": 0.4231,
+   "mark_price": 0.84,
+   "shadow": {}
   }
  ],
  "closed_positions": [
@@ -13743,6 +13743,27 @@
    "pnl": 0.46,
    "result": "NO",
    "closed_ts": 1796922027,
+   "won": true
+  },
+  {
+   "id": 505,
+   "ticker": "KX30YMORTW-26DEC10-T7.18",
+   "event_ticker": "KX30YMORTW-26DEC10",
+   "series": "KX30YMORTW",
+   "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 10, 2026 be above 7.18%? \u2014 Above 7.18%",
+   "side": "yes",
+   "contracts": 4,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 3.71,
+   "opened_ts": 1796822126,
+   "close_ts": 1796921940.0,
+   "score": 0.4718,
+   "shadow": {},
+   "payout": 4.0,
+   "pnl": 0.29,
+   "result": "YES",
+   "closed_ts": 1796922925,
    "won": true
   }
  ],
@@ -31291,99 +31312,106 @@
    1796922027,
    82.662,
    76.302
+  ],
+  [
+   1796922925,
+   82.952,
+   76.192
   ]
  ],
  "last_run": {
-  "ts": 1796922027,
+  "ts": 1796922925,
   "error": null,
   "markets_scanned": 1661,
-  "candidates": 32,
+  "candidates": 28,
   "rejections": {
-   "too little volume": 1461,
-   "no favorite in 80-95c band": 151,
-   "spread too wide": 13,
-   "favorite is slipping fast": 2,
+   "too little volume": 1459,
+   "no favorite in 80-95c band": 154,
+   "spread too wide": 15,
+   "favorite is slipping fast": 3,
    "nothing for sale at the ask": 2
   },
-  "opened": [],
+  "opened": [
+   522
+  ],
   "settled": [
-   515
+   505
   ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 28.99,
-    "volume_24h": 15232.52,
-    "score": 0.66
-   },
-   {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.99,
-    "volume_24h": 29555.38,
-    "score": 0.65
+    "hours_to_close": 28.74,
+    "volume_24h": 29546.27,
+    "score": 0.6504
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 28.74,
+    "volume_24h": 15310.7,
+    "score": 0.6504
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 28.99,
-    "volume_24h": 20411.72,
-    "score": 0.64
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 28.99,
-    "volume_24h": 22789.65,
-    "score": 0.62
+    "hours_to_close": 28.74,
+    "volume_24h": 20561.84,
+    "score": 0.6404
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
     "side": "no",
+    "price": 0.91,
+    "hours_to_close": 28.74,
+    "volume_24h": 17992.22,
+    "score": 0.6204
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
+    "side": "yes",
     "price": 0.9,
-    "hours_to_close": 28.99,
-    "volume_24h": 18122.18,
-    "score": 0.61
+    "hours_to_close": 28.74,
+    "volume_24h": 22991.97,
+    "score": 0.6104
+   },
+   {
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 28.74,
+    "volume_24h": 4888.44,
+    "score": 0.6071
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,000 to 49,499.99",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 28.99,
+    "hours_to_close": 28.74,
     "volume_24h": 1673.94,
-    "score": 0.5818
-   },
-   {
-    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,540 or above",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 28.99,
-    "volume_24h": 10203.81,
-    "score": 0.58
+    "score": 0.5822
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,500 to 49,999.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 28.99,
+    "hours_to_close": 28.74,
     "volume_24h": 3660.7,
-    "score": 0.5773
+    "score": 0.5777
    }
   ],
   "skipped": {
    "related-market cap (Crypto)": 14,
-   "related-market cap (Precious metals)": 5,
-   "tracked only (below bet price floor)": 5,
-   "related-market cap (Oil prices)": 3
+   "related-market cap (Precious metals)": 4,
+   "tracked only (below bet price floor)": 4,
+   "related-market cap (Oil prices)": 1
   },
-  "watch_added": 2,
-  "watch_graded": 0,
+  "watch_added": 1,
+  "watch_graded": 5,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

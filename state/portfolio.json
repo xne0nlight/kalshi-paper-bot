@@ -337,7 +337,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -354,7 +354,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796972400.0,
    "score": 0.4777,
-   "mark_price": 0.76,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1796874330,
@@ -377,7 +377,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796965140.0,
    "score": 0.4505,
-   "mark_price": 0.48,
+   "mark_price": 0.47,
    "shadow": {
     "10": {
      "ts": 1796860825,
@@ -415,7 +415,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.81,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -438,7 +438,7 @@
    "opened_ts": 1796868924,
    "close_ts": 1796931000.0,
    "score": 0.6285,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   }
  ],
@@ -30788,18 +30788,23 @@
    1796881524,
    78.042,
    80.262
+  ],
+  [
+   1796882426,
+   78.042,
+   80.462
   ]
  ],
  "last_run": {
-  "ts": 1796881524,
+  "ts": 1796882426,
   "error": null,
-  "markets_scanned": 4683,
-  "candidates": 66,
+  "markets_scanned": 4702,
+  "candidates": 65,
   "rejections": {
-   "too little volume": 4204,
-   "no favorite in 80-95c band": 342,
-   "spread too wide": 70,
-   "nothing for sale at the ask": 1
+   "too little volume": 4218,
+   "no favorite in 80-95c band": 339,
+   "spread too wide": 78,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
@@ -30809,69 +30814,69 @@
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,500 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 16.24,
+    "hours_to_close": 15.99,
     "volume_24h": 21799.82,
-    "score": 0.6944
+    "score": 0.6955
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,750 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 15.99,
+    "volume_24h": 12575.51,
+    "score": 0.6855
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,500 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 15.99,
+    "volume_24h": 6124.23,
+    "score": 0.6795
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,250 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 16.24,
+    "hours_to_close": 15.99,
     "volume_24h": 17205.19,
-    "score": 0.6744
+    "score": 0.6755
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,750 or above",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,000 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 16.24,
-    "volume_24h": 12575.51,
-    "score": 0.6744
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $45,500 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 16.24,
-    "volume_24h": 4951.41,
-    "score": 0.6615
+    "price": 0.92,
+    "hours_to_close": 15.99,
+    "volume_24h": 16226.42,
+    "score": 0.6655
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 16.24,
-    "volume_24h": 19044.29,
-    "score": 0.6544
+    "hours_to_close": 15.99,
+    "volume_24h": 19298.28,
+    "score": 0.6555
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,000 or above",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,250 or above",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 16.24,
-    "volume_24h": 14451.95,
-    "score": 0.6544
+    "hours_to_close": 15.99,
+    "volume_24h": 19390.61,
+    "score": 0.6555
    },
    {
     "label": "Ethereum price at Dec 10, 2026 at 5pm EST? \u2014 $1,560 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.24,
+    "hours_to_close": 15.99,
     "volume_24h": 3626.68,
-    "score": 0.6514
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,250 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 16.24,
-    "volume_24h": 19203.7,
-    "score": 0.6444
+    "score": 0.6525
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

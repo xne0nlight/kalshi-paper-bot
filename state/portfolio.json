@@ -161,7 +161,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796965140.0,
    "score": 0.4505,
-   "mark_price": 0.93,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1796860825,
@@ -340,7 +340,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.41,
+   "mark_price": 0.55,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -378,7 +378,7 @@
    "opened_ts": 1796922925,
    "close_ts": 1797051540.0,
    "score": 0.4231,
-   "mark_price": 0.83,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -446,7 +446,7 @@
    "opened_ts": 1796926525,
    "close_ts": 1797051540.0,
    "score": 0.5355,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -31517,97 +31517,98 @@
    1796940925,
    83.172,
    79.752
+  ],
+  [
+   1796941833,
+   83.172,
+   80.592
   ]
  ],
  "last_run": {
-  "ts": 1796940925,
+  "ts": 1796941833,
   "error": null,
   "markets_scanned": 4564,
-  "candidates": 45,
+  "candidates": 42,
   "rejections": {
-   "too little volume": 4302,
-   "no favorite in 80-95c band": 184,
-   "spread too wide": 28,
+   "too little volume": 4298,
+   "no favorite in 80-95c band": 190,
+   "spread too wide": 27,
    "favorite is slipping fast": 4,
-   "nothing for sale at the ask": 1
+   "nothing for sale at the ask": 3
   },
-  "opened": [
-   527
-  ],
-  "settled": [
-   512
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 13975.71,
-    "score": 0.6706
+    "score": 0.6712
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 25987.55,
-    "score": 0.6706
-   },
-   {
-    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,540 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 13088.38,
-    "score": 0.6506
+    "score": 0.6712
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 23.74,
+    "price": 0.93,
+    "hours_to_close": 23.49,
     "volume_24h": 17672.14,
-    "score": 0.6406
+    "score": 0.6512
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,000 or above",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 23.74,
-    "volume_24h": 28821.21,
-    "score": 0.6306
+    "price": 0.92,
+    "hours_to_close": 23.49,
+    "volume_24h": 29764.44,
+    "score": 0.6412
+   },
+   {
+    "label": "Will the gold close price be above 3823.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $3823.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.49,
+    "volume_24h": 2764.69,
+    "score": 0.6293
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $45,000 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 23.74,
-    "volume_24h": 21142.27,
-    "score": 0.6206
+    "hours_to_close": 23.49,
+    "volume_24h": 21773.12,
+    "score": 0.6212
    },
    {
     "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 23.74,
+    "hours_to_close": 23.49,
     "volume_24h": 5338.87,
-    "score": 0.6202
+    "score": 0.6208
    },
    {
-    "label": "Will the natural gas close price be above 3.299 USD/MMBtu on December 11, 2026 at 5:00 PM EST? \u2014 Above $3.299",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 23.74,
-    "volume_24h": 3364.2,
-    "score": 0.6151
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $49,000 to 49,499.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 23.49,
+    "volume_24h": 1453.66,
+    "score": 0.5984
    }
   ],
   "skipped": {},
-  "watch_added": 5,
-  "watch_graded": 80,
-  "api_calls": 43
+  "watch_added": 0,
+  "watch_graded": 1,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

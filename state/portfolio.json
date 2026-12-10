@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 25.202,
- "fees_paid": 13.24,
+ "cash": 20.812,
+ "fees_paid": 13.28,
  "peak_equity": 109.65,
  "day": "2026-12-10",
  "day_start_equity": 77.762,
- "next_id": 520,
+ "next_id": 521,
  "open_positions": [
   {
    "id": 498,
@@ -135,7 +135,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -152,7 +152,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.95,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -202,7 +202,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796965140.0,
    "score": 0.4505,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1796860825,
@@ -240,7 +240,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.83,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -328,7 +328,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797001200.0,
    "score": 0.5717,
-   "mark_price": 0.89,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -385,7 +385,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797022800.0,
    "score": 0.4689,
-   "mark_price": 0.95,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -403,6 +403,23 @@
    "close_ts": 1797001200.0,
    "score": 0.5309,
    "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 520,
+   "ticker": "KXNATGASW-26DEC1117-T3.199",
+   "event_ticker": "KXNATGASW-26DEC1117",
+   "series": "KXNATGASW",
+   "label": "Will the natural gas close price be above 3.199 USD/MMBtu on December 11, 2026 at 5:00 PM EST? \u2014 Above $3.199",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.87,
+   "fee": 0.04,
+   "cost": 4.39,
+   "opened_ts": 1796913032,
+   "close_ts": 1797026400.0,
+   "score": 0.4925,
+   "mark_price": 0.86,
    "shadow": {}
   }
  ],
@@ -31164,100 +31181,104 @@
    1796912124,
    81.902,
    77.312
+  ],
+  [
+   1796913032,
+   81.902,
+   77.302
   ]
  ],
  "last_run": {
-  "ts": 1796912124,
+  "ts": 1796913032,
   "error": null,
-  "markets_scanned": 1589,
-  "candidates": 43,
+  "markets_scanned": 1588,
+  "candidates": 46,
   "rejections": {
-   "too little volume": 1379,
-   "no favorite in 80-95c band": 152,
-   "spread too wide": 13,
-   "nothing for sale at the ask": 1,
+   "too little volume": 1377,
+   "no favorite in 80-95c band": 147,
+   "spread too wide": 15,
+   "nothing for sale at the ask": 2,
    "favorite is slipping fast": 1
   },
-  "opened": [],
-  "settled": [
-   495
+  "opened": [
+   520
   ],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 31.74,
-    "volume_24h": 11873.07,
-    "score": 0.6556
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $52,000 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 31.74,
-    "volume_24h": 28984.71,
-    "score": 0.6456
+    "hours_to_close": 31.49,
+    "volume_24h": 11872.07,
+    "score": 0.656
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 31.74,
+    "price": 0.94,
+    "hours_to_close": 31.49,
     "volume_24h": 14306.48,
-    "score": 0.6356
+    "score": 0.646
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $52,000 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 31.49,
+    "volume_24h": 29084.71,
+    "score": 0.636
    },
    {
     "label": "Will the President's approval rating be between 38.6 and 38.8 according to RealClearPolitics? \u2014 38.6 to 38.8",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 25.74,
+    "hours_to_close": 25.49,
     "volume_24h": 3297.42,
-    "score": 0.63
+    "score": 0.6306
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,500 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 31.74,
-    "volume_24h": 18236.68,
-    "score": 0.6156
-   },
-   {
-    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
-    "side": "no",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $45,000 or above",
+    "side": "yes",
     "price": 0.92,
-    "hours_to_close": 25.74,
-    "volume_24h": 4715.93,
-    "score": 0.6117
+    "hours_to_close": 31.49,
+    "volume_24h": 51886.7,
+    "score": 0.626
    },
    {
     "label": "Will the silver close price be above 47.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $47.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.74,
-    "volume_24h": 3427.33,
-    "score": 0.6108
+    "hours_to_close": 31.49,
+    "volume_24h": 3413.83,
+    "score": 0.611
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $45,000 or above",
+    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,580 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 31.49,
+    "volume_24h": 2866.09,
+    "score": 0.6053
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $45,500 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 31.74,
-    "volume_24h": 51877.3,
-    "score": 0.6056
+    "price": 0.89,
+    "hours_to_close": 31.49,
+    "volume_24h": 19867.76,
+    "score": 0.596
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 18,
-   "related-market cap (Precious metals)": 5,
-   "tracked only (below bet price floor)": 6,
-   "related-market cap (Stock indexes)": 1,
-   "related-market cap (Oil prices)": 3
+   "related-market cap (Crypto)": 17,
+   "related-market cap (Precious metals)": 6,
+   "related-market cap (Oil prices)": 2,
+   "tracked only (below bet price floor)": 9
   },
-  "watch_added": 0,
-  "watch_graded": 11,
+  "watch_added": 2,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

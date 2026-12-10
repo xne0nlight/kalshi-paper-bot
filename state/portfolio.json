@@ -178,7 +178,7 @@
    "opened_ts": 1796762725,
    "close_ts": 1796891340.0,
    "score": 0.5482,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -303,7 +303,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965200.0,
    "score": 0.5777,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -320,7 +320,7 @@
    "opened_ts": 1796835627,
    "close_ts": 1796965140.0,
    "score": 0.5304,
-   "mark_price": 0.88,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -354,7 +354,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4568,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -426,7 +426,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.9,
+   "mark_price": 0.88,
    "shadow": {}
   }
  ],
@@ -30665,90 +30665,94 @@
    1796865326,
    77.762,
    80.292
+  ],
+  [
+   1796866225,
+   77.762,
+   80.372
   ]
  ],
  "last_run": {
-  "ts": 1796865326,
+  "ts": 1796866225,
   "error": null,
-  "markets_scanned": 4475,
-  "candidates": 69,
+  "markets_scanned": 4485,
+  "candidates": 67,
   "rejections": {
-   "too little volume": 4100,
-   "no favorite in 80-95c band": 241,
-   "spread too wide": 63,
-   "nothing for sale at the ask": 2
+   "too little volume": 4105,
+   "no favorite in 80-95c band": 249,
+   "spread too wide": 64
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $53,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 20.74,
-    "volume_24h": 16561.57,
-    "score": 0.6785
-   },
-   {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,250 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 20.74,
-    "volume_24h": 9910.2,
-    "score": 0.6782
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,500 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 20.74,
-    "volume_24h": 10631.72,
-    "score": 0.6685
+    "hours_to_close": 20.49,
+    "volume_24h": 9993.45,
+    "score": 0.6792
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,750 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 20.74,
+    "price": 0.95,
+    "hours_to_close": 20.49,
     "volume_24h": 7797.71,
-    "score": 0.6604
-   },
-   {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,750 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 20.74,
-    "volume_24h": 14626.49,
-    "score": 0.6585
+    "score": 0.6712
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,500 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 20.74,
+    "price": 0.94,
+    "hours_to_close": 20.49,
     "volume_24h": 12633.36,
-    "score": 0.6485
+    "score": 0.6693
    },
    {
-    "label": "Bitcoin price on Dec 10, 2026? \u2014 $47,000 or above",
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,500 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 20.74,
-    "volume_24h": 21965.35,
-    "score": 0.6385
+    "price": 0.93,
+    "hours_to_close": 20.49,
+    "volume_24h": 10631.72,
+    "score": 0.6593
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $46,750 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 20.49,
+    "volume_24h": 14825.49,
+    "score": 0.6493
    },
    {
     "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,250 or above",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 20.74,
+    "price": 0.92,
+    "hours_to_close": 20.49,
     "volume_24h": 7584.7,
-    "score": 0.6195
+    "score": 0.6403
+   },
+   {
+    "label": "Bitcoin price on Dec 10, 2026? \u2014 $52,000 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 20.49,
+    "volume_24h": 24642.17,
+    "score": 0.6293
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 10, 2026? \u2014 Above $78.99",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 17.99,
+    "volume_24h": 1315.01,
+    "score": 0.6215
    }
   ],
   "skipped": {},
-  "watch_added": 15,
+  "watch_added": 6,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -2,51 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 20.202,
+ "cash": 25.202,
  "fees_paid": 13.24,
  "peak_equity": 109.65,
  "day": "2026-12-10",
  "day_start_equity": 77.762,
  "next_id": 520,
  "open_positions": [
-  {
-   "id": 495,
-   "ticker": "KXHIGHDEN-26DEC09-B49.5",
-   "event_ticker": "KXHIGHDEN-26DEC09",
-   "series": "KXHIGHDEN",
-   "label": "Will the maximum temperature be 49-50\u00b0 on Dec 9, 2026? \u2014 49\u00b0 to 50\u00b0",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.85,
-   "fee": 0.05,
-   "cost": 4.3,
-   "opened_ts": 1796760029,
-   "close_ts": 1796889600.0,
-   "score": 0.385,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796834724,
-     "bid": 0.75,
-     "proceeds": 3.68
-    },
-    "15": {
-     "ts": 1796836525,
-     "bid": 0.67,
-     "proceeds": 3.27
-    },
-    "20": {
-     "ts": 1796837432,
-     "bid": 0.65,
-     "proceeds": 3.17
-    },
-    "30": {
-     "ts": 1796839227,
-     "bid": 0.41,
-     "proceeds": 1.96
-    }
-   }
-  },
   {
    "id": 498,
    "ticker": "KXHIGHLAX-26DEC09-T77",
@@ -173,7 +135,7 @@
    "opened_ts": 1796839227,
    "close_ts": 1796968800.0,
    "score": 0.4691,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -207,7 +169,7 @@
    "opened_ts": 1796849126,
    "close_ts": 1796972400.0,
    "score": 0.4777,
-   "mark_price": 0.65,
+   "mark_price": 0.63,
    "shadow": {
     "10": {
      "ts": 1796874330,
@@ -278,7 +240,7 @@
    "opened_ts": 1796854525,
    "close_ts": 1796940000.0,
    "score": 0.6314,
-   "mark_price": 0.81,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1796868027,
@@ -349,7 +311,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797004800.0,
    "score": 0.5783,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -383,7 +345,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797026400.0,
    "score": 0.5692,
-   "mark_price": 0.91,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1796909424,
@@ -423,7 +385,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797022800.0,
    "score": 0.4689,
-   "mark_price": 0.94,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -13667,6 +13629,48 @@
    "pnl": 0.22,
    "result": "YES",
    "closed_ts": 1796910325,
+   "won": true
+  },
+  {
+   "id": 495,
+   "ticker": "KXHIGHDEN-26DEC09-B49.5",
+   "event_ticker": "KXHIGHDEN-26DEC09",
+   "series": "KXHIGHDEN",
+   "label": "Will the maximum temperature be 49-50\u00b0 on Dec 9, 2026? \u2014 49\u00b0 to 50\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.85,
+   "fee": 0.05,
+   "cost": 4.3,
+   "opened_ts": 1796760029,
+   "close_ts": 1796889600.0,
+   "score": 0.385,
+   "shadow": {
+    "10": {
+     "ts": 1796834724,
+     "bid": 0.75,
+     "proceeds": 3.68
+    },
+    "15": {
+     "ts": 1796836525,
+     "bid": 0.67,
+     "proceeds": 3.27
+    },
+    "20": {
+     "ts": 1796837432,
+     "bid": 0.65,
+     "proceeds": 3.17
+    },
+    "30": {
+     "ts": 1796839227,
+     "bid": 0.41,
+     "proceeds": 1.96
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.7,
+   "result": "NO",
+   "closed_ts": 1796912124,
    "won": true
   }
  ],
@@ -31155,97 +31159,105 @@
    1796911228,
    81.202,
    77.002
+  ],
+  [
+   1796912124,
+   81.902,
+   77.312
   ]
  ],
  "last_run": {
-  "ts": 1796911228,
+  "ts": 1796912124,
   "error": null,
   "markets_scanned": 1589,
-  "candidates": 46,
+  "candidates": 43,
   "rejections": {
-   "too little volume": 1382,
-   "no favorite in 80-95c band": 150,
-   "spread too wide": 10,
+   "too little volume": 1379,
+   "no favorite in 80-95c band": 152,
+   "spread too wide": 13,
+   "nothing for sale at the ask": 1,
    "favorite is slipping fast": 1
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   495
+  ],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 31.74,
+    "volume_24h": 11873.07,
+    "score": 0.6556
+   },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $52,000 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.99,
+    "hours_to_close": 31.74,
     "volume_24h": 28984.71,
-    "score": 0.6453
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 31.99,
-    "volume_24h": 11904.34,
-    "score": 0.6453
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 31.99,
-    "volume_24h": 15236.68,
-    "score": 0.6253
+    "score": 0.6456
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 31.99,
-    "volume_24h": 14248.48,
-    "score": 0.6253
+    "price": 0.93,
+    "hours_to_close": 31.74,
+    "volume_24h": 14306.48,
+    "score": 0.6356
    },
    {
-    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,580 or above",
+    "label": "Will the President's approval rating be between 38.6 and 38.8 according to RealClearPolitics? \u2014 38.6 to 38.8",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 31.99,
-    "volume_24h": 2866.09,
-    "score": 0.6146
+    "hours_to_close": 25.74,
+    "volume_24h": 3297.42,
+    "score": 0.63
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $51,500 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 31.74,
+    "volume_24h": 18236.68,
+    "score": 0.6156
    },
    {
     "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 4715.93,
-    "score": 0.6112
+    "score": 0.6117
+   },
+   {
+    "label": "Will the silver close price be above 47.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $47.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 31.74,
+    "volume_24h": 3427.33,
+    "score": 0.6108
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $45,000 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 31.99,
-    "volume_24h": 51758.11,
-    "score": 0.6053
-   },
-   {
-    "label": "Will the gold close price be above 3643.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $3643.99",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 31.99,
-    "volume_24h": 2092.97,
-    "score": 0.6043
+    "hours_to_close": 31.74,
+    "volume_24h": 51877.3,
+    "score": 0.6056
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 19,
-   "related-market cap (Precious metals)": 6,
-   "tracked only (below bet price floor)": 7,
+   "related-market cap (Crypto)": 18,
+   "related-market cap (Precious metals)": 5,
+   "tracked only (below bet price floor)": 6,
    "related-market cap (Stock indexes)": 1,
-   "related-market cap (Oil prices)": 2
+   "related-market cap (Oil prices)": 3
   },
-  "watch_added": 2,
-  "watch_graded": 2,
+  "watch_added": 0,
+  "watch_graded": 11,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

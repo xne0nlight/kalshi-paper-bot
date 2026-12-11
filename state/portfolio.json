@@ -373,7 +373,7 @@
    "opened_ts": 1796923825,
    "close_ts": 1797051540.0,
    "score": 0.4337,
-   "mark_price": 0.84,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1796953524,
@@ -458,7 +458,7 @@
    "opened_ts": 1796940925,
    "close_ts": 1797026400.0,
    "score": 0.6706,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -31696,18 +31696,24 @@
    1796964326,
    83.392,
    82.062
+  ],
+  [
+   1796965224,
+   83.392,
+   82.252
   ]
  ],
  "last_run": {
-  "ts": 1796964326,
+  "ts": 1796965224,
   "error": null,
-  "markets_scanned": 4571,
-  "candidates": 57,
+  "markets_scanned": 4586,
+  "candidates": 56,
   "rejections": {
-   "too little volume": 4221,
-   "no favorite in 80-95c band": 265,
-   "spread too wide": 17,
-   "favorite is slipping fast": 11
+   "too little volume": 4229,
+   "no favorite in 80-95c band": 268,
+   "spread too wide": 21,
+   "favorite is slipping fast": 11,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -31717,69 +31723,69 @@
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $49,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 17.24,
-    "volume_24h": 34939.43,
-    "score": 0.6804
+    "hours_to_close": 16.99,
+    "volume_24h": 35522.09,
+    "score": 0.6813
    },
    {
-    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,380 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $43,500 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 17.24,
-    "volume_24h": 10125.5,
-    "score": 0.6704
+    "price": 0.94,
+    "hours_to_close": 16.99,
+    "volume_24h": 68915.84,
+    "score": 0.6813
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 17.24,
-    "volume_24h": 80211.18,
-    "score": 0.6704
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.99,
+    "volume_24h": 4868.67,
+    "score": 0.6679
    },
    {
     "label": "Will the gold close price be above 3743.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $3743.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 17.24,
+    "hours_to_close": 16.99,
     "volume_24h": 4648.22,
-    "score": 0.6654
+    "score": 0.6664
    },
    {
-    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 17.24,
-    "volume_24h": 4900.02,
-    "score": 0.6571
+    "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,380 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 16.99,
+    "volume_24h": 10125.5,
+    "score": 0.6613
+   },
+   {
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 16.99,
+    "volume_24h": 80546.0,
+    "score": 0.6613
+   },
+   {
+    "label": "Will it rain in Philadelphia on Dec 11, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 23.99,
+    "volume_24h": 5850.99,
+    "score": 0.6526
    },
    {
     "label": "Will the WTI crude oil settlement price be between 82.00 and 82.99 USD/Bbl on Dec 11, 2026? \u2014 $82.00 to $82.99",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 14.74,
-    "volume_24h": 3170.0,
-    "score": 0.6438
-   },
-   {
-    "label": "Will it rain in Philadelphia on Dec 11, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 24.24,
-    "volume_24h": 5676.99,
-    "score": 0.641
-   },
-   {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 17.24,
-    "volume_24h": 70455.32,
-    "score": 0.6404
+    "hours_to_close": 14.49,
+    "volume_24h": 3180.0,
+    "score": 0.6452
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

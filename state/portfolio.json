@@ -270,7 +270,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.83,
+   "mark_price": 0.81,
    "shadow": {}
   },
   {
@@ -304,7 +304,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.8,
+   "mark_price": 0.79,
    "shadow": {}
   },
   {
@@ -321,7 +321,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -355,8 +355,29 @@
    "opened_ts": 1797030926,
    "close_ts": 1797087600.0,
    "score": 0.5014,
-   "mark_price": 0.83,
-   "shadow": {}
+   "mark_price": 0.47,
+   "shadow": {
+    "10": {
+     "ts": 1797032724,
+     "bid": 0.47,
+     "proceeds": 2.26
+    },
+    "15": {
+     "ts": 1797032724,
+     "bid": 0.47,
+     "proceeds": 2.26
+    },
+    "20": {
+     "ts": 1797032724,
+     "bid": 0.47,
+     "proceeds": 2.26
+    },
+    "30": {
+     "ts": 1797032724,
+     "bid": 0.47,
+     "proceeds": 2.26
+    }
+   }
   },
   {
    "id": 541,
@@ -32380,16 +32401,21 @@
    1797031824,
    82.602,
    84.482
+  ],
+  [
+   1797032724,
+   82.602,
+   82.522
   ]
  ],
  "last_run": {
-  "ts": 1797031824,
+  "ts": 1797032724,
   "error": null,
   "markets_scanned": 1201,
   "candidates": 26,
   "rejections": {
-   "too little volume": 1046,
-   "no favorite in 80-95c band": 121,
+   "too little volume": 1045,
+   "no favorite in 80-95c band": 122,
    "spread too wide": 8
   },
   "opened": [],
@@ -32397,75 +32423,74 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 22.49,
-    "volume_24h": 47589.21,
-    "score": 0.6537
-   },
-   {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,500 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 22.49,
+    "price": 0.94,
+    "hours_to_close": 22.24,
     "volume_24h": 23320.65,
-    "score": 0.6537
+    "score": 0.6644
    },
    {
     "label": "Will it rain in Albuquerque on Dec 12, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.49,
+    "hours_to_close": 31.24,
     "volume_24h": 9760.17,
-    "score": 0.6452
+    "score": 0.6456
+   },
+   {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 22.24,
+    "volume_24h": 50099.65,
+    "score": 0.6444
    },
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,750 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 22.49,
-    "volume_24h": 18320.57,
-    "score": 0.6237
+    "price": 0.91,
+    "hours_to_close": 22.24,
+    "volume_24h": 18330.57,
+    "score": 0.6344
    },
    {
     "label": "Will it rain in Houston on Dec 12, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 30.49,
+    "hours_to_close": 30.24,
     "volume_24h": 6609.1,
-    "score": 0.6041
+    "score": 0.6045
+   },
+   {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $46,000 or above",
+    "side": "yes",
+    "price": 0.87,
+    "hours_to_close": 22.24,
+    "volume_24h": 21608.97,
+    "score": 0.5944
    },
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $47,750 or above",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 22.49,
+    "hours_to_close": 22.24,
     "volume_24h": 23737.19,
-    "score": 0.5837
-   },
-   {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $46,000 or above",
-    "side": "yes",
-    "price": 0.85,
-    "hours_to_close": 22.49,
-    "volume_24h": 21408.01,
-    "score": 0.5737
+    "score": 0.5844
    },
    {
     "label": "Will Cleveland record its first snow before December 13, 2026? \u2014 Before Dec 13",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 29.48,
+    "hours_to_close": 29.23,
     "volume_24h": 10317.25,
-    "score": 0.5592
+    "score": 0.5596
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 6,
-   "tracked only (below bet price floor)": 2
+   "related-market cap (Crypto)": 6
   },
-  "watch_added": 4,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

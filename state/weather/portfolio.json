@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1792431793,
  "starting_bankroll": 100.0,
- "cash": 21.2661,
+ "cash": 35.2661,
  "fees_paid": 0.0,
  "next_id": 3931,
  "orders": [],
@@ -65,25 +65,6 @@
    "avg_price": 0.85
   },
   {
-   "ticker": "KXLOWTSATX-26DEC10-B37.5",
-   "event_ticker": "KXLOWTSATX-26DEC10",
-   "series": "KXLOWTSATX",
-   "kind": "low",
-   "code": "SAT",
-   "date": "2026-12-10",
-   "label": "SAT low 37\u201338\u00b0 12-10",
-   "side": "no",
-   "strategy": "favorite",
-   "close_ts": 1796972400.0,
-   "q_model": 0.9971,
-   "id": 3759,
-   "contracts": 14.0,
-   "cost": 11.34,
-   "opened_ts": 1796834724,
-   "mark_price": 0.99,
-   "avg_price": 0.81
-  },
-  {
    "ticker": "KXHIGHTSFO-26DEC10-T58",
    "event_ticker": "KXHIGHTSFO-26DEC10",
    "series": "KXHIGHTSFO",
@@ -101,25 +82,6 @@
    "opened_ts": 1796834724,
    "mark_price": 0.01,
    "avg_price": 0.83
-  },
-  {
-   "ticker": "KXLOWTSATX-26DEC10-T42",
-   "event_ticker": "KXLOWTSATX-26DEC10",
-   "series": "KXLOWTSATX",
-   "kind": "low",
-   "code": "SAT",
-   "date": "2026-12-10",
-   "label": "SAT low \u226543\u00b0 12-10",
-   "side": "yes",
-   "strategy": "edge",
-   "close_ts": 1796972400.0,
-   "q_model": 0.9316,
-   "id": 3770,
-   "contracts": 1.0,
-   "cost": 0.14,
-   "opened_ts": 1796836525,
-   "mark_price": 0.01,
-   "avg_price": 0.14
   },
   {
    "ticker": "KXHIGHLAX-26DEC10-B75.5",
@@ -365,7 +327,7 @@
    "contracts": 10.0,
    "cost": 8.6,
    "opened_ts": 1796919326,
-   "mark_price": 0.97,
+   "mark_price": 0.99,
    "avg_price": 0.86
   },
   {
@@ -422,7 +384,7 @@
    "contracts": 13.0,
    "cost": 10.66,
    "opened_ts": 1796923825,
-   "mark_price": 0.78,
+   "mark_price": 0.77,
    "avg_price": 0.82
   },
   {
@@ -441,7 +403,7 @@
    "contracts": 1.0,
    "cost": 0.3,
    "opened_ts": 1796926525,
-   "mark_price": 0.28,
+   "mark_price": 0.25,
    "avg_price": 0.3
   },
   {
@@ -479,7 +441,7 @@
    "contracts": 2.0,
    "cost": 0.68,
    "opened_ts": 1796947234,
-   "mark_price": 0.4,
+   "mark_price": 0.37,
    "avg_price": 0.34
   },
   {
@@ -517,7 +479,7 @@
    "contracts": 1.0,
    "cost": 0.2,
    "opened_ts": 1796966126,
-   "mark_price": 0.27,
+   "mark_price": 0.25,
    "avg_price": 0.2
   },
   {
@@ -13393,6 +13355,52 @@
    "result": "YES",
    "closed_ts": 1796994924,
    "won": false
+  },
+  {
+   "ticker": "KXLOWTSATX-26DEC10-B37.5",
+   "event_ticker": "KXLOWTSATX-26DEC10",
+   "series": "KXLOWTSATX",
+   "kind": "low",
+   "code": "SAT",
+   "date": "2026-12-10",
+   "label": "SAT low 37\u201338\u00b0 12-10",
+   "side": "no",
+   "strategy": "favorite",
+   "close_ts": 1796972400.0,
+   "q_model": 0.9971,
+   "id": 3759,
+   "contracts": 14.0,
+   "cost": 11.34,
+   "opened_ts": 1796834724,
+   "avg_price": 0.81,
+   "payout": 14.0,
+   "pnl": 2.66,
+   "result": "NO",
+   "closed_ts": 1796996726,
+   "won": true
+  },
+  {
+   "ticker": "KXLOWTSATX-26DEC10-T42",
+   "event_ticker": "KXLOWTSATX-26DEC10",
+   "series": "KXLOWTSATX",
+   "kind": "low",
+   "code": "SAT",
+   "date": "2026-12-10",
+   "label": "SAT low \u226543\u00b0 12-10",
+   "side": "yes",
+   "strategy": "edge",
+   "close_ts": 1796972400.0,
+   "q_model": 0.9316,
+   "id": 3770,
+   "contracts": 1.0,
+   "cost": 0.14,
+   "opened_ts": 1796836525,
+   "avg_price": 0.14,
+   "payout": 0.0,
+   "pnl": -0.14,
+   "result": "NO",
+   "closed_ts": 1796996726,
+   "won": false
   }
  ],
  "equity_history": [
@@ -26165,6 +26173,11 @@
    1796995826,
    115.0261,
    107.4961
+  ],
+  [
+   1796996726,
+   117.5461,
+   107.5861
   ]
  ],
  "forecast_log": {
@@ -32927,42 +32940,6 @@
     "kind": "high",
     "close_ts": 1796976000.0
    },
-   "KXLOWTSATX-26DEC10-T42": {
-    "q": 0.9412263984561517,
-    "mkt": 0.16499999999999998,
-    "kind": "low",
-    "close_ts": 1796972400.0
-   },
-   "KXLOWTSATX-26DEC10-T35": {
-    "q": 1.5434142452338467e-05,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1796972400.0
-   },
-   "KXLOWTSATX-26DEC10-B41.5": {
-    "q": 0.04563943851920088,
-    "mkt": 0.275,
-    "kind": "low",
-    "close_ts": 1796972400.0
-   },
-   "KXLOWTSATX-26DEC10-B39.5": {
-    "q": 0.01105120393495766,
-    "mkt": 0.375,
-    "kind": "low",
-    "close_ts": 1796972400.0
-   },
-   "KXLOWTSATX-26DEC10-B37.5": {
-    "q": 0.0018600533245837732,
-    "mkt": 0.14500000000000002,
-    "kind": "low",
-    "close_ts": 1796972400.0
-   },
-   "KXLOWTSATX-26DEC10-B35.5": {
-    "q": 0.0002074716226546111,
-    "mkt": 0.01,
-    "kind": "low",
-    "close_ts": 1796972400.0
-   },
    "KXLOWTPHX-26DEC10-T45": {
     "q": 0.6518941153988547,
     "mkt": 0.955,
@@ -34766,14 +34743,14 @@
   },
   "totals": {
    "all": {
-    "n": 7680,
-    "model": 1001.1254435373086,
-    "market": 732.3384750000199
+    "n": 7686,
+    "model": 1002.9914568531271,
+    "market": 732.8531000000199
    },
    "low": {
-    "n": 3840,
-    "model": 525.297367894326,
-    "market": 382.12522499999875
+    "n": 3846,
+    "model": 527.1633812101446,
+    "market": 382.6398499999987
    },
    "high": {
     "n": 3840,
@@ -34783,11 +34760,20 @@
   }
  },
  "last_run": {
-  "ts": 1796995826,
+  "ts": 1796996726,
   "error": null,
   "errors": [],
   "fills": [],
-  "settled": [],
+  "settled": [
+   {
+    "ticker": "KXLOWTSATX-26DEC10-B37.5",
+    "pnl": 2.66
+   },
+   {
+    "ticker": "KXLOWTSATX-26DEC10-T42",
+    "pnl": -0.14
+   }
+  ],
   "cancelled": [],
   "placed": [],
   "markets": 0,
@@ -34795,7 +34781,7 @@
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 14.1
+  "seconds": 18.1
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

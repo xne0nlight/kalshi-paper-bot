@@ -99,8 +99,14 @@
    "opened_ts": 1796908526,
    "close_ts": 1797004800.0,
    "score": 0.5783,
-   "mark_price": 0.9,
-   "shadow": {}
+   "mark_price": 0.85,
+   "shadow": {
+    "10": {
+     "ts": 1797003926,
+     "bid": 0.85,
+     "proceeds": 4.2
+    }
+   }
   },
   {
    "id": 516,
@@ -211,7 +217,7 @@
    "opened_ts": 1796922925,
    "close_ts": 1797051540.0,
    "score": 0.4231,
-   "mark_price": 0.86,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -228,7 +234,7 @@
    "opened_ts": 1796923825,
    "close_ts": 1797051540.0,
    "score": 0.4337,
-   "mark_price": 0.85,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1796953524,
@@ -31996,44 +32002,55 @@
    1797003025,
    84.962,
    82.352
+  ],
+  [
+   1797003926,
+   84.962,
+   82.302
   ]
  ],
  "last_run": {
-  "ts": 1797003025,
+  "ts": 1797003926,
   "error": null,
   "markets_scanned": 39,
-  "candidates": 2,
+  "candidates": 3,
   "rejections": {
    "too little volume": 26,
    "no favorite in 80-95c band": 8,
-   "spread too wide": 3
+   "spread too wide": 2
   },
   "opened": [],
-  "settled": [
-   517
-  ],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 23.49,
-    "volume_24h": 1422156.07,
-    "score": 0.6612
+    "hours_to_close": 23.24,
+    "volume_24h": 1378259.87,
+    "score": 0.6618
    },
    {
     "label": "At least 2,600,000 passengers TSA passenger screenings on December 11, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.48,
+    "hours_to_close": 20.23,
     "volume_24h": 210.0,
-    "score": 0.4536
+    "score": 0.4544
+   },
+   {
+    "label": "At least 2,500,000 passengers TSA passenger screenings on December 11, 2026?",
+    "side": "yes",
+    "price": 0.82,
+    "hours_to_close": 20.23,
+    "volume_24h": 229.0,
+    "score": 0.3772
    }
   ],
   "skipped": {},
-  "watch_added": 1,
-  "watch_graded": 1,
+  "watch_added": 0,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

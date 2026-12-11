@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.372,
- "fees_paid": 13.78,
+ "cash": 8.742,
+ "fees_paid": 13.81,
  "peak_equity": 109.65,
  "day": "2026-12-11",
  "day_start_equity": 83.172,
- "next_id": 536,
+ "next_id": 538,
  "open_positions": [
   {
    "id": 516,
@@ -31,23 +31,6 @@
      "proceeds": 3.73
     }
    }
-  },
-  {
-   "id": 518,
-   "ticker": "KXINX-26DEC11H1600-B7337",
-   "event_ticker": "KXINX-26DEC11H1600",
-   "series": "KXINX",
-   "label": "Will the S&P 500 be between 7325 and 7349.9999 on Dec 11, 2026 at 4pm EST? \u2014 7,325 to 7,349.9999",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1796908526,
-   "close_ts": 1797022800.0,
-   "score": 0.4689,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 520,
@@ -264,7 +247,7 @@
    "opened_ts": 1796994924,
    "close_ts": 1797087600.0,
    "score": 0.6062,
-   "mark_price": 0.87,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -383,6 +366,40 @@
    "close_ts": 1797137940.0,
    "score": 0.4399,
    "mark_price": 0.83,
+   "shadow": {}
+  },
+  {
+   "id": 536,
+   "ticker": "KXHIGHNY-26DEC12-B50.5",
+   "event_ticker": "KXHIGHNY-26DEC12",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 50-51\u00b0 on Dec 12, 2026? \u2014 50\u00b0 to 51\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797026431,
+   "close_ts": 1797137940.0,
+   "score": 0.5579,
+   "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 537,
+   "ticker": "KXHIGHAUS-26DEC12-B80.5",
+   "event_ticker": "KXHIGHAUS-26DEC12",
+   "series": "KXHIGHAUS",
+   "label": "Will the maximum temperature be 80-81\u00b0 on Dec 12, 2026? \u2014 80\u00b0 to 81\u00b0",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.85,
+   "fee": 0.01,
+   "cost": 0.86,
+   "opened_ts": 1797026431,
+   "close_ts": 1797141540.0,
+   "score": 0.435,
+   "mark_price": 0.84,
    "shadow": {}
   }
  ],
@@ -14100,6 +14117,27 @@
    "pnl": 0.23,
    "result": "NO",
    "closed_ts": 1797008427,
+   "won": true
+  },
+  {
+   "id": 518,
+   "ticker": "KXINX-26DEC11H1600-B7337",
+   "event_ticker": "KXINX-26DEC11H1600",
+   "series": "KXINX",
+   "label": "Will the S&P 500 be between 7325 and 7349.9999 on Dec 11, 2026 at 4pm EST? \u2014 7,325 to 7,349.9999",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1796908526,
+   "close_ts": 1797022800.0,
+   "score": 0.4689,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "NO",
+   "closed_ts": 1797026431,
    "won": true
   }
  ],
@@ -32223,94 +32261,104 @@
    1797025524,
    85.512,
    84.042
+  ],
+  [
+   1797026431,
+   85.742,
+   83.952
   ]
  ],
  "last_run": {
-  "ts": 1797025524,
+  "ts": 1797026431,
   "error": null,
-  "markets_scanned": 1198,
-  "candidates": 21,
+  "markets_scanned": 1201,
+  "candidates": 19,
   "rejections": {
-   "too little volume": 1079,
-   "no favorite in 80-95c band": 94,
-   "spread too wide": 4
+   "too little volume": 1076,
+   "no favorite in 80-95c band": 99,
+   "spread too wide": 7
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   536,
+   537
+  ],
+  "settled": [
+   518
+  ],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,250 or above",
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.99,
+    "volume_24h": 12477.0,
+    "score": 0.65
+   },
+   {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,500 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 24.24,
-    "volume_24h": 9893.57,
-    "score": 0.6691
+    "price": 0.92,
+    "hours_to_close": 23.99,
+    "volume_24h": 15422.2,
+    "score": 0.64
    },
    {
     "label": "Will it rain in Albuquerque on Dec 12, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 9703.17,
-    "score": 0.6325
-   },
-   {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 24.24,
-    "volume_24h": 5831.0,
-    "score": 0.6319
-   },
-   {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,500 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 24.24,
-    "volume_24h": 11348.49,
-    "score": 0.6294
+    "score": 0.6329
    },
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $47,750 or above",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 24.24,
-    "volume_24h": 19636.1,
-    "score": 0.6194
+    "hours_to_close": 23.99,
+    "volume_24h": 20696.1,
+    "score": 0.62
    },
    {
     "label": "Will it rain in Houston on Dec 12, 2026?",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 32.24,
-    "volume_24h": 5638.78,
-    "score": 0.6163
+    "price": 0.92,
+    "hours_to_close": 31.99,
+    "volume_24h": 6142.78,
+    "score": 0.6094
    },
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,750 or above",
     "side": "yes",
-    "price": 0.86,
-    "hours_to_close": 24.24,
-    "volume_24h": 13952.48,
-    "score": 0.5794
+    "price": 0.87,
+    "hours_to_close": 23.99,
+    "volume_24h": 15145.48,
+    "score": 0.59
    },
    {
     "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 17.24,
-    "volume_24h": 1695363.63,
-    "score": 0.5703
+    "hours_to_close": 16.99,
+    "volume_24h": 1689794.55,
+    "score": 0.5713
+   },
+   {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $47,500 or above",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 23.99,
+    "volume_24h": 24399.08,
+    "score": 0.56
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 10,
-   "tracked only (below bet price floor)": 3
+   "related-market cap (Crypto)": 8,
+   "tracked only (below bet price floor)": 2
   },
-  "watch_added": 4,
-  "watch_graded": 0,
-  "api_calls": 42
+  "watch_added": 3,
+  "watch_graded": 41,
+  "api_calls": 44
  },
  "shadow_since": 1791904549,
  "phase": {

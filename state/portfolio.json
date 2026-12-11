@@ -264,7 +264,7 @@
    "opened_ts": 1796994924,
    "close_ts": 1797087600.0,
    "score": 0.6062,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -298,7 +298,7 @@
    "opened_ts": 1797001226,
    "close_ts": 1797076740.0,
    "score": 0.3531,
-   "mark_price": 0.79,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1797010226,
@@ -32188,18 +32188,23 @@
    1797019226,
    85.512,
    84.082
+  ],
+  [
+   1797020125,
+   85.512,
+   84.092
   ]
  ],
  "last_run": {
-  "ts": 1797019226,
+  "ts": 1797020125,
   "error": null,
   "markets_scanned": 453,
-  "candidates": 11,
+  "candidates": 8,
   "rejections": {
-   "too little volume": 382,
-   "no favorite in 80-95c band": 55,
-   "spread too wide": 4,
-   "favorite is slipping fast": 1
+   "too little volume": 378,
+   "no favorite in 80-95c band": 60,
+   "spread too wide": 6,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -32209,71 +32214,69 @@
     "label": "Will it rain in Albuquerque on Dec 12, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 9700.17,
-    "score": 0.6402
+    "score": 0.6406
+   },
+   {
+    "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 18.74,
+    "volume_24h": 1475141.98,
+    "score": 0.6249
    },
    {
     "label": "Will it rain in Houston on Dec 12, 2026?",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 33.99,
+    "hours_to_close": 33.74,
     "volume_24h": 4892.11,
-    "score": 0.5592
+    "score": 0.6096
    },
    {
     "label": "Will the maximum temperature be 78-79\u00b0 on Dec 12, 2026? \u2014 78\u00b0 to 79\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 33.98,
-    "volume_24h": 366.18,
-    "score": 0.5449
-   },
-   {
-    "label": "Will Trump endorse at least 3 people on Truth Social this week? \u2014 At least 3",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 18.99,
-    "volume_24h": 1698.23,
-    "score": 0.5163
+    "hours_to_close": 33.73,
+    "volume_24h": 386.18,
+    "score": 0.547
    },
    {
     "label": "Will the maximum temperature be 50-51\u00b0 on Dec 12, 2026? \u2014 50\u00b0 to 51\u00b0",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 32.98,
-    "volume_24h": 240.58,
-    "score": 0.4926
-   },
-   {
-    "label": "Will it rain in College Station on Dec 12, 2026?",
-    "side": "no",
-    "price": 0.85,
-    "hours_to_close": 33.99,
-    "volume_24h": 1485.16,
-    "score": 0.4904
-   },
-   {
-    "label": "Will it rain in Lexington on Dec 12, 2026?",
-    "side": "no",
-    "price": 0.81,
-    "hours_to_close": 32.99,
-    "volume_24h": 5911.21,
-    "score": 0.4467
+    "hours_to_close": 32.73,
+    "volume_24h": 241.58,
+    "score": 0.4931
    },
    {
     "label": "Will the maximum temperature be 46-47\u00b0 on Dec 12, 2026? \u2014 46\u00b0 to 47\u00b0",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 32.98,
-    "volume_24h": 379.12,
-    "score": 0.4374
+    "hours_to_close": 32.73,
+    "volume_24h": 413.12,
+    "score": 0.4405
+   },
+   {
+    "label": "Will it rain in College Station on Dec 12, 2026?",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 33.74,
+    "volume_24h": 1543.0,
+    "score": 0.422
+   },
+   {
+    "label": "Will it rain in Lexington on Dec 12, 2026?",
+    "side": "no",
+    "price": 0.82,
+    "hours_to_close": 32.74,
+    "volume_24h": 5913.7,
+    "score": 0.4071
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 2
-  },
-  "watch_added": 2,
+  "skipped": {},
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42
  },

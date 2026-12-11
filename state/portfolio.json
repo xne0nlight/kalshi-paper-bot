@@ -264,7 +264,7 @@
    "opened_ts": 1796994924,
    "close_ts": 1797087600.0,
    "score": 0.6062,
-   "mark_price": 0.85,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -331,7 +331,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.78,
+   "mark_price": 0.79,
    "shadow": {}
   },
   {
@@ -382,7 +382,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.85,
+   "mark_price": 0.83,
    "shadow": {}
   }
  ],
@@ -32183,17 +32183,22 @@
    1797018332,
    85.512,
    84.082
+  ],
+  [
+   1797019226,
+   85.512,
+   84.082
   ]
  ],
  "last_run": {
-  "ts": 1797018332,
+  "ts": 1797019226,
   "error": null,
-  "markets_scanned": 388,
-  "candidates": 6,
+  "markets_scanned": 453,
+  "candidates": 11,
   "rejections": {
-   "too little volume": 327,
-   "no favorite in 80-95c band": 47,
-   "spread too wide": 7,
+   "too little volume": 382,
+   "no favorite in 80-95c band": 55,
+   "spread too wide": 4,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -32204,55 +32209,71 @@
     "label": "Will it rain in Albuquerque on Dec 12, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 9700.17,
-    "score": 0.6399
-   },
-   {
-    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 12, 2026? \u2014 78\u00b0 to 79\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 34.22,
-    "volume_24h": 366.18,
-    "score": 0.5446
+    "score": 0.6402
    },
    {
     "label": "Will it rain in Houston on Dec 12, 2026?",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 4892.11,
-    "score": 0.5089
+    "score": 0.5592
+   },
+   {
+    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 12, 2026? \u2014 78\u00b0 to 79\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 33.98,
+    "volume_24h": 366.18,
+    "score": 0.5449
+   },
+   {
+    "label": "Will Trump endorse at least 3 people on Truth Social this week? \u2014 At least 3",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 18.99,
+    "volume_24h": 1698.23,
+    "score": 0.5163
+   },
+   {
+    "label": "Will the maximum temperature be 50-51\u00b0 on Dec 12, 2026? \u2014 50\u00b0 to 51\u00b0",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 32.98,
+    "volume_24h": 240.58,
+    "score": 0.4926
    },
    {
     "label": "Will it rain in College Station on Dec 12, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 1485.16,
-    "score": 0.4901
+    "score": 0.4904
    },
    {
-    "label": "Will the maximum temperature be 46-47\u00b0 on Dec 12, 2026? \u2014 46\u00b0 to 47\u00b0",
-    "side": "no",
-    "price": 0.86,
-    "hours_to_close": 33.22,
-    "volume_24h": 333.91,
-    "score": 0.4529
-   },
-   {
-    "label": "Will the maximum temperature be 46-47\u00b0 on Dec 12, 2026? \u2014 46\u00b0 to 47\u00b0",
+    "label": "Will it rain in Lexington on Dec 12, 2026?",
     "side": "no",
     "price": 0.81,
-    "hours_to_close": 33.22,
-    "volume_24h": 420.83,
-    "score": 0.3604
+    "hours_to_close": 32.99,
+    "volume_24h": 5911.21,
+    "score": 0.4467
+   },
+   {
+    "label": "Will the maximum temperature be 46-47\u00b0 on Dec 12, 2026? \u2014 46\u00b0 to 47\u00b0",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 32.98,
+    "volume_24h": 379.12,
+    "score": 0.4374
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 1
+   "tracked only (below bet price floor)": 2
   },
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

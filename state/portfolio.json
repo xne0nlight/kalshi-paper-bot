@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 12.512,
+ "cash": 17.512,
  "fees_paid": 13.64,
  "peak_equity": 109.65,
  "day": "2026-12-11",
@@ -99,7 +99,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797004800.0,
    "score": 0.5783,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -124,23 +124,6 @@
      "proceeds": 3.73
     }
    }
-  },
-  {
-   "id": 517,
-   "ticker": "KXTRUMPVH-26DEC11-T36.2",
-   "event_ticker": "KXTRUMPVH-26DEC11",
-   "series": "KXTRUMPVH",
-   "label": "Will Donald Trump's VoteHub approval polling average be above 36.2% at 10:00 AM ET on Dec 11, 2026? \u2014 Above 36.2%",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.91,
-   "fee": 0.03,
-   "cost": 4.58,
-   "opened_ts": 1796908526,
-   "close_ts": 1797001140.0,
-   "score": 0.546,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 518,
@@ -190,7 +173,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.06,
+   "mark_price": 0.03,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -228,7 +211,7 @@
    "opened_ts": 1796922925,
    "close_ts": 1797051540.0,
    "score": 0.4231,
-   "mark_price": 0.88,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -245,7 +228,7 @@
    "opened_ts": 1796923825,
    "close_ts": 1797051540.0,
    "score": 0.4337,
-   "mark_price": 0.83,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1796953524,
@@ -374,7 +357,7 @@
    "opened_ts": 1796994924,
    "close_ts": 1797087600.0,
    "score": 0.6062,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -408,7 +391,7 @@
    "opened_ts": 1797001226,
    "close_ts": 1797076740.0,
    "score": 0.3531,
-   "mark_price": 0.82,
+   "mark_price": 0.8,
    "shadow": {}
   }
  ],
@@ -13994,6 +13977,27 @@
    "pnl": 0.06,
    "result": "YES",
    "closed_ts": 1797002125,
+   "won": true
+  },
+  {
+   "id": 517,
+   "ticker": "KXTRUMPVH-26DEC11-T36.2",
+   "event_ticker": "KXTRUMPVH-26DEC11",
+   "series": "KXTRUMPVH",
+   "label": "Will Donald Trump's VoteHub approval polling average be above 36.2% at 10:00 AM ET on Dec 11, 2026? \u2014 Above 36.2%",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.91,
+   "fee": 0.03,
+   "cost": 4.58,
+   "opened_ts": 1796908526,
+   "close_ts": 1797001140.0,
+   "score": 0.546,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.42,
+   "result": "YES",
+   "closed_ts": 1797003025,
    "won": true
   }
  ],
@@ -31987,21 +31991,26 @@
    1797002125,
    84.542,
    82.492
+  ],
+  [
+   1797003025,
+   84.962,
+   82.352
   ]
  ],
  "last_run": {
-  "ts": 1797002125,
+  "ts": 1797003025,
   "error": null,
   "markets_scanned": 39,
-  "candidates": 1,
+  "candidates": 2,
   "rejections": {
    "too little volume": 26,
-   "no favorite in 80-95c band": 9,
+   "no favorite in 80-95c band": 8,
    "spread too wide": 3
   },
   "opened": [],
   "settled": [
-   519
+   517
   ],
   "halt": null,
   "top_candidates": [
@@ -32009,14 +32018,22 @@
     "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 23.74,
-    "volume_24h": 1423286.22,
-    "score": 0.6106
+    "hours_to_close": 23.49,
+    "volume_24h": 1422156.07,
+    "score": 0.6612
+   },
+   {
+    "label": "At least 2,600,000 passengers TSA passenger screenings on December 11, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 20.48,
+    "volume_24h": 210.0,
+    "score": 0.4536
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 7,
+  "watch_added": 1,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

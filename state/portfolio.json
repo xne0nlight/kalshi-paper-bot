@@ -227,7 +227,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797026400.0,
    "score": 0.5692,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1796909424,
@@ -267,7 +267,7 @@
    "opened_ts": 1796908526,
    "close_ts": 1797022800.0,
    "score": 0.4689,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -318,7 +318,7 @@
    "opened_ts": 1796915726,
    "close_ts": 1797021000.0,
    "score": 0.4582,
-   "mark_price": 0.25,
+   "mark_price": 0.32,
    "shadow": {
     "10": {
      "ts": 1796918426,
@@ -373,7 +373,7 @@
    "opened_ts": 1796923825,
    "close_ts": 1797051540.0,
    "score": 0.4337,
-   "mark_price": 0.79,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1796953524,
@@ -418,7 +418,7 @@
    "opened_ts": 1796925625,
    "close_ts": 1797051600.0,
    "score": 0.4375,
-   "mark_price": 0.91,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1796954425,
@@ -31806,19 +31806,24 @@
    1796982326,
    83.392,
    83.162
+  ],
+  [
+   1796983226,
+   83.392,
+   83.562
   ]
  ],
  "last_run": {
-  "ts": 1796982326,
+  "ts": 1796983226,
   "error": null,
   "markets_scanned": 4614,
-  "candidates": 70,
+  "candidates": 69,
   "rejections": {
-   "too little volume": 4201,
-   "no favorite in 80-95c band": 306,
-   "spread too wide": 34,
+   "too little volume": 4198,
+   "no favorite in 80-95c band": 310,
+   "spread too wide": 33,
    "favorite is slipping fast": 2,
-   "nothing for sale at the ask": 1
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
@@ -31828,65 +31833,65 @@
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $49,000 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 12.24,
-    "volume_24h": 53643.78,
-    "score": 0.7151
+    "hours_to_close": 11.99,
+    "volume_24h": 53843.78,
+    "score": 0.7167
    },
    {
     "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,000 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 12.24,
-    "volume_24h": 108584.77,
-    "score": 0.6951
+    "price": 0.95,
+    "hours_to_close": 11.99,
+    "volume_24h": 108767.18,
+    "score": 0.7167
    },
    {
     "label": "Ethereum price at Dec 11, 2026 at 5pm EST? \u2014 $1,380 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 12.24,
+    "price": 0.93,
+    "hours_to_close": 11.99,
     "volume_24h": 10604.7,
-    "score": 0.6851
+    "score": 0.6967
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $48,500 or above",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 11.99,
+    "volume_24h": 83388.51,
+    "score": 0.6867
+   },
+   {
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $48,500 to 48,999.99",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 12.24,
-    "volume_24h": 53372.07,
-    "score": 0.6751
+    "price": 0.95,
+    "hours_to_close": 11.99,
+    "volume_24h": 3130.68,
+    "score": 0.6789
+   },
+   {
+    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $45,000 to 45,499.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 11.99,
+    "volume_24h": 2883.2,
+    "score": 0.6762
    },
    {
     "label": "Will it rain in New York City on Dec 11, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.24,
-    "volume_24h": 6249.69,
-    "score": 0.6679
+    "hours_to_close": 18.99,
+    "volume_24h": 6320.36,
+    "score": 0.6691
    },
    {
-    "label": "Bitcoin price on Dec 11, 2026? \u2014 $44,500 or above",
-    "side": "yes",
+    "label": "Bitcoin price on Dec 11, 2026? \u2014 $48,500 or above",
+    "side": "no",
     "price": 0.9,
-    "hours_to_close": 12.24,
-    "volume_24h": 81817.01,
-    "score": 0.6651
-   },
-   {
-    "label": "Bitcoin price range on Dec 11, 2026? \u2014 $45,000 to 45,499.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 12.24,
-    "volume_24h": 2883.11,
-    "score": 0.6646
-   },
-   {
-    "label": "Will it rain in Washington DC on Dec 11, 2026?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 19.24,
-    "volume_24h": 30591.25,
-    "score": 0.6632
+    "hours_to_close": 11.99,
+    "volume_24h": 53487.37,
+    "score": 0.6667
    }
   ],
   "skipped": {},

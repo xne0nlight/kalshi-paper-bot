@@ -2,36 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.742,
- "fees_paid": 13.81,
+ "cash": 9.232,
+ "fees_paid": 13.85,
  "peak_equity": 109.65,
  "day": "2026-12-11",
  "day_start_equity": 83.172,
- "next_id": 538,
+ "next_id": 540,
  "open_positions": [
-  {
-   "id": 516,
-   "ticker": "KXSILVERW-26DEC1117-T47.99",
-   "event_ticker": "KXSILVERW-26DEC1117",
-   "series": "KXSILVERW",
-   "label": "Will the silver close price be above 47.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $47.99",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.9,
-   "fee": 0.04,
-   "cost": 4.54,
-   "opened_ts": 1796908526,
-   "close_ts": 1797026400.0,
-   "score": 0.5692,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1796909424,
-     "bid": 0.76,
-     "proceeds": 3.73
-    }
-   }
-  },
   {
    "id": 520,
    "ticker": "KXNATGASW-26DEC1117-T3.199",
@@ -200,23 +177,6 @@
    "shadow": {}
   },
   {
-   "id": 527,
-   "ticker": "KXBTCD-26DEC1117-T50499.99",
-   "event_ticker": "KXBTCD-26DEC1117",
-   "series": "KXBTCD",
-   "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 3.82,
-   "opened_ts": 1796940925,
-   "close_ts": 1797026400.0,
-   "score": 0.6706,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 528,
    "ticker": "KXWTIW-26DEC1114-B82.50",
    "event_ticker": "KXWTIW-26DEC1114",
@@ -247,7 +207,7 @@
    "opened_ts": 1796994924,
    "close_ts": 1797087600.0,
    "score": 0.6062,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -314,7 +274,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.79,
+   "mark_price": 0.81,
    "shadow": {}
   },
   {
@@ -348,7 +308,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797141540.0,
    "score": 0.4915,
-   "mark_price": 0.95,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -365,7 +325,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.83,
+   "mark_price": 0.82,
    "shadow": {}
   },
   {
@@ -399,7 +359,41 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.84,
+   "mark_price": 0.85,
+   "shadow": {}
+  },
+  {
+   "id": 538,
+   "ticker": "KXBTCD-26DEC1217-T47999.99",
+   "event_ticker": "KXBTCD-26DEC1217",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797027327,
+   "close_ts": 1797112800.0,
+   "score": 0.6706,
+   "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 539,
+   "ticker": "KXZAIVREQ-12DEC26-T8P8",
+   "event_ticker": "KXZAIVREQ-12DEC26",
+   "series": "KXZAIVREQ",
+   "label": "Z.AI Vercel share of AI Gateway requests across the top labs above 8.8% \u2014 Above 8.8%",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1797027327,
+   "close_ts": 1797137940.0,
+   "score": 0.4142,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -14138,6 +14132,54 @@
    "pnl": 0.23,
    "result": "NO",
    "closed_ts": 1797026431,
+   "won": true
+  },
+  {
+   "id": 516,
+   "ticker": "KXSILVERW-26DEC1117-T47.99",
+   "event_ticker": "KXSILVERW-26DEC1117",
+   "series": "KXSILVERW",
+   "label": "Will the silver close price be above 47.99 USD/t.oz on December 11, 2026 at 5:00 PM EST? \u2014 Above $47.99",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.9,
+   "fee": 0.04,
+   "cost": 4.54,
+   "opened_ts": 1796908526,
+   "close_ts": 1797026400.0,
+   "score": 0.5692,
+   "shadow": {
+    "10": {
+     "ts": 1796909424,
+     "bid": 0.76,
+     "proceeds": 3.73
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.46,
+   "result": "NO",
+   "closed_ts": 1797027327,
+   "won": true
+  },
+  {
+   "id": 527,
+   "ticker": "KXBTCD-26DEC1117-T50499.99",
+   "event_ticker": "KXBTCD-26DEC1117",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 11, 2026? \u2014 $50,500 or above",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 3.82,
+   "opened_ts": 1796940925,
+   "close_ts": 1797026400.0,
+   "score": 0.6706,
+   "shadow": {},
+   "payout": 4.0,
+   "pnl": 0.18,
+   "result": "NO",
+   "closed_ts": 1797027327,
    "won": true
   }
  ],
@@ -32266,99 +32308,104 @@
    1797026431,
    85.742,
    83.952
+  ],
+  [
+   1797027327,
+   86.382,
+   83.992
   ]
  ],
  "last_run": {
-  "ts": 1797026431,
+  "ts": 1797027327,
   "error": null,
   "markets_scanned": 1201,
-  "candidates": 19,
+  "candidates": 23,
   "rejections": {
-   "too little volume": 1076,
-   "no favorite in 80-95c band": 99,
+   "too little volume": 1065,
+   "no favorite in 80-95c band": 106,
    "spread too wide": 7
   },
   "opened": [
-   536,
-   537
+   538,
+   539
   ],
   "settled": [
-   518
+   516,
+   527
   ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.99,
-    "volume_24h": 12477.0,
-    "score": 0.65
+    "price": 0.95,
+    "hours_to_close": 23.74,
+    "volume_24h": 22492.31,
+    "score": 0.6706
    },
    {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,500 or above",
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 23.74,
+    "volume_24h": 10177.68,
+    "score": 0.6706
+   },
+   {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $47,750 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 23.74,
+    "volume_24h": 22383.22,
+    "score": 0.6406
+   },
+   {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,250 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 23.99,
-    "volume_24h": 15422.2,
-    "score": 0.64
+    "hours_to_close": 23.74,
+    "volume_24h": 23568.7,
+    "score": 0.6406
    },
    {
     "label": "Will it rain in Albuquerque on Dec 12, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 32.99,
+    "hours_to_close": 32.74,
     "volume_24h": 9703.17,
-    "score": 0.6329
-   },
-   {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $47,750 or above",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 23.99,
-    "volume_24h": 20696.1,
-    "score": 0.62
+    "score": 0.6332
    },
    {
     "label": "Will it rain in Houston on Dec 12, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 31.99,
-    "volume_24h": 6142.78,
-    "score": 0.6094
-   },
-   {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,750 or above",
-    "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 23.99,
-    "volume_24h": 15145.48,
-    "score": 0.59
+    "hours_to_close": 31.74,
+    "volume_24h": 6143.2,
+    "score": 0.6098
    },
    {
     "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
     "side": "no",
-    "price": 0.88,
-    "hours_to_close": 16.99,
-    "volume_24h": 1689794.55,
-    "score": 0.5713
+    "price": 0.86,
+    "hours_to_close": 16.74,
+    "volume_24h": 1700824.27,
+    "score": 0.6023
    },
    {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $47,500 or above",
-    "side": "no",
-    "price": 0.84,
-    "hours_to_close": 23.99,
-    "volume_24h": 24399.08,
-    "score": 0.56
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $45,500 or above",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 23.74,
+    "volume_24h": 19644.01,
+    "score": 0.6006
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 8,
-   "tracked only (below bet price floor)": 2
+   "related-market cap (Crypto)": 5
   },
-  "watch_added": 3,
-  "watch_graded": 41,
-  "api_calls": 44
+  "watch_added": 2,
+  "watch_graded": 35,
+  "api_calls": 43
  },
  "shadow_since": 1791904549,
  "phase": {

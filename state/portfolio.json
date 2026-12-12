@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 17.572,
- "fees_paid": 14.05,
+ "cash": 9.172,
+ "fees_paid": 14.1,
  "peak_equity": 109.65,
  "day": "2026-12-12",
  "day_start_equity": 82.602,
- "next_id": 548,
+ "next_id": 550,
  "open_positions": [
   {
    "id": 528,
@@ -73,7 +73,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.79,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -96,7 +96,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797137940.0,
    "score": 0.4489,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -130,7 +130,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.89,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1797085824,
@@ -153,7 +153,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797137940.0,
    "score": 0.5579,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.82,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.41,
+   "mark_price": 0.56,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.19,
+   "mark_price": 0.13,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -324,7 +324,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797141540.0,
    "score": 0.5297,
-   "mark_price": 0.93,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1797080431,
@@ -347,7 +347,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.97,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -398,7 +398,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -416,6 +416,40 @@
    "close_ts": 1797174000.0,
    "score": 0.4914,
    "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 548,
+   "ticker": "KXRAIN-26DEC13-IND",
+   "event_ticker": "KXRAIN-26DEC13",
+   "series": "KXRAIN",
+   "label": "Will it rain in Indianapolis on Dec 13, 2026?",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797094824,
+   "close_ts": 1797224400.0,
+   "score": 0.636,
+   "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 549,
+   "ticker": "KXOPENSHARE-26DEC14-20.7",
+   "event_ticker": "KXOPENSHARE-26DEC14",
+   "series": "KXOPENSHARE",
+   "label": "OpenAI market share this week? \u2014 Above 20.7%",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.9,
+   "fee": 0.03,
+   "cost": 3.63,
+   "opened_ts": 1797094824,
+   "close_ts": 1797224340.0,
+   "score": 0.4511,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -32942,57 +32976,97 @@
    1797093924,
    85.772,
    80.452
+  ],
+  [
+   1797094824,
+   85.772,
+   81.732
   ]
  ],
  "last_run": {
-  "ts": 1797093924,
+  "ts": 1797094824,
   "error": null,
-  "markets_scanned": 197,
-  "candidates": 4,
+  "markets_scanned": 634,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 157,
-   "no favorite in 80-95c band": 32,
-   "spread too wide": 4
+   "too little volume": 506,
+   "no favorite in 80-95c band": 110,
+   "spread too wide": 9
   },
-  "opened": [],
+  "opened": [
+   548,
+   549
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will NITROUS by Don Toliver have above 200000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 200K",
+    "label": "Will it rain in Indianapolis on Dec 13, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 22.24,
-    "volume_24h": 5348.71,
-    "score": 0.604
+    "hours_to_close": 35.99,
+    "volume_24h": 6495.15,
+    "score": 0.636
    },
    {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 22.24,
+    "hours_to_close": 21.99,
     "volume_24h": 910.01,
-    "score": 0.5763
+    "score": 0.577
    },
    {
     "label": "Motherwell wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 26.99,
-    "volume_24h": 8875.29,
-    "score": 0.5498
+    "hours_to_close": 26.74,
+    "volume_24h": 8843.08,
+    "score": 0.5501
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 32.08,
+    "hours_to_close": 31.83,
     "volume_24h": 598.0,
-    "score": 0.5435
+    "score": 0.5438
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 35.99,
+    "volume_24h": 2939.24,
+    "score": 0.4701
+   },
+   {
+    "label": "OpenAI market share this week? \u2014 Above 20.7%",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.98,
+    "volume_24h": 2227.99,
+    "score": 0.4511
+   },
+   {
+    "label": "Will the maximum temperature be 83-84\u00b0 on Dec 13, 2026? \u2014 83\u00b0 to 84\u00b0",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 35.98,
+    "volume_24h": 547.25,
+    "score": 0.4355
+   },
+   {
+    "label": "Will Diesel Price on December 14, 2026 be above $5.24? \u2014 Above $5.24",
+    "side": "yes",
+    "price": 0.82,
+    "hours_to_close": 35.98,
+    "volume_24h": 15208.19,
+    "score": 0.42
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 6,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.82,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.68,
+   "mark_price": 0.64,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.16,
+   "mark_price": 0.15,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -347,7 +347,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -398,7 +398,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.93,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -32986,17 +32986,22 @@
    1797095724,
    85.772,
    82.502
+  ],
+  [
+   1797096624,
+   85.772,
+   82.402
   ]
  ],
  "last_run": {
-  "ts": 1797095724,
+  "ts": 1797096624,
   "error": null,
   "markets_scanned": 634,
-  "candidates": 9,
+  "candidates": 6,
   "rejections": {
-   "too little volume": 505,
-   "no favorite in 80-95c band": 110,
-   "spread too wide": 10
+   "too little volume": 504,
+   "no favorite in 80-95c band": 112,
+   "spread too wide": 12
   },
   "opened": [],
   "settled": [],
@@ -33006,69 +33011,53 @@
     "label": "Will it rain in Indianapolis on Dec 13, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 35.74,
+    "hours_to_close": 35.49,
     "volume_24h": 6520.15,
-    "score": 0.6364
-   },
-   {
-    "label": "Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 220K",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.74,
-    "volume_24h": 1556.11,
-    "score": 0.6051
+    "score": 0.6367
    },
    {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 21.74,
+    "hours_to_close": 21.49,
     "volume_24h": 910.01,
-    "score": 0.5777
-   },
-   {
-    "label": "Motherwell wins",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 26.49,
-    "volume_24h": 7679.21,
-    "score": 0.556
+    "score": 0.5783
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 31.58,
+    "hours_to_close": 31.33,
     "volume_24h": 598.0,
-    "score": 0.5442
-   },
-   {
-    "label": "Will it rain in Tampa on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 35.74,
-    "volume_24h": 2939.24,
-    "score": 0.4804
+    "score": 0.5446
    },
    {
     "label": "OpenAI market share this week? \u2014 Above 20.7%",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 35.73,
+    "hours_to_close": 35.48,
     "volume_24h": 2227.99,
-    "score": 0.4514
+    "score": 0.4517
    },
    {
-    "label": "Will the maximum temperature be 83-84\u00b0 on Dec 13, 2026? \u2014 83\u00b0 to 84\u00b0",
-    "side": "no",
-    "price": 0.81,
-    "hours_to_close": 35.73,
-    "volume_24h": 589.25,
-    "score": 0.4182
+    "label": "Will it rain in West Palm Beach on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.82,
+    "hours_to_close": 35.49,
+    "volume_24h": 689.16,
+    "score": 0.4335
+   },
+   {
+    "label": "OpenAI market share this week? \u2014 Above 19.1%",
+    "side": "yes",
+    "price": 0.86,
+    "hours_to_close": 35.48,
+    "volume_24h": 490.62,
+    "score": 0.4125
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

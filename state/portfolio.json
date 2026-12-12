@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.932,
- "fees_paid": 13.91,
+ "cash": 8.372,
+ "fees_paid": 13.95,
  "peak_equity": 109.65,
  "day": "2026-12-12",
  "day_start_equity": 82.602,
- "next_id": 542,
+ "next_id": 544,
  "open_positions": [
   {
    "id": 522,
@@ -156,23 +156,6 @@
    "shadow": {}
   },
   {
-   "id": 530,
-   "ticker": "KXTRUMPENDORSEMENTS-26DEC11-A3",
-   "event_ticker": "KXTRUMPENDORSEMENTS-26DEC11",
-   "series": "KXTRUMPENDORSEMENTS",
-   "label": "Will Trump endorse at least 3 people on Truth Social this week? \u2014 At least 3",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796994924,
-   "close_ts": 1797087600.0,
-   "score": 0.4995,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 531,
    "ticker": "KXTSAD-26DEC11-T2500000",
    "event_ticker": "KXTSAD-26DEC11",
@@ -276,7 +259,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.81,
+   "mark_price": 0.8,
    "shadow": {}
   },
   {
@@ -327,7 +310,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.75,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -437,6 +420,40 @@
    "close_ts": 1797145140.0,
    "score": 0.4737,
    "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 542,
+   "ticker": "KXHIGHTOKC-26DEC12-B58.5",
+   "event_ticker": "KXHIGHTOKC-26DEC12",
+   "series": "KXHIGHTOKC",
+   "label": "Will the maximum temperature be 58-59\u00b0 on Dec 12, 2026? \u2014 58\u00b0 to 59\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1797054325,
+   "close_ts": 1797141540.0,
+   "score": 0.5297,
+   "mark_price": 0.91,
+   "shadow": {}
+  },
+  {
+   "id": 543,
+   "ticker": "KXSOLD-26DEC1217-T55.9999",
+   "event_ticker": "KXSOLD-26DEC1217",
+   "series": "KXSOLD",
+   "label": "SOL price on Dec 12, 2026? \u2014 $56 or above",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.92,
+   "fee": 0.01,
+   "cost": 0.93,
+   "opened_ts": 1797054325,
+   "close_ts": 1797112800.0,
+   "score": 0.52,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -14287,6 +14304,27 @@
    "result": "NO",
    "closed_ts": 1797030926,
    "won": false
+  },
+  {
+   "id": 530,
+   "ticker": "KXTRUMPENDORSEMENTS-26DEC11-A3",
+   "event_ticker": "KXTRUMPENDORSEMENTS-26DEC11",
+   "series": "KXTRUMPENDORSEMENTS",
+   "label": "Will Trump endorse at least 3 people on Truth Social this week? \u2014 At least 3",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796994924,
+   "close_ts": 1797087600.0,
+   "score": 0.4995,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1797054325,
+   "won": true
   }
  ],
  "equity_history": [
@@ -32564,90 +32602,100 @@
    1797053424,
    82.602,
    84.632
+  ],
+  [
+   1797054325,
+   82.882,
+   84.622
   ]
  ],
  "last_run": {
-  "ts": 1797053424,
+  "ts": 1797054325,
   "error": null,
-  "markets_scanned": 1353,
+  "markets_scanned": 1352,
   "candidates": 32,
   "rejections": {
-   "too little volume": 1109,
-   "no favorite in 80-95c band": 204,
-   "spread too wide": 8
+   "too little volume": 1105,
+   "no favorite in 80-95c band": 207,
+   "spread too wide": 7,
+   "nothing for sale at the ask": 1
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   542,
+   543
+  ],
+  "settled": [
+   530
+  ],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,500 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 16.24,
+    "volume_24h": 48086.55,
+    "score": 0.6744
+   },
+   {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $46,500 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 16.49,
-    "volume_24h": 32090.82,
-    "score": 0.6834
+    "price": 0.93,
+    "hours_to_close": 16.24,
+    "volume_24h": 32160.82,
+    "score": 0.6744
    },
    {
     "label": "Bitcoin price range on Dec 12, 2026? \u2014 $46,500 to 46,749.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 16.49,
+    "hours_to_close": 16.24,
     "volume_24h": 4398.49,
-    "score": 0.6666
-   },
-   {
-    "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 16.49,
-    "volume_24h": 47934.94,
-    "score": 0.6634
+    "score": 0.6677
    },
    {
     "label": "Ethereum price at Dec 12, 2026 at 5pm EST? \u2014 $1,490 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 16.49,
-    "volume_24h": 5654.63,
-    "score": 0.6548
+    "hours_to_close": 16.24,
+    "volume_24h": 5679.63,
+    "score": 0.656
    },
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $46,750 or above",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 16.49,
-    "volume_24h": 39690.27,
-    "score": 0.6234
-   },
-   {
-    "label": "Will Cleveland record its first snow before December 13, 2026? \u2014 Before Dec 13",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 23.48,
-    "volume_24h": 26079.46,
-    "score": 0.6212
+    "hours_to_close": 16.24,
+    "volume_24h": 39690.94,
+    "score": 0.6244
    },
    {
     "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,250 or above",
     "side": "no",
-    "price": 0.86,
-    "hours_to_close": 16.49,
+    "price": 0.87,
+    "hours_to_close": 16.24,
     "volume_24h": 44425.61,
-    "score": 0.6034
+    "score": 0.6144
    },
    {
     "label": "Will the maximum temperature be >37\u00b0 on Dec 12, 2026? \u2014 38\u00b0 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 25.48,
+    "hours_to_close": 25.23,
     "volume_24h": 1616.9,
-    "score": 0.5974
+    "score": 0.5979
+   },
+   {
+    "label": "Bitcoin price range on Dec 12, 2026? \u2014 $47,000 to 47,249.99",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 16.24,
+    "volume_24h": 2534.24,
+    "score": 0.5897
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 8,
-   "tracked only (below bet price floor)": 2
+   "related-market cap (Crypto)": 4
   },
   "watch_added": 0,
   "watch_graded": 0,

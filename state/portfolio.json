@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.12,
+   "mark_price": 0.16,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -269,7 +269,7 @@
    "opened_ts": 1797030926,
    "close_ts": 1797145140.0,
    "score": 0.4737,
-   "mark_price": 0.93,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -309,7 +309,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.95,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -411,7 +411,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -33032,96 +33032,95 @@
    1797100226,
    86.422,
    83.802
+  ],
+  [
+   1797101132,
+   86.422,
+   84.092
   ]
  ],
  "last_run": {
-  "ts": 1797100226,
+  "ts": 1797101132,
   "error": null,
   "markets_scanned": 758,
-  "candidates": 13,
+  "candidates": 10,
   "rejections": {
    "too little volume": 591,
-   "no favorite in 80-95c band": 139,
+   "no favorite in 80-95c band": 142,
    "spread too wide": 15
   },
-  "opened": [
-   550
-  ],
-  "settled": [
-   540
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "OpenAI market share this week? \u2014 Above 20.7%",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 34.22,
+    "volume_24h": 4089.99,
+    "score": 0.6231
+   },
    {
     "label": "Will it rain in Indianapolis on Dec 13, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 34.49,
+    "hours_to_close": 34.24,
     "volume_24h": 7460.15,
-    "score": 0.6123
+    "score": 0.6126
    },
    {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 20.49,
+    "hours_to_close": 20.24,
     "volume_24h": 910.01,
-    "score": 0.5812
+    "score": 0.582
    },
    {
-    "label": "OpenAI market share this week? \u2014 Above 20.7%",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 34.48,
-    "volume_24h": 4089.99,
-    "score": 0.5628
+    "label": "OpenAI market share this week? \u2014 Above 19.1%",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 34.22,
+    "volume_24h": 2048.44,
+    "score": 0.5606
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.33,
+    "hours_to_close": 30.07,
     "volume_24h": 598.0,
-    "score": 0.5561
-   },
-   {
-    "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
-    "side": "no",
-    "price": 0.84,
-    "hours_to_close": 34.48,
-    "volume_24h": 67861.75,
-    "score": 0.5419
+    "score": 0.5565
    },
    {
     "label": "Will it rain in College Station on Dec 13, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 329.0,
-    "score": 0.5295
-   },
-   {
-    "label": "Will Donald Trump make between 100 and 119 Truth Social posts the week of Dec 6, 2026? \u2014 100-119",
-    "side": "no",
-    "price": 0.83,
-    "hours_to_close": 20.48,
-    "volume_24h": 2787.99,
-    "score": 0.5177
+    "score": 0.5298
    },
    {
     "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 283.4,
-    "score": 0.5147
+    "score": 0.515
+   },
+   {
+    "label": "Will it rain in Tampa on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 34.24,
+    "volume_24h": 3758.68,
+    "score": 0.4803
    }
   ],
-  "skipped": {
-   "tracked only (below bet price floor)": 2
-  },
-  "watch_added": 4,
-  "watch_graded": 1,
+  "skipped": {},
+  "watch_added": 0,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

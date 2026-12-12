@@ -153,7 +153,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797137940.0,
    "score": 0.5579,
-   "mark_price": 0.92,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.82,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.87,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.18,
+   "mark_price": 0.12,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -309,7 +309,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -360,7 +360,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.95,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -394,7 +394,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224400.0,
    "score": 0.636,
-   "mark_price": 0.93,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -33042,85 +33042,90 @@
    1797102024,
    86.422,
    83.942
+  ],
+  [
+   1797102923,
+   86.422,
+   83.522
   ]
  ],
  "last_run": {
-  "ts": 1797102024,
+  "ts": 1797102923,
   "error": null,
   "markets_scanned": 786,
   "candidates": 11,
   "rejections": {
-   "too little volume": 613,
-   "no favorite in 80-95c band": 145,
-   "spread too wide": 17
+   "too little volume": 610,
+   "no favorite in 80-95c band": 149,
+   "spread too wide": 16
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will it rain in Indianapolis on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 33.99,
-    "volume_24h": 7460.15,
-    "score": 0.633
-   },
-   {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 19.99,
+    "hours_to_close": 19.74,
     "volume_24h": 910.01,
-    "score": 0.5828
+    "score": 0.5835
    },
    {
     "label": "OpenAI market share this week? \u2014 Above 19.1%",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 33.98,
-    "volume_24h": 2048.44,
-    "score": 0.5709
-   },
-   {
-    "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 29.83,
-    "volume_24h": 598.0,
-    "score": 0.5569
-   },
-   {
-    "label": "Will it rain in College Station on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 34.99,
-    "volume_24h": 329.0,
-    "score": 0.5301
-   },
-   {
-    "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
-    "side": "yes",
     "price": 0.93,
-    "hours_to_close": 34.99,
-    "volume_24h": 283.4,
-    "score": 0.5153
+    "hours_to_close": 33.73,
+    "volume_24h": 2048.44,
+    "score": 0.5812
    },
    {
     "label": "Will it rain in Tampa on Dec 13, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 33.99,
-    "volume_24h": 3759.68,
-    "score": 0.5007
+    "hours_to_close": 33.74,
+    "volume_24h": 4909.12,
+    "score": 0.5597
+   },
+   {
+    "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 29.58,
+    "volume_24h": 598.0,
+    "score": 0.5573
+   },
+   {
+    "label": "Will it rain in College Station on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 34.74,
+    "volume_24h": 329.0,
+    "score": 0.5304
+   },
+   {
+    "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 34.74,
+    "volume_24h": 283.4,
+    "score": 0.5156
    },
    {
     "label": "Will the maximum temperature be <60\u00b0 on Dec 13, 2026? \u2014 59\u00b0 or below",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 34.98,
-    "volume_24h": 336.08,
-    "score": 0.4608
+    "hours_to_close": 34.73,
+    "volume_24h": 364.08,
+    "score": 0.4637
+   },
+   {
+    "label": "Will Donald Trump make between 100 and 119 Truth Social posts the week of Dec 6, 2026? \u2014 100-119",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 19.73,
+    "volume_24h": 3076.26,
+    "score": 0.4232
    }
   ],
   "skipped": {},

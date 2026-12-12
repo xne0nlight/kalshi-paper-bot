@@ -259,7 +259,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.82,
+   "mark_price": 0.8,
    "shadow": {}
   },
   {
@@ -293,7 +293,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.79,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -316,7 +316,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.76,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -442,8 +442,14 @@
    "opened_ts": 1797054325,
    "close_ts": 1797141540.0,
    "score": 0.5297,
-   "mark_price": 0.85,
-   "shadow": {}
+   "mark_price": 0.81,
+   "shadow": {
+    "10": {
+     "ts": 1797080431,
+     "bid": 0.81,
+     "proceeds": 3.99
+    }
+   }
   },
   {
    "id": 543,
@@ -459,7 +465,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -32753,17 +32759,22 @@
    1797079525,
    82.882,
    81.142
+  ],
+  [
+   1797080431,
+   82.882,
+   80.442
   ]
  ],
  "last_run": {
-  "ts": 1797079525,
+  "ts": 1797080431,
   "error": null,
-  "markets_scanned": 169,
-  "candidates": 1,
+  "markets_scanned": 190,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 127,
-   "no favorite in 80-95c band": 35,
-   "spread too wide": 6
+   "too little volume": 146,
+   "no favorite in 80-95c band": 37,
+   "spread too wide": 5
   },
   "opened": [],
   "settled": [],
@@ -32773,13 +32784,21 @@
     "label": "Motherwell wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.99,
+    "hours_to_close": 30.74,
     "volume_24h": 8847.58,
-    "score": 0.5428
+    "score": 0.5432
+   },
+   {
+    "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.82,
+    "volume_24h": 630.0,
+    "score": 0.5402
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 43
  },

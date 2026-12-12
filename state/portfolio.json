@@ -73,7 +73,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.79,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.77,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.83,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.12,
+   "mark_price": 0.31,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -360,7 +360,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.9,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -33047,89 +33047,95 @@
    1797102923,
    86.422,
    83.522
+  ],
+  [
+   1797103825,
+   86.422,
+   84.612
   ]
  ],
  "last_run": {
-  "ts": 1797102923,
+  "ts": 1797103825,
   "error": null,
   "markets_scanned": 786,
-  "candidates": 11,
+  "candidates": 14,
   "rejections": {
-   "too little volume": 610,
-   "no favorite in 80-95c band": 149,
-   "spread too wide": 16
+   "too little volume": 609,
+   "no favorite in 80-95c band": 150,
+   "spread too wide": 12,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will it rain in Tampa on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 33.49,
+    "volume_24h": 4909.12,
+    "score": 0.59
+   },
+   {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 19.74,
+    "hours_to_close": 19.49,
     "volume_24h": 910.01,
-    "score": 0.5835
+    "score": 0.5843
    },
    {
     "label": "OpenAI market share this week? \u2014 Above 19.1%",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 33.73,
+    "hours_to_close": 33.48,
     "volume_24h": 2048.44,
-    "score": 0.5812
+    "score": 0.5816
    },
    {
-    "label": "Will it rain in Tampa on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 33.74,
-    "volume_24h": 4909.12,
-    "score": 0.5597
+    "label": "Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 220K",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 19.49,
+    "volume_24h": 1537.32,
+    "score": 0.5614
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 29.58,
+    "hours_to_close": 29.33,
     "volume_24h": 598.0,
-    "score": 0.5573
+    "score": 0.5578
    },
    {
     "label": "Will it rain in College Station on Dec 13, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 34.74,
-    "volume_24h": 329.0,
-    "score": 0.5304
+    "hours_to_close": 34.49,
+    "volume_24h": 333.0,
+    "score": 0.5311
    },
    {
     "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 34.74,
+    "hours_to_close": 34.49,
     "volume_24h": 283.4,
-    "score": 0.5156
+    "score": 0.5159
    },
    {
-    "label": "Will the maximum temperature be <60\u00b0 on Dec 13, 2026? \u2014 59\u00b0 or below",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 34.73,
-    "volume_24h": 364.08,
-    "score": 0.4637
-   },
-   {
-    "label": "Will Donald Trump make between 100 and 119 Truth Social posts the week of Dec 6, 2026? \u2014 100-119",
-    "side": "no",
-    "price": 0.83,
-    "hours_to_close": 19.73,
-    "volume_24h": 3076.26,
-    "score": 0.4232
+    "label": "Will it rain in Tampa between Dec 12 and Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 33.49,
+    "volume_24h": 1058.02,
+    "score": 0.47
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

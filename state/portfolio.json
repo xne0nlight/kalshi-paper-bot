@@ -73,7 +73,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.72,
+   "mark_price": 0.69,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -175,7 +175,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.91,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -365,7 +365,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.96,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -416,7 +416,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.9,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -33102,17 +33102,22 @@
    1797111925,
    86.422,
    85.142
+  ],
+  [
+   1797112824,
+   86.422,
+   84.892
   ]
  ],
  "last_run": {
-  "ts": 1797111925,
+  "ts": 1797112824,
   "error": null,
   "markets_scanned": 1510,
-  "candidates": 20,
+  "candidates": 26,
   "rejections": {
-   "too little volume": 1324,
-   "no favorite in 80-95c band": 152,
-   "spread too wide": 13,
+   "too little volume": 1318,
+   "no favorite in 80-95c band": 151,
+   "spread too wide": 14,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -33122,70 +33127,70 @@
    {
     "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 31.23,
-    "volume_24h": 71341.41,
-    "score": 0.6364
-   },
-   {
-    "label": "OpenAI market share this week? \u2014 Above 21.1%",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 31.23,
-    "volume_24h": 2245.23,
-    "score": 0.6078
-   },
-   {
-    "label": "OpenAI market share this week? \u2014 Above 20.7%",
-    "side": "no",
     "price": 0.91,
-    "hours_to_close": 31.23,
-    "volume_24h": 6400.99,
-    "score": 0.6019
-   },
-   {
-    "label": "Will the maximum temperature be 48-49\u00b0 on Dec 13, 2026? \u2014 48\u00b0 to 49\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 32.23,
-    "volume_24h": 1482.29,
-    "score": 0.5928
-   },
-   {
-    "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 27.08,
-    "volume_24h": 606.0,
-    "score": 0.5622
+    "hours_to_close": 30.98,
+    "volume_24h": 73864.32,
+    "score": 0.6168
    },
    {
     "label": "Will it rain in Tampa on Dec 13, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 31.24,
+    "hours_to_close": 30.99,
     "volume_24h": 7928.94,
-    "score": 0.5588
+    "score": 0.6092
    },
    {
-    "label": "Will the maximum temperature be 70-71\u00b0 on Dec 13, 2026? \u2014 70\u00b0 to 71\u00b0",
+    "label": "OpenAI market share this week? \u2014 Above 20.7%",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 30.98,
+    "volume_24h": 6400.99,
+    "score": 0.5923
+   },
+   {
+    "label": "Will the maximum temperature be 48-49\u00b0 on Dec 13, 2026? \u2014 48\u00b0 to 49\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 34.23,
-    "volume_24h": 583.47,
-    "score": 0.5497
+    "hours_to_close": 31.98,
+    "volume_24h": 1485.29,
+    "score": 0.5832
    },
    {
-    "label": "Will it rain in Dallas on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 32.24,
-    "volume_24h": 985.68,
-    "score": 0.5395
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,500 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 23.99,
+    "volume_24h": 860.8,
+    "score": 0.5802
+   },
+   {
+    "label": "Will the maximum temperature be 57-58\u00b0 on Dec 13, 2026? \u2014 57\u00b0 to 58\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 30.98,
+    "volume_24h": 942.99,
+    "score": 0.5799
+   },
+   {
+    "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 26.83,
+    "volume_24h": 606.0,
+    "score": 0.5627
+   },
+   {
+    "label": "OpenAI market share this week? \u2014 Above 21.1%",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 30.98,
+    "volume_24h": 2245.23,
+    "score": 0.5582
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 42
  },

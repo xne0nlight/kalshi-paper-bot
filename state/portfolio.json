@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 17.342,
- "fees_paid": 14.03,
+ "cash": 12.572,
+ "fees_paid": 14.05,
  "peak_equity": 109.65,
  "day": "2026-12-12",
  "day_start_equity": 82.602,
- "next_id": 547,
+ "next_id": 548,
  "open_positions": [
   {
    "id": 528,
@@ -90,7 +90,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.81,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -113,7 +113,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797137940.0,
    "score": 0.4489,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -147,7 +147,7 @@
    "opened_ts": 1797014725,
    "close_ts": 1797137940.0,
    "score": 0.4399,
-   "mark_price": 0.76,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1797085824,
@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797137940.0,
    "score": 0.5579,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -187,7 +187,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.79,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -210,7 +210,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.42,
+   "mark_price": 0.47,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -341,7 +341,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797141540.0,
    "score": 0.5297,
-   "mark_price": 0.87,
+   "mark_price": 0.93,
    "shadow": {
     "10": {
      "ts": 1797080431,
@@ -416,6 +416,23 @@
    "close_ts": 1797174000.0,
    "score": 0.4873,
    "mark_price": 0.88,
+   "shadow": {}
+  },
+  {
+   "id": 547,
+   "ticker": "KXALBUMEQUIV-WOR26DEC10-25K",
+   "event_ticker": "KXALBUMEQUIV-WOR26DEC10",
+   "series": "KXALBUMEQUIV",
+   "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797086724,
+   "close_ts": 1797174000.0,
+   "score": 0.4914,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -32876,19 +32893,26 @@
    1797085824,
    85.492,
    78.832
+  ],
+  [
+   1797086724,
+   85.492,
+   79.302
   ]
  ],
  "last_run": {
-  "ts": 1797085824,
+  "ts": 1797086724,
   "error": null,
   "markets_scanned": 205,
-  "candidates": 2,
+  "candidates": 3,
   "rejections": {
    "too little volume": 161,
-   "no favorite in 80-95c band": 38,
+   "no favorite in 80-95c band": 37,
    "spread too wide": 4
   },
-  "opened": [],
+  "opened": [
+   547
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -32896,21 +32920,29 @@
     "label": "Motherwell wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 29.24,
-    "volume_24h": 8847.58,
-    "score": 0.5456
+    "hours_to_close": 28.99,
+    "volume_24h": 9063.8,
+    "score": 0.5468
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 34.33,
+    "hours_to_close": 34.08,
     "volume_24h": 630.0,
-    "score": 0.5421
+    "score": 0.5424
+   },
+   {
+    "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 24.24,
+    "volume_24h": 910.01,
+    "score": 0.4914
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

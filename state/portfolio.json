@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 21.972,
- "fees_paid": 14.0,
+ "cash": 17.342,
+ "fees_paid": 14.03,
  "peak_equity": 109.65,
  "day": "2026-12-12",
  "day_start_equity": 82.602,
- "next_id": 546,
+ "next_id": 547,
  "open_positions": [
   {
    "id": 528,
@@ -90,7 +90,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -181,7 +181,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.78,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -204,7 +204,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.65,
+   "mark_price": 0.63,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -393,6 +393,23 @@
    "close_ts": 1797209400.0,
    "score": 0.5405,
    "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 546,
+   "ticker": "KXALBUMEQUIV-NIT26DEC10-220K",
+   "event_ticker": "KXALBUMEQUIV-NIT26DEC10",
+   "series": "KXALBUMEQUIV",
+   "label": "Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 220K",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1797083127,
+   "close_ts": 1797174000.0,
+   "score": 0.4873,
+   "mark_price": 0.89,
    "shadow": {}
   }
  ],
@@ -32833,19 +32850,26 @@
    1797082224,
    85.492,
    80.592
+  ],
+  [
+   1797083127,
+   85.492,
+   80.272
   ]
  ],
  "last_run": {
-  "ts": 1797082224,
+  "ts": 1797083127,
   "error": null,
   "markets_scanned": 190,
-  "candidates": 2,
+  "candidates": 3,
   "rejections": {
    "too little volume": 146,
-   "no favorite in 80-95c band": 37,
+   "no favorite in 80-95c band": 36,
    "spread too wide": 5
   },
-  "opened": [],
+  "opened": [
+   546
+  ],
   "settled": [],
   "halt": null,
   "top_candidates": [
@@ -32853,22 +32877,30 @@
     "label": "Motherwell wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.24,
+    "hours_to_close": 29.99,
     "volume_24h": 8847.58,
-    "score": 0.544
+    "score": 0.5444
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 35.33,
+    "hours_to_close": 35.08,
     "volume_24h": 630.0,
-    "score": 0.5408
+    "score": 0.5411
+   },
+   {
+    "label": "Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 220K",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 25.24,
+    "volume_24h": 2156.57,
+    "score": 0.4873
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 1,
+  "watch_graded": 2,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

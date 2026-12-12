@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.83,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.87,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.09,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -394,7 +394,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224400.0,
    "score": 0.636,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -411,7 +411,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.92,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -33072,90 +33072,94 @@
    1797107424,
    86.422,
    83.812
+  ],
+  [
+   1797108331,
+   86.422,
+   87.802
   ]
  ],
  "last_run": {
-  "ts": 1797107424,
+  "ts": 1797108331,
   "error": null,
   "markets_scanned": 770,
-  "candidates": 19,
+  "candidates": 17,
   "rejections": {
-   "too little volume": 602,
-   "no favorite in 80-95c band": 136,
-   "spread too wide": 12,
-   "favorite is slipping fast": 1
+   "too little volume": 593,
+   "no favorite in 80-95c band": 146,
+   "spread too wide": 14
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will it rain in Indianapolis on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 32.49,
-    "volume_24h": 8168.96,
-    "score": 0.648
-   },
-   {
     "label": "Will it rain in Tampa on Dec 13, 2026?",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 7863.31,
-    "score": 0.5967
+    "score": 0.5971
+   },
+   {
+    "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 32.22,
+    "volume_24h": 77457.83,
+    "score": 0.5749
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.33,
+    "hours_to_close": 28.07,
     "volume_24h": 606.0,
-    "score": 0.5599
-   },
-   {
-    "label": "Will it rain in Pittsburgh on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 32.49,
-    "volume_24h": 2339.75,
-    "score": 0.5573
-   },
-   {
-    "label": "Will it rain in Pittsburgh between Dec 12 and Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 32.49,
-    "volume_24h": 904.42,
-    "score": 0.5463
-   },
-   {
-    "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
-    "side": "no",
-    "price": 0.84,
-    "hours_to_close": 32.48,
-    "volume_24h": 74075.6,
-    "score": 0.5446
+    "score": 0.5604
    },
    {
     "label": "Will it rain in Dallas on Dec 13, 2026?",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 33.49,
-    "volume_24h": 840.18,
-    "score": 0.5425
+    "price": 0.93,
+    "hours_to_close": 33.24,
+    "volume_24h": 963.18,
+    "score": 0.5573
    },
    {
     "label": "Will it rain in College Station on Dec 13, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 33.49,
+    "hours_to_close": 33.24,
     "volume_24h": 367.05,
-    "score": 0.5356
+    "score": 0.536
+   },
+   {
+    "label": "Will it rain in Pittsburgh on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.87,
+    "hours_to_close": 32.24,
+    "volume_24h": 2339.75,
+    "score": 0.5276
+   },
+   {
+    "label": "Will it rain in Springfield on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 33.24,
+    "volume_24h": 5439.11,
+    "score": 0.5237
+   },
+   {
+    "label": "Will the maximum temperature be <60\u00b0 on Dec 13, 2026? \u2014 59\u00b0 or below",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 33.22,
+    "volume_24h": 587.08,
+    "score": 0.5212
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

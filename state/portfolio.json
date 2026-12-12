@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 12.572,
+ "cash": 17.572,
  "fees_paid": 14.05,
  "peak_equity": 109.65,
  "day": "2026-12-12",
@@ -23,23 +23,6 @@
    "opened_ts": 1796956226,
    "close_ts": 1797017400.0,
    "score": 0.6005,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 529,
-   "ticker": "KXGOVTSHUTDOWN-26DEC12",
-   "event_ticker": "KXGOVTSHUTDOWN-26DEC12",
-   "series": "KXGOVTSHUTDOWN",
-   "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1796994924,
-   "close_ts": 1797087600.0,
-   "score": 0.6062,
    "mark_price": 0.99,
    "shadow": {}
   },
@@ -170,7 +153,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797137940.0,
    "score": 0.5579,
-   "mark_price": 0.94,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -210,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.53,
+   "mark_price": 0.44,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -324,7 +307,7 @@
    "opened_ts": 1797030926,
    "close_ts": 1797145140.0,
    "score": 0.4737,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -341,7 +324,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797141540.0,
    "score": 0.5297,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1797080431,
@@ -364,7 +347,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -415,7 +398,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.88,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -14435,6 +14418,27 @@
    "pnl": 0.19,
    "result": "NO",
    "closed_ts": 1797081324,
+   "won": true
+  },
+  {
+   "id": 529,
+   "ticker": "KXGOVTSHUTDOWN-26DEC12",
+   "event_ticker": "KXGOVTSHUTDOWN-26DEC12",
+   "series": "KXGOVTSHUTDOWN",
+   "label": "Will the US government be shut down on Dec 12, 2026? \u2014 Yes",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1796994924,
+   "close_ts": 1797087600.0,
+   "score": 0.6062,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1797088524,
    "won": true
   }
  ],
@@ -32903,50 +32907,57 @@
    1797087624,
    85.492,
    79.732
+  ],
+  [
+   1797088524,
+   85.772,
+   79.712
   ]
  ],
  "last_run": {
-  "ts": 1797087624,
+  "ts": 1797088524,
   "error": null,
-  "markets_scanned": 190,
+  "markets_scanned": 199,
   "candidates": 3,
   "rejections": {
-   "too little volume": 145,
+   "too little volume": 154,
    "no favorite in 80-95c band": 39,
    "spread too wide": 3
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   529
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Motherwell wins",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.74,
-    "volume_24h": 9087.23,
-    "score": 0.5473
+    "hours_to_close": 28.49,
+    "volume_24h": 9191.68,
+    "score": 0.5481
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 33.83,
+    "hours_to_close": 33.58,
     "volume_24h": 630.0,
-    "score": 0.5427
+    "score": 0.5431
    },
    {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 23.99,
+    "hours_to_close": 23.74,
     "volume_24h": 910.01,
-    "score": 0.492
+    "score": 0.4926
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 2,
+  "watch_graded": 7,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

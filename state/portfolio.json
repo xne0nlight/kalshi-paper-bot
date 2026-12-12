@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.492,
- "fees_paid": 14.13,
+ "cash": 9.042,
+ "fees_paid": 14.17,
  "peak_equity": 109.65,
  "day": "2026-12-12",
  "day_start_equity": 82.602,
- "next_id": 551,
+ "next_id": 553,
  "open_positions": [
   {
    "id": 528,
@@ -73,7 +73,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.69,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -175,50 +175,12 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1797066924,
      "bid": 0.74,
      "proceeds": 0.72
-    }
-   }
-  },
-  {
-   "id": 538,
-   "ticker": "KXBTCD-26DEC1217-T47999.99",
-   "event_ticker": "KXBTCD-26DEC1217",
-   "series": "KXBTCD",
-   "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1797027327,
-   "close_ts": 1797112800.0,
-   "score": 0.6706,
-   "mark_price": 0.39,
-   "shadow": {
-    "10": {
-     "ts": 1797035424,
-     "bid": 0.83,
-     "proceeds": 4.1
-    },
-    "15": {
-     "ts": 1797039032,
-     "bid": 0.75,
-     "proceeds": 3.68
-    },
-    "20": {
-     "ts": 1797039032,
-     "bid": 0.75,
-     "proceeds": 3.68
-    },
-    "30": {
-     "ts": 1797082224,
-     "bid": 0.65,
-     "proceeds": 3.17
     }
    }
   },
@@ -299,23 +261,6 @@
      "proceeds": 3.99
     }
    }
-  },
-  {
-   "id": 543,
-   "ticker": "KXSOLD-26DEC1217-T55.9999",
-   "event_ticker": "KXSOLD-26DEC1217",
-   "series": "KXSOLD",
-   "label": "SOL price on Dec 12, 2026? \u2014 $56 or above",
-   "side": "yes",
-   "contracts": 1,
-   "price": 0.92,
-   "fee": 0.01,
-   "cost": 0.93,
-   "opened_ts": 1797054325,
-   "close_ts": 1797112800.0,
-   "score": 0.52,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 544,
@@ -416,7 +361,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.89,
+   "mark_price": 0.84,
    "shadow": {}
   },
   {
@@ -433,6 +378,40 @@
    "opened_ts": 1797100226,
    "close_ts": 1797228000.0,
    "score": 0.5147,
+   "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 551,
+   "ticker": "KXAAAGASW-26DEC14-3.4200",
+   "event_ticker": "KXAAAGASW-26DEC14",
+   "series": "KXAAAGASW",
+   "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.91,
+   "fee": 0.03,
+   "cost": 4.58,
+   "opened_ts": 1797113724,
+   "close_ts": 1797224340.0,
+   "score": 0.6172,
+   "mark_price": 0.9,
+   "shadow": {}
+  },
+  {
+   "id": 552,
+   "ticker": "KXBTCD-26DEC1317-T49499.99",
+   "event_ticker": "KXBTCD-26DEC1317",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,500 or above",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.93,
+   "fee": 0.01,
+   "cost": 1.87,
+   "opened_ts": 1797113724,
+   "close_ts": 1797199200.0,
+   "score": 0.6166,
    "mark_price": 0.92,
    "shadow": {}
   }
@@ -14499,6 +14478,69 @@
    "pnl": 0.65,
    "result": "YES",
    "closed_ts": 1797100226,
+   "won": true
+  },
+  {
+   "id": 538,
+   "ticker": "KXBTCD-26DEC1217-T47999.99",
+   "event_ticker": "KXBTCD-26DEC1217",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 12, 2026? \u2014 $48,000 or above",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797027327,
+   "close_ts": 1797112800.0,
+   "score": 0.6706,
+   "shadow": {
+    "10": {
+     "ts": 1797035424,
+     "bid": 0.83,
+     "proceeds": 4.1
+    },
+    "15": {
+     "ts": 1797039032,
+     "bid": 0.75,
+     "proceeds": 3.68
+    },
+    "20": {
+     "ts": 1797039032,
+     "bid": 0.75,
+     "proceeds": 3.68
+    },
+    "30": {
+     "ts": 1797082224,
+     "bid": 0.65,
+     "proceeds": 3.17
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "NO",
+   "closed_ts": 1797113724,
+   "won": true
+  },
+  {
+   "id": 543,
+   "ticker": "KXSOLD-26DEC1217-T55.9999",
+   "event_ticker": "KXSOLD-26DEC1217",
+   "series": "KXSOLD",
+   "label": "SOL price on Dec 12, 2026? \u2014 $56 or above",
+   "side": "yes",
+   "contracts": 1,
+   "price": 0.92,
+   "fee": 0.01,
+   "cost": 0.93,
+   "opened_ts": 1797054325,
+   "close_ts": 1797112800.0,
+   "score": 0.52,
+   "shadow": {},
+   "payout": 1.0,
+   "pnl": 0.07,
+   "result": "YES",
+   "closed_ts": 1797113724,
    "won": true
   }
  ],
@@ -33107,91 +33149,101 @@
    1797112824,
    86.422,
    84.892
+  ],
+  [
+   1797113724,
+   86.722,
+   87.602
   ]
  ],
  "last_run": {
-  "ts": 1797112824,
+  "ts": 1797113724,
   "error": null,
   "markets_scanned": 1510,
-  "candidates": 26,
+  "candidates": 29,
   "rejections": {
-   "too little volume": 1318,
-   "no favorite in 80-95c band": 151,
-   "spread too wide": 14,
-   "favorite is slipping fast": 1
+   "too little volume": 1294,
+   "no favorite in 80-95c band": 173,
+   "spread too wide": 14
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   551,
+   552
+  ],
+  "settled": [
+   538,
+   543
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 30.98,
-    "volume_24h": 73864.32,
-    "score": 0.6168
+    "hours_to_close": 30.73,
+    "volume_24h": 73446.62,
+    "score": 0.6172
+   },
+   {
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,500 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.74,
+    "volume_24h": 3514.75,
+    "score": 0.6166
+   },
+   {
+    "label": "Will it rain in St. Louis on Dec 13, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 31.74,
+    "volume_24h": 3697.36,
+    "score": 0.6132
    },
    {
     "label": "Will it rain in Tampa on Dec 13, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 30.99,
-    "volume_24h": 7928.94,
-    "score": 0.6092
+    "hours_to_close": 30.74,
+    "volume_24h": 7930.94,
+    "score": 0.6096
    },
    {
-    "label": "OpenAI market share this week? \u2014 Above 20.7%",
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $46,500 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 23.74,
+    "volume_24h": 2235.61,
+    "score": 0.6018
+   },
+   {
+    "label": "OpenAI market share this week? \u2014 Above 21.1%",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 30.98,
-    "volume_24h": 6400.99,
-    "score": 0.5923
+    "price": 0.94,
+    "hours_to_close": 30.73,
+    "volume_24h": 2245.23,
+    "score": 0.5985
    },
    {
     "label": "Will the maximum temperature be 48-49\u00b0 on Dec 13, 2026? \u2014 48\u00b0 to 49\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.98,
+    "hours_to_close": 31.73,
     "volume_24h": 1485.29,
-    "score": 0.5832
+    "score": 0.5836
    },
    {
-    "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,500 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 23.99,
-    "volume_24h": 860.8,
-    "score": 0.5802
-   },
-   {
-    "label": "Will the maximum temperature be 57-58\u00b0 on Dec 13, 2026? \u2014 57\u00b0 to 58\u00b0",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 30.98,
-    "volume_24h": 942.99,
-    "score": 0.5799
-   },
-   {
-    "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 26.83,
-    "volume_24h": 606.0,
-    "score": 0.5627
-   },
-   {
-    "label": "OpenAI market share this week? \u2014 Above 21.1%",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 30.98,
-    "volume_24h": 2245.23,
-    "score": 0.5582
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $46,750 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 23.74,
+    "volume_24h": 3202.91,
+    "score": 0.5835
    }
   ],
   "skipped": {},
   "watch_added": 5,
-  "watch_graded": 0,
+  "watch_graded": 36,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

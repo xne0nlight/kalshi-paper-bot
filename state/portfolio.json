@@ -153,7 +153,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797137940.0,
    "score": 0.5579,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -170,7 +170,7 @@
    "opened_ts": 1797026431,
    "close_ts": 1797141540.0,
    "score": 0.435,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1797066924,
@@ -193,7 +193,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797112800.0,
    "score": 0.6706,
-   "mark_price": 0.68,
+   "mark_price": 0.67,
    "shadow": {
     "10": {
      "ts": 1797035424,
@@ -231,7 +231,7 @@
    "opened_ts": 1797027327,
    "close_ts": 1797137940.0,
    "score": 0.4142,
-   "mark_price": 0.12,
+   "mark_price": 0.18,
    "shadow": {
     "10": {
      "ts": 1797034524,
@@ -347,7 +347,7 @@
    "opened_ts": 1797054325,
    "close_ts": 1797112800.0,
    "score": 0.52,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -449,7 +449,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.87,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -32996,74 +32996,95 @@
    1797097530,
    85.772,
    82.602
+  ],
+  [
+   1797098425,
+   85.772,
+   82.942
   ]
  ],
  "last_run": {
-  "ts": 1797097530,
+  "ts": 1797098425,
   "error": null,
-  "markets_scanned": 634,
-  "candidates": 6,
+  "markets_scanned": 758,
+  "candidates": 12,
   "rejections": {
-   "too little volume": 502,
-   "no favorite in 80-95c band": 113,
-   "spread too wide": 13
+   "too little volume": 598,
+   "no favorite in 80-95c band": 134,
+   "spread too wide": 14
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "OpenAI market share this week? \u2014 Above 20.7%",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 34.98,
+    "volume_24h": 4089.99,
+    "score": 0.5821
+   },
+   {
     "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 21.24,
+    "hours_to_close": 20.99,
     "volume_24h": 910.01,
-    "score": 0.5791
+    "score": 0.5798
    },
    {
     "label": "Will USD/JPY be above 162.00 on Dec 13 at 7:50pm ET? \u2014 Above 162.00",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 31.07,
+    "hours_to_close": 30.83,
     "volume_24h": 598.0,
-    "score": 0.5449
+    "score": 0.5453
    },
    {
-    "label": "OpenAI market share this week? \u2014 Above 20.7%",
+    "label": "Will it rain in St. Louis on Dec 13, 2026?",
     "side": "no",
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 1777.44,
+    "score": 0.5338
+   },
+   {
+    "label": "Will it rain in College Station on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 329.0,
+    "score": 0.5289
+   },
+   {
+    "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 35.99,
+    "volume_24h": 283.4,
+    "score": 0.5141
+   },
+   {
+    "label": "OpenAI market share this week? \u2014 Above 19.1%",
+    "side": "yes",
     "price": 0.9,
-    "hours_to_close": 35.22,
-    "volume_24h": 2227.99,
-    "score": 0.452
+    "hours_to_close": 34.98,
+    "volume_24h": 2038.44,
+    "score": 0.4995
    },
    {
     "label": "Will it rain in Orlando on Dec 13, 2026?",
     "side": "yes",
     "price": 0.84,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 558.86,
-    "score": 0.447
-   },
-   {
-    "label": "Will it rain in West Palm Beach on Dec 13, 2026?",
-    "side": "yes",
-    "price": 0.82,
-    "hours_to_close": 35.24,
-    "volume_24h": 689.16,
-    "score": 0.4338
-   },
-   {
-    "label": "OpenAI market share this week? \u2014 Above 19.1%",
-    "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 35.22,
-    "volume_24h": 468.44,
-    "score": 0.4313
+    "score": 0.4473
    }
   ],
   "skipped": {},
-  "watch_added": 1,
-  "watch_graded": 0,
+  "watch_added": 5,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

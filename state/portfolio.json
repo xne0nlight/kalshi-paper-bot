@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 26.102,
+ "cash": 27.102,
  "fees_paid": 14.26,
  "peak_equity": 109.65,
  "day": "2026-12-13",
@@ -98,23 +98,6 @@
    }
   },
   {
-   "id": 541,
-   "ticker": "KXHIGHDEN-26DEC12-T37",
-   "event_ticker": "KXHIGHDEN-26DEC12",
-   "series": "KXHIGHDEN",
-   "label": "Will the maximum temperature be >37\u00b0 on Dec 12, 2026? \u2014 38\u00b0 or above",
-   "side": "no",
-   "contracts": 1,
-   "price": 0.94,
-   "fee": 0.01,
-   "cost": 0.95,
-   "opened_ts": 1797030926,
-   "close_ts": 1797145140.0,
-   "score": 0.4737,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 544,
    "ticker": "KXSWPLGAME-26DEC11MOTGLA-MOT",
    "event_ticker": "KXSWPLGAME-26DEC11MOTGLA",
@@ -206,7 +189,7 @@
    "opened_ts": 1797086724,
    "close_ts": 1797174000.0,
    "score": 0.4914,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {
     "10": {
      "ts": 1797138923,
@@ -369,8 +352,24 @@
    "opened_ts": 1797169525,
    "close_ts": 1797267600.0,
    "score": 0.5332,
-   "mark_price": 0.9,
-   "shadow": {}
+   "mark_price": 0.72,
+   "shadow": {
+    "10": {
+     "ts": 1797171323,
+     "bid": 0.72,
+     "proceeds": 3.52
+    },
+    "15": {
+     "ts": 1797171323,
+     "bid": 0.72,
+     "proceeds": 3.52
+    },
+    "20": {
+     "ts": 1797171323,
+     "bid": 0.72,
+     "proceeds": 3.52
+    }
+   }
   }
  ],
  "closed_positions": [
@@ -14684,6 +14683,27 @@
    "pnl": 0.61,
    "result": "NO",
    "closed_ts": 1797168627,
+   "won": true
+  },
+  {
+   "id": 541,
+   "ticker": "KXHIGHDEN-26DEC12-T37",
+   "event_ticker": "KXHIGHDEN-26DEC12",
+   "series": "KXHIGHDEN",
+   "label": "Will the maximum temperature be >37\u00b0 on Dec 12, 2026? \u2014 38\u00b0 or above",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.94,
+   "fee": 0.01,
+   "cost": 0.95,
+   "opened_ts": 1797030926,
+   "close_ts": 1797145140.0,
+   "score": 0.4737,
+   "shadow": {},
+   "payout": 1.0,
+   "pnl": 0.05,
+   "result": "NO",
+   "closed_ts": 1797171323,
    "won": true
   }
  ],
@@ -33612,42 +33632,41 @@
    1797170425,
    89.322,
    85.712
+  ],
+  [
+   1797171323,
+   89.372,
+   84.872
   ]
  ],
  "last_run": {
-  "ts": 1797170425,
+  "ts": 1797171323,
   "error": null,
   "markets_scanned": 4123,
-  "candidates": 2,
+  "candidates": 1,
   "rejections": {
-   "too little volume": 4046,
-   "no favorite in 80-95c band": 60,
-   "spread too wide": 15
+   "too little volume": 4044,
+   "no favorite in 80-95c band": 61,
+   "spread too wide": 17
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   541
+  ],
   "halt": null,
   "top_candidates": [
-   {
-    "label": "HKK Siroki wins",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 26.99,
-    "volume_24h": 121583.75,
-    "score": 0.6236
-   },
    {
     "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 31.99,
+    "hours_to_close": 31.74,
     "volume_24h": 268.97,
-    "score": 0.3876
+    "score": 0.388
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 6,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

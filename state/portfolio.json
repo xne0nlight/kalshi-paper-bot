@@ -90,7 +90,7 @@
    "opened_ts": 1797081324,
    "close_ts": 1797209400.0,
    "score": 0.5405,
-   "mark_price": 0.09,
+   "mark_price": 0.01,
    "shadow": {
     "10": {
      "ts": 1797123633,
@@ -229,7 +229,7 @@
    "opened_ts": 1797100226,
    "close_ts": 1797228000.0,
    "score": 0.5147,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -420,7 +420,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.77,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -448,7 +448,7 @@
    "opened_ts": 1797184826,
    "close_ts": 1797314340.0,
    "score": 0.4747,
-   "mark_price": 0.85,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -33864,89 +33864,95 @@
    1797190225,
    89.632,
    83.992
+  ],
+  [
+   1797191130,
+   89.632,
+   83.672
   ]
  ],
  "last_run": {
-  "ts": 1797190225,
+  "ts": 1797191130,
   "error": null,
-  "markets_scanned": 3812,
-  "candidates": 11,
+  "markets_scanned": 3810,
+  "candidates": 10,
   "rejections": {
-   "too little volume": 3627,
-   "no favorite in 80-95c band": 138,
-   "spread too wide": 36
+   "too little volume": 3624,
+   "no favorite in 80-95c band": 137,
+   "spread too wide": 38,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will Bad Day be Top US Netflix Movie on Dec 14, 2026?",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 33.48,
-    "volume_24h": 7663.05,
-    "score": 0.5945
-   },
-   {
-    "label": "Will Dr. Seuss' The Grinch be Top US Netflix Movie on Dec 14, 2026?",
+    "label": "Will The Murder of JonBenet Ramsey: Limited Series : Season 1 be Top US Netflix Show on Dec 14, 2026?",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 33.48,
-    "volume_24h": 8608.08,
-    "score": 0.5783
+    "price": 0.94,
+    "hours_to_close": 33.22,
+    "volume_24h": 15630.94,
+    "score": 0.5935
    },
    {
     "label": "Moonshot AI Vercel share of AI Gateway spend across the top labs above 10.7% \u2014 Above 10.7%",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 33.48,
+    "hours_to_close": 33.22,
     "volume_24h": 1002.0,
-    "score": 0.5583
+    "score": 0.5586
    },
    {
-    "label": "Will The Murder of JonBenet Ramsey: Limited Series : Season 1 be Top US Netflix Show on Dec 14, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 33.48,
-    "volume_24h": 15655.48,
-    "score": 0.5432
+    "label": "Will Tyson Fury vs. Anthony Joshua be #2 Global Netflix Show on Dec 14, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 33.22,
+    "volume_24h": 394.0,
+    "score": 0.5483
    },
    {
     "label": "Will the maximum temperature be 41-42\u00b0 on Dec 14, 2026? \u2014 41\u00b0 to 42\u00b0",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 34.48,
-    "volume_24h": 436.31,
-    "score": 0.5299
+    "price": 0.94,
+    "hours_to_close": 34.22,
+    "volume_24h": 444.31,
+    "score": 0.5409
    },
    {
     "label": "Moonshot AI Vercel share of AI Gateway spend across the top labs above 12.7% \u2014 Above 12.7%",
     "side": "yes",
     "price": 0.89,
-    "hours_to_close": 33.48,
+    "hours_to_close": 33.22,
     "volume_24h": 346.23,
-    "score": 0.4837
+    "score": 0.4841
+   },
+   {
+    "label": "Will the gold close price be above 3641 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3641",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 26.24,
+    "volume_24h": 970.8,
+    "score": 0.4792
    },
    {
     "label": "Will the #1 Movie on Netflix have at least 21 million views? \u2014 At least 21 million",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 33.48,
+    "hours_to_close": 33.22,
     "volume_24h": 754.25,
-    "score": 0.4591
+    "score": 0.4594
    },
    {
     "label": "Will Trump's RCP approval average be exactly 38.3 on Dec 14, 2026? \u2014 38.3%",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 22.48,
+    "hours_to_close": 22.22,
     "volume_24h": 904.15,
-    "score": 0.4555
+    "score": 0.4562
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 42
  },

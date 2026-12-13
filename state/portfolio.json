@@ -364,7 +364,7 @@
    "opened_ts": 1797086724,
    "close_ts": 1797174000.0,
    "score": 0.4914,
-   "mark_price": 0.81,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1797138923,
@@ -404,7 +404,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.63,
+   "mark_price": 0.62,
    "shadow": {
     "10": {
      "ts": 1797117324,
@@ -437,7 +437,7 @@
    "opened_ts": 1797100226,
    "close_ts": 1797228000.0,
    "score": 0.5147,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -454,7 +454,7 @@
    "opened_ts": 1797113724,
    "close_ts": 1797224340.0,
    "score": 0.6172,
-   "mark_price": 0.85,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -33353,90 +33353,96 @@
    1797138923,
    86.722,
    82.452
+  ],
+  [
+   1797139831,
+   86.722,
+   83.062
   ]
  ],
  "last_run": {
-  "ts": 1797138923,
+  "ts": 1797139831,
   "error": null,
   "markets_scanned": 3197,
-  "candidates": 54,
+  "candidates": 48,
   "rejections": {
-   "too little volume": 2882,
-   "no favorite in 80-95c band": 239,
-   "spread too wide": 20,
-   "favorite is slipping fast": 2
+   "too little volume": 2881,
+   "no favorite in 80-95c band": 241,
+   "spread too wide": 25,
+   "nothing for sale at the ask": 1,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 13, 2026? \u2014 $47,000 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 16.74,
-    "volume_24h": 52654.73,
-    "score": 0.6923
-   },
-   {
     "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,750 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 16.74,
-    "volume_24h": 29155.5,
-    "score": 0.6823
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 30496.7,
+    "score": 0.6934
    },
    {
     "label": "Bitcoin price on Dec 13, 2026? \u2014 $47,250 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 16.74,
+    "hours_to_close": 16.49,
     "volume_24h": 30817.16,
-    "score": 0.6623
+    "score": 0.6634
    },
    {
     "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,500 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 16.74,
-    "volume_24h": 35991.59,
-    "score": 0.6523
+    "hours_to_close": 16.49,
+    "volume_24h": 36056.99,
+    "score": 0.6534
    },
    {
     "label": "Ethereum price at Dec 13, 2026 at 5pm EST? \u2014 $1,530 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 16.74,
+    "hours_to_close": 16.49,
     "volume_24h": 2240.46,
-    "score": 0.6436
+    "score": 0.6447
    },
    {
     "label": "Ripple price at Dec 13, 2026 at 5pm EST? \u2014 $0.75991 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 16.74,
+    "hours_to_close": 16.49,
     "volume_24h": 2784.24,
-    "score": 0.6307
+    "score": 0.6317
    },
    {
     "label": "Will it rain in Indianapolis on Dec 13, 2026?",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 23.74,
-    "volume_24h": 13416.46,
-    "score": 0.6306
+    "hours_to_close": 23.49,
+    "volume_24h": 15086.33,
+    "score": 0.6312
    },
    {
-    "label": "OpenAI market share this week? \u2014 Above 21.1%",
+    "label": "Ripple price at Dec 13, 2026 at 5pm EST? \u2014 $0.81991 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 23.73,
-    "volume_24h": 3228.0,
-    "score": 0.6238
+    "price": 0.91,
+    "hours_to_close": 16.49,
+    "volume_24h": 4935.14,
+    "score": 0.6304
+   },
+   {
+    "label": "Will it rain in Orlando on Dec 13, 2026?",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 23.49,
+    "volume_24h": 3555.13,
+    "score": 0.6175
    }
   ],
   "skipped": {},
-  "watch_added": 8,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

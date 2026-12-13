@@ -73,7 +73,7 @@
    "opened_ts": 1797008427,
    "close_ts": 1797138000.0,
    "score": 0.5305,
-   "mark_price": 0.55,
+   "mark_price": 0.56,
    "shadow": {
     "10": {
      "ts": 1797050731,
@@ -320,7 +320,7 @@
    "opened_ts": 1797083127,
    "close_ts": 1797174000.0,
    "score": 0.4873,
-   "mark_price": 0.9,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -371,12 +371,17 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.76,
+   "mark_price": 0.72,
    "shadow": {
     "10": {
      "ts": 1797117324,
      "bid": 0.8,
      "proceeds": 3.15
+    },
+    "15": {
+     "ts": 1797121830,
+     "bid": 0.72,
+     "proceeds": 2.82
     }
    }
   },
@@ -411,7 +416,7 @@
    "opened_ts": 1797113724,
    "close_ts": 1797224340.0,
    "score": 0.6172,
-   "mark_price": 0.89,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -428,7 +433,7 @@
    "opened_ts": 1797113724,
    "close_ts": 1797199200.0,
    "score": 0.6166,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   }
  ],
@@ -33210,16 +33215,21 @@
    1797120924,
    86.722,
    86.412
+  ],
+  [
+   1797121830,
+   86.722,
+   86.332
   ]
  ],
  "last_run": {
-  "ts": 1797120924,
+  "ts": 1797121830,
   "error": null,
   "markets_scanned": 1470,
-  "candidates": 35,
+  "candidates": 39,
   "rejections": {
-   "too little volume": 1232,
-   "no favorite in 80-95c band": 188,
+   "too little volume": 1230,
+   "no favorite in 80-95c band": 186,
    "spread too wide": 15
   },
   "opened": [],
@@ -33229,70 +33239,70 @@
    {
     "label": "Bitcoin price on Dec 13, 2026? \u2014 $46,000 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 21.74,
-    "volume_24h": 13881.2,
-    "score": 0.6657
+    "price": 0.95,
+    "hours_to_close": 21.49,
+    "volume_24h": 13928.2,
+    "score": 0.6764
    },
    {
-    "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,000 or above",
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,250 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 21.74,
-    "volume_24h": 26037.59,
-    "score": 0.6557
+    "price": 0.94,
+    "hours_to_close": 21.49,
+    "volume_24h": 17929.4,
+    "score": 0.6664
    },
    {
     "label": "Bitcoin price on Dec 13, 2026? \u2014 $46,250 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 21.74,
-    "volume_24h": 11216.6,
-    "score": 0.6457
+    "price": 0.93,
+    "hours_to_close": 21.49,
+    "volume_24h": 13025.85,
+    "score": 0.6564
    },
    {
-    "label": "Bitcoin price on Dec 13, 2026? \u2014 $48,750 or above",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 21.74,
-    "volume_24h": 15573.33,
-    "score": 0.6157
-   },
-   {
-    "label": "OpenAI market share this week? \u2014 Above 21.1%",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 28.73,
-    "volume_24h": 2409.23,
-    "score": 0.6141
-   },
-   {
-    "label": "Will average **gas prices** be above $3.4200? \u2014 Above 3.4200",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 28.73,
-    "volume_24h": 70578.35,
-    "score": 0.6105
-   },
-   {
-    "label": "Bitcoin price range on Dec 13, 2026? \u2014 $48,000 to 48,249.99",
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $49,000 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 21.74,
-    "volume_24h": 3329.57,
-    "score": 0.5999
+    "hours_to_close": 21.49,
+    "volume_24h": 26408.59,
+    "score": 0.6364
    },
    {
     "label": "Bitcoin price on Dec 13, 2026? \u2014 $46,500 or above",
     "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 21.49,
+    "volume_24h": 13742.72,
+    "score": 0.6164
+   },
+   {
+    "label": "OpenAI market share this week? \u2014 Above 21.1%",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 28.48,
+    "volume_24h": 2409.23,
+    "score": 0.6046
+   },
+   {
+    "label": "Ripple price at Dec 13, 2026 at 5pm EST? \u2014 $0.81991 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 21.49,
+    "volume_24h": 4181.64,
+    "score": 0.598
+   },
+   {
+    "label": "Bitcoin price on Dec 13, 2026? \u2014 $48,750 or above",
+    "side": "no",
     "price": 0.87,
-    "hours_to_close": 21.74,
-    "volume_24h": 12345.08,
-    "score": 0.5957
+    "hours_to_close": 21.49,
+    "volume_24h": 16230.65,
+    "score": 0.5964
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 42
  },

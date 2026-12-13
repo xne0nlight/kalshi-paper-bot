@@ -229,7 +229,7 @@
    "opened_ts": 1797100226,
    "close_ts": 1797228000.0,
    "score": 0.5147,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -33686,39 +33686,43 @@
    1797179425,
    89.632,
    85.522
+  ],
+  [
+   1797180324,
+   89.632,
+   85.572
   ]
  ],
  "last_run": {
-  "ts": 1797179425,
+  "ts": 1797180324,
   "error": null,
   "markets_scanned": 3697,
   "candidates": 2,
   "rejections": {
-   "too little volume": 3624,
-   "no favorite in 80-95c band": 52,
-   "spread too wide": 19
+   "too little volume": 3625,
+   "no favorite in 80-95c band": 53,
+   "spread too wide": 16,
+   "favorite is slipping fast": 1
   },
   "opened": [],
-  "settled": [
-   539
-  ],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 14, 2026? \u2014 Above $78.99",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 26.99,
+    "hours_to_close": 26.74,
     "volume_24h": 399.76,
-    "score": 0.4689
+    "score": 0.4694
    },
    {
     "label": "Will the WTI crude oil settlement price be above 78.49 USD/Bbl on Dec 14, 2026? \u2014 Above $78.49",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 26.99,
+    "hours_to_close": 26.74,
     "volume_24h": 252.08,
-    "score": 0.3439
+    "score": 0.3444
    }
   ],
   "skipped": {

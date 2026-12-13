@@ -369,7 +369,7 @@
    "opened_ts": 1797169525,
    "close_ts": 1797267600.0,
    "score": 0.5332,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   }
  ],
@@ -33607,52 +33607,45 @@
    1797169525,
    89.322,
    85.662
+  ],
+  [
+   1797170425,
+   89.322,
+   85.712
   ]
  ],
  "last_run": {
-  "ts": 1797169525,
+  "ts": 1797170425,
   "error": null,
-  "markets_scanned": 4137,
-  "candidates": 3,
+  "markets_scanned": 4123,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 4051,
-   "no favorite in 80-95c band": 67,
-   "spread too wide": 16
+   "too little volume": 4046,
+   "no favorite in 80-95c band": 60,
+   "spread too wide": 15
   },
-  "opened": [
-   555
-  ],
+  "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "HKK Siroki wins",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 27.24,
-    "volume_24h": 120820.46,
-    "score": 0.5332
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 14, 2026? \u2014 Above $78.99",
-    "side": "no",
     "price": 0.91,
-    "hours_to_close": 29.74,
-    "volume_24h": 385.55,
-    "score": 0.4128
+    "hours_to_close": 26.99,
+    "volume_24h": 121583.75,
+    "score": 0.6236
    },
    {
     "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 32.24,
+    "hours_to_close": 31.99,
     "volume_24h": 268.97,
-    "score": 0.3873
+    "score": 0.3876
    }
   ],
-  "skipped": {
-   "related-market cap (Oil prices)": 1
-  },
+  "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42

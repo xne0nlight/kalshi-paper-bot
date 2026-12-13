@@ -404,7 +404,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.76,
+   "mark_price": 0.74,
    "shadow": {
     "10": {
      "ts": 1797117324,
@@ -33468,30 +33468,50 @@
    1797158725,
    86.722,
    84.332
+  ],
+  [
+   1797159626,
+   86.722,
+   84.252
   ]
  ],
  "last_run": {
-  "ts": 1797158725,
+  "ts": 1797159626,
   "error": null,
   "markets_scanned": 4130,
-  "candidates": 1,
+  "candidates": 3,
   "rejections": {
    "too little volume": 4048,
-   "no favorite in 80-95c band": 66,
-   "spread too wide": 14,
-   "favorite is slipping fast": 1
+   "no favorite in 80-95c band": 65,
+   "spread too wide": 14
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "InterActive Philippines wins",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 25.99,
+    "volume_24h": 940.59,
+    "score": 0.4387
+   },
+   {
+    "label": "Inner Circle wins",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 25.99,
+    "volume_24h": 353.58,
+    "score": 0.4369
+   },
+   {
     "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 239.65,
-    "score": 0.3795
+    "score": 0.3798
    }
   ],
   "skipped": {},

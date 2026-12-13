@@ -246,7 +246,7 @@
    "opened_ts": 1797113724,
    "close_ts": 1797224340.0,
    "score": 0.6172,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -280,7 +280,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -335,7 +335,7 @@
    "opened_ts": 1797181229,
    "close_ts": 1797310740.0,
    "score": 0.57,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -424,7 +424,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.72,
+   "mark_price": 0.71,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -474,7 +474,7 @@
    "opened_ts": 1797200128,
    "close_ts": 1797285600.0,
    "score": 0.6508,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -33991,89 +33991,94 @@
    1797204624,
    89.762,
    81.372
+  ],
+  [
+   1797205533,
+   89.762,
+   81.332
   ]
  ],
  "last_run": {
-  "ts": 1797204624,
+  "ts": 1797205533,
   "error": null,
   "markets_scanned": 4913,
-  "candidates": 47,
+  "candidates": 46,
   "rejections": {
-   "too little volume": 4592,
-   "no favorite in 80-95c band": 244,
-   "spread too wide": 30
+   "too little volume": 4586,
+   "no favorite in 80-95c band": 247,
+   "spread too wide": 34
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $50,250 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 22.49,
-    "volume_24h": 11077.42,
-    "score": 0.6737
-   },
-   {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $50,000 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 22.49,
-    "volume_24h": 10426.77,
-    "score": 0.6637
+    "price": 0.95,
+    "hours_to_close": 22.24,
+    "volume_24h": 12762.1,
+    "score": 0.6744
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 22.49,
-    "volume_24h": 8932.91,
-    "score": 0.66
+    "price": 0.95,
+    "hours_to_close": 22.24,
+    "volume_24h": 10547.41,
+    "score": 0.6744
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 22.49,
-    "volume_24h": 11247.69,
-    "score": 0.6537
-   },
-   {
-    "label": "KK Bosna Royal Sarajevo wins",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 35.49,
-    "volume_24h": 48179.98,
-    "score": 0.6506
+    "hours_to_close": 22.24,
+    "volume_24h": 12394.42,
+    "score": 0.6544
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,750 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 22.49,
+    "price": 0.93,
+    "hours_to_close": 22.24,
     "volume_24h": 9624.81,
-    "score": 0.6425
-   },
-   {
-    "label": "KK Mega Basket Belgrade wins",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 35.49,
-    "volume_24h": 41839.17,
-    "score": 0.6406
+    "score": 0.6531
    },
    {
     "label": "Will Trinity: Season 1 be Top US Netflix Show on Dec 14, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 29.48,
-    "volume_24h": 9969.52,
-    "score": 0.6391
+    "hours_to_close": 29.22,
+    "volume_24h": 9599.81,
+    "score": 0.6383
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,750 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 22.24,
+    "volume_24h": 12255.68,
+    "score": 0.6344
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,500 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 22.24,
+    "volume_24h": 13314.35,
+    "score": 0.6244
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $46,000 or above",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 22.24,
+    "volume_24h": 16995.12,
+    "score": 0.6044
    }
   ],
   "skipped": {},
-  "watch_added": 9,
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -404,7 +404,7 @@
    "opened_ts": 1797094824,
    "close_ts": 1797224340.0,
    "score": 0.4511,
-   "mark_price": 0.87,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1797117324,
@@ -442,7 +442,7 @@
    "opened_ts": 1797100226,
    "close_ts": 1797228000.0,
    "score": 0.5147,
-   "mark_price": 0.91,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -33503,17 +33503,23 @@
    1797165024,
    86.722,
    84.972
+  ],
+  [
+   1797165925,
+   86.722,
+   85.082
   ]
  ],
  "last_run": {
-  "ts": 1797165024,
+  "ts": 1797165925,
   "error": null,
   "markets_scanned": 4126,
   "candidates": 1,
   "rejections": {
-   "too little volume": 4045,
-   "no favorite in 80-95c band": 64,
-   "spread too wide": 16
+   "too little volume": 4043,
+   "no favorite in 80-95c band": 66,
+   "spread too wide": 15,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
@@ -33523,9 +33529,9 @@
     "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 33.49,
-    "volume_24h": 249.97,
-    "score": 0.3831
+    "hours_to_close": 33.24,
+    "volume_24h": 268.97,
+    "score": 0.3859
    }
   ],
   "skipped": {},

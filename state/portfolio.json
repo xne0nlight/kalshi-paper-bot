@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 30.732,
- "fees_paid": 14.23,
+ "cash": 26.102,
+ "fees_paid": 14.26,
  "peak_equity": 109.65,
  "day": "2026-12-13",
  "day_start_equity": 86.722,
- "next_id": 555,
+ "next_id": 556,
  "open_positions": [
   {
    "id": 528,
@@ -206,7 +206,7 @@
    "opened_ts": 1797086724,
    "close_ts": 1797174000.0,
    "score": 0.4914,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1797138923,
@@ -335,7 +335,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797260400.0,
    "score": 0.6162,
-   "mark_price": 0.94,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -353,6 +353,23 @@
    "close_ts": 1797285600.0,
    "score": 0.3866,
    "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 555,
+   "ticker": "KXBIHD1GAME-26DEC121200BORSIR-SIR",
+   "event_ticker": "KXBIHD1GAME-26DEC121200BORSIR",
+   "series": "KXBIHD1GAME",
+   "label": "HKK Siroki wins",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1797169525,
+   "close_ts": 1797267600.0,
+   "score": 0.5332,
+   "mark_price": 0.89,
    "shadow": {}
   }
  ],
@@ -33585,47 +33602,59 @@
    1797168627,
    89.322,
    85.692
+  ],
+  [
+   1797169525,
+   89.322,
+   85.662
   ]
  ],
  "last_run": {
-  "ts": 1797168627,
+  "ts": 1797169525,
   "error": null,
   "markets_scanned": 4137,
-  "candidates": 2,
+  "candidates": 3,
   "rejections": {
-   "too little volume": 4052,
-   "no favorite in 80-95c band": 69,
-   "spread too wide": 13,
-   "favorite is slipping fast": 1
+   "too little volume": 4051,
+   "no favorite in 80-95c band": 67,
+   "spread too wide": 16
   },
-  "opened": [],
-  "settled": [
-   532
+  "opened": [
+   555
   ],
+  "settled": [],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "HKK Siroki wins",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 27.24,
+    "volume_24h": 120820.46,
+    "score": 0.5332
+   },
    {
     "label": "Will the WTI crude oil settlement price be above 78.99 USD/Bbl on Dec 14, 2026? \u2014 Above $78.99",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 29.99,
-    "volume_24h": 205.55,
-    "score": 0.392
+    "hours_to_close": 29.74,
+    "volume_24h": 385.55,
+    "score": 0.4128
    },
    {
     "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 268.97,
-    "score": 0.3869
+    "score": 0.3873
    }
   ],
   "skipped": {
    "related-market cap (Oil prices)": 1
   },
   "watch_added": 0,
-  "watch_graded": 6,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

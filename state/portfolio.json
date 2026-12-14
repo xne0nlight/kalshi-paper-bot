@@ -167,7 +167,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.7,
+   "mark_price": 0.63,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -319,7 +319,7 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.73,
+   "mark_price": 0.72,
    "shadow": {
     "10": {
      "ts": 1797263126,
@@ -415,7 +415,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.85,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -432,8 +432,19 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.89,
-   "shadow": {}
+   "mark_price": 0.75,
+   "shadow": {
+    "10": {
+     "ts": 1797288324,
+     "bid": 0.75,
+     "proceeds": 4.42
+    },
+    "15": {
+     "ts": 1797288324,
+     "bid": 0.75,
+     "proceeds": 4.42
+    }
+   }
   },
   {
    "id": 576,
@@ -34811,90 +34822,95 @@
    1797287424,
    92.062,
    84.652
+  ],
+  [
+   1797288324,
+   92.062,
+   83.732
   ]
  ],
  "last_run": {
-  "ts": 1797287424,
+  "ts": 1797288324,
   "error": null,
   "markets_scanned": 4063,
-  "candidates": 29,
+  "candidates": 35,
   "rejections": {
-   "too little volume": 3902,
-   "no favorite in 80-95c band": 116,
-   "spread too wide": 16
+   "too little volume": 3876,
+   "no favorite in 80-95c band": 139,
+   "spread too wide": 13
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $48,250 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 23.24,
+    "volume_24h": 10799.54,
+    "score": 0.6618
+   },
+   {
     "label": "Will it rain in Detroit on Dec 15, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 30.49,
-    "volume_24h": 6788.81,
-    "score": 0.6449
+    "hours_to_close": 30.24,
+    "volume_24h": 6827.81,
+    "score": 0.6455
    },
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,500 or above",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $48,000 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 23.24,
+    "volume_24h": 7470.19,
+    "score": 0.6423
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $43,000 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 23.24,
+    "volume_24h": 2630.02,
+    "score": 0.6083
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,750 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 23.24,
+    "volume_24h": 5260.34,
+    "score": 0.6009
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 23.49,
-    "volume_24h": 6285.35,
-    "score": 0.6061
+    "hours_to_close": 23.24,
+    "volume_24h": 5043.25,
+    "score": 0.5995
    },
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,000 or above",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $43,250 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 23.49,
-    "volume_24h": 1530.0,
-    "score": 0.6001
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $48,250 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 23.49,
-    "volume_24h": 2653.89,
-    "score": 0.598
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,750 or above",
-    "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 23.49,
-    "volume_24h": 10299.78,
-    "score": 0.5912
-   },
-   {
-    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,370 or above",
-    "side": "yes",
-    "price": 0.86,
-    "hours_to_close": 23.49,
-    "volume_24h": 9367.0,
-    "score": 0.5791
-   },
-   {
-    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,490 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 23.49,
-    "volume_24h": 719.47,
-    "score": 0.5755
+    "price": 0.91,
+    "hours_to_close": 23.24,
+    "volume_24h": 3552.31,
+    "score": 0.5981
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 20.99,
-    "volume_24h": 474.33,
-    "score": 0.5686
+    "hours_to_close": 20.74,
+    "volume_24h": 974.33,
+    "score": 0.5927
    }
   ],
   "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 6,
+  "watch_added": 15,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

@@ -2,51 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.662,
- "fees_paid": 14.72,
+ "cash": 9.312,
+ "fees_paid": 14.77,
  "peak_equity": 109.65,
  "day": "2026-12-14",
  "day_start_equity": 89.762,
- "next_id": 575,
+ "next_id": 577,
  "open_positions": [
-  {
-   "id": 554,
-   "ticker": "KXGOLDD-26DEC1417-T3661",
-   "event_ticker": "KXGOLDD-26DEC1417",
-   "series": "KXGOLDD",
-   "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.9,
-   "fee": 0.04,
-   "cost": 4.54,
-   "opened_ts": 1797167725,
-   "close_ts": 1797285600.0,
-   "score": 0.3866,
-   "mark_price": 0.66,
-   "shadow": {
-    "10": {
-     "ts": 1797213633,
-     "bid": 0.79,
-     "proceeds": 3.89
-    },
-    "15": {
-     "ts": 1797237025,
-     "bid": 0.75,
-     "proceeds": 3.68
-    },
-    "20": {
-     "ts": 1797244224,
-     "bid": 0.68,
-     "proceeds": 3.32
-    },
-    "30": {
-     "ts": 1797266724,
-     "bid": 0.59,
-     "proceeds": 2.86
-    }
-   }
-  },
   {
    "id": 555,
    "ticker": "KXBIHD1GAME-26DEC121200BORSIR-SIR",
@@ -127,7 +89,7 @@
    "opened_ts": 1797181229,
    "close_ts": 1797310740.0,
    "score": 0.4668,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -205,7 +167,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.61,
+   "mark_price": 0.7,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -251,23 +213,6 @@
      "proceeds": 1.49
     }
    }
-  },
-  {
-   "id": 562,
-   "ticker": "KXBTCD-26DEC1417-T45249.99",
-   "event_ticker": "KXBTCD-26DEC1417",
-   "series": "KXBTCD",
-   "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
-   "side": "yes",
-   "contracts": 2,
-   "price": 0.94,
-   "fee": 0.01,
-   "cost": 1.89,
-   "opened_ts": 1797200128,
-   "close_ts": 1797285600.0,
-   "score": 0.6508,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 563,
@@ -317,7 +262,7 @@
    "opened_ts": 1797225325,
    "close_ts": 1797314400.0,
    "score": 0.6324,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -471,6 +416,40 @@
    "close_ts": 1797397140.0,
    "score": 0.4955,
    "mark_price": 0.85,
+   "shadow": {}
+  },
+  {
+   "id": 575,
+   "ticker": "KXBTCD-26DEC1517-T44499.99",
+   "event_ticker": "KXBTCD-26DEC1517",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,500 or above",
+   "side": "yes",
+   "contracts": 6,
+   "price": 0.9,
+   "fee": 0.04,
+   "cost": 5.44,
+   "opened_ts": 1797286527,
+   "close_ts": 1797372000.0,
+   "score": 0.5984,
+   "mark_price": 0.89,
+   "shadow": {}
+  },
+  {
+   "id": 576,
+   "ticker": "KXHIGHNY-26DEC15-B66.5",
+   "event_ticker": "KXHIGHNY-26DEC15",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 66-67\u00b0 on Dec 15, 2026? \u2014 66\u00b0 to 67\u00b0",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 1.91,
+   "opened_ts": 1797286527,
+   "close_ts": 1797397140.0,
+   "score": 0.558,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -15191,6 +15170,69 @@
    "pnl": 0.37,
    "result": "NO",
    "closed_ts": 1797265825,
+   "won": true
+  },
+  {
+   "id": 554,
+   "ticker": "KXGOLDD-26DEC1417-T3661",
+   "event_ticker": "KXGOLDD-26DEC1417",
+   "series": "KXGOLDD",
+   "label": "Will the gold close price be above 3661 USD/t.oz on December 14, 2026 at 5:00 PM EST? \u2014 Above $3661",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.9,
+   "fee": 0.04,
+   "cost": 4.54,
+   "opened_ts": 1797167725,
+   "close_ts": 1797285600.0,
+   "score": 0.3866,
+   "shadow": {
+    "10": {
+     "ts": 1797213633,
+     "bid": 0.79,
+     "proceeds": 3.89
+    },
+    "15": {
+     "ts": 1797237025,
+     "bid": 0.75,
+     "proceeds": 3.68
+    },
+    "20": {
+     "ts": 1797244224,
+     "bid": 0.68,
+     "proceeds": 3.32
+    },
+    "30": {
+     "ts": 1797266724,
+     "bid": 0.59,
+     "proceeds": 2.86
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.46,
+   "result": "YES",
+   "closed_ts": 1797286527,
+   "won": true
+  },
+  {
+   "id": 562,
+   "ticker": "KXBTCD-26DEC1417-T45249.99",
+   "event_ticker": "KXBTCD-26DEC1417",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
+   "side": "yes",
+   "contracts": 2,
+   "price": 0.94,
+   "fee": 0.01,
+   "cost": 1.89,
+   "opened_ts": 1797200128,
+   "close_ts": 1797285600.0,
+   "score": 0.6508,
+   "shadow": {},
+   "payout": 2.0,
+   "pnl": 0.11,
+   "result": "YES",
+   "closed_ts": 1797286527,
    "won": true
   }
  ],
@@ -34759,90 +34801,103 @@
    1797285624,
    91.492,
    82.962
+  ],
+  [
+   1797286527,
+   92.062,
+   84.742
   ]
  ],
  "last_run": {
-  "ts": 1797285624,
+  "ts": 1797286527,
   "error": null,
   "markets_scanned": 4063,
-  "candidates": 20,
+  "candidates": 26,
   "rejections": {
-   "too little volume": 3938,
-   "no favorite in 80-95c band": 95,
-   "spread too wide": 10
+   "too little volume": 3909,
+   "no favorite in 80-95c band": 112,
+   "spread too wide": 16
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   575,
+   576
+  ],
+  "settled": [
+   554,
+   562
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will it rain in Detroit on Dec 15, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 30.99,
-    "volume_24h": 6597.23,
-    "score": 0.6432
+    "hours_to_close": 30.74,
+    "volume_24h": 6785.81,
+    "score": 0.6445
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,500 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 23.99,
-    "volume_24h": 3162.35,
-    "score": 0.6025
+    "price": 0.9,
+    "hours_to_close": 23.74,
+    "volume_24h": 5052.77,
+    "score": 0.5984
    },
    {
     "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,370 or above",
     "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 23.99,
-    "volume_24h": 9290.0,
-    "score": 0.5976
+    "price": 0.87,
+    "hours_to_close": 23.74,
+    "volume_24h": 9365.0,
+    "score": 0.5885
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $48,250 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 23.74,
+    "volume_24h": 1754.64,
+    "score": 0.5839
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 21.49,
+    "hours_to_close": 21.24,
     "volume_24h": 474.33,
-    "score": 0.5672
+    "score": 0.5679
    },
    {
-    "label": "Will the minimum temperature be <65\u00b0 on Dec 15, 2026? \u2014 64\u00b0 or below",
-    "side": "no",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $44,000 or above",
+    "side": "yes",
     "price": 0.95,
-    "hours_to_close": 30.98,
-    "volume_24h": 209.02,
-    "score": 0.531
-   },
-   {
-    "label": "Will the maximum temperature be 76-77\u00b0 on Dec 15, 2026? \u2014 76\u00b0 to 77\u00b0",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 33.98,
-    "volume_24h": 641.36,
-    "score": 0.5231
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $48,250 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 23.99,
-    "volume_24h": 257.0,
-    "score": 0.5109
+    "hours_to_close": 23.74,
+    "volume_24h": 406.3,
+    "score": 0.5663
    },
    {
     "label": "Will the maximum temperature be 66-67\u00b0 on Dec 15, 2026? \u2014 66\u00b0 to 67\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 30.98,
-    "volume_24h": 385.1,
-    "score": 0.5008
+    "hours_to_close": 30.73,
+    "volume_24h": 475.1,
+    "score": 0.558
+   },
+   {
+    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,330 to 1,369.99",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 23.74,
+    "volume_24h": 701.0,
+    "score": 0.5441
    }
   ],
-  "skipped": {},
-  "watch_added": 1,
-  "watch_graded": 0,
+  "skipped": {
+   "related-market cap (Crypto)": 1
+  },
+  "watch_added": 6,
+  "watch_graded": 74,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

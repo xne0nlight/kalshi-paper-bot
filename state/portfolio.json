@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 13.282,
- "fees_paid": 14.53,
+ "cash": 13.512,
+ "fees_paid": 14.55,
  "peak_equity": 109.65,
  "day": "2026-12-14",
  "day_start_equity": 89.762,
- "next_id": 568,
+ "next_id": 569,
  "open_positions": [
   {
    "id": 531,
@@ -136,23 +136,6 @@
    }
   },
   {
-   "id": 550,
-   "ticker": "KXRAINWKND-26DEC12-CLL",
-   "event_ticker": "KXRAINWKND-26DEC12",
-   "series": "KXRAINWKND",
-   "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.93,
-   "fee": 0.03,
-   "cost": 4.68,
-   "opened_ts": 1797100226,
-   "close_ts": 1797228000.0,
-   "score": 0.5147,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 551,
    "ticker": "KXAAAGASW-26DEC14-3.4200",
    "event_ticker": "KXAAAGASW-26DEC14",
@@ -200,7 +183,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.88,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -410,7 +393,7 @@
    "opened_ts": 1797200128,
    "close_ts": 1797285600.0,
    "score": 0.6508,
-   "mark_price": 0.9,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -479,6 +462,23 @@
    "close_ts": 1797310740.0,
    "score": 0.6218,
    "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 568,
+   "ticker": "KXBABELMANDEBWEEKLY-26DEC13-T170",
+   "event_ticker": "KXBABELMANDEBWEEKLY-26DEC13",
+   "series": "KXBABELMANDEBWEEKLY",
+   "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 170",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797254124,
+   "close_ts": 1797346800.0,
+   "score": 0.6662,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -14994,6 +14994,27 @@
    "pnl": 0.13,
    "result": "SCALAR",
    "closed_ts": 1797228033,
+   "won": true
+  },
+  {
+   "id": 550,
+   "ticker": "KXRAINWKND-26DEC12-CLL",
+   "event_ticker": "KXRAINWKND-26DEC12",
+   "series": "KXRAINWKND",
+   "label": "Will it rain in College Station between Dec 12 and Dec 13, 2026?",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 4.68,
+   "opened_ts": 1797100226,
+   "close_ts": 1797228000.0,
+   "score": 0.5147,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.32,
+   "result": "YES",
+   "closed_ts": 1797254124,
    "won": true
   }
  ],
@@ -34382,90 +34403,99 @@
    1797253231,
    91.322,
    81.842
+  ],
+  [
+   1797254124,
+   91.642,
+   81.602
   ]
  ],
  "last_run": {
-  "ts": 1797253231,
+  "ts": 1797254124,
   "error": null,
-  "markets_scanned": 817,
-  "candidates": 8,
+  "markets_scanned": 818,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 734,
+   "too little volume": 733,
    "no favorite in 80-95c band": 63,
-   "spread too wide": 12
+   "spread too wide": 13
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   568
+  ],
+  "settled": [
+   550
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 170",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 11684.73,
-    "score": 0.6656
+    "score": 0.6662
+   },
+   {
+    "label": "Will there be more than 20 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 20",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 25.74,
+    "volume_24h": 6651.5,
+    "score": 0.6129
    },
    {
     "label": "Will the Central Bank of Chile hike 1-25bps at the December Monetary Policy Meeting? \u2014 Hike 1-25bps",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 32.97,
-    "volume_24h": 7624.9,
-    "score": 0.6151
+    "price": 0.91,
+    "hours_to_close": 32.73,
+    "volume_24h": 8680.9,
+    "score": 0.6096
    },
    {
     "label": "Will there be more than 25 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 25",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 6389.31,
-    "score": 0.6011
+    "score": 0.6016
    },
    {
     "label": "Will the Central Bank of Chile maintain the current rate at the December Monetary Policy Meeting? \u2014 Maintain current rate",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 32.97,
-    "volume_24h": 1562.64,
-    "score": 0.5234
+    "price": 0.91,
+    "hours_to_close": 32.73,
+    "volume_24h": 1577.34,
+    "score": 0.5541
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 30.24,
+    "volume_24h": 474.33,
+    "score": 0.5187
    },
    {
     "label": "Will there be more than 300 transit calls through the Suez Canal from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 300",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 752.79,
-    "score": 0.5114
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 30.49,
-    "volume_24h": 474.33,
-    "score": 0.5083
+    "score": 0.5119
    },
    {
     "label": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 15, 2026? \u2014 Above $80.49",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.49,
+    "hours_to_close": 30.24,
     "volume_24h": 565.46,
-    "score": 0.504
-   },
-   {
-    "label": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 4 from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 4",
-    "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 25.99,
-    "volume_24h": 853.74,
-    "score": 0.4555
+    "score": 0.5044
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 3,
+  "watch_added": 1,
+  "watch_graded": 35,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

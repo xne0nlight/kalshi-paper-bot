@@ -61,7 +61,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.66,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -221,7 +221,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.68,
+   "mark_price": 0.66,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -271,7 +271,7 @@
    "opened_ts": 1797200128,
    "close_ts": 1797285600.0,
    "score": 0.6508,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -356,8 +356,14 @@
    "opened_ts": 1797254124,
    "close_ts": 1797346800.0,
    "score": 0.6662,
-   "mark_price": 0.93,
-   "shadow": {}
+   "mark_price": 0.85,
+   "shadow": {
+    "10": {
+     "ts": 1797264926,
+     "bid": 0.85,
+     "proceeds": 4.2
+    }
+   }
   },
   {
    "id": 569,
@@ -396,7 +402,7 @@
    "opened_ts": 1797257725,
    "close_ts": 1797363000.0,
    "score": 0.5461,
-   "mark_price": 0.91,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -34540,17 +34546,22 @@
    1797264025,
    91.122,
    82.642
+  ],
+  [
+   1797264926,
+   91.122,
+   82.922
   ]
  ],
  "last_run": {
-  "ts": 1797264025,
+  "ts": 1797264926,
   "error": null,
-  "markets_scanned": 484,
+  "markets_scanned": 482,
   "candidates": 3,
   "rejections": {
    "too little volume": 437,
-   "no favorite in 80-95c band": 39,
-   "spread too wide": 5
+   "no favorite in 80-95c band": 36,
+   "spread too wide": 6
   },
   "opened": [],
   "settled": [],
@@ -34559,26 +34570,26 @@
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 27.49,
+    "price": 0.91,
+    "hours_to_close": 27.24,
     "volume_24h": 474.33,
-    "score": 0.5035
+    "score": 0.5239
    },
    {
     "label": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 15, 2026? \u2014 Above $80.49",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 27.49,
+    "price": 0.95,
+    "hours_to_close": 27.24,
     "volume_24h": 565.46,
-    "score": 0.4992
+    "score": 0.5197
    },
    {
     "label": "Will there be more than 300 transit calls through the Suez Canal from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 300",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 22.99,
-    "volume_24h": 401.41,
-    "score": 0.4978
+    "hours_to_close": 22.74,
+    "volume_24h": 398.37,
+    "score": 0.4982
    }
   ],
   "skipped": {},

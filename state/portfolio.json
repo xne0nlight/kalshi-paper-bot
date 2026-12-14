@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.162,
- "fees_paid": 14.43,
+ "cash": 9.812,
+ "fees_paid": 14.48,
  "peak_equity": 109.65,
  "day": "2026-12-14",
  "day_start_equity": 89.762,
- "next_id": 563,
+ "next_id": 565,
  "open_positions": [
   {
    "id": 528,
@@ -115,52 +115,6 @@
    }
   },
   {
-   "id": 546,
-   "ticker": "KXALBUMEQUIV-NIT26DEC10-220K",
-   "event_ticker": "KXALBUMEQUIV-NIT26DEC10",
-   "series": "KXALBUMEQUIV",
-   "label": "Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 220K",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.92,
-   "fee": 0.03,
-   "cost": 4.63,
-   "opened_ts": 1797083127,
-   "close_ts": 1797174000.0,
-   "score": 0.4873,
-   "mark_price": 0.97,
-   "shadow": {
-    "10": {
-     "ts": 1797131724,
-     "bid": 0.82,
-     "proceeds": 4.04
-    }
-   }
-  },
-  {
-   "id": 547,
-   "ticker": "KXALBUMEQUIV-WOR26DEC10-25K",
-   "event_ticker": "KXALBUMEQUIV-WOR26DEC10",
-   "series": "KXALBUMEQUIV",
-   "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1797086724,
-   "close_ts": 1797174000.0,
-   "score": 0.4914,
-   "mark_price": 0.97,
-   "shadow": {
-    "10": {
-     "ts": 1797138923,
-     "bid": 0.81,
-     "proceeds": 3.99
-    }
-   }
-  },
-  {
    "id": 548,
    "ticker": "KXRAIN-26DEC13-IND",
    "event_ticker": "KXRAIN-26DEC13",
@@ -263,7 +217,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797260400.0,
    "score": 0.6162,
-   "mark_price": 0.96,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -280,7 +234,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.77,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -430,7 +384,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.68,
+   "mark_price": 0.66,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -481,6 +435,40 @@
    "close_ts": 1797285600.0,
    "score": 0.6508,
    "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 563,
+   "ticker": "KXNETFLIXRANKSHOW-26DEC14-TRI",
+   "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
+   "series": "KXNETFLIXRANKSHOW",
+   "label": "Will Trinity: Season 1 be Top US Netflix Show on Dec 14, 2026?",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1797220826,
+   "close_ts": 1797310740.0,
+   "score": 0.6508,
+   "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 564,
+   "ticker": "KXCS2GAME-26DEC122000MARREGAIN-MAR",
+   "event_ticker": "KXCS2GAME-26DEC122000MARREGAIN",
+   "series": "KXCS2GAME",
+   "label": "Marsborne wins",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1797220826,
+   "close_ts": 1797296400.0,
+   "score": 0.6478,
+   "mark_price": 0.91,
    "shadow": {}
   }
  ],
@@ -14879,6 +14867,60 @@
    "pnl": 0.13,
    "result": "NO",
    "closed_ts": 1797200128,
+   "won": true
+  },
+  {
+   "id": 546,
+   "ticker": "KXALBUMEQUIV-NIT26DEC10-220K",
+   "event_ticker": "KXALBUMEQUIV-NIT26DEC10",
+   "series": "KXALBUMEQUIV",
+   "label": "Will NITROUS by Don Toliver have above 220000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 220K",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1797083127,
+   "close_ts": 1797174000.0,
+   "score": 0.4873,
+   "shadow": {
+    "10": {
+     "ts": 1797131724,
+     "bid": 0.82,
+     "proceeds": 4.04
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.37,
+   "result": "NO",
+   "closed_ts": 1797220826,
+   "won": true
+  },
+  {
+   "id": 547,
+   "ticker": "KXALBUMEQUIV-WOR26DEC10-25K",
+   "event_ticker": "KXALBUMEQUIV-WOR26DEC10",
+   "series": "KXALBUMEQUIV",
+   "label": "Will WOR$T GIRL IN AMERICA / wor$t man in america by Slayyyter have above 25000 Album Equivalent Units during the December 04, 2026 - December 10, 2026 tracking week? \u2014 Above 25K",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797086724,
+   "close_ts": 1797174000.0,
+   "score": 0.4914,
+   "shadow": {
+    "10": {
+     "ts": 1797138923,
+     "bid": 0.81,
+     "proceeds": 3.99
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "NO",
+   "closed_ts": 1797220826,
    "won": true
   }
  ],
@@ -34082,91 +34124,102 @@
    1797219924,
    89.762,
    80.112
+  ],
+  [
+   1797220826,
+   90.362,
+   80.242
   ]
  ],
  "last_run": {
-  "ts": 1797219924,
+  "ts": 1797220826,
   "error": null,
   "markets_scanned": 5465,
-  "candidates": 62,
+  "candidates": 66,
   "rejections": {
-   "too little volume": 4984,
-   "no favorite in 80-95c band": 366,
-   "spread too wide": 51,
-   "favorite is slipping fast": 2
+   "too little volume": 4983,
+   "no favorite in 80-95c band": 364,
+   "spread too wide": 49,
+   "favorite is slipping fast": 3
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   563,
+   564
+  ],
+  "settled": [
+   546,
+   547
+  ],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,250 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 17.99,
+    "volume_24h": 20683.94,
+    "score": 0.6875
+   },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 18.24,
-    "volume_24h": 15978.48,
-    "score": 0.6866
-   },
-   {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,250 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 18.24,
-    "volume_24h": 20561.94,
-    "score": 0.6766
+    "hours_to_close": 17.99,
+    "volume_24h": 16095.76,
+    "score": 0.6875
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 18.24,
-    "volume_24h": 22739.29,
-    "score": 0.6666
+    "hours_to_close": 17.99,
+    "volume_24h": 22856.72,
+    "score": 0.6675
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 18.24,
-    "volume_24h": 22599.51,
-    "score": 0.6566
+    "hours_to_close": 17.99,
+    "volume_24h": 22690.69,
+    "score": 0.6575
    },
    {
     "label": "Will Trinity: Season 1 be Top US Netflix Show on Dec 14, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 25.23,
-    "volume_24h": 8161.14,
-    "score": 0.6506
+    "hours_to_close": 24.98,
+    "volume_24h": 8077.99,
+    "score": 0.6508
+   },
+   {
+    "label": "Marsborne wins",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 20.99,
+    "volume_24h": 29431.07,
+    "score": 0.6478
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,750 or above",
     "side": "yes",
     "price": 0.91,
-    "hours_to_close": 18.24,
-    "volume_24h": 25945.97,
-    "score": 0.6466
+    "hours_to_close": 17.99,
+    "volume_24h": 25956.51,
+    "score": 0.6475
    },
    {
-    "label": "Will Bad Day be Top US Netflix Movie on Dec 14, 2026?",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 25.23,
-    "volume_24h": 10212.89,
-    "score": 0.6373
-   },
-   {
-    "label": "Will there be more than 25 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 25",
+    "label": "Will it rain in Milwaukee on Dec 14, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.24,
-    "volume_24h": 6049.31,
-    "score": 0.6346
+    "hours_to_close": 25.99,
+    "volume_24h": 4447.24,
+    "score": 0.6393
    }
   ],
   "skipped": {},
   "watch_added": 3,
-  "watch_graded": 0,
+  "watch_graded": 5,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

@@ -200,7 +200,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.68,
+   "mark_price": 0.72,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -410,7 +410,7 @@
    "opened_ts": 1797200128,
    "close_ts": 1797285600.0,
    "score": 0.6508,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -427,7 +427,7 @@
    "opened_ts": 1797220826,
    "close_ts": 1797310740.0,
    "score": 0.6508,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -34332,16 +34332,21 @@
    1797244224,
    91.322,
    80.762
+  ],
+  [
+   1797245124,
+   91.322,
+   81.032
   ]
  ],
  "last_run": {
-  "ts": 1797244224,
+  "ts": 1797245124,
   "error": null,
   "markets_scanned": 830,
-  "candidates": 6,
+  "candidates": 7,
   "rejections": {
    "too little volume": 737,
-   "no favorite in 80-95c band": 68,
+   "no favorite in 80-95c band": 67,
    "spread too wide": 17,
    "favorite is slipping fast": 2
   },
@@ -34353,49 +34358,57 @@
     "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 170",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 28.49,
+    "hours_to_close": 28.24,
     "volume_24h": 11684.73,
-    "score": 0.6609
+    "score": 0.6613
    },
    {
     "label": "Will there be more than 25 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 25",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 28.49,
+    "hours_to_close": 28.24,
     "volume_24h": 6389.31,
-    "score": 0.5963
+    "score": 0.5967
    },
    {
     "label": "Will the Central Bank of Chile hike 1-25bps at the December Monetary Policy Meeting? \u2014 Hike 1-25bps",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 35.48,
-    "volume_24h": 2484.3,
-    "score": 0.5853
+    "hours_to_close": 35.23,
+    "volume_24h": 2486.5,
+    "score": 0.5856
    },
    {
     "label": "Will there be more than 300 transit calls through the Suez Canal from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 300",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 28.49,
+    "hours_to_close": 28.24,
     "volume_24h": 752.79,
-    "score": 0.5067
+    "score": 0.5071
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 80.99 USD/Bbl on Dec 15, 2026? \u2014 Above $80.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 32.74,
+    "volume_24h": 470.0,
+    "score": 0.4547
    },
    {
     "label": "Will the Central Bank of Chile maintain the current rate at the December Monetary Policy Meeting? \u2014 Maintain current rate",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 35.48,
-    "volume_24h": 510.31,
-    "score": 0.4938
+    "price": 0.95,
+    "hours_to_close": 35.23,
+    "volume_24h": 512.54,
+    "score": 0.4542
    },
    {
     "label": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 4 from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 4",
     "side": "yes",
     "price": 0.87,
-    "hours_to_close": 28.49,
+    "hours_to_close": 28.24,
     "volume_24h": 856.11,
-    "score": 0.4509
+    "score": 0.4513
    }
   ],
   "skipped": {},

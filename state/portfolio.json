@@ -2,46 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 13.012,
- "fees_paid": 14.59,
+ "cash": 9.272,
+ "fees_paid": 14.61,
  "peak_equity": 109.65,
  "day": "2026-12-14",
  "day_start_equity": 89.762,
- "next_id": 570,
+ "next_id": 571,
  "open_positions": [
-  {
-   "id": 531,
-   "ticker": "KXTSAD-26DEC11-T2500000",
-   "event_ticker": "KXTSAD-26DEC11",
-   "series": "KXTSAD",
-   "label": "At least 2,500,000 passengers TSA passenger screenings on December 11, 2026?",
-   "side": "yes",
-   "contracts": 2,
-   "price": 0.85,
-   "fee": 0.02,
-   "cost": 1.72,
-   "opened_ts": 1797001226,
-   "close_ts": 1797076740.0,
-   "score": 0.3531,
-   "mark_price": 0.85,
-   "shadow": {
-    "10": {
-     "ts": 1797010226,
-     "bid": 0.58,
-     "proceeds": 1.12
-    },
-    "15": {
-     "ts": 1797010226,
-     "bid": 0.58,
-     "proceeds": 1.12
-    },
-    "20": {
-     "ts": 1797010226,
-     "bid": 0.58,
-     "proceeds": 1.12
-    }
-   }
-  },
   {
    "id": 545,
    "ticker": "KXUSDJPYEVENT-13DEC261950-T16200",
@@ -166,7 +133,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -326,7 +293,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.72,
+   "mark_price": 0.71,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -376,7 +343,7 @@
    "opened_ts": 1797200128,
    "close_ts": 1797285600.0,
    "score": 0.6508,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -478,7 +445,24 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.9,
+   "mark_price": 0.88,
+   "shadow": {}
+  },
+  {
+   "id": 570,
+   "ticker": "KXWTI-26DEC1514-T80.49",
+   "event_ticker": "KXWTI-26DEC1514",
+   "series": "KXWTI",
+   "label": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 15, 2026? \u2014 Above $80.49",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1797257725,
+   "close_ts": 1797363000.0,
+   "score": 0.5461,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -15037,6 +15021,43 @@
    "result": "NO",
    "closed_ts": 1797255924,
    "won": true
+  },
+  {
+   "id": 531,
+   "ticker": "KXTSAD-26DEC11-T2500000",
+   "event_ticker": "KXTSAD-26DEC11",
+   "series": "KXTSAD",
+   "label": "At least 2,500,000 passengers TSA passenger screenings on December 11, 2026?",
+   "side": "yes",
+   "contracts": 2,
+   "price": 0.85,
+   "fee": 0.02,
+   "cost": 1.72,
+   "opened_ts": 1797001226,
+   "close_ts": 1797076740.0,
+   "score": 0.3531,
+   "shadow": {
+    "10": {
+     "ts": 1797010226,
+     "bid": 0.58,
+     "proceeds": 1.12
+    },
+    "15": {
+     "ts": 1797010226,
+     "bid": 0.58,
+     "proceeds": 1.12
+    },
+    "20": {
+     "ts": 1797010226,
+     "bid": 0.58,
+     "proceeds": 1.12
+    }
+   },
+   "payout": 0.0,
+   "pnl": -1.72,
+   "result": "NO",
+   "closed_ts": 1797257725,
+   "won": false
   }
  ],
  "equity_history": [
@@ -34444,90 +34465,99 @@
    1797256833,
    92.062,
    82.152
+  ],
+  [
+   1797257725,
+   90.342,
+   80.232
   ]
  ],
  "last_run": {
-  "ts": 1797256833,
+  "ts": 1797257725,
   "error": null,
   "markets_scanned": 813,
   "candidates": 8,
   "rejections": {
    "too little volume": 730,
-   "no favorite in 80-95c band": 59,
-   "spread too wide": 16
+   "no favorite in 80-95c band": 61,
+   "spread too wide": 14
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   570
+  ],
+  "settled": [
+   531
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will there be more than 170 transit calls through the Bab el-Mandeb Strait from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 170",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 11684.73,
-    "score": 0.6678
+    "score": 0.6683
    },
    {
     "label": "Will there be more than 25 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 25",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 6392.32,
-    "score": 0.6532
+    "score": 0.6537
    },
    {
     "label": "Will the Central Bank of Chile hike 1-25bps at the December Monetary Policy Meeting? \u2014 Hike 1-25bps",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 31.97,
-    "volume_24h": 9611.69,
-    "score": 0.614
-   },
-   {
-    "label": "Will the Central Bank of Chile maintain the current rate at the December Monetary Policy Meeting? \u2014 Maintain current rate",
-    "side": "yes",
     "price": 0.89,
-    "hours_to_close": 31.97,
-    "volume_24h": 1800.54,
-    "score": 0.5395
+    "hours_to_close": 31.73,
+    "volume_24h": 10143.91,
+    "score": 0.5957
    },
    {
     "label": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 15, 2026? \u2014 Above $80.49",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 29.49,
+    "price": 0.93,
+    "hours_to_close": 29.24,
     "volume_24h": 565.46,
-    "score": 0.5057
+    "score": 0.5461
+   },
+   {
+    "label": "Will the Central Bank of Chile maintain the current rate at the December Monetary Policy Meeting? \u2014 Maintain current rate",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 31.73,
+    "volume_24h": 2104.2,
+    "score": 0.5349
    },
    {
     "label": "Will there be more than 300 transit calls through the Suez Canal from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 300",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 500.64,
-    "score": 0.5003
+    "score": 0.5008
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 29.49,
+    "price": 0.89,
+    "hours_to_close": 29.24,
     "volume_24h": 474.33,
-    "score": 0.4599
+    "score": 0.5004
    },
    {
     "label": "Will the highest single-day number of transit calls through the Strait of Hormuz be more than 4 from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 4",
     "side": "yes",
     "price": 0.87,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 853.74,
-    "score": 0.4576
+    "score": 0.4582
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 1,
+  "watch_graded": 4,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

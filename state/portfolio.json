@@ -346,7 +346,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.5554,
-   "mark_price": 0.02,
+   "mark_price": 0.01,
    "shadow": {
     "10": {
      "ts": 1797200128,
@@ -417,7 +417,7 @@
    "opened_ts": 1797184826,
    "close_ts": 1797314340.0,
    "score": 0.4747,
-   "mark_price": 0.89,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -468,7 +468,7 @@
    "opened_ts": 1797220826,
    "close_ts": 1797296400.0,
    "score": 0.6478,
-   "mark_price": 0.91,
+   "mark_price": 0.96,
    "shadow": {}
   }
  ],
@@ -34129,97 +34129,96 @@
    1797220826,
    90.362,
    80.242
+  ],
+  [
+   1797221724,
+   90.362,
+   80.462
   ]
  ],
  "last_run": {
-  "ts": 1797220826,
+  "ts": 1797221724,
   "error": null,
   "markets_scanned": 5465,
-  "candidates": 66,
+  "candidates": 67,
   "rejections": {
-   "too little volume": 4983,
-   "no favorite in 80-95c band": 364,
+   "too little volume": 4976,
+   "no favorite in 80-95c band": 369,
    "spread too wide": 49,
-   "favorite is slipping fast": 3
+   "favorite is slipping fast": 4
   },
-  "opened": [
-   563,
-   564
-  ],
-  "settled": [
-   546,
-   547
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,250 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 17.99,
+    "hours_to_close": 17.74,
     "volume_24h": 20683.94,
-    "score": 0.6875
+    "score": 0.6884
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 17.99,
-    "volume_24h": 16095.76,
-    "score": 0.6875
+    "hours_to_close": 17.74,
+    "volume_24h": 17005.76,
+    "score": 0.6884
    },
    {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,500 or above",
+    "label": "Marsborne wins",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 17.99,
-    "volume_24h": 22856.72,
-    "score": 0.6675
+    "price": 0.95,
+    "hours_to_close": 20.74,
+    "volume_24h": 33726.92,
+    "score": 0.6785
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,000 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 17.99,
+    "price": 0.93,
+    "hours_to_close": 17.74,
     "volume_24h": 22690.69,
-    "score": 0.6575
+    "score": 0.6684
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,500 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 17.74,
+    "volume_24h": 22894.72,
+    "score": 0.6584
    },
    {
     "label": "Will Trinity: Season 1 be Top US Netflix Show on Dec 14, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 24.98,
-    "volume_24h": 8077.99,
-    "score": 0.6508
-   },
-   {
-    "label": "Marsborne wins",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 20.99,
-    "volume_24h": 29431.07,
-    "score": 0.6478
-   },
-   {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,750 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 17.99,
-    "volume_24h": 25956.51,
-    "score": 0.6475
+    "hours_to_close": 24.73,
+    "volume_24h": 7972.1,
+    "score": 0.651
    },
    {
     "label": "Will it rain in Milwaukee on Dec 14, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 4447.24,
-    "score": 0.6393
+    "hours_to_close": 25.74,
+    "volume_24h": 4472.24,
+    "score": 0.64
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,750 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 17.74,
+    "volume_24h": 26875.29,
+    "score": 0.6384
    }
   ],
   "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 5,
+  "watch_added": 2,
+  "watch_graded": 0,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

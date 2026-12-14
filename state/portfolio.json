@@ -217,7 +217,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797260400.0,
    "score": 0.6162,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -234,7 +234,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.78,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -312,7 +312,7 @@
    "opened_ts": 1797181229,
    "close_ts": 1797310740.0,
    "score": 0.4668,
-   "mark_price": 0.92,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -329,7 +329,7 @@
    "opened_ts": 1797181229,
    "close_ts": 1797310740.0,
    "score": 0.3791,
-   "mark_price": 0.85,
+   "mark_price": 0.84,
    "shadow": {}
   },
   {
@@ -384,7 +384,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.67,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -434,7 +434,7 @@
    "opened_ts": 1797200128,
    "close_ts": 1797285600.0,
    "score": 0.6508,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -34144,86 +34144,92 @@
    1797223524,
    90.362,
    80.852
+  ],
+  [
+   1797224425,
+   90.362,
+   80.672
   ]
  ],
  "last_run": {
-  "ts": 1797223524,
+  "ts": 1797224425,
   "error": null,
-  "markets_scanned": 5465,
-  "candidates": 75,
+  "markets_scanned": 5478,
+  "candidates": 71,
   "rejections": {
-   "too little volume": 4970,
-   "no favorite in 80-95c band": 371,
-   "spread too wide": 46,
-   "favorite is slipping fast": 3
+   "too little volume": 4981,
+   "no favorite in 80-95c band": 378,
+   "spread too wide": 43,
+   "favorite is slipping fast": 4,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,000 or above",
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 17.24,
-    "volume_24h": 21721.04,
-    "score": 0.6903
+    "hours_to_close": 16.99,
+    "volume_24h": 17330.3,
+    "score": 0.6913
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $49,000 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 17.24,
-    "volume_24h": 23821.71,
-    "score": 0.6803
-   },
-   {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,250 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 17.24,
-    "volume_24h": 17070.3,
-    "score": 0.6803
-   },
-   {
-    "label": "Bitcoin price on Dec 14, 2026? \u2014 $48,750 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 17.24,
-    "volume_24h": 22635.57,
-    "score": 0.6503
+    "price": 0.93,
+    "hours_to_close": 16.99,
+    "volume_24h": 26251.71,
+    "score": 0.6713
    },
    {
     "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,500 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 17.24,
+    "price": 0.93,
+    "hours_to_close": 16.99,
     "volume_24h": 23134.11,
-    "score": 0.6503
+    "score": 0.6713
+   },
+   {
+    "label": "Will Dr. Seuss' The Grinch be #2 US Netflix Movie on Dec 14, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.98,
+    "volume_24h": 4863.11,
+    "score": 0.6466
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $48,750 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 16.99,
+    "volume_24h": 27203.23,
+    "score": 0.6413
+   },
+   {
+    "label": "Bitcoin price on Dec 14, 2026? \u2014 $45,750 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 16.99,
+    "volume_24h": 27022.29,
+    "score": 0.6413
+   },
+   {
+    "label": "Will the maximum temperature be <61\u00b0 on Dec 14, 2026? \u2014 60\u00b0 or below",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.98,
+    "volume_24h": 3557.49,
+    "score": 0.6364
    },
    {
     "label": "Will there be more than 25 transit calls through the Strait of Hormuz from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 25",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 34.24,
+    "hours_to_close": 33.99,
     "volume_24h": 6049.31,
-    "score": 0.6358
-   },
-   {
-    "label": "Ethereum price at Dec 14, 2026 at 5pm EST? \u2014 $1,530 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 17.24,
-    "volume_24h": 3271.1,
-    "score": 0.634
-   },
-   {
-    "label": "Bitcoin price range on Dec 14, 2026? \u2014 $48,250 to 48,499.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 17.24,
-    "volume_24h": 1668.05,
-    "score": 0.632
+    "score": 0.6361
    }
   ],
   "skipped": {},

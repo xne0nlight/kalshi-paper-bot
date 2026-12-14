@@ -2,51 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 19.592,
+ "cash": 23.592,
  "fees_paid": 14.64,
  "peak_equity": 109.65,
  "day": "2026-12-14",
  "day_start_equity": 89.762,
  "next_id": 572,
  "open_positions": [
-  {
-   "id": 549,
-   "ticker": "KXOPENSHARE-26DEC14-20.7",
-   "event_ticker": "KXOPENSHARE-26DEC14",
-   "series": "KXOPENSHARE",
-   "label": "OpenAI market share this week? \u2014 Above 20.7%",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.9,
-   "fee": 0.03,
-   "cost": 3.63,
-   "opened_ts": 1797094824,
-   "close_ts": 1797224340.0,
-   "score": 0.4511,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1797117324,
-     "bid": 0.8,
-     "proceeds": 3.15
-    },
-    "15": {
-     "ts": 1797121830,
-     "bid": 0.72,
-     "proceeds": 2.82
-    },
-    "20": {
-     "ts": 1797130824,
-     "bid": 0.7,
-     "proceeds": 2.74
-    },
-    "30": {
-     "ts": 1797141627,
-     "bid": 0.6,
-     "proceeds": 2.33
-    }
-   }
-  },
   {
    "id": 554,
    "ticker": "KXGOLDD-26DEC1417-T3661",
@@ -61,7 +23,7 @@
    "opened_ts": 1797167725,
    "close_ts": 1797285600.0,
    "score": 0.3866,
-   "mark_price": 0.78,
+   "mark_price": 0.65,
    "shadow": {
     "10": {
      "ts": 1797213633,
@@ -221,7 +183,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.66,
+   "mark_price": 0.65,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -254,7 +216,7 @@
    "opened_ts": 1797184826,
    "close_ts": 1797314340.0,
    "score": 0.4747,
-   "mark_price": 0.83,
+   "mark_price": 0.82,
    "shadow": {}
   },
   {
@@ -379,7 +341,7 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.77,
+   "mark_price": 0.78,
    "shadow": {
     "10": {
      "ts": 1797263126,
@@ -15098,6 +15060,48 @@
    "pnl": 0.23,
    "result": "YES",
    "closed_ts": 1797263126,
+   "won": true
+  },
+  {
+   "id": 549,
+   "ticker": "KXOPENSHARE-26DEC14-20.7",
+   "event_ticker": "KXOPENSHARE-26DEC14",
+   "series": "KXOPENSHARE",
+   "label": "OpenAI market share this week? \u2014 Above 20.7%",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.9,
+   "fee": 0.03,
+   "cost": 3.63,
+   "opened_ts": 1797094824,
+   "close_ts": 1797224340.0,
+   "score": 0.4511,
+   "shadow": {
+    "10": {
+     "ts": 1797117324,
+     "bid": 0.8,
+     "proceeds": 3.15
+    },
+    "15": {
+     "ts": 1797121830,
+     "bid": 0.72,
+     "proceeds": 2.82
+    },
+    "20": {
+     "ts": 1797130824,
+     "bid": 0.7,
+     "proceeds": 2.74
+    },
+    "30": {
+     "ts": 1797141627,
+     "bid": 0.6,
+     "proceeds": 2.33
+    }
+   },
+   "payout": 4.0,
+   "pnl": 0.37,
+   "result": "NO",
+   "closed_ts": 1797265825,
    "won": true
   }
  ],
@@ -34551,50 +34555,50 @@
    1797264926,
    91.122,
    82.922
+  ],
+  [
+   1797265825,
+   91.492,
+   82.342
   ]
  ],
  "last_run": {
-  "ts": 1797264926,
+  "ts": 1797265825,
   "error": null,
   "markets_scanned": 482,
-  "candidates": 3,
+  "candidates": 2,
   "rejections": {
    "too little volume": 437,
-   "no favorite in 80-95c band": 36,
-   "spread too wide": 6
+   "no favorite in 80-95c band": 37,
+   "spread too wide": 5,
+   "favorite is slipping fast": 1
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   549
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 15, 2026? \u2014 Above $79.99",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 27.24,
+    "price": 0.92,
+    "hours_to_close": 26.99,
     "volume_24h": 474.33,
-    "score": 0.5239
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 80.49 USD/Bbl on Dec 15, 2026? \u2014 Above $80.49",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 27.24,
-    "volume_24h": 565.46,
-    "score": 0.5197
+    "score": 0.5344
    },
    {
     "label": "Will there be more than 300 transit calls through the Suez Canal from Dec 7, 2026 to Dec 13, 2026? \u2014 Above 300",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 22.74,
+    "hours_to_close": 22.49,
     "volume_24h": 398.37,
-    "score": 0.4982
+    "score": 0.4988
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 7,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

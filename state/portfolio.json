@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 16.542,
- "fees_paid": 14.79,
+ "cash": 8.962,
+ "fees_paid": 14.82,
  "peak_equity": 109.65,
  "day": "2026-12-15",
  "day_start_equity": 92.062,
- "next_id": 578,
+ "next_id": 580,
  "open_positions": [
   {
    "id": 555,
@@ -175,7 +175,7 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.8,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1797263126,
@@ -276,7 +276,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -293,7 +293,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.73,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -331,7 +331,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.83,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -365,6 +365,40 @@
    "close_ts": 1797397140.0,
    "score": 0.5889,
    "mark_price": 0.99,
+   "shadow": {}
+  },
+  {
+   "id": 578,
+   "ticker": "KXRAIN-26DEC16-EWR",
+   "event_ticker": "KXRAIN-26DEC16",
+   "series": "KXRAIN",
+   "label": "Will it rain in Newark on Dec 16, 2026?",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1797354027,
+   "close_ts": 1797483600.0,
+   "score": 0.6317,
+   "mark_price": 0.93,
+   "shadow": {}
+  },
+  {
+   "id": 579,
+   "ticker": "KXHIGHNY-26DEC16-B59.5",
+   "event_ticker": "KXHIGHNY-26DEC16",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 59-60\u00b0 on Dec 16, 2026? \u2014 59\u00b0 to 60\u00b0",
+   "side": "no",
+   "contracts": 3,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 2.86,
+   "opened_ts": 1797354027,
+   "close_ts": 1797483540.0,
+   "score": 0.5733,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -35255,25 +35289,91 @@
    1797353140,
    87.282,
    84.722
+  ],
+  [
+   1797354027,
+   87.282,
+   84.722
   ]
  ],
  "last_run": {
-  "ts": 1797353140,
+  "ts": 1797354027,
   "error": null,
-  "markets_scanned": 538,
-  "candidates": 0,
+  "markets_scanned": 560,
+  "candidates": 7,
   "rejections": {
-   "too little volume": 516,
-   "no favorite in 80-95c band": 18,
-   "spread too wide": 3,
-   "nothing for sale at the ask": 1
+   "too little volume": 508,
+   "no favorite in 80-95c band": 40,
+   "spread too wide": 5
   },
-  "opened": [],
+  "opened": [
+   578,
+   579
+  ],
   "settled": [],
   "halt": null,
-  "top_candidates": [],
-  "skipped": {},
-  "watch_added": 0,
+  "top_candidates": [
+   {
+    "label": "Will it rain in Newark on Dec 16, 2026?",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 7751.0,
+    "score": 0.6317
+   },
+   {
+    "label": "Will the maximum temperature be 59-60\u00b0 on Dec 16, 2026? \u2014 59\u00b0 to 60\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 35.98,
+    "volume_24h": 948.58,
+    "score": 0.5733
+   },
+   {
+    "label": "Will it rain in Columbus on Dec 16, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 4280.21,
+    "score": 0.5624
+   },
+   {
+    "label": "Will it rain in Indianapolis on Dec 16, 2026?",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 35.99,
+    "volume_24h": 7921.06,
+    "score": 0.5524
+   },
+   {
+    "label": "Will it rain in Pittsburgh on Dec 16, 2026?",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 35.99,
+    "volume_24h": 2958.95,
+    "score": 0.5504
+   },
+   {
+    "label": "Will the maximum temperature be 67-68\u00b0 on Dec 16, 2026? \u2014 67\u00b0 to 68\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.98,
+    "volume_24h": 441.14,
+    "score": 0.4784
+   },
+   {
+    "label": "Will Trump veto the Epstein Files Transparency Act II? \u2014 Yes",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 35.98,
+    "volume_24h": 5919.53,
+    "score": 0.473
+   }
+  ],
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 7,
   "watch_graded": 0,
   "api_calls": 42
  },

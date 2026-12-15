@@ -74,7 +74,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -281,7 +281,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797490740.0,
    "score": 0.4442,
-   "mark_price": 0.86,
+   "mark_price": 0.84,
    "shadow": {}
   },
   {
@@ -298,7 +298,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.44,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -332,7 +332,7 @@
    "opened_ts": 1797368433,
    "close_ts": 1797494340.0,
    "score": 0.3533,
-   "mark_price": 0.83,
+   "mark_price": 0.8,
    "shadow": {}
   }
  ],
@@ -35566,94 +35566,97 @@
    1797371132,
    73.082,
    74.592
+  ],
+  [
+   1797372025,
+   73.082,
+   74.522
   ]
  ],
  "last_run": {
-  "ts": 1797371132,
+  "ts": 1797372025,
   "error": null,
-  "markets_scanned": 4206,
-  "candidates": 30,
+  "markets_scanned": 4197,
+  "candidates": 28,
   "rejections": {
-   "too little volume": 4028,
+   "too little volume": 4017,
    "no favorite in 80-95c band": 135,
-   "spread too wide": 12,
-   "nothing for sale at the ask": 1
+   "spread too wide": 15,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
-  "settled": [
-   569
-  ],
+  "settled": [],
   "halt": "Daily stop-loss: down 20.6% today. No new bets until tomorrow (UTC).",
   "top_candidates": [
    {
     "label": "Will it rain in Columbus on Dec 16, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.24,
+    "hours_to_close": 30.99,
     "volume_24h": 6221.56,
-    "score": 0.6309
+    "score": 0.6313
    },
    {
     "label": "Will it rain in Pittsburgh on Dec 16, 2026?",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 31.24,
+    "hours_to_close": 30.99,
     "volume_24h": 4085.9,
-    "score": 0.6072
+    "score": 0.6076
    },
    {
     "label": "Will it rain in Orlando on Dec 16, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 31.24,
-    "volume_24h": 748.77,
-    "score": 0.552
+    "hours_to_close": 30.99,
+    "volume_24h": 802.27,
+    "score": 0.5546
    },
    {
     "label": "Will the minimum temperature be >38\u00b0 on Dec 16, 2026? \u2014 39\u00b0 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 32.22,
+    "hours_to_close": 31.98,
     "volume_24h": 409.0,
-    "score": 0.5509
-   },
-   {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $43,250 or above",
-    "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 24.24,
-    "volume_24h": 1130.84,
-    "score": 0.5385
+    "score": 0.5513
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,250 or above",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 24.24,
+    "hours_to_close": 23.99,
     "volume_24h": 642.02,
-    "score": 0.5301
+    "score": 0.5306
+   },
+   {
+    "label": "Bitcoin price on Dec 16, 2026? \u2014 $43,250 or above",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 23.99,
+    "volume_24h": 1130.84,
+    "score": 0.529
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,500 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 24.24,
+    "hours_to_close": 23.99,
     "volume_24h": 228.18,
-    "score": 0.5265
+    "score": 0.527
    },
    {
     "label": "Will it rain in Indianapolis on Dec 16, 2026?",
     "side": "no",
     "price": 0.81,
-    "hours_to_close": 31.24,
-    "volume_24h": 16124.92,
-    "score": 0.5164
+    "hours_to_close": 30.99,
+    "volume_24h": 16184.45,
+    "score": 0.5168
    }
   ],
   "skipped": {},
   "watch_added": 2,
-  "watch_graded": 3,
-  "api_calls": 42
+  "watch_graded": 2,
+  "api_calls": 44
  },
  "shadow_since": 1791904549,
  "phase": {

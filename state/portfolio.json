@@ -341,7 +341,7 @@
    "opened_ts": 1797261325,
    "close_ts": 1797346800.0,
    "score": 0.496,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -358,7 +358,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.59,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -409,7 +409,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.62,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -35099,29 +35099,50 @@
    1797329724,
    92.432,
    84.532
+  ],
+  [
+   1797330627,
+   92.432,
+   84.942
   ]
  ],
  "last_run": {
-  "ts": 1797329724,
+  "ts": 1797330627,
   "error": null,
   "markets_scanned": 1036,
-  "candidates": 1,
+  "candidates": 3,
   "rejections": {
    "too little volume": 1018,
-   "no favorite in 80-95c band": 12,
-   "spread too wide": 5
+   "no favorite in 80-95c band": 11,
+   "spread too wide": 4
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
+    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 15, 2026 be above 54.4%? \u2014 Above 54.4%",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 28.49,
+    "volume_24h": 2486.04,
+    "score": 0.4556
+   },
+   {
+    "label": "V wins",
+    "side": "no",
+    "price": 0.82,
+    "hours_to_close": 29.49,
+    "volume_24h": 38603.93,
+    "score": 0.4292
+   },
+   {
     "label": "Inner Circle wins",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 29.74,
+    "hours_to_close": 29.49,
     "volume_24h": 21161.3,
-    "score": 0.4188
+    "score": 0.4192
    }
   ],
   "skipped": {},

@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 11.542,
+ "cash": 16.542,
  "fees_paid": 14.79,
  "peak_equity": 109.65,
  "day": "2026-12-15",
@@ -160,23 +160,6 @@
    "shadow": {}
   },
   {
-   "id": 566,
-   "ticker": "KXRAIN-26DEC14-MKE",
-   "event_ticker": "KXRAIN-26DEC14",
-   "series": "KXRAIN",
-   "label": "Will it rain in Milwaukee on Dec 14, 2026?",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1797225325,
-   "close_ts": 1797314400.0,
-   "score": 0.6324,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
    "id": 567,
    "ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14-BAD",
    "event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14",
@@ -230,7 +213,7 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1797263126,
@@ -263,7 +246,7 @@
    "opened_ts": 1797257725,
    "close_ts": 1797363000.0,
    "score": 0.5461,
-   "mark_price": 0.99,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -331,7 +314,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.94,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -348,7 +331,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.75,
+   "mark_price": 0.73,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -386,7 +369,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.93,
+   "mark_price": 0.9,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -15294,6 +15277,27 @@
    "pnl": 0.18,
    "result": "NO",
    "closed_ts": 1797340527,
+   "won": true
+  },
+  {
+   "id": 566,
+   "ticker": "KXRAIN-26DEC14-MKE",
+   "event_ticker": "KXRAIN-26DEC14",
+   "series": "KXRAIN",
+   "label": "Will it rain in Milwaukee on Dec 14, 2026?",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1797225325,
+   "close_ts": 1797314400.0,
+   "score": 0.6324,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1797345027,
    "won": true
   }
  ],
@@ -35187,20 +35191,27 @@
    1797344126,
    91.682,
    85.012
+  ],
+  [
+   1797345027,
+   91.962,
+   84.682
   ]
  ],
  "last_run": {
-  "ts": 1797344126,
+  "ts": 1797345027,
   "error": null,
   "markets_scanned": 1034,
   "candidates": 0,
   "rejections": {
    "too little volume": 1016,
-   "no favorite in 80-95c band": 14,
-   "spread too wide": 4
+   "no favorite in 80-95c band": 13,
+   "spread too wide": 5
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   566
+  ],
   "halt": null,
   "top_candidates": [],
   "skipped": {},

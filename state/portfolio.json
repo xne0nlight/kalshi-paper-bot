@@ -409,7 +409,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.32,
+   "mark_price": 0.43,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -447,7 +447,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.83,
+   "mark_price": 0.89,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -35034,17 +35034,23 @@
    1797318024,
    92.432,
    81.832
+  ],
+  [
+   1797318925,
+   92.432,
+   82.612
   ]
  ],
  "last_run": {
-  "ts": 1797318024,
+  "ts": 1797318925,
   "error": null,
   "markets_scanned": 4658,
-  "candidates": 59,
+  "candidates": 56,
   "rejections": {
-   "too little volume": 4283,
-   "no favorite in 80-95c band": 274,
-   "spread too wide": 40,
+   "too little volume": 4273,
+   "no favorite in 80-95c band": 296,
+   "spread too wide": 29,
+   "nothing for sale at the ask": 2,
    "favorite is slipping fast": 2
   },
   "opened": [],
@@ -35052,72 +35058,72 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 14.99,
-    "volume_24h": 30998.12,
-    "score": 0.7
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $46,750 or above",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 14.99,
-    "volume_24h": 29842.99,
-    "score": 0.69
+    "hours_to_close": 14.74,
+    "volume_24h": 10680.51,
+    "score": 0.6912
    },
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $40,000 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 14.99,
-    "volume_24h": 5543.8,
-    "score": 0.6808
-   },
-   {
-    "label": "Will it rain in New Orleans on Dec 15, 2026?",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,250 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 22.99,
-    "volume_24h": 33724.59,
-    "score": 0.6724
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $46,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 14.99,
-    "volume_24h": 28609.55,
-    "score": 0.67
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $41,000 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 14.99,
-    "volume_24h": 7596.81,
-    "score": 0.6511
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $46,250 or above",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 14.99,
-    "volume_24h": 29004.46,
-    "score": 0.65
+    "price": 0.93,
+    "hours_to_close": 14.74,
+    "volume_24h": 19641.52,
+    "score": 0.6812
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $41,250 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 14.99,
-    "volume_24h": 10854.92,
-    "score": 0.65
+    "price": 0.93,
+    "hours_to_close": 14.74,
+    "volume_24h": 12899.37,
+    "score": 0.6812
+   },
+   {
+    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,450 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 14.74,
+    "volume_24h": 6333.28,
+    "score": 0.6764
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $41,000 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 14.74,
+    "volume_24h": 7806.24,
+    "score": 0.6732
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $40,750 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 14.74,
+    "volume_24h": 3004.78,
+    "score": 0.6621
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,000 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 14.74,
+    "volume_24h": 32141.78,
+    "score": 0.6612
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $41,500 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 14.74,
+    "volume_24h": 14459.8,
+    "score": 0.6612
    }
   ],
   "skipped": {},
-  "watch_added": 6,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 43
  },

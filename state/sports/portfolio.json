@@ -14514,6 +14514,11 @@
     1797312626,
     99.5945,
     99.5945
+   ],
+   [
+    1797313524,
+    99.5945,
+    99.5945
    ]
   ]
  },
@@ -29030,6 +29035,11 @@
     1797312626,
     99.07,
     99.07
+   ],
+   [
+    1797313524,
+    99.07,
+    99.07
    ]
   ]
  },
@@ -29251,18 +29261,6 @@
     "league": "NHL",
     "start_ts": 1797300600.0
    },
-   "KXNHLGAME-26DEC14EDMMTL-MTL": {
-    "q": 0.5236,
-    "mkt": 0.515,
-    "league": "NHL",
-    "start_ts": 1797295200.0
-   },
-   "KXNHLGAME-26DEC14EDMMTL-EDM": {
-    "q": 0.4764,
-    "mkt": 0.475,
-    "league": "NHL",
-    "start_ts": 1797295200.0
-   },
    "KXNBAGAME-26DEC14ATLPHX-PHX": {
     "q": 0.5189,
     "mkt": 0.515,
@@ -29286,18 +29284,6 @@
     "mkt": 0.255,
     "league": "NBA",
     "start_ts": 1797297000.0
-   },
-   "KXNBAGAME-26DEC14WASBOS-WAS": {
-    "q": 0.2945,
-    "mkt": 0.295,
-    "league": "NBA",
-    "start_ts": 1797295200.0
-   },
-   "KXNBAGAME-26DEC14WASBOS-BOS": {
-    "q": 0.7055,
-    "mkt": 0.715,
-    "league": "NBA",
-    "start_ts": 1797295200.0
    },
    "KXNBAGAME-26DEC14GSWMEM-MEM": {
     "q": 0.4961,
@@ -29385,39 +29371,39 @@
    },
    "KXNBAGAME-26DEC15DENPOR-POR": {
     "q": 0.4805,
-    "mkt": 0.47,
+    "mkt": 0.465,
     "league": "NBA",
     "start_ts": 1797394200.0
    },
    "KXNBAGAME-26DEC15DENPOR-DEN": {
     "q": 0.5195,
-    "mkt": 0.53,
+    "mkt": 0.535,
     "league": "NBA",
     "start_ts": 1797394200.0
    },
    "KXNBAGAME-26DEC15SASCLE-SAS": {
     "q": 0.6335,
-    "mkt": 0.645,
+    "mkt": 0.64,
     "league": "NBA",
     "start_ts": 1797383460.0
    },
    "KXNBAGAME-26DEC15SASCLE-CLE": {
     "q": 0.3665,
-    "mkt": 0.355,
+    "mkt": 0.365,
     "league": "NBA",
     "start_ts": 1797383460.0
    }
   },
   "totals": {
    "all": {
-    "n": 1236,
-    "books": 258.6566762000007,
-    "kalshi": 257.2049249999987
+    "n": 1240,
+    "books": 259.2840506200007,
+    "kalshi": 257.8340249999987
    },
    "NHL": {
-    "n": 456,
-    "books": 100.63619706,
-    "kalshi": 100.08394999999986
+    "n": 458,
+    "books": 101.09011097999999,
+    "kalshi": 100.54479999999985
    },
    "NFL": {
     "n": 142,
@@ -29425,9 +29411,9 @@
     "kalshi": 26.328224999999996
    },
    "NBA": {
-    "n": 400,
-    "books": 81.27210635999994,
-    "kalshi": 80.87245000000006
+    "n": 402,
+    "books": 81.44556685999994,
+    "kalshi": 81.04070000000006
    },
    "NCAAF": {
     "n": 238,
@@ -29437,54 +29423,12 @@
   }
  },
  "last_run": {
-  "ts": 1797312626,
+  "ts": 1797313524,
   "error": null,
   "errors": [],
   "fills": [],
   "created": [],
   "board": [
-   {
-    "league": "NHL",
-    "event": "KXNHLGAME-26DEC14VANSJ",
-    "ticker": "KXNHLGAME-26DEC14VANSJ-VAN",
-    "team": "Vancouver",
-    "opp": "San Jose",
-    "start_ts": 1797304325.0,
-    "bid": null,
-    "ask": 0.01,
-    "mid": 0.005,
-    "q": 0.1538,
-    "books": 6,
-    "sharp": true,
-    "odds_age_h": 1.3,
-    "price": null,
-    "edge": null,
-    "ok": false,
-    "why": "started",
-    "record": null,
-    "state": null
-   },
-   {
-    "league": "NHL",
-    "event": "KXNHLGAME-26DEC14VANSJ",
-    "ticker": "KXNHLGAME-26DEC14VANSJ-SJ",
-    "team": "San Jose",
-    "opp": "Vancouver",
-    "start_ts": 1797304325.0,
-    "bid": 0.99,
-    "ask": null,
-    "mid": 0.995,
-    "q": 0.8462,
-    "books": 6,
-    "sharp": true,
-    "odds_age_h": 1.3,
-    "price": null,
-    "edge": null,
-    "ok": false,
-    "why": "started",
-    "record": null,
-    "state": null
-   },
    {
     "league": "NCAAF",
     "event": "KXNCAAFGAME-26DEC15KENNTLSA",
@@ -29498,7 +29442,7 @@
     "q": 0.6398,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.3,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -29519,7 +29463,7 @@
     "q": 0.3602,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.3,
+    "odds_age_h": 1.5,
     "price": 0.35,
     "edge": 0.0102,
     "ok": true,
@@ -29534,13 +29478,13 @@
     "team": "San Antonio",
     "opp": "Cleveland",
     "start_ts": 1797383460.0,
-    "bid": 0.64,
+    "bid": 0.63,
     "ask": 0.65,
-    "mid": 0.645,
+    "mid": 0.64,
     "q": 0.6335,
     "books": 9,
     "sharp": true,
-    "odds_age_h": 1.3,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -29555,17 +29499,17 @@
     "team": "Cleveland",
     "opp": "San Antonio",
     "start_ts": 1797383460.0,
-    "bid": 0.35,
-    "ask": 0.36,
-    "mid": 0.355,
+    "bid": 0.36,
+    "ask": 0.37,
+    "mid": 0.365,
     "q": 0.3665,
     "books": 9,
     "sharp": true,
-    "odds_age_h": 1.3,
-    "price": 0.35,
-    "edge": 0.0165,
-    "ok": true,
-    "why": "eligible",
+    "odds_age_h": 1.5,
+    "price": null,
+    "edge": null,
+    "ok": false,
+    "why": "no edge vs Kalshi",
     "record": "10-15",
     "state": "pre"
    },
@@ -29582,7 +29526,7 @@
     "q": 0.7901,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.3,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -29603,7 +29547,7 @@
     "q": 0.2099,
     "books": 8,
     "sharp": true,
-    "odds_age_h": 1.3,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -29619,14 +29563,14 @@
     "opp": "Denver",
     "start_ts": 1797394200.0,
     "bid": 0.46,
-    "ask": 0.48,
-    "mid": 0.47,
+    "ask": 0.47,
+    "mid": 0.465,
     "q": 0.4805,
     "books": 9,
     "sharp": true,
-    "odds_age_h": 1.3,
-    "price": 0.47,
-    "edge": 0.0105,
+    "odds_age_h": 1.5,
+    "price": 0.46,
+    "edge": 0.0205,
     "ok": true,
     "why": "eligible",
     "record": "15-10",
@@ -29639,13 +29583,13 @@
     "team": "Denver",
     "opp": "Portland",
     "start_ts": 1797394200.0,
-    "bid": 0.52,
+    "bid": 0.53,
     "ask": 0.54,
-    "mid": 0.53,
+    "mid": 0.535,
     "q": 0.5195,
     "books": 9,
     "sharp": true,
-    "odds_age_h": 1.3,
+    "odds_age_h": 1.5,
     "price": null,
     "edge": null,
     "ok": false,
@@ -29654,8 +29598,8 @@
     "state": "pre"
    }
   ],
-  "games": 5,
-  "eligible": 3,
+  "games": 4,
+  "eligible": 2,
   "budget": {
    "remaining": 295,
    "today": 7,
@@ -29663,12 +29607,12 @@
   },
   "health": {
    "espn": {
-    "ok": 3,
+    "ok": 2,
     "fail": 0,
     "last_error": null
    }
   },
-  "seconds": 1.2
+  "seconds": 1.8
  },
  "phase": {
   "name": "Sports v2: 1pt edge, 30-85% legs",

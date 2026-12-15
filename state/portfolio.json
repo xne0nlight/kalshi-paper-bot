@@ -246,7 +246,7 @@
    "opened_ts": 1797257725,
    "close_ts": 1797363000.0,
    "score": 0.5461,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -314,7 +314,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.88,
+   "mark_price": 0.86,
    "shadow": {}
   },
   {
@@ -331,7 +331,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.7,
+   "mark_price": 0.6,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -369,7 +369,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.92,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -392,7 +392,7 @@
    "opened_ts": 1797311724,
    "close_ts": 1797397140.0,
    "score": 0.5889,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   }
  ],
@@ -35206,17 +35206,23 @@
    1797346830,
    91.962,
    84.542
+  ],
+  [
+   1797347727,
+   91.962,
+   84.012
   ]
  ],
  "last_run": {
-  "ts": 1797346830,
+  "ts": 1797347727,
   "error": null,
-  "markets_scanned": 849,
+  "markets_scanned": 860,
   "candidates": 0,
   "rejections": {
-   "too little volume": 831,
+   "too little volume": 840,
    "no favorite in 80-95c band": 16,
-   "spread too wide": 2
+   "spread too wide": 3,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -35224,7 +35230,7 @@
   "top_candidates": [],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 1,
+  "watch_graded": 11,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

@@ -88,44 +88,6 @@
    }
   },
   {
-   "id": 559,
-   "ticker": "KXMOONVSPEND-14DEC26-T10P7",
-   "event_ticker": "KXMOONVSPEND-14DEC26",
-   "series": "KXMOONVSPEND",
-   "label": "Moonshot AI Vercel share of AI Gateway spend across the top labs above 10.7% \u2014 Above 10.7%",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.93,
-   "fee": 0.03,
-   "cost": 4.68,
-   "opened_ts": 1797182125,
-   "close_ts": 1797310740.0,
-   "score": 0.5554,
-   "mark_price": 0.01,
-   "shadow": {
-    "10": {
-     "ts": 1797200128,
-     "bid": 0.24,
-     "proceeds": 1.13
-    },
-    "15": {
-     "ts": 1797200128,
-     "bid": 0.24,
-     "proceeds": 1.13
-    },
-    "20": {
-     "ts": 1797200128,
-     "bid": 0.24,
-     "proceeds": 1.13
-    },
-    "30": {
-     "ts": 1797200128,
-     "bid": 0.24,
-     "proceeds": 1.13
-    }
-   }
-  },
-  {
    "id": 563,
    "ticker": "KXNETFLIXRANKSHOW-26DEC14-TRI",
    "event_ticker": "KXNETFLIXRANKSHOW-26DEC14",
@@ -213,7 +175,7 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.81,
+   "mark_price": 0.79,
    "shadow": {
     "10": {
      "ts": 1797263126,
@@ -314,7 +276,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {}
   },
   {
@@ -331,7 +293,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.6,
+   "mark_price": 0.65,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -369,7 +331,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.96,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -15299,6 +15261,48 @@
    "result": "NO",
    "closed_ts": 1797345027,
    "won": true
+  },
+  {
+   "id": 559,
+   "ticker": "KXMOONVSPEND-14DEC26-T10P7",
+   "event_ticker": "KXMOONVSPEND-14DEC26",
+   "series": "KXMOONVSPEND",
+   "label": "Moonshot AI Vercel share of AI Gateway spend across the top labs above 10.7% \u2014 Above 10.7%",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.93,
+   "fee": 0.03,
+   "cost": 4.68,
+   "opened_ts": 1797182125,
+   "close_ts": 1797310740.0,
+   "score": 0.5554,
+   "shadow": {
+    "10": {
+     "ts": 1797200128,
+     "bid": 0.24,
+     "proceeds": 1.13
+    },
+    "15": {
+     "ts": 1797200128,
+     "bid": 0.24,
+     "proceeds": 1.13
+    },
+    "20": {
+     "ts": 1797200128,
+     "bid": 0.24,
+     "proceeds": 1.13
+    },
+    "30": {
+     "ts": 1797200128,
+     "bid": 0.24,
+     "proceeds": 1.13
+    }
+   },
+   "payout": 0.0,
+   "pnl": -4.68,
+   "result": "NO",
+   "closed_ts": 1797348626,
+   "won": false
   }
  ],
  "equity_history": [
@@ -35211,26 +35215,33 @@
    1797347727,
    91.962,
    84.012
+  ],
+  [
+   1797348626,
+   87.282,
+   84.012
   ]
  ],
  "last_run": {
-  "ts": 1797347727,
+  "ts": 1797348626,
   "error": null,
   "markets_scanned": 860,
   "candidates": 0,
   "rejections": {
    "too little volume": 840,
-   "no favorite in 80-95c band": 16,
-   "spread too wide": 3,
+   "no favorite in 80-95c band": 17,
+   "spread too wide": 2,
    "nothing for sale at the ask": 1
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   559
+  ],
   "halt": null,
   "top_candidates": [],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 11,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

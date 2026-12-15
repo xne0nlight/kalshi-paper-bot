@@ -409,7 +409,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.7,
+   "mark_price": 0.71,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -447,7 +447,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -470,7 +470,7 @@
    "opened_ts": 1797311724,
    "close_ts": 1797397140.0,
    "score": 0.5889,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -35109,16 +35109,21 @@
    1797331526,
    92.432,
    85.102
+  ],
+  [
+   1797332431,
+   92.432,
+   85.232
   ]
  ],
  "last_run": {
-  "ts": 1797331526,
+  "ts": 1797332431,
   "error": null,
-  "markets_scanned": 1036,
-  "candidates": 2,
+  "markets_scanned": 1015,
+  "candidates": 3,
   "rejections": {
-   "too little volume": 1018,
-   "no favorite in 80-95c band": 13,
+   "too little volume": 997,
+   "no favorite in 80-95c band": 12,
    "spread too wide": 3
   },
   "opened": [],
@@ -35126,20 +35131,28 @@
   "halt": null,
   "top_candidates": [
    {
+    "label": "Inner Circle wins map 1",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 28.99,
+    "volume_24h": 80297.67,
+    "score": 0.54
+   },
+   {
     "label": "V wins",
     "side": "no",
     "price": 0.82,
-    "hours_to_close": 29.24,
+    "hours_to_close": 28.99,
     "volume_24h": 38608.44,
-    "score": 0.4296
+    "score": 0.43
    },
    {
     "label": "Inner Circle wins",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 29.24,
+    "hours_to_close": 28.99,
     "volume_24h": 21161.3,
-    "score": 0.4196
+    "score": 0.42
    }
   ],
   "skipped": {},

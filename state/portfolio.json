@@ -2,30 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.282,
- "fees_paid": 15.02,
+ "cash": 8.542,
+ "fees_paid": 15.04,
  "peak_equity": 109.65,
  "day": "2026-12-15",
  "day_start_equity": 92.062,
- "next_id": 587,
+ "next_id": 588,
  "open_positions": [
-  {
-   "id": 567,
-   "ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14-BAD",
-   "event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14",
-   "series": "KXNETFLIXRANKMOVIERUNNERUP",
-   "label": "Will Bad Day be #2 US Netflix Movie on Dec 14, 2026?",
-   "side": "yes",
-   "contracts": 2,
-   "price": 0.94,
-   "fee": 0.01,
-   "cost": 1.89,
-   "opened_ts": 1797228033,
-   "close_ts": 1797310740.0,
-   "score": 0.6218,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
   {
    "id": 569,
    "ticker": "KXCBDCHILE-26DEC15-H25",
@@ -40,7 +23,7 @@
    "opened_ts": 1797255924,
    "close_ts": 1797371940.0,
    "score": 0.6103,
-   "mark_price": 0.77,
+   "mark_price": 0.01,
    "shadow": {
     "10": {
      "ts": 1797263126,
@@ -56,6 +39,11 @@
      "ts": 1797298225,
      "bid": 0.71,
      "proceeds": 4.17
+    },
+    "30": {
+     "ts": 1797368433,
+     "bid": 0.01,
+     "proceeds": 0.05
     }
    }
   },
@@ -246,7 +234,7 @@
    "opened_ts": 1797354027,
    "close_ts": 1797483540.0,
    "score": 0.5733,
-   "mark_price": 0.96,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -263,7 +251,7 @@
    "opened_ts": 1797356726,
    "close_ts": 1797483540.0,
    "score": 0.5049,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -297,7 +285,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.4811,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -348,7 +336,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.44,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -365,7 +353,24 @@
    "opened_ts": 1797367525,
    "close_ts": 1797487140.0,
    "score": 0.5366,
-   "mark_price": 0.93,
+   "mark_price": 0.9,
+   "shadow": {}
+  },
+  {
+   "id": 587,
+   "ticker": "KXHIGHTSEA-26DEC16-B48.5",
+   "event_ticker": "KXHIGHTSEA-26DEC16",
+   "series": "KXHIGHTSEA",
+   "label": "Will the maximum temperature be 48-49\u00b0 on Dec 16, 2026? \u2014 48\u00b0 to 49\u00b0",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.86,
+   "fee": 0.02,
+   "cost": 1.74,
+   "opened_ts": 1797368433,
+   "close_ts": 1797494340.0,
+   "score": 0.3533,
+   "mark_price": 0.83,
    "shadow": {}
   }
  ],
@@ -15493,6 +15498,27 @@
    "pnl": 0.28,
    "result": "NO",
    "closed_ts": 1797366626,
+   "won": true
+  },
+  {
+   "id": 567,
+   "ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14-BAD",
+   "event_ticker": "KXNETFLIXRANKMOVIERUNNERUP-26DEC14",
+   "series": "KXNETFLIXRANKMOVIERUNNERUP",
+   "label": "Will Bad Day be #2 US Netflix Movie on Dec 14, 2026?",
+   "side": "yes",
+   "contracts": 2,
+   "price": 0.94,
+   "fee": 0.01,
+   "cost": 1.89,
+   "opened_ts": 1797228033,
+   "close_ts": 1797310740.0,
+   "score": 0.6218,
+   "shadow": {},
+   "payout": 2.0,
+   "pnl": 0.11,
+   "result": "YES",
+   "closed_ts": 1797368433,
    "won": true
   }
  ],
@@ -35516,96 +35542,103 @@
    1797367525,
    78.472,
    78.942
+  ],
+  [
+   1797368433,
+   78.582,
+   74.372
   ]
  ],
  "last_run": {
-  "ts": 1797367525,
+  "ts": 1797368433,
   "error": null,
-  "markets_scanned": 841,
-  "candidates": 18,
+  "markets_scanned": 4350,
+  "candidates": 17,
   "rejections": {
-   "too little volume": 702,
-   "no favorite in 80-95c band": 108,
-   "spread too wide": 11,
+   "too little volume": 4207,
+   "no favorite in 80-95c band": 112,
+   "spread too wide": 12,
    "nothing for sale at the ask": 1,
    "favorite is slipping fast": 1
   },
   "opened": [
-   586
+   587
   ],
-  "settled": [],
+  "settled": [
+   567
+  ],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "Will it rain in New York City on Dec 16, 2026?",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 31.99,
+    "volume_24h": 2690.08,
+    "score": 0.6125
+   },
    {
     "label": "Will it rain in Pittsburgh on Dec 16, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 32.24,
-    "volume_24h": 4080.9,
-    "score": 0.5957
-   },
-   {
-    "label": "Will it rain in New York City on Dec 16, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 32.24,
-    "volume_24h": 1913.08,
-    "score": 0.5911
-   },
-   {
-    "label": "Will it rain in Columbus on Dec 16, 2026?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 32.24,
-    "volume_24h": 4308.93,
-    "score": 0.5675
+    "hours_to_close": 31.99,
+    "volume_24h": 4081.9,
+    "score": 0.5961
    },
    {
     "label": "Will it rain in Orlando on Dec 16, 2026?",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 32.24,
+    "hours_to_close": 31.99,
     "volume_24h": 748.77,
-    "score": 0.5405
+    "score": 0.5409
    },
    {
-    "label": "Will the minimum temperature be >38\u00b0 on Dec 16, 2026? \u2014 39\u00b0 or above",
+    "label": "Will it rain in Columbus on Dec 16, 2026?",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 33.23,
-    "volume_24h": 374.0,
-    "score": 0.5366
+    "price": 0.95,
+    "hours_to_close": 31.99,
+    "volume_24h": 6201.56,
+    "score": 0.5397
+   },
+   {
+    "label": "Will it rain in Trenton on Dec 16, 2026?",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 31.99,
+    "volume_24h": 3570.6,
+    "score": 0.5117
    },
    {
     "label": "Will it rain in Indianapolis on Dec 16, 2026?",
     "side": "no",
     "price": 0.8,
-    "hours_to_close": 32.24,
+    "hours_to_close": 31.99,
     "volume_24h": 11504.02,
-    "score": 0.5049
+    "score": 0.5053
+   },
+   {
+    "label": "Will the maximum temperature be 73-74\u00b0 on Dec 16, 2026? \u2014 73\u00b0 to 74\u00b0",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 31.97,
+    "volume_24h": 416.0,
+    "score": 0.4918
    },
    {
     "label": "Will the maximum temperature be 35-36\u00b0 on Dec 16, 2026? \u2014 35\u00b0 to 36\u00b0",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.23,
+    "hours_to_close": 32.97,
     "volume_24h": 473.11,
-    "score": 0.4842
-   },
-   {
-    "label": "Will the maximum temperature be 33-34\u00b0 on Dec 16, 2026? \u2014 33\u00b0 to 34\u00b0",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 33.23,
-    "volume_24h": 616.0,
-    "score": 0.4828
+    "score": 0.4846
    }
   ],
   "skipped": {
-   "tracked only (below bet price floor)": 3
+   "tracked only (below bet price floor)": 5
   },
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 3,
+  "watch_graded": 2,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

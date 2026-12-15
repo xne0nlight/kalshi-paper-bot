@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.542,
+ "cash": 11.542,
  "fees_paid": 14.79,
  "peak_equity": 109.65,
  "day": "2026-12-15",
@@ -122,67 +122,6 @@
      "ts": 1797200128,
      "bid": 0.24,
      "proceeds": 1.13
-    }
-   }
-  },
-  {
-   "id": 560,
-   "ticker": "KXHIGHNY-26DEC14-B65.5",
-   "event_ticker": "KXHIGHNY-26DEC14",
-   "series": "KXHIGHNY",
-   "label": "Will the maximum temperature be 65-66\u00b0 on Dec 14, 2026? \u2014 65\u00b0 to 66\u00b0",
-   "side": "no",
-   "contracts": 1,
-   "price": 0.92,
-   "fee": 0.01,
-   "cost": 0.93,
-   "opened_ts": 1797182125,
-   "close_ts": 1797310740.0,
-   "score": 0.4437,
-   "mark_price": 0.41,
-   "shadow": {
-    "10": {
-     "ts": 1797188424,
-     "bid": 0.82,
-     "proceeds": 0.8
-    },
-    "15": {
-     "ts": 1797190225,
-     "bid": 0.77,
-     "proceeds": 0.75
-    },
-    "20": {
-     "ts": 1797199224,
-     "bid": 0.7,
-     "proceeds": 0.68
-    },
-    "30": {
-     "ts": 1797282028,
-     "bid": 0.62,
-     "proceeds": 0.6
-    }
-   }
-  },
-  {
-   "id": 561,
-   "ticker": "KXHIGHTOKC-26DEC14-B45.5",
-   "event_ticker": "KXHIGHTOKC-26DEC14",
-   "series": "KXHIGHTOKC",
-   "label": "Will the maximum temperature be 45-46\u00b0 on Dec 14, 2026? \u2014 45\u00b0 to 46\u00b0",
-   "side": "no",
-   "contracts": 2,
-   "price": 0.9,
-   "fee": 0.02,
-   "cost": 1.82,
-   "opened_ts": 1797184826,
-   "close_ts": 1797314340.0,
-   "score": 0.4747,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1797266724,
-     "bid": 0.76,
-     "proceeds": 1.49
     }
    }
   },
@@ -324,7 +263,7 @@
    "opened_ts": 1797257725,
    "close_ts": 1797363000.0,
    "score": 0.5461,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -409,7 +348,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -447,7 +386,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1797318024,
@@ -470,7 +409,7 @@
    "opened_ts": 1797311724,
    "close_ts": 1797397140.0,
    "score": 0.5889,
-   "mark_price": 0.96,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -15286,6 +15225,75 @@
    "pnl": 0.37,
    "result": "NO",
    "closed_ts": 1797311724,
+   "won": true
+  },
+  {
+   "id": 560,
+   "ticker": "KXHIGHNY-26DEC14-B65.5",
+   "event_ticker": "KXHIGHNY-26DEC14",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 65-66\u00b0 on Dec 14, 2026? \u2014 65\u00b0 to 66\u00b0",
+   "side": "no",
+   "contracts": 1,
+   "price": 0.92,
+   "fee": 0.01,
+   "cost": 0.93,
+   "opened_ts": 1797182125,
+   "close_ts": 1797310740.0,
+   "score": 0.4437,
+   "shadow": {
+    "10": {
+     "ts": 1797188424,
+     "bid": 0.82,
+     "proceeds": 0.8
+    },
+    "15": {
+     "ts": 1797190225,
+     "bid": 0.77,
+     "proceeds": 0.75
+    },
+    "20": {
+     "ts": 1797199224,
+     "bid": 0.7,
+     "proceeds": 0.68
+    },
+    "30": {
+     "ts": 1797282028,
+     "bid": 0.62,
+     "proceeds": 0.6
+    }
+   },
+   "payout": 0.0,
+   "pnl": -0.93,
+   "result": "YES",
+   "closed_ts": 1797340527,
+   "won": false
+  },
+  {
+   "id": 561,
+   "ticker": "KXHIGHTOKC-26DEC14-B45.5",
+   "event_ticker": "KXHIGHTOKC-26DEC14",
+   "series": "KXHIGHTOKC",
+   "label": "Will the maximum temperature be 45-46\u00b0 on Dec 14, 2026? \u2014 45\u00b0 to 46\u00b0",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.9,
+   "fee": 0.02,
+   "cost": 1.82,
+   "opened_ts": 1797184826,
+   "close_ts": 1797314340.0,
+   "score": 0.4747,
+   "shadow": {
+    "10": {
+     "ts": 1797266724,
+     "bid": 0.76,
+     "proceeds": 1.49
+    }
+   },
+   "payout": 2.0,
+   "pnl": 0.18,
+   "result": "NO",
+   "closed_ts": 1797340527,
    "won": true
   }
  ],
@@ -35154,25 +35162,33 @@
    1797339626,
    92.432,
    86.142
+  ],
+  [
+   1797340527,
+   91.682,
+   85.522
   ]
  ],
  "last_run": {
-  "ts": 1797339626,
+  "ts": 1797340527,
   "error": null,
   "markets_scanned": 1013,
   "candidates": 0,
   "rejections": {
    "too little volume": 995,
-   "no favorite in 80-95c band": 14,
-   "spread too wide": 4
+   "no favorite in 80-95c band": 16,
+   "spread too wide": 2
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   560,
+   561
+  ],
   "halt": null,
   "top_candidates": [],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 35,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

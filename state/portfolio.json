@@ -106,7 +106,7 @@
    "opened_ts": 1797181229,
    "close_ts": 1797310740.0,
    "score": 0.3791,
-   "mark_price": 0.97,
+   "mark_price": 0.95,
    "shadow": {
     "10": {
      "ts": 1797282028,
@@ -167,7 +167,7 @@
    "opened_ts": 1797182125,
    "close_ts": 1797310740.0,
    "score": 0.4437,
-   "mark_price": 0.34,
+   "mark_price": 0.37,
    "shadow": {
     "10": {
      "ts": 1797188424,
@@ -228,7 +228,7 @@
    "opened_ts": 1797220826,
    "close_ts": 1797310740.0,
    "score": 0.6508,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -279,7 +279,7 @@
    "opened_ts": 1797228033,
    "close_ts": 1797310740.0,
    "score": 0.6218,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -403,7 +403,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397200.0,
    "score": 0.5657,
-   "mark_price": 0.92,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -420,7 +420,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.88,
+   "mark_price": 0.89,
    "shadow": {}
   },
   {
@@ -437,7 +437,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.67,
+   "mark_price": 0.57,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -453,6 +453,11 @@
      "ts": 1797289225,
      "bid": 0.66,
      "proceeds": 3.86
+    },
+    "30": {
+     "ts": 1797308125,
+     "bid": 0.57,
+     "proceeds": 3.31
     }
    }
   },
@@ -470,7 +475,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -34942,17 +34947,22 @@
    1797307224,
    92.062,
    83.302
+  ],
+  [
+   1797308125,
+   92.062,
+   82.562
   ]
  ],
  "last_run": {
-  "ts": 1797307224,
+  "ts": 1797308125,
   "error": null,
   "markets_scanned": 5086,
-  "candidates": 54,
+  "candidates": 63,
   "rejections": {
-   "too little volume": 4789,
+   "too little volume": 4783,
    "no favorite in 80-95c band": 219,
-   "spread too wide": 24
+   "spread too wide": 21
   },
   "opened": [],
   "settled": [],
@@ -34962,69 +34972,69 @@
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,500 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 17.99,
-    "volume_24h": 8995.11,
-    "score": 0.6841
+    "hours_to_close": 17.74,
+    "volume_24h": 9897.34,
+    "score": 0.6881
    },
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,500 or above",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $41,750 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 17.99,
-    "volume_24h": 25340.9,
-    "score": 0.6775
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,750 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 17.99,
-    "volume_24h": 19447.47,
-    "score": 0.6675
-   },
-   {
-    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,450 or above",
-    "side": "no",
     "price": 0.95,
-    "hours_to_close": 17.99,
-    "volume_24h": 4854.25,
-    "score": 0.664
+    "hours_to_close": 17.74,
+    "volume_24h": 7659.75,
+    "score": 0.6798
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,250 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 17.99,
-    "volume_24h": 16774.87,
-    "score": 0.6575
+    "price": 0.94,
+    "hours_to_close": 17.74,
+    "volume_24h": 19003.07,
+    "score": 0.6784
    },
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $43,000 or above",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,000 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 17.99,
-    "volume_24h": 16177.3,
-    "score": 0.6475
+    "price": 0.94,
+    "hours_to_close": 17.74,
+    "volume_24h": 9696.71,
+    "score": 0.6774
+   },
+   {
+    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,290 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 17.74,
+    "volume_24h": 5088.75,
+    "score": 0.6664
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,000 or above",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 17.99,
-    "volume_24h": 28984.56,
-    "score": 0.6375
+    "price": 0.92,
+    "hours_to_close": 17.74,
+    "volume_24h": 29772.56,
+    "score": 0.6584
    },
    {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $43,250 or above",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,250 or above",
     "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 17.99,
-    "volume_24h": 46054.23,
-    "score": 0.6275
+    "price": 0.92,
+    "hours_to_close": 17.74,
+    "volume_24h": 36461.66,
+    "score": 0.6584
+   },
+   {
+    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,450 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 17.74,
+    "volume_24h": 4856.25,
+    "score": 0.6549
    }
   ],
   "skipped": {},
-  "watch_added": 3,
+  "watch_added": 7,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.312,
- "fees_paid": 14.77,
+ "cash": 9.542,
+ "fees_paid": 14.79,
  "peak_equity": 109.65,
  "day": "2026-12-15",
  "day_start_equity": 92.062,
- "next_id": 577,
+ "next_id": 578,
  "open_positions": [
   {
    "id": 555,
@@ -44,34 +44,6 @@
      "ts": 1797183029,
      "bid": 0.32,
      "proceeds": 1.52
-    }
-   }
-  },
-  {
-   "id": 556,
-   "ticker": "KXPCSAHOUSEVOTE-26SEP-DEC15",
-   "event_ticker": "KXPCSAHOUSEVOTE-26SEP",
-   "series": "KXPCSAHOUSEVOTE",
-   "label": "Will the House vote on the Protect College Sports Act? \u2014 Before Dec 15, 2026",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.92,
-   "fee": 0.03,
-   "cost": 4.63,
-   "opened_ts": 1797181229,
-   "close_ts": 1797310740.0,
-   "score": 0.57,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1797266724,
-     "bid": 0.78,
-     "proceeds": 3.83
-    },
-    "15": {
-     "ts": 1797267625,
-     "bid": 0.73,
-     "proceeds": 3.58
     }
    }
   },
@@ -403,7 +375,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397200.0,
    "score": 0.5657,
-   "mark_price": 0.92,
+   "mark_price": 0.91,
    "shadow": {}
   },
   {
@@ -420,7 +392,7 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.4955,
-   "mark_price": 0.82,
+   "mark_price": 0.83,
    "shadow": {}
   },
   {
@@ -437,7 +409,7 @@
    "opened_ts": 1797286527,
    "close_ts": 1797372000.0,
    "score": 0.5984,
-   "mark_price": 0.55,
+   "mark_price": 0.56,
    "shadow": {
     "10": {
      "ts": 1797288324,
@@ -475,7 +447,24 @@
    "opened_ts": 1797286527,
    "close_ts": 1797397140.0,
    "score": 0.558,
-   "mark_price": 0.89,
+   "mark_price": 0.94,
+   "shadow": {}
+  },
+  {
+   "id": 577,
+   "ticker": "KXHIGHTBOS-26DEC15-B68.5",
+   "event_ticker": "KXHIGHTBOS-26DEC15",
+   "series": "KXHIGHTBOS",
+   "label": "Will the maximum temperature be 68-69\u00b0 on Dec 15, 2026? \u2014 68\u00b0 to 69\u00b0",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797311724,
+   "close_ts": 1797397140.0,
+   "score": 0.5889,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -15259,6 +15248,38 @@
    "pnl": 0.11,
    "result": "YES",
    "closed_ts": 1797286527,
+   "won": true
+  },
+  {
+   "id": 556,
+   "ticker": "KXPCSAHOUSEVOTE-26SEP-DEC15",
+   "event_ticker": "KXPCSAHOUSEVOTE-26SEP",
+   "series": "KXPCSAHOUSEVOTE",
+   "label": "Will the House vote on the Protect College Sports Act? \u2014 Before Dec 15, 2026",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.92,
+   "fee": 0.03,
+   "cost": 4.63,
+   "opened_ts": 1797181229,
+   "close_ts": 1797310740.0,
+   "score": 0.57,
+   "shadow": {
+    "10": {
+     "ts": 1797266724,
+     "bid": 0.78,
+     "proceeds": 3.83
+    },
+    "15": {
+     "ts": 1797267625,
+     "bid": 0.73,
+     "proceeds": 3.58
+    }
+   },
+   "payout": 5.0,
+   "pnl": 0.37,
+   "result": "NO",
+   "closed_ts": 1797311724,
    "won": true
   }
  ],
@@ -34967,90 +34988,101 @@
    1797310834,
    92.062,
    82.452
+  ],
+  [
+   1797311724,
+   92.432,
+   82.592
   ]
  ],
  "last_run": {
-  "ts": 1797310834,
+  "ts": 1797311724,
   "error": null,
   "markets_scanned": 5100,
-  "candidates": 54,
+  "candidates": 59,
   "rejections": {
-   "too little volume": 4781,
+   "too little volume": 4773,
    "no favorite in 80-95c band": 239,
-   "spread too wide": 26
+   "spread too wide": 29
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   577
+  ],
+  "settled": [
+   556
+  ],
   "halt": null,
   "top_candidates": [
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,500 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.74,
+    "volume_24h": 10101.68,
+    "score": 0.6923
+   },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $41,750 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 16.99,
-    "volume_24h": 14926.5,
-    "score": 0.6913
+    "hours_to_close": 16.74,
+    "volume_24h": 15062.23,
+    "score": 0.6923
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,250 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.99,
-    "volume_24h": 19496.86,
-    "score": 0.6813
+    "hours_to_close": 16.74,
+    "volume_24h": 19512.73,
+    "score": 0.6823
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,000 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 16.99,
-    "volume_24h": 17677.62,
-    "score": 0.6713
-   },
-   {
-    "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,290 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 16.99,
-    "volume_24h": 5153.04,
-    "score": 0.6698
-   },
-   {
-    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,000 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 16.99,
-    "volume_24h": 30547.33,
-    "score": 0.6613
+    "price": 0.94,
+    "hours_to_close": 16.74,
+    "volume_24h": 17790.59,
+    "score": 0.6823
    },
    {
     "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,250 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 16.99,
-    "volume_24h": 42002.49,
-    "score": 0.6613
+    "hours_to_close": 16.74,
+    "volume_24h": 42773.38,
+    "score": 0.6623
+   },
+   {
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $47,000 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 16.74,
+    "volume_24h": 30706.67,
+    "score": 0.6523
    },
    {
     "label": "Ethereum price at Dec 15, 2026 at 5pm EST? \u2014 $1,450 or above",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 16.99,
-    "volume_24h": 5325.97,
-    "score": 0.6508
+    "price": 0.92,
+    "hours_to_close": 16.74,
+    "volume_24h": 5792.34,
+    "score": 0.6446
    },
    {
-    "label": "Will it rain in Detroit on Dec 15, 2026?",
+    "label": "Bitcoin price on Dec 15, 2026? \u2014 $42,500 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 23.99,
-    "volume_24h": 9476.34,
-    "score": 0.6483
+    "price": 0.9,
+    "hours_to_close": 16.74,
+    "volume_24h": 40793.06,
+    "score": 0.6423
    }
   ],
-  "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 5,
+  "skipped": {
+   "related-market cap (Crypto)": 4
+  },
+  "watch_added": 5,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

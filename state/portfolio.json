@@ -2,30 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.402,
- "fees_paid": 15.28,
+ "cash": 9.622,
+ "fees_paid": 15.3,
  "peak_equity": 109.65,
  "day": "2026-12-16",
  "day_start_equity": 73.902,
- "next_id": 598,
+ "next_id": 599,
  "open_positions": [
-  {
-   "id": 572,
-   "ticker": "KXCLAUDE-OPUS6-26DEC16",
-   "event_ticker": "KXCLAUDE-OPUS6",
-   "series": "KXCLAUDE",
-   "label": "Will Anthropic release Opus 6 before Dec 16, 2026? \u2014 Before Dec 16, 2026",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 4.72,
-   "opened_ts": 1797267625,
-   "close_ts": 1797397140.0,
-   "score": 0.59,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
   {
    "id": 578,
    "ticker": "KXRAIN-26DEC16-EWR",
@@ -108,7 +91,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.4811,
-   "mark_price": 0.97,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -273,7 +256,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.85,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1797436848,
@@ -393,6 +376,23 @@
    "close_ts": 1797573600.0,
    "score": 0.621,
    "mark_price": 0.92,
+   "shadow": {}
+  },
+  {
+   "id": 598,
+   "ticker": "KXBTCD-26DEC1717-T46499.99",
+   "event_ticker": "KXBTCD-26DEC1717",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,500 or above",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 3.78,
+   "opened_ts": 1797464732,
+   "close_ts": 1797544800.0,
+   "score": 0.6644,
+   "mark_price": 0.93,
    "shadow": {}
   }
  ],
@@ -15767,6 +15767,27 @@
    "pnl": 0.18,
    "result": "NO",
    "closed_ts": 1797459325,
+   "won": true
+  },
+  {
+   "id": 572,
+   "ticker": "KXCLAUDE-OPUS6-26DEC16",
+   "event_ticker": "KXCLAUDE-OPUS6",
+   "series": "KXCLAUDE",
+   "label": "Will Anthropic release Opus 6 before Dec 16, 2026? \u2014 Before Dec 16, 2026",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 4.72,
+   "opened_ts": 1797267625,
+   "close_ts": 1797397140.0,
+   "score": 0.59,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.28,
+   "result": "NO",
+   "closed_ts": 1797464732,
    "won": true
   }
  ],
@@ -36325,90 +36346,99 @@
    1797463824,
    75.192,
    77.242
+  ],
+  [
+   1797464732,
+   75.472,
+   77.232
   ]
  ],
  "last_run": {
-  "ts": 1797463824,
+  "ts": 1797464732,
   "error": null,
-  "markets_scanned": 4481,
+  "markets_scanned": 4479,
   "candidates": 43,
   "rejections": {
-   "too little volume": 4240,
-   "no favorite in 80-95c band": 165,
-   "spread too wide": 33
+   "too little volume": 4239,
+   "no favorite in 80-95c band": 168,
+   "spread too wide": 29
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   598
+  ],
+  "settled": [
+   572
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 22.49,
+    "hours_to_close": 22.24,
     "volume_24h": 17728.97,
-    "score": 0.6637
+    "score": 0.6644
    },
    {
     "label": "Bitcoin price on Dec 17, 2026? \u2014 $41,250 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 22.49,
-    "volume_24h": 6658.09,
-    "score": 0.6605
+    "price": 0.94,
+    "hours_to_close": 22.24,
+    "volume_24h": 9345.09,
+    "score": 0.6622
    },
    {
     "label": "Will it rain in Miami on Dec 17, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 29.49,
-    "volume_24h": 7460.91,
-    "score": 0.6396
+    "hours_to_close": 29.24,
+    "volume_24h": 7911.76,
+    "score": 0.642
+   },
+   {
+    "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,250 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 22.24,
+    "volume_24h": 6173.04,
+    "score": 0.6387
    },
    {
     "label": "Will it rain in New Orleans on Dec 17, 2026?",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 30.49,
-    "volume_24h": 6380.08,
-    "score": 0.6229
-   },
-   {
-    "label": "Ethereum price at Dec 17, 2026 at 5pm EST? \u2014 $1,270 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 22.49,
-    "volume_24h": 2083.98,
-    "score": 0.6226
+    "hours_to_close": 30.24,
+    "volume_24h": 6438.79,
+    "score": 0.6236
    },
    {
     "label": "Bitcoin price on Dec 17, 2026? \u2014 $41,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 22.49,
-    "volume_24h": 3153.5,
-    "score": 0.6161
+    "hours_to_close": 22.24,
+    "volume_24h": 3186.71,
+    "score": 0.6171
    },
    {
-    "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,250 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 22.49,
-    "volume_24h": 3173.04,
-    "score": 0.6063
-   },
-   {
-    "label": "Bitcoin price on Dec 17, 2026? \u2014 $41,750 or above",
+    "label": "Ethereum price at Dec 17, 2026 at 5pm EST? \u2014 $1,270 or above",
     "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 22.24,
+    "volume_24h": 2084.98,
+    "score": 0.6133
+   },
+   {
+    "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,000 or above",
+    "side": "no",
     "price": 0.91,
-    "hours_to_close": 22.49,
-    "volume_24h": 3881.26,
-    "score": 0.6029
+    "hours_to_close": 22.24,
+    "volume_24h": 4864.99,
+    "score": 0.6109
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 1,
+  "watch_graded": 8,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

@@ -141,7 +141,7 @@
    "opened_ts": 1797354027,
    "close_ts": 1797483540.0,
    "score": 0.5733,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -158,7 +158,7 @@
    "opened_ts": 1797356726,
    "close_ts": 1797483540.0,
    "score": 0.5049,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -175,7 +175,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797487140.0,
    "score": 0.4839,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {}
   },
   {
@@ -209,7 +209,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.81,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -312,7 +312,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797458400.0,
    "score": 0.675,
-   "mark_price": 0.92,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -35820,92 +35820,98 @@
    1797399926,
    73.902,
    74.082
+  ],
+  [
+   1797400827,
+   73.902,
+   74.362
   ]
  ],
  "last_run": {
-  "ts": 1797399926,
+  "ts": 1797400827,
   "error": null,
-  "markets_scanned": 5284,
-  "candidates": 67,
+  "markets_scanned": 5303,
+  "candidates": 66,
   "rejections": {
-   "too little volume": 4875,
-   "no favorite in 80-95c band": 301,
-   "spread too wide": 41
+   "too little volume": 4889,
+   "no favorite in 80-95c band": 308,
+   "spread too wide": 39,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,250 or above",
+    "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,000 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 16.24,
-    "volume_24h": 17132.89,
-    "score": 0.6944
+    "price": 0.94,
+    "hours_to_close": 15.99,
+    "volume_24h": 36950.97,
+    "score": 0.6855
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $42,250 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 16.24,
-    "volume_24h": 18159.44,
-    "score": 0.6944
+    "price": 0.94,
+    "hours_to_close": 15.99,
+    "volume_24h": 18262.44,
+    "score": 0.6855
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $42,500 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 16.24,
-    "volume_24h": 24475.07,
-    "score": 0.6844
-   },
-   {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,000 or above",
-    "side": "no",
     "price": 0.93,
-    "hours_to_close": 16.24,
-    "volume_24h": 34121.97,
-    "score": 0.6744
+    "hours_to_close": 15.99,
+    "volume_24h": 24575.32,
+    "score": 0.6755
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $42,750 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 16.24,
-    "volume_24h": 16078.64,
-    "score": 0.6644
-   },
-   {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $46,750 or above",
-    "side": "no",
     "price": 0.91,
-    "hours_to_close": 16.24,
-    "volume_24h": 18966.5,
-    "score": 0.6544
+    "hours_to_close": 15.99,
+    "volume_24h": 16183.64,
+    "score": 0.6555
    },
    {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $43,000 or above",
-    "side": "yes",
+    "label": "Bitcoin price on Dec 16, 2026? \u2014 $46,500 or above",
+    "side": "no",
     "price": 0.9,
-    "hours_to_close": 16.24,
-    "volume_24h": 30873.02,
-    "score": 0.6444
+    "hours_to_close": 15.99,
+    "volume_24h": 17554.63,
+    "score": 0.6455
    },
    {
     "label": "Ethereum price at Dec 16, 2026 at 5pm EST? \u2014 $1,470 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.24,
+    "hours_to_close": 15.99,
     "volume_24h": 2831.23,
-    "score": 0.6433
+    "score": 0.6444
+   },
+   {
+    "label": "Will it rain in Columbus on Dec 16, 2026?",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 22.99,
+    "volume_24h": 12041.43,
+    "score": 0.6324
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 73.49 USD/Bbl on Dec 16, 2026? \u2014 Above $73.49",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 13.49,
+    "volume_24h": 899.45,
+    "score": 0.6293
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 9,
+   "related-market cap (Crypto)": 8,
    "tracked only (below bet price floor)": 6
   },
-  "watch_added": 5,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 42
  },

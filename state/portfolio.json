@@ -125,7 +125,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.4811,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -142,7 +142,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -307,7 +307,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.87,
+   "mark_price": 0.82,
    "shadow": {
     "10": {
      "ts": 1797436848,
@@ -36178,81 +36178,94 @@
    1797445825,
    74.782,
    76.512
+  ],
+  [
+   1797446726,
+   74.782,
+   76.422
   ]
  ],
  "last_run": {
-  "ts": 1797445825,
+  "ts": 1797446726,
   "error": null,
-  "markets_scanned": 767,
-  "candidates": 7,
+  "markets_scanned": 798,
+  "candidates": 8,
   "rejections": {
-   "too little volume": 691,
+   "too little volume": 722,
    "no favorite in 80-95c band": 48,
-   "spread too wide": 21
+   "spread too wide": 20
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
-    "side": "no",
-    "price": 0.86,
-    "hours_to_close": 34.48,
-    "volume_24h": 1606.67,
-    "score": 0.5023
+    "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 24.99,
+    "volume_24h": 1751.11,
+    "score": 0.541
    },
    {
     "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 34.48,
+    "hours_to_close": 34.23,
     "volume_24h": 291.83,
-    "score": 0.4969
+    "score": 0.4972
    },
    {
-    "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
+    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 34.48,
-    "volume_24h": 493.94,
-    "score": 0.484
-   },
-   {
-    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.12%? \u2014 Above 7.12%",
-    "side": "yes",
     "price": 0.87,
-    "hours_to_close": 22.48,
-    "volume_24h": 2377.85,
-    "score": 0.447
-   },
-   {
-    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 17, 2026? \u2014 72\u00b0 to 73\u00b0",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 34.48,
-    "volume_24h": 450.25,
-    "score": 0.431
+    "hours_to_close": 34.23,
+    "volume_24h": 1608.83,
+    "score": 0.4627
    },
    {
     "label": "Will the maximum temperature be 56-57\u00b0 on Dec 17, 2026? \u2014 56\u00b0 to 57\u00b0",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 34.48,
+    "hours_to_close": 34.23,
     "volume_24h": 300.0,
-    "score": 0.4078
+    "score": 0.4581
+   },
+   {
+    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.12%? \u2014 Above 7.12%",
+    "side": "yes",
+    "price": 0.87,
+    "hours_to_close": 22.23,
+    "volume_24h": 2378.85,
+    "score": 0.4476
+   },
+   {
+    "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 34.23,
+    "volume_24h": 493.94,
+    "score": 0.4343
+   },
+   {
+    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 17, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 34.23,
+    "volume_24h": 450.25,
+    "score": 0.4313
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 17, 2026? \u2014 Above $79.49",
     "side": "no",
-    "price": 0.87,
-    "hours_to_close": 24.99,
+    "price": 0.86,
+    "hours_to_close": 24.74,
     "volume_24h": 526.39,
-    "score": 0.3919
+    "score": 0.3825
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },

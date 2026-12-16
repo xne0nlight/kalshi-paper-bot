@@ -249,7 +249,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.44,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -289,7 +289,7 @@
    "opened_ts": 1797368433,
    "close_ts": 1797494340.0,
    "score": 0.3533,
-   "mark_price": 0.84,
+   "mark_price": 0.86,
    "shadow": {
     "10": {
      "ts": 1797387325,
@@ -312,7 +312,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797458400.0,
    "score": 0.675,
-   "mark_price": 0.97,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -329,8 +329,14 @@
    "opened_ts": 1797379224,
    "close_ts": 1797508500.0,
    "score": 0.5701,
-   "mark_price": 0.8,
-   "shadow": {}
+   "mark_price": 0.77,
+   "shadow": {
+    "10": {
+     "ts": 1797412525,
+     "bid": 0.77,
+     "proceeds": 3.78
+    }
+   }
   },
   {
    "id": 590,
@@ -35885,91 +35891,96 @@
    1797411628,
    73.902,
    75.072
+  ],
+  [
+   1797412525,
+   73.902,
+   74.882
   ]
  ],
  "last_run": {
-  "ts": 1797411628,
+  "ts": 1797412525,
   "error": null,
   "markets_scanned": 4922,
-  "candidates": 72,
+  "candidates": 63,
   "rejections": {
-   "too little volume": 4440,
-   "no favorite in 80-95c band": 364,
-   "spread too wide": 45,
-   "nothing for sale at the ask": 1
+   "too little volume": 4429,
+   "no favorite in 80-95c band": 371,
+   "spread too wide": 55,
+   "nothing for sale at the ask": 4
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $46,500 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 12.99,
-    "volume_24h": 18413.53,
-    "score": 0.7106
-   },
-   {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $41,750 or above",
+    "label": "Bitcoin price on Dec 16, 2026? \u2014 $41,500 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 12.99,
-    "volume_24h": 48791.07,
-    "score": 0.7006
+    "hours_to_close": 12.74,
+    "volume_24h": 15248.81,
+    "score": 0.702
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $46,250 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 12.99,
-    "volume_24h": 33420.79,
-    "score": 0.6906
+    "hours_to_close": 12.74,
+    "volume_24h": 34387.85,
+    "score": 0.692
+   },
+   {
+    "label": "Bitcoin price on Dec 16, 2026? \u2014 $41,750 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 12.74,
+    "volume_24h": 49542.61,
+    "score": 0.692
+   },
+   {
+    "label": "Bitcoin price on Dec 16, 2026? \u2014 $46,000 or above",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 12.74,
+    "volume_24h": 18455.01,
+    "score": 0.672
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $42,000 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 12.99,
-    "volume_24h": 40878.03,
-    "score": 0.6806
+    "price": 0.91,
+    "hours_to_close": 12.74,
+    "volume_24h": 42746.61,
+    "score": 0.672
    },
    {
     "label": "Ethereum price at Dec 16, 2026 at 5pm EST? \u2014 $1,310 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 12.99,
-    "volume_24h": 4224.34,
-    "score": 0.6625
+    "hours_to_close": 12.74,
+    "volume_24h": 4639.44,
+    "score": 0.667
    },
    {
-    "label": "Will it rain in Miami on Dec 16, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 19.99,
-    "volume_24h": 7462.67,
-    "score": 0.6613
-   },
-   {
-    "label": "Bitcoin price on Dec 16, 2026? \u2014 $46,000 or above",
+    "label": "Bitcoin price range on Dec 16, 2026? \u2014 $45,000 to 45,249.99",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 12.99,
-    "volume_24h": 14566.01,
-    "score": 0.6606
+    "price": 0.95,
+    "hours_to_close": 12.74,
+    "volume_24h": 2329.44,
+    "score": 0.6646
    },
    {
     "label": "Bitcoin price on Dec 16, 2026? \u2014 $42,250 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 12.99,
-    "volume_24h": 22258.87,
-    "score": 0.6606
+    "price": 0.89,
+    "hours_to_close": 12.74,
+    "volume_24h": 23277.72,
+    "score": 0.652
    }
   ],
   "skipped": {
-   "related-market cap (Crypto)": 10,
-   "tracked only (below bet price floor)": 7
+   "related-market cap (Crypto)": 9,
+   "tracked only (below bet price floor)": 3
   },
   "watch_added": 2,
   "watch_graded": 0,

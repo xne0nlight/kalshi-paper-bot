@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 7.582,
- "fees_paid": 15.22,
+ "cash": 8.142,
+ "fees_paid": 15.26,
  "peak_equity": 109.65,
  "day": "2026-12-16",
  "day_start_equity": 73.902,
- "next_id": 596,
+ "next_id": 597,
  "open_positions": [
   {
    "id": 572,
@@ -23,23 +23,6 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397140.0,
    "score": 0.59,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 573,
-   "ticker": "KXRAIN-26DEC15-DTW",
-   "event_ticker": "KXRAIN-26DEC15",
-   "series": "KXRAIN",
-   "label": "Will it rain in Detroit on Dec 15, 2026?",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 4.77,
-   "opened_ts": 1797267625,
-   "close_ts": 1797397200.0,
-   "score": 0.5657,
    "mark_price": 0.99,
    "shadow": {}
   },
@@ -142,7 +125,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.93,
+   "mark_price": 0.94,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -227,7 +210,7 @@
    "opened_ts": 1797368433,
    "close_ts": 1797494340.0,
    "score": 0.3533,
-   "mark_price": 0.94,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1797387325,
@@ -307,12 +290,17 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.84,
+   "mark_price": 0.68,
    "shadow": {
     "10": {
      "ts": 1797436848,
      "bid": 0.77,
      "proceeds": 1.51
+    },
+    "15": {
+     "ts": 1797448534,
+     "bid": 0.68,
+     "proceeds": 1.32
     }
    }
   },
@@ -364,7 +352,7 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4597,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1797442230,
@@ -388,6 +376,23 @@
    "close_ts": 1797569940.0,
    "score": 0.4393,
    "mark_price": 0.9,
+   "shadow": {}
+  },
+  {
+   "id": 596,
+   "ticker": "KXENGNLTOTAL-26DEC15BAAFGR-2",
+   "event_ticker": "KXENGNLTOTAL-26DEC15BAAFGR",
+   "series": "KXENGNLTOTAL",
+   "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.88,
+   "fee": 0.04,
+   "cost": 4.44,
+   "opened_ts": 1797448534,
+   "close_ts": 1797536700.0,
+   "score": 0.5418,
+   "mark_price": 0.87,
    "shadow": {}
   }
  ],
@@ -15720,6 +15725,27 @@
    "pnl": 0.56,
    "result": "NO",
    "closed_ts": 1797432327,
+   "won": true
+  },
+  {
+   "id": 573,
+   "ticker": "KXRAIN-26DEC15-DTW",
+   "event_ticker": "KXRAIN-26DEC15",
+   "series": "KXRAIN",
+   "label": "Will it rain in Detroit on Dec 15, 2026?",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 4.77,
+   "opened_ts": 1797267625,
+   "close_ts": 1797397200.0,
+   "score": 0.5657,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.23,
+   "result": "YES",
+   "closed_ts": 1797448534,
    "won": true
   }
  ],
@@ -36188,90 +36214,100 @@
    1797447630,
    74.782,
    76.622
+  ],
+  [
+   1797448534,
+   75.012,
+   76.322
   ]
  ],
  "last_run": {
-  "ts": 1797447630,
+  "ts": 1797448534,
   "error": null,
   "markets_scanned": 827,
-  "candidates": 8,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 734,
-   "no favorite in 80-95c band": 62,
-   "spread too wide": 23
+   "too little volume": 727,
+   "no favorite in 80-95c band": 67,
+   "spread too wide": 23,
+   "nothing for sale at the ask": 1
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   596
+  ],
+  "settled": [
+   573
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 24.74,
-    "volume_24h": 1741.12,
-    "score": 0.5414
-   },
-   {
-    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 33.97,
-    "volume_24h": 1608.83,
-    "score": 0.533
+    "hours_to_close": 24.49,
+    "volume_24h": 1735.12,
+    "score": 0.5418
    },
    {
     "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 33.97,
+    "hours_to_close": 33.72,
     "volume_24h": 291.83,
-    "score": 0.4975
+    "score": 0.4979
+   },
+   {
+    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 33.72,
+    "volume_24h": 1608.83,
+    "score": 0.4834
    },
    {
     "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.12%? \u2014 Above 7.12%",
     "side": "yes",
     "price": 0.87,
-    "hours_to_close": 21.97,
+    "hours_to_close": 21.72,
     "volume_24h": 2378.85,
-    "score": 0.4483
-   },
-   {
-    "label": "Will the maximum temperature be >54\u00b0 on Dec 17, 2026? \u2014 55\u00b0 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 35.97,
-    "volume_24h": 1035.0,
-    "score": 0.4362
+    "score": 0.449
    },
    {
     "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 33.97,
+    "hours_to_close": 33.72,
     "volume_24h": 493.94,
-    "score": 0.4346
+    "score": 0.435
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 17, 2026? \u2014 Above $79.49",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 24.24,
+    "volume_24h": 526.39,
+    "score": 0.4236
    },
    {
     "label": "Will the maximum temperature be 56-57\u00b0 on Dec 17, 2026? \u2014 56\u00b0 to 57\u00b0",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 33.97,
+    "hours_to_close": 33.72,
     "volume_24h": 306.0,
-    "score": 0.4191
+    "score": 0.4194
    },
    {
-    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 17, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "label": "Will it rain in Atlanta on Dec 17, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 33.97,
-    "volume_24h": 513.27,
-    "score": 0.3559
+    "hours_to_close": 33.74,
+    "volume_24h": 3019.08,
+    "score": 0.4138
    }
   ],
   "skipped": {},
-  "watch_added": 1,
-  "watch_graded": 1,
+  "watch_added": 2,
+  "watch_graded": 5,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

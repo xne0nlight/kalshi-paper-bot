@@ -142,7 +142,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.86,
+   "mark_price": 0.87,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -307,7 +307,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.91,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1797436848,
@@ -364,8 +364,14 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4597,
-   "mark_price": 0.87,
-   "shadow": {}
+   "mark_price": 0.83,
+   "shadow": {
+    "10": {
+     "ts": 1797442230,
+     "bid": 0.83,
+     "proceeds": 3.28
+    }
+   }
   },
   {
    "id": 595,
@@ -36147,17 +36153,22 @@
    1797441348,
    74.782,
    76.052
+  ],
+  [
+   1797442230,
+   74.782,
+   75.772
   ]
  ],
  "last_run": {
-  "ts": 1797441348,
+  "ts": 1797442230,
   "error": null,
   "markets_scanned": 663,
-  "candidates": 5,
+  "candidates": 6,
   "rejections": {
    "too little volume": 603,
-   "no favorite in 80-95c band": 38,
-   "spread too wide": 17
+   "no favorite in 80-95c band": 36,
+   "spread too wide": 18
   },
   "opened": [],
   "settled": [],
@@ -36167,41 +36178,49 @@
     "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 35.72,
+    "hours_to_close": 35.47,
     "volume_24h": 244.83,
-    "score": 0.4896
+    "score": 0.4899
    },
    {
     "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 35.72,
-    "volume_24h": 1363.67,
-    "score": 0.4755
+    "price": 0.84,
+    "hours_to_close": 35.47,
+    "volume_24h": 1373.67,
+    "score": 0.476
+   },
+   {
+    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 17, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.47,
+    "volume_24h": 376.25,
+    "score": 0.4739
+   },
+   {
+    "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 35.47,
+    "volume_24h": 493.94,
+    "score": 0.4727
    },
    {
     "label": "Will the maximum temperature be 56-57\u00b0 on Dec 17, 2026? \u2014 56\u00b0 to 57\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.72,
+    "hours_to_close": 35.47,
     "volume_24h": 225.0,
-    "score": 0.4669
-   },
-   {
-    "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 35.72,
-    "volume_24h": 493.94,
-    "score": 0.4624
+    "score": 0.4672
    },
    {
     "label": "Will the maximum temperature be 45-46\u00b0 on Dec 17, 2026? \u2014 45\u00b0 to 46\u00b0",
     "side": "no",
-    "price": 0.81,
-    "hours_to_close": 35.72,
-    "volume_24h": 1509.67,
-    "score": 0.4488
+    "price": 0.8,
+    "hours_to_close": 35.47,
+    "volume_24h": 1541.68,
+    "score": 0.4398
    }
   ],
   "skipped": {},

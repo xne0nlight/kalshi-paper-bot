@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 14.992,
- "fees_paid": 15.17,
+ "cash": 7.582,
+ "fees_paid": 15.22,
  "peak_equity": 109.65,
  "day": "2026-12-16",
  "day_start_equity": 73.902,
- "next_id": 594,
+ "next_id": 596,
  "open_positions": [
   {
    "id": 572,
@@ -108,7 +108,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797487140.0,
    "score": 0.4839,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -142,7 +142,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.81,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -170,7 +170,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797490740.0,
    "score": 0.4442,
-   "mark_price": 0.9,
+   "mark_price": 0.93,
    "shadow": {}
   },
   {
@@ -307,7 +307,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.85,
+   "mark_price": 0.84,
    "shadow": {
     "10": {
      "ts": 1797436848,
@@ -348,6 +348,40 @@
    "close_ts": 1797526740.0,
    "score": 0.4251,
    "mark_price": 0.86,
+   "shadow": {}
+  },
+  {
+   "id": 594,
+   "ticker": "KXHIGHMIA-26DEC17-B78.5",
+   "event_ticker": "KXHIGHMIA-26DEC17",
+   "series": "KXHIGHMIA",
+   "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1797440427,
+   "close_ts": 1797569940.0,
+   "score": 0.4597,
+   "mark_price": 0.9,
+   "shadow": {}
+  },
+  {
+   "id": 595,
+   "ticker": "KXHIGHNY-26DEC17-B41.5",
+   "event_ticker": "KXHIGHNY-26DEC17",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.91,
+   "fee": 0.03,
+   "cost": 3.67,
+   "opened_ts": 1797440427,
+   "close_ts": 1797569940.0,
+   "score": 0.4393,
+   "mark_price": 0.89,
    "shadow": {}
   }
  ],
@@ -36103,24 +36137,75 @@
    1797439531,
    74.782,
    75.852
+  ],
+  [
+   1797440427,
+   74.782,
+   75.942
   ]
  ],
  "last_run": {
-  "ts": 1797439531,
+  "ts": 1797440427,
   "error": null,
-  "markets_scanned": 716,
-  "candidates": 0,
+  "markets_scanned": 672,
+  "candidates": 5,
   "rejections": {
-   "too little volume": 648,
-   "no favorite in 80-95c band": 54,
-   "spread too wide": 14
+   "too little volume": 613,
+   "no favorite in 80-95c band": 37,
+   "spread too wide": 17
   },
-  "opened": [],
+  "opened": [
+   594,
+   595
+  ],
   "settled": [],
   "halt": null,
-  "top_candidates": [],
-  "skipped": {},
-  "watch_added": 0,
+  "top_candidates": [
+   {
+    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.98,
+    "volume_24h": 1154.67,
+    "score": 0.4597
+   },
+   {
+    "label": "Will the maximum temperature be 45-46\u00b0 on Dec 17, 2026? \u2014 45\u00b0 to 46\u00b0",
+    "side": "no",
+    "price": 0.82,
+    "hours_to_close": 35.98,
+    "volume_24h": 1484.67,
+    "score": 0.4579
+   },
+   {
+    "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 35.98,
+    "volume_24h": 244.83,
+    "score": 0.4393
+   },
+   {
+    "label": "Will the maximum temperature be 56-57\u00b0 on Dec 17, 2026? \u2014 56\u00b0 to 57\u00b0",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.98,
+    "volume_24h": 217.0,
+    "score": 0.4054
+   },
+   {
+    "label": "Will the change in the U.S. resident population for July 1, 2025 to July 1, 2026 be below 0 people? \u2014 Below 0 people",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 35.98,
+    "volume_24h": 243.62,
+    "score": 0.3892
+   }
+  ],
+  "skipped": {
+   "tracked only (below bet price floor)": 1
+  },
+  "watch_added": 5,
   "watch_graded": 0,
   "api_calls": 42
  },

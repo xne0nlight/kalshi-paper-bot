@@ -142,7 +142,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797483540.0,
    "score": 0.4811,
-   "mark_price": 0.96,
+   "mark_price": 0.95,
    "shadow": {}
   },
   {
@@ -187,7 +187,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797490740.0,
    "score": 0.4442,
-   "mark_price": 0.87,
+   "mark_price": 0.88,
    "shadow": {}
   },
   {
@@ -307,7 +307,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797487140.0,
    "score": 0.5343,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -36023,57 +36023,49 @@
    1797426923,
    74.222,
    75.212
+  ],
+  [
+   1797427825,
+   74.222,
+   75.202
   ]
  ],
  "last_run": {
-  "ts": 1797426923,
+  "ts": 1797427825,
   "error": null,
   "markets_scanned": 1249,
-  "candidates": 3,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 1166,
-   "no favorite in 80-95c band": 59,
-   "spread too wide": 21
+   "too little volume": 1167,
+   "no favorite in 80-95c band": 58,
+   "spread too wide": 21,
+   "nothing for sale at the ask": 1
   },
-  "opened": [
-   592,
-   593
-  ],
-  "settled": [
-   576,
-   577
-  ],
+  "opened": [],
+  "settled": [],
   "halt": null,
   "top_candidates": [
-   {
-    "label": "How many initial jobless claims will there be the week ending Dec 12, 2026? \u2014 At least 205,000",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 24.23,
-    "volume_24h": 288.11,
-    "score": 0.4941
-   },
    {
     "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%? \u2014 Above 7.16%",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 27.73,
+    "hours_to_close": 27.48,
     "volume_24h": 506.0,
-    "score": 0.4251
+    "score": 0.4256
    },
    {
     "label": "How many initial jobless claims will there be the week ending Dec 12, 2026? \u2014 At least 200,000",
     "side": "no",
     "price": 0.82,
-    "hours_to_close": 24.23,
+    "hours_to_close": 23.98,
     "volume_24h": 659.23,
-    "score": 0.401
+    "score": 0.4015
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 33,
-  "api_calls": 43
+  "watch_graded": 0,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

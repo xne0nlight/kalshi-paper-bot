@@ -91,7 +91,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797487140.0,
    "score": 0.4839,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {}
   },
   {
@@ -250,7 +250,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797508500.0,
    "score": 0.5701,
-   "mark_price": 0.76,
+   "mark_price": 0.77,
    "shadow": {
     "10": {
      "ts": 1797412525,
@@ -290,7 +290,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.79,
+   "mark_price": 0.85,
    "shadow": {
     "10": {
      "ts": 1797436848,
@@ -36244,89 +36244,94 @@
    1797453026,
    75.012,
    76.762
+  ],
+  [
+   1797453926,
+   75.012,
+   76.982
   ]
  ],
  "last_run": {
-  "ts": 1797453026,
+  "ts": 1797453926,
   "error": null,
-  "markets_scanned": 1101,
-  "candidates": 15,
+  "markets_scanned": 1099,
+  "candidates": 18,
   "rejections": {
-   "too little volume": 973,
-   "no favorite in 80-95c band": 86,
-   "spread too wide": 27
+   "too little volume": 962,
+   "no favorite in 80-95c band": 85,
+   "spread too wide": 34
   },
   "opened": [],
   "settled": [],
   "halt": null,
   "top_candidates": [
    {
-    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
+    "label": "Will it rain in New Orleans on Dec 17, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 33.24,
+    "volume_24h": 3853.91,
+    "score": 0.6125
+   },
+   {
+    "label": "Borealis wins",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 32.48,
-    "volume_24h": 1621.83,
-    "score": 0.5453
+    "hours_to_close": 22.24,
+    "volume_24h": 3209.2,
+    "score": 0.5873
+   },
+   {
+    "label": "BoysBand wins",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 22.24,
+    "volume_24h": 3018.98,
+    "score": 0.5854
+   },
+   {
+    "label": "Will the maximum temperature be 47-48\u00b0 on Dec 17, 2026? \u2014 47\u00b0 to 48\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 34.23,
+    "volume_24h": 864.0,
+    "score": 0.5725
    },
    {
     "label": "Will it rain in Atlanta on Dec 17, 2026?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 32.49,
-    "volume_24h": 4146.18,
-    "score": 0.5259
+    "hours_to_close": 32.24,
+    "volume_24h": 10147.2,
+    "score": 0.5549
+   },
+   {
+    "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 32.23,
+    "volume_24h": 1621.83,
+    "score": 0.5457
+   },
+   {
+    "label": "Will it rain in Louisville on Dec 17, 2026?",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 32.24,
+    "volume_24h": 361.0,
+    "score": 0.5368
    },
    {
     "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 32.48,
+    "hours_to_close": 32.23,
     "volume_24h": 343.83,
-    "score": 0.5149
-   },
-   {
-    "label": "Will it rain in St. Louis on Dec 17, 2026?",
-    "side": "yes",
-    "price": 0.84,
-    "hours_to_close": 33.49,
-    "volume_24h": 3292.49,
-    "score": 0.507
-   },
-   {
-    "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
-    "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 23.24,
-    "volume_24h": 1729.25,
-    "score": 0.5047
-   },
-   {
-    "label": "Will it rain in Detroit on Dec 17, 2026?",
-    "side": "yes",
-    "price": 0.83,
-    "hours_to_close": 32.49,
-    "volume_24h": 1034.0,
-    "score": 0.4607
-   },
-   {
-    "label": "Will the maximum temperature be 56-57\u00b0 on Dec 17, 2026? \u2014 56\u00b0 to 57\u00b0",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 32.48,
-    "volume_24h": 406.0,
-    "score": 0.4503
-   },
-   {
-    "label": "Will the maximum temperature be 76-77\u00b0 on Dec 17, 2026? \u2014 76\u00b0 to 77\u00b0",
-    "side": "no",
-    "price": 0.83,
-    "hours_to_close": 35.48,
-    "volume_24h": 663.71,
-    "score": 0.4423
+    "score": 0.5153
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 6,
   "watch_graded": 0,
   "api_calls": 42
  },

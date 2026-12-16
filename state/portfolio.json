@@ -2,12 +2,12 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 8.142,
- "fees_paid": 15.26,
+ "cash": 8.402,
+ "fees_paid": 15.28,
  "peak_equity": 109.65,
  "day": "2026-12-16",
  "day_start_equity": 73.902,
- "next_id": 597,
+ "next_id": 598,
  "open_positions": [
   {
    "id": 572,
@@ -125,7 +125,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -210,7 +210,7 @@
    "opened_ts": 1797368433,
    "close_ts": 1797494340.0,
    "score": 0.3533,
-   "mark_price": 0.98,
+   "mark_price": 0.99,
    "shadow": {
     "10": {
      "ts": 1797387325,
@@ -218,23 +218,6 @@
      "proceeds": 1.49
     }
    }
-  },
-  {
-   "id": 588,
-   "ticker": "KXBTCD-26DEC1617-T46999.99",
-   "event_ticker": "KXBTCD-26DEC1617",
-   "series": "KXBTCD",
-   "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,000 or above",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.95,
-   "fee": 0.02,
-   "cost": 3.82,
-   "opened_ts": 1797379224,
-   "close_ts": 1797458400.0,
-   "score": 0.675,
-   "mark_price": 0.99,
-   "shadow": {}
   },
   {
    "id": 589,
@@ -250,7 +233,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797508500.0,
    "score": 0.5701,
-   "mark_price": 0.77,
+   "mark_price": 0.76,
    "shadow": {
     "10": {
      "ts": 1797412525,
@@ -393,6 +376,23 @@
    "close_ts": 1797536700.0,
    "score": 0.5418,
    "mark_price": 0.87,
+   "shadow": {}
+  },
+  {
+   "id": 597,
+   "ticker": "KXRAIN-26DEC17-NOLA",
+   "event_ticker": "KXRAIN-26DEC17",
+   "series": "KXRAIN",
+   "label": "Will it rain in New Orleans on Dec 17, 2026?",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1797459325,
+   "close_ts": 1797573600.0,
+   "score": 0.621,
+   "mark_price": 0.92,
    "shadow": {}
   }
  ],
@@ -15746,6 +15746,27 @@
    "pnl": 0.23,
    "result": "YES",
    "closed_ts": 1797448534,
+   "won": true
+  },
+  {
+   "id": 588,
+   "ticker": "KXBTCD-26DEC1617-T46999.99",
+   "event_ticker": "KXBTCD-26DEC1617",
+   "series": "KXBTCD",
+   "label": "Bitcoin price on Dec 16, 2026? \u2014 $47,000 or above",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.95,
+   "fee": 0.02,
+   "cost": 3.82,
+   "opened_ts": 1797379224,
+   "close_ts": 1797458400.0,
+   "score": 0.675,
+   "shadow": {},
+   "payout": 4.0,
+   "pnl": 0.18,
+   "result": "NO",
+   "closed_ts": 1797459325,
    "won": true
   }
  ],
@@ -36274,90 +36295,100 @@
    1797458433,
    75.012,
    76.932
+  ],
+  [
+   1797459325,
+   75.192,
+   76.842
   ]
  ],
  "last_run": {
-  "ts": 1797458433,
+  "ts": 1797459325,
   "error": null,
-  "markets_scanned": 4285,
-  "candidates": 28,
+  "markets_scanned": 4297,
+  "candidates": 32,
   "rejections": {
-   "too little volume": 4101,
-   "no favorite in 80-95c band": 124,
-   "spread too wide": 32
+   "too little volume": 4084,
+   "no favorite in 80-95c band": 140,
+   "spread too wide": 38,
+   "nothing for sale at the ask": 3
   },
-  "opened": [],
-  "settled": [],
+  "opened": [
+   597
+  ],
+  "settled": [
+   588
+  ],
   "halt": null,
   "top_candidates": [
    {
     "label": "Will it rain in New Orleans on Dec 17, 2026?",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 31.99,
-    "volume_24h": 4973.08,
-    "score": 0.6225
+    "price": 0.93,
+    "hours_to_close": 31.74,
+    "volume_24h": 6380.08,
+    "score": 0.621
+   },
+   {
+    "label": "Bitcoin price on Dec 17, 2026? \u2014 $41,250 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 23.74,
+    "volume_24h": 1584.97,
+    "score": 0.6106
    },
    {
     "label": "Bitcoin price on Dec 17, 2026? \u2014 $41,500 or above",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 23.99,
-    "volume_24h": 1141.75,
-    "score": 0.5894
+    "price": 0.93,
+    "hours_to_close": 23.74,
+    "volume_24h": 2346.5,
+    "score": 0.6034
    },
    {
-    "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
+    "label": "Bitcoin price on Dec 17, 2026? \u2014 $41,750 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 23.74,
+    "volume_24h": 2112.63,
+    "score": 0.58
+   },
+   {
+    "label": "Ethereum price at Dec 17, 2026 at 5pm EST? \u2014 $1,430 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.97,
-    "volume_24h": 588.94,
-    "score": 0.5546
+    "hours_to_close": 23.74,
+    "volume_24h": 595.23,
+    "score": 0.5688
    },
    {
     "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,000 or above",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 23.99,
-    "volume_24h": 1595.48,
-    "score": 0.5503
+    "hours_to_close": 23.74,
+    "volume_24h": 1863.0,
+    "score": 0.5559
+   },
+   {
+    "label": "Bitcoin price on Dec 17, 2026? \u2014 $42,000 or above",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 23.74,
+    "volume_24h": 1793.14,
+    "score": 0.5546
    },
    {
     "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 30.97,
+    "hours_to_close": 30.73,
     "volume_24h": 1626.83,
-    "score": 0.5477
-   },
-   {
-    "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
-    "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 21.74,
-    "volume_24h": 1570.85,
-    "score": 0.5454
-   },
-   {
-    "label": "Will it rain in Louisville on Dec 17, 2026?",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 30.99,
-    "volume_24h": 412.0,
-    "score": 0.523
-   },
-   {
-    "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 30.97,
-    "volume_24h": 409.71,
-    "score": 0.5228
+    "score": 0.5481
    }
   ],
   "skipped": {},
-  "watch_added": 4,
-  "watch_graded": 18,
+  "watch_added": 10,
+  "watch_graded": 48,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

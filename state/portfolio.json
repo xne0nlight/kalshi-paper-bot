@@ -125,7 +125,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.95,
+   "mark_price": 0.96,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -290,7 +290,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797483540.0,
    "score": 0.5166,
-   "mark_price": 0.79,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1797436848,
@@ -36229,17 +36229,22 @@
    1797450329,
    75.012,
    76.682
+  ],
+  [
+   1797451226,
+   75.012,
+   76.742
   ]
  ],
  "last_run": {
-  "ts": 1797450329,
+  "ts": 1797451226,
   "error": null,
-  "markets_scanned": 827,
-  "candidates": 16,
+  "markets_scanned": 965,
+  "candidates": 18,
   "rejections": {
-   "too little volume": 719,
-   "no favorite in 80-95c band": 69,
-   "spread too wide": 23
+   "too little volume": 842,
+   "no favorite in 80-95c band": 85,
+   "spread too wide": 20
   },
   "opened": [],
   "settled": [],
@@ -36248,70 +36253,70 @@
    {
     "label": "Will it rain in Miami on Dec 17, 2026?",
     "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 33.24,
-    "volume_24h": 3161.0,
-    "score": 0.606
+    "price": 0.95,
+    "hours_to_close": 32.99,
+    "volume_24h": 4161.0,
+    "score": 0.6253
+   },
+   {
+    "label": "Will it rain in Milwaukee on Dec 17, 2026?",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 33.99,
+    "volume_24h": 929.0,
+    "score": 0.5551
    },
    {
     "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 33.23,
+    "hours_to_close": 32.98,
     "volume_24h": 1608.83,
-    "score": 0.534
+    "score": 0.5344
+   },
+   {
+    "label": "Will it rain in Atlanta on Dec 17, 2026?",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 32.99,
+    "volume_24h": 3624.51,
+    "score": 0.5208
    },
    {
     "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 33.23,
+    "hours_to_close": 32.98,
     "volume_24h": 343.83,
-    "score": 0.5139
-   },
-   {
-    "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 17, 2026? \u2014 Above $79.49",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 23.74,
-    "volume_24h": 551.39,
-    "score": 0.5063
-   },
-   {
-    "label": "Will it rain in Atlanta on Dec 17, 2026?",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 33.24,
-    "volume_24h": 3296.56,
-    "score": 0.4874
+    "score": 0.5142
    },
    {
     "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 23.99,
+    "price": 0.89,
+    "hours_to_close": 23.74,
     "volume_24h": 1731.12,
-    "score": 0.4629
+    "score": 0.5035
    },
    {
-    "label": "Borealis wins map 1",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 23.24,
-    "volume_24h": 533.79,
-    "score": 0.4564
+    "label": "Will it rain in Detroit on Dec 17, 2026?",
+    "side": "yes",
+    "price": 0.83,
+    "hours_to_close": 32.99,
+    "volume_24h": 992.0,
+    "score": 0.4586
    },
    {
-    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 17, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "label": "Will the WTI crude oil settlement price be above 79.49 USD/Bbl on Dec 17, 2026? \u2014 Above $79.49",
     "side": "no",
-    "price": 0.84,
-    "hours_to_close": 33.23,
-    "volume_24h": 618.28,
-    "score": 0.4529
+    "price": 0.83,
+    "hours_to_close": 23.49,
+    "volume_24h": 551.39,
+    "score": 0.4569
    }
   ],
   "skipped": {},
-  "watch_added": 5,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

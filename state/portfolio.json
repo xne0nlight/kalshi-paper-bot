@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 9.992,
+ "cash": 14.992,
  "fees_paid": 15.17,
  "peak_equity": 109.65,
  "day": "2026-12-16",
@@ -40,23 +40,6 @@
    "opened_ts": 1797267625,
    "close_ts": 1797397200.0,
    "score": 0.5657,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 574,
-   "ticker": "KXCLAUDE-OPUS56-26DEC16",
-   "event_ticker": "KXCLAUDE-OPUS56",
-   "series": "KXCLAUDE",
-   "label": "Will Anthropic release Opus 5.6 before Dec 16, 2026? \u2014 Before Dec 16, 2026",
-   "side": "no",
-   "contracts": 5,
-   "price": 0.88,
-   "fee": 0.04,
-   "cost": 4.44,
-   "opened_ts": 1797267625,
-   "close_ts": 1797397140.0,
-   "score": 0.4955,
    "mark_price": 0.99,
    "shadow": {}
   },
@@ -159,7 +142,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797494340.0,
    "score": 0.4744,
-   "mark_price": 0.8,
+   "mark_price": 0.83,
    "shadow": {
     "10": {
      "ts": 1797399024,
@@ -187,7 +170,7 @@
    "opened_ts": 1797366626,
    "close_ts": 1797490740.0,
    "score": 0.4442,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "shadow": {}
   },
   {
@@ -284,7 +267,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797508500.0,
    "score": 0.5701,
-   "mark_price": 0.79,
+   "mark_price": 0.8,
    "shadow": {
     "10": {
      "ts": 1797412525,
@@ -15670,6 +15653,27 @@
    "pnl": 0.23,
    "result": "NO",
    "closed_ts": 1797426923,
+   "won": true
+  },
+  {
+   "id": 574,
+   "ticker": "KXCLAUDE-OPUS56-26DEC16",
+   "event_ticker": "KXCLAUDE-OPUS56",
+   "series": "KXCLAUDE",
+   "label": "Will Anthropic release Opus 5.6 before Dec 16, 2026? \u2014 Before Dec 16, 2026",
+   "side": "no",
+   "contracts": 5,
+   "price": 0.88,
+   "fee": 0.04,
+   "cost": 4.44,
+   "opened_ts": 1797267625,
+   "close_ts": 1797397140.0,
+   "score": 0.4955,
+   "shadow": {},
+   "payout": 5.0,
+   "pnl": 0.56,
+   "result": "NO",
+   "closed_ts": 1797432327,
    "won": true
   }
  ],
@@ -36048,10 +36052,15 @@
    1797431426,
    74.222,
    75.452
+  ],
+  [
+   1797432327,
+   74.782,
+   75.622
   ]
  ],
  "last_run": {
-  "ts": 1797431426,
+  "ts": 1797432327,
   "error": null,
   "markets_scanned": 1186,
   "candidates": 3,
@@ -36062,37 +36071,39 @@
    "nothing for sale at the ask": 1
   },
   "opened": [],
-  "settled": [],
+  "settled": [
+   574
+  ],
   "halt": null,
   "top_candidates": [
-   {
-    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%? \u2014 Above 7.16%",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 26.48,
-    "volume_24h": 506.0,
-    "score": 0.4675
-   },
    {
     "label": "How many initial jobless claims will there be the week ending Dec 12, 2026? \u2014 At least 200,000",
     "side": "no",
     "price": 0.83,
-    "hours_to_close": 22.98,
+    "hours_to_close": 22.73,
     "volume_24h": 652.14,
-    "score": 0.4636
+    "score": 0.4642
+   },
+   {
+    "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%? \u2014 Above 7.16%",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 26.23,
+    "volume_24h": 506.0,
+    "score": 0.428
    },
    {
     "label": "How many initial jobless claims will there be the week ending Dec 12, 2026? \u2014 At least 180,000",
     "side": "yes",
     "price": 0.81,
-    "hours_to_close": 22.98,
+    "hours_to_close": 22.73,
     "volume_24h": 1039.46,
-    "score": 0.3588
+    "score": 0.3594
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

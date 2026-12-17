@@ -46,7 +46,7 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4393,
-   "mark_price": 0.99,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -113,7 +113,7 @@
    "opened_ts": 1797464732,
    "close_ts": 1797544800.0,
    "score": 0.6644,
-   "mark_price": 0.74,
+   "mark_price": 0.81,
    "shadow": {
     "10": {
      "ts": 1797471926,
@@ -36896,18 +36896,23 @@
    1797532226,
    68.082,
    66.952
+  ],
+  [
+   1797533128,
+   68.082,
+   67.152
   ]
  ],
  "last_run": {
-  "ts": 1797532226,
+  "ts": 1797533128,
   "error": null,
   "markets_scanned": 2113,
-  "candidates": 24,
+  "candidates": 23,
   "rejections": {
-   "too little volume": 1928,
-   "no favorite in 80-95c band": 143,
-   "spread too wide": 10,
-   "favorite is slipping fast": 7,
+   "too little volume": 1924,
+   "no favorite in 80-95c band": 148,
+   "favorite is slipping fast": 9,
+   "spread too wide": 8,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -36915,68 +36920,68 @@
   "halt": "Drawdown brake: 37.9% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $49,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 27.49,
-    "volume_24h": 23957.08,
-    "score": 0.6627
-   },
-   {
     "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,570 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 27.49,
+    "hours_to_close": 27.24,
     "volume_24h": 7983.79,
-    "score": 0.6554
+    "score": 0.6558
+   },
+   {
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 27.24,
+    "volume_24h": 17329.69,
+    "score": 0.6432
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 27.49,
-    "volume_24h": 32730.0,
-    "score": 0.6427
+    "hours_to_close": 27.24,
+    "volume_24h": 32745.0,
+    "score": 0.6432
+   },
+   {
+    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,410 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 27.24,
+    "volume_24h": 6625.87,
+    "score": 0.6198
+   },
+   {
+    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,000 to 44,499.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 27.24,
+    "volume_24h": 2267.01,
+    "score": 0.6148
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $44,000 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 27.49,
-    "volume_24h": 26665.94,
-    "score": 0.6127
+    "hours_to_close": 27.24,
+    "volume_24h": 26757.57,
+    "score": 0.6132
    },
    {
-    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,410 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 27.49,
-    "volume_24h": 6779.79,
-    "score": 0.61
+    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,500 to 44,999.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 27.24,
+    "volume_24h": 2636.76,
+    "score": 0.5998
    },
    {
     "label": "Will it rain in Cleveland on Dec 18, 2026?",
     "side": "yes",
     "price": 0.88,
-    "hours_to_close": 34.49,
+    "hours_to_close": 34.24,
     "volume_24h": 7148.16,
-    "score": 0.5709
-   },
-   {
-    "label": "Will it rain in Detroit on Dec 18, 2026?",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 34.49,
-    "volume_24h": 5728.64,
-    "score": 0.5637
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $44,500 or above",
-    "side": "yes",
-    "price": 0.85,
-    "hours_to_close": 27.49,
-    "volume_24h": 14562.02,
-    "score": 0.5627
+    "score": 0.5713
    }
   ],
   "skipped": {},

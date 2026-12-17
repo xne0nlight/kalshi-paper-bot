@@ -2,51 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 42.712,
+ "cash": 46.712,
  "fees_paid": 15.31,
  "peak_equity": 109.65,
  "day": "2026-12-17",
  "day_start_equity": 75.472,
  "next_id": 600,
  "open_positions": [
-  {
-   "id": 593,
-   "ticker": "KX30YMORTW-26DEC17-T7.16",
-   "event_ticker": "KX30YMORTW-26DEC17",
-   "series": "KX30YMORTW",
-   "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%? \u2014 Above 7.16%",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.91,
-   "fee": 0.03,
-   "cost": 3.67,
-   "opened_ts": 1797426923,
-   "close_ts": 1797526740.0,
-   "score": 0.4251,
-   "mark_price": 0.92,
-   "shadow": {
-    "10": {
-     "ts": 1797488129,
-     "bid": 0.81,
-     "proceeds": 3.19
-    },
-    "15": {
-     "ts": 1797496224,
-     "bid": 0.48,
-     "proceeds": 1.85
-    },
-    "20": {
-     "ts": 1797496224,
-     "bid": 0.48,
-     "proceeds": 1.85
-    },
-    "30": {
-     "ts": 1797496224,
-     "bid": 0.48,
-     "proceeds": 1.85
-    }
-   }
-  },
   {
    "id": 594,
    "ticker": "KXHIGHMIA-26DEC17-B78.5",
@@ -84,7 +46,7 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4393,
-   "mark_price": 0.96,
+   "mark_price": 0.98,
    "shadow": {}
   },
   {
@@ -151,7 +113,7 @@
    "opened_ts": 1797464732,
    "close_ts": 1797544800.0,
    "score": 0.6644,
-   "mark_price": 0.88,
+   "mark_price": 0.75,
    "shadow": {
     "10": {
      "ts": 1797471926,
@@ -15950,6 +15912,48 @@
    "pnl": 0.14,
    "result": "NO",
    "closed_ts": 1797526828,
+   "won": true
+  },
+  {
+   "id": 593,
+   "ticker": "KX30YMORTW-26DEC17-T7.16",
+   "event_ticker": "KX30YMORTW-26DEC17",
+   "series": "KX30YMORTW",
+   "label": "Will the average U.S. 30-year fixed-rate mortgage rate for Dec 17, 2026 be above 7.16%? \u2014 Above 7.16%",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.91,
+   "fee": 0.03,
+   "cost": 3.67,
+   "opened_ts": 1797426923,
+   "close_ts": 1797526740.0,
+   "score": 0.4251,
+   "shadow": {
+    "10": {
+     "ts": 1797488129,
+     "bid": 0.81,
+     "proceeds": 3.19
+    },
+    "15": {
+     "ts": 1797496224,
+     "bid": 0.48,
+     "proceeds": 1.85
+    },
+    "20": {
+     "ts": 1797496224,
+     "bid": 0.48,
+     "proceeds": 1.85
+    },
+    "30": {
+     "ts": 1797496224,
+     "bid": 0.48,
+     "proceeds": 1.85
+    }
+   },
+   "payout": 4.0,
+   "pnl": 0.33,
+   "result": "NO",
+   "closed_ts": 1797527725,
    "won": true
   }
  ],
@@ -36858,93 +36862,97 @@
    1797526828,
    67.662,
    66.992
+  ],
+  [
+   1797527725,
+   67.992,
+   66.872
   ]
  ],
  "last_run": {
-  "ts": 1797526828,
+  "ts": 1797527725,
   "error": null,
   "markets_scanned": 1997,
-  "candidates": 21,
+  "candidates": 26,
   "rejections": {
-   "too little volume": 1830,
-   "no favorite in 80-95c band": 125,
-   "spread too wide": 14,
-   "favorite is slipping fast": 6,
-   "nothing for sale at the ask": 1
+   "too little volume": 1827,
+   "no favorite in 80-95c band": 126,
+   "spread too wide": 10,
+   "favorite is slipping fast": 8
   },
   "opened": [],
   "settled": [
-   579
+   593
   ],
-  "halt": "Drawdown brake: 38.3% below peak. New bets paused \u2014 review settings before resetting.",
+  "halt": "Drawdown brake: 38.0% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 28.99,
-    "volume_24h": 10224.42,
-    "score": 0.65
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,500 or above",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 28.99,
-    "volume_24h": 22301.98,
-    "score": 0.65
-   },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,000 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 28.99,
-    "volume_24h": 39522.6,
-    "score": 0.63
+    "price": 0.95,
+    "hours_to_close": 28.74,
+    "volume_24h": 39617.42,
+    "score": 0.6604
    },
    {
-    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,570 or above",
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 28.99,
-    "volume_24h": 7934.69,
-    "score": 0.6025
+    "price": 0.93,
+    "hours_to_close": 28.74,
+    "volume_24h": 11398.92,
+    "score": 0.6404
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,500 or above",
     "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 28.99,
-    "volume_24h": 22502.31,
-    "score": 0.6
+    "price": 0.93,
+    "hours_to_close": 28.74,
+    "volume_24h": 31281.77,
+    "score": 0.6404
    },
    {
     "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,410 or above",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 28.99,
-    "volume_24h": 5257.25,
-    "score": 0.5891
+    "price": 0.93,
+    "hours_to_close": 28.74,
+    "volume_24h": 5279.79,
+    "score": 0.6196
    },
    {
-    "label": "Will it rain in Detroit on Dec 18, 2026?",
+    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,570 or above",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 35.99,
-    "volume_24h": 4422.02,
-    "score": 0.5634
+    "price": 0.91,
+    "hours_to_close": 28.74,
+    "volume_24h": 7981.79,
+    "score": 0.6131
    },
    {
     "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,000 to 44,499.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 28.99,
-    "volume_24h": 2237.82,
-    "score": 0.5613
+    "hours_to_close": 28.74,
+    "volume_24h": 2255.72,
+    "score": 0.612
+   },
+   {
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $44,000 or above",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 28.74,
+    "volume_24h": 25221.73,
+    "score": 0.6004
+   },
+   {
+    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,500 to 44,999.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 28.74,
+    "volume_24h": 2698.67,
+    "score": 0.5978
    }
   ],
   "skipped": {},
-  "watch_added": 5,
+  "watch_added": 2,
   "watch_graded": 3,
   "api_calls": 42
  },

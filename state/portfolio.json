@@ -237,7 +237,7 @@
    "opened_ts": 1797379224,
    "close_ts": 1797508500.0,
    "score": 0.5701,
-   "mark_price": 0.96,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1797412525,
@@ -277,7 +277,7 @@
    "opened_ts": 1797426923,
    "close_ts": 1797514140.0,
    "score": 0.4941,
-   "mark_price": 0.93,
+   "mark_price": 0.92,
    "shadow": {}
   },
   {
@@ -385,7 +385,7 @@
    "opened_ts": 1797459325,
    "close_ts": 1797573600.0,
    "score": 0.621,
-   "mark_price": 0.98,
+   "mark_price": 0.97,
    "shadow": {}
   },
   {
@@ -430,7 +430,7 @@
    "opened_ts": 1797483638,
    "close_ts": 1797530340.0,
    "score": 0.6351,
-   "mark_price": 0.95,
+   "mark_price": 0.94,
    "shadow": {}
   }
  ],
@@ -36591,18 +36591,23 @@
    1797493532,
    73.712,
    70.862
+  ],
+  [
+   1797494425,
+   73.712,
+   70.392
   ]
  ],
  "last_run": {
-  "ts": 1797493532,
+  "ts": 1797494425,
   "error": null,
-  "markets_scanned": 4751,
-  "candidates": 69,
+  "markets_scanned": 4752,
+  "candidates": 19,
   "rejections": {
-   "too little volume": 4368,
-   "no favorite in 80-95c band": 265,
-   "spread too wide": 46,
-   "favorite is slipping fast": 2,
+   "too little volume": 4366,
+   "no favorite in 80-95c band": 280,
+   "spread too wide": 85,
+   "favorite is slipping fast": 1,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -36610,72 +36615,72 @@
   "halt": null,
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 17, 2026? \u2014 $47,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 14.24,
-    "volume_24h": 63376.76,
-    "score": 0.7037
-   },
-   {
-    "label": "Bitcoin price on Dec 17, 2026? \u2014 $43,250 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 14.24,
-    "volume_24h": 29740.79,
-    "score": 0.7037
-   },
-   {
-    "label": "Bitcoin price on Dec 17, 2026? \u2014 $43,500 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 14.24,
-    "volume_24h": 43827.51,
-    "score": 0.6837
-   },
-   {
     "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,750 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 14.24,
-    "volume_24h": 38366.88,
-    "score": 0.6737
+    "price": 0.93,
+    "hours_to_close": 13.99,
+    "volume_24h": 38565.33,
+    "score": 0.635
    },
    {
-    "label": "Will it rain in Chicago on Dec 17, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 22.24,
-    "volume_24h": 10198.3,
-    "score": 0.6644
+    "label": "Will the maximum temperature be >54\u00b0 on Dec 17, 2026? \u2014 55\u00b0 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 22.98,
+    "volume_24h": 2629.06,
+    "score": 0.629
    },
    {
     "label": "Will it rain in Miami on Dec 17, 2026?",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 21.24,
-    "volume_24h": 17915.05,
-    "score": 0.6571
+    "price": 0.94,
+    "hours_to_close": 20.99,
+    "volume_24h": 17920.05,
+    "score": 0.6178
    },
    {
-    "label": "Bitcoin price on Dec 17, 2026? \u2014 $43,750 or above",
+    "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 20.98,
+    "volume_24h": 2640.93,
+    "score": 0.6145
+   },
+   {
+    "label": "Will it rain in Louisville on Dec 17, 2026?",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 14.24,
-    "volume_24h": 20177.86,
-    "score": 0.6537
+    "hours_to_close": 20.99,
+    "volume_24h": 3412.61,
+    "score": 0.5928
    },
    {
-    "label": "Bitcoin price range on Dec 17, 2026? \u2014 $44,250 to 44,499.99",
+    "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 20.98,
+    "volume_24h": 3746.43,
+    "score": 0.5559
+   },
+   {
+    "label": "Bitcoin price on Dec 17, 2026? \u2014 $46,500 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 13.99,
+    "volume_24h": 45378.01,
+    "score": 0.555
+   },
+   {
+    "label": "Will the maximum temperature be 55-56\u00b0 on Dec 17, 2026? \u2014 55\u00b0 to 56\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 14.24,
-    "volume_24h": 2816.92,
-    "score": 0.6525
+    "hours_to_close": 21.98,
+    "volume_24h": 1384.96,
+    "score": 0.5507
    }
   ],
   "skipped": {},
-  "watch_added": 4,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 43
  },

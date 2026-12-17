@@ -2,30 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 39.712,
+ "cash": 42.712,
  "fees_paid": 15.31,
  "peak_equity": 109.65,
  "day": "2026-12-17",
  "day_start_equity": 75.472,
  "next_id": 600,
  "open_positions": [
-  {
-   "id": 579,
-   "ticker": "KXHIGHNY-26DEC16-B59.5",
-   "event_ticker": "KXHIGHNY-26DEC16",
-   "series": "KXHIGHNY",
-   "label": "Will the maximum temperature be 59-60\u00b0 on Dec 16, 2026? \u2014 59\u00b0 to 60\u00b0",
-   "side": "no",
-   "contracts": 3,
-   "price": 0.95,
-   "fee": 0.01,
-   "cost": 2.86,
-   "opened_ts": 1797354027,
-   "close_ts": 1797483540.0,
-   "score": 0.5733,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
   {
    "id": 593,
    "ticker": "KX30YMORTW-26DEC17-T7.16",
@@ -101,7 +84,7 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4393,
-   "mark_price": 0.86,
+   "mark_price": 0.96,
    "shadow": {}
   },
   {
@@ -168,7 +151,7 @@
    "opened_ts": 1797464732,
    "close_ts": 1797544800.0,
    "score": 0.6644,
-   "mark_price": 0.89,
+   "mark_price": 0.88,
    "shadow": {
     "10": {
      "ts": 1797471926,
@@ -206,7 +189,7 @@
    "opened_ts": 1797483638,
    "close_ts": 1797530340.0,
    "score": 0.6351,
-   "mark_price": 0.97,
+   "mark_price": 0.98,
    "shadow": {}
   }
  ],
@@ -15946,6 +15929,27 @@
    "pnl": 0.26,
    "result": "NO",
    "closed_ts": 1797521428,
+   "won": true
+  },
+  {
+   "id": 579,
+   "ticker": "KXHIGHNY-26DEC16-B59.5",
+   "event_ticker": "KXHIGHNY-26DEC16",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 59-60\u00b0 on Dec 16, 2026? \u2014 59\u00b0 to 60\u00b0",
+   "side": "no",
+   "contracts": 3,
+   "price": 0.95,
+   "fee": 0.01,
+   "cost": 2.86,
+   "opened_ts": 1797354027,
+   "close_ts": 1797483540.0,
+   "score": 0.5733,
+   "shadow": {},
+   "payout": 3.0,
+   "pnl": 0.14,
+   "result": "NO",
+   "closed_ts": 1797526828,
    "won": true
   }
  ],
@@ -36849,92 +36853,99 @@
    1797525925,
    67.522,
    66.582
+  ],
+  [
+   1797526828,
+   67.662,
+   66.992
   ]
  ],
  "last_run": {
-  "ts": 1797525925,
+  "ts": 1797526828,
   "error": null,
-  "markets_scanned": 2093,
+  "markets_scanned": 1997,
   "candidates": 21,
   "rejections": {
-   "too little volume": 1945,
-   "no favorite in 80-95c band": 112,
-   "spread too wide": 9,
-   "favorite is slipping fast": 5,
+   "too little volume": 1830,
+   "no favorite in 80-95c band": 125,
+   "spread too wide": 14,
+   "favorite is slipping fast": 6,
    "nothing for sale at the ask": 1
   },
   "opened": [],
-  "settled": [],
-  "halt": "Drawdown brake: 38.4% below peak. New bets paused \u2014 review settings before resetting.",
+  "settled": [
+   579
+  ],
+  "halt": "Drawdown brake: 38.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,370 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 29.24,
-    "volume_24h": 12440.6,
-    "score": 0.6596
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,000 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 29.24,
-    "volume_24h": 73705.15,
-    "score": 0.6596
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 28.99,
+    "volume_24h": 10224.42,
+    "score": 0.65
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,500 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 29.24,
-    "volume_24h": 22103.38,
-    "score": 0.6496
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 29.24,
-    "volume_24h": 8724.42,
-    "score": 0.6451
-   },
-   {
-    "label": "Will the President's approval rating be below 37.1 according to RealClearPolitics? \u2014 Below 37.1",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 23.24,
-    "volume_24h": 22286.5,
-    "score": 0.6418
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,000 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 29.24,
-    "volume_24h": 17754.51,
-    "score": 0.6196
+    "hours_to_close": 28.99,
+    "volume_24h": 22301.98,
+    "score": 0.65
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,000 or above",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 29.24,
-    "volume_24h": 39287.43,
-    "score": 0.6196
+    "price": 0.92,
+    "hours_to_close": 28.99,
+    "volume_24h": 39522.6,
+    "score": 0.63
    },
    {
-    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
+    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,570 or above",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 23.24,
-    "volume_24h": 4977.25,
-    "score": 0.6191
+    "price": 0.95,
+    "hours_to_close": 28.99,
+    "volume_24h": 7934.69,
+    "score": 0.6025
+   },
+   {
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,500 or above",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 28.99,
+    "volume_24h": 22502.31,
+    "score": 0.6
+   },
+   {
+    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,410 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 28.99,
+    "volume_24h": 5257.25,
+    "score": 0.5891
+   },
+   {
+    "label": "Will it rain in Detroit on Dec 18, 2026?",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 35.99,
+    "volume_24h": 4422.02,
+    "score": 0.5634
+   },
+   {
+    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,000 to 44,499.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 28.99,
+    "volume_24h": 2237.82,
+    "score": 0.5613
    }
   ],
   "skipped": {},
-  "watch_added": 2,
-  "watch_graded": 0,
+  "watch_added": 5,
+  "watch_graded": 3,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

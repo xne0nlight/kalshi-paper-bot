@@ -294,12 +294,27 @@
    "opened_ts": 1797426923,
    "close_ts": 1797526740.0,
    "score": 0.4251,
-   "mark_price": 0.78,
+   "mark_price": 0.48,
    "shadow": {
     "10": {
      "ts": 1797488129,
      "bid": 0.81,
      "proceeds": 3.19
+    },
+    "15": {
+     "ts": 1797496224,
+     "bid": 0.48,
+     "proceeds": 1.85
+    },
+    "20": {
+     "ts": 1797496224,
+     "bid": 0.48,
+     "proceeds": 1.85
+    },
+    "30": {
+     "ts": 1797496224,
+     "bid": 0.48,
+     "proceeds": 1.85
     }
    }
   },
@@ -340,7 +355,7 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4393,
-   "mark_price": 0.92,
+   "mark_price": 0.9,
    "shadow": {}
   },
   {
@@ -36611,17 +36626,22 @@
    1797495325,
    73.712,
    68.822
+  ],
+  [
+   1797496224,
+   73.712,
+   67.542
   ]
  ],
  "last_run": {
-  "ts": 1797495325,
+  "ts": 1797496224,
   "error": null,
-  "markets_scanned": 4752,
-  "candidates": 13,
+  "markets_scanned": 4867,
+  "candidates": 11,
   "rejections": {
-   "too little volume": 4362,
-   "no favorite in 80-95c band": 301,
-   "spread too wide": 75,
+   "too little volume": 4461,
+   "no favorite in 80-95c band": 311,
+   "spread too wide": 83,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -36632,65 +36652,65 @@
     "label": "Will the maximum temperature be >54\u00b0 on Dec 17, 2026? \u2014 55\u00b0 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 22.73,
+    "hours_to_close": 22.48,
     "volume_24h": 2629.06,
-    "score": 0.6296
+    "score": 0.6302
    },
    {
     "label": "Will it rain in Louisville on Dec 17, 2026?",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 20.74,
+    "hours_to_close": 20.49,
     "volume_24h": 3412.61,
-    "score": 0.5935
+    "score": 0.5943
    },
    {
     "label": "Will it rain in Miami on Dec 17, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 20.74,
+    "hours_to_close": 20.49,
     "volume_24h": 18670.05,
-    "score": 0.5785
-   },
-   {
-    "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 20.73,
-    "volume_24h": 2640.93,
-    "score": 0.5752
+    "score": 0.5793
    },
    {
     "label": "Will the maximum temperature be <50\u00b0 on Dec 17, 2026? \u2014 49\u00b0 or below",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 20.73,
+    "hours_to_close": 20.48,
     "volume_24h": 3799.62,
-    "score": 0.5571
+    "score": 0.5578
    },
    {
     "label": "Will the maximum temperature be 55-56\u00b0 on Dec 17, 2026? \u2014 55\u00b0 to 56\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 21.73,
+    "hours_to_close": 21.48,
     "volume_24h": 1384.96,
-    "score": 0.5514
+    "score": 0.5521
    },
    {
     "label": "Will Alexandria Ocasio-Cortez be the top ActBlue fundraiser on Dec 18 at 10:00 AM ET?",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 30.73,
+    "hours_to_close": 30.48,
     "volume_24h": 6714.94,
-    "score": 0.5242
+    "score": 0.5246
    },
    {
-    "label": "Will the maximum temperature be 72-73\u00b0 on Dec 17, 2026? \u2014 72\u00b0 to 73\u00b0",
+    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 31.49,
+    "volume_24h": 6555.96,
+    "score": 0.4923
+   },
+   {
+    "label": "Will the maximum temperature be 59-60\u00b0 on Dec 17, 2026? \u2014 59\u00b0 to 60\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 23.73,
-    "volume_24h": 1503.22,
-    "score": 0.4989
+    "hours_to_close": 21.48,
+    "volume_24h": 404.43,
+    "score": 0.462
    }
   ],
   "skipped": {},

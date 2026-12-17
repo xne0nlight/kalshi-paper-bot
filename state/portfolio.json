@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 33.712,
+ "cash": 39.712,
  "fees_paid": 15.31,
  "peak_equity": 109.65,
  "day": "2026-12-17",
@@ -25,57 +25,6 @@
    "score": 0.5733,
    "mark_price": 0.99,
    "shadow": {}
-  },
-  {
-   "id": 583,
-   "ticker": "KXHIGHTSFO-26DEC16-T57",
-   "event_ticker": "KXHIGHTSFO-26DEC16",
-   "series": "KXHIGHTSFO",
-   "label": "Will the maximum temperature be <57\u00b0 on Dec 16, 2026? \u2014 56\u00b0 or below",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.94,
-   "fee": 0.02,
-   "cost": 3.78,
-   "opened_ts": 1797366626,
-   "close_ts": 1797494340.0,
-   "score": 0.4744,
-   "mark_price": 0.97,
-   "shadow": {
-    "10": {
-     "ts": 1797399024,
-     "bid": 0.84,
-     "proceeds": 3.32
-    },
-    "15": {
-     "ts": 1797425125,
-     "bid": 0.79,
-     "proceeds": 3.11
-    }
-   }
-  },
-  {
-   "id": 587,
-   "ticker": "KXHIGHTSEA-26DEC16-B48.5",
-   "event_ticker": "KXHIGHTSEA-26DEC16",
-   "series": "KXHIGHTSEA",
-   "label": "Will the maximum temperature be 48-49\u00b0 on Dec 16, 2026? \u2014 48\u00b0 to 49\u00b0",
-   "side": "no",
-   "contracts": 2,
-   "price": 0.86,
-   "fee": 0.02,
-   "cost": 1.74,
-   "opened_ts": 1797368433,
-   "close_ts": 1797494340.0,
-   "score": 0.3533,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1797387325,
-     "bid": 0.76,
-     "proceeds": 1.49
-    }
-   }
   },
   {
    "id": 593,
@@ -219,7 +168,7 @@
    "opened_ts": 1797464732,
    "close_ts": 1797544800.0,
    "score": 0.6644,
-   "mark_price": 0.8,
+   "mark_price": 0.89,
    "shadow": {
     "10": {
      "ts": 1797471926,
@@ -15938,6 +15887,65 @@
    "pnl": 0.7,
    "result": "NO",
    "closed_ts": 1797516931,
+   "won": true
+  },
+  {
+   "id": 583,
+   "ticker": "KXHIGHTSFO-26DEC16-T57",
+   "event_ticker": "KXHIGHTSFO-26DEC16",
+   "series": "KXHIGHTSFO",
+   "label": "Will the maximum temperature be <57\u00b0 on Dec 16, 2026? \u2014 56\u00b0 or below",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.94,
+   "fee": 0.02,
+   "cost": 3.78,
+   "opened_ts": 1797366626,
+   "close_ts": 1797494340.0,
+   "score": 0.4744,
+   "shadow": {
+    "10": {
+     "ts": 1797399024,
+     "bid": 0.84,
+     "proceeds": 3.32
+    },
+    "15": {
+     "ts": 1797425125,
+     "bid": 0.79,
+     "proceeds": 3.11
+    }
+   },
+   "payout": 4.0,
+   "pnl": 0.22,
+   "result": "NO",
+   "closed_ts": 1797521428,
+   "won": true
+  },
+  {
+   "id": 587,
+   "ticker": "KXHIGHTSEA-26DEC16-B48.5",
+   "event_ticker": "KXHIGHTSEA-26DEC16",
+   "series": "KXHIGHTSEA",
+   "label": "Will the maximum temperature be 48-49\u00b0 on Dec 16, 2026? \u2014 48\u00b0 to 49\u00b0",
+   "side": "no",
+   "contracts": 2,
+   "price": 0.86,
+   "fee": 0.02,
+   "cost": 1.74,
+   "opened_ts": 1797368433,
+   "close_ts": 1797494340.0,
+   "score": 0.3533,
+   "shadow": {
+    "10": {
+     "ts": 1797387325,
+     "bid": 0.76,
+     "proceeds": 1.49
+    }
+   },
+   "payout": 2.0,
+   "pnl": 0.26,
+   "result": "NO",
+   "closed_ts": 1797521428,
    "won": true
   }
  ],
@@ -36811,92 +36819,100 @@
    1797520525,
    67.042,
    65.702
+  ],
+  [
+   1797521428,
+   67.522,
+   66.202
   ]
  ],
  "last_run": {
-  "ts": 1797520525,
+  "ts": 1797521428,
   "error": null,
   "markets_scanned": 2171,
-  "candidates": 23,
+  "candidates": 25,
   "rejections": {
-   "too little volume": 2000,
-   "no favorite in 80-95c band": 125,
-   "spread too wide": 15,
-   "favorite is slipping fast": 7,
+   "too little volume": 2003,
+   "no favorite in 80-95c band": 122,
+   "spread too wide": 17,
+   "favorite is slipping fast": 3,
    "nothing for sale at the ask": 1
   },
   "opened": [],
-  "settled": [],
-  "halt": "Drawdown brake: 38.9% below peak. New bets paused \u2014 review settings before resetting.",
+  "settled": [
+   583,
+   587
+  ],
+  "halt": "Drawdown brake: 38.4% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,500 or above",
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,000 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 30.74,
-    "volume_24h": 26349.65,
-    "score": 0.6472
+    "hours_to_close": 30.49,
+    "volume_24h": 76991.82,
+    "score": 0.6475
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 30.74,
+    "hours_to_close": 30.49,
     "volume_24h": 8724.42,
-    "score": 0.6427
+    "score": 0.6431
    },
    {
-    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,570 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 30.74,
-    "volume_24h": 7713.41,
-    "score": 0.6387
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 30.74,
-    "volume_24h": 44554.02,
-    "score": 0.6372
-   },
-   {
-    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,500 to 44,999.99",
+    "label": "Will the President's approval rating be below 37.1 according to RealClearPolitics? \u2014 Below 37.1",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 30.74,
-    "volume_24h": 13577.67,
-    "score": 0.6272
+    "hours_to_close": 24.49,
+    "volume_24h": 23061.02,
+    "score": 0.6389
    },
    {
-    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,000 to 44,499.99",
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,000 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 30.74,
-    "volume_24h": 2463.62,
-    "score": 0.6015
+    "price": 0.92,
+    "hours_to_close": 30.49,
+    "volume_24h": 17743.69,
+    "score": 0.6275
+   },
+   {
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,500 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 30.49,
+    "volume_24h": 26889.81,
+    "score": 0.6275
+   },
+   {
+    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,370 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 30.49,
+    "volume_24h": 19738.32,
+    "score": 0.6075
    },
    {
     "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 24.74,
+    "hours_to_close": 24.49,
     "volume_24h": 5689.17,
-    "score": 0.5999
+    "score": 0.6005
    },
    {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,500 or above",
+    "label": "Will the brent crude oil close price be above 83.99 USD/Bbl on December 18, 2026 at 5:00 PM EST? \u2014 Above $83.99",
     "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 30.74,
-    "volume_24h": 23813.51,
-    "score": 0.5972
+    "price": 0.94,
+    "hours_to_close": 30.49,
+    "volume_24h": 1718.59,
+    "score": 0.5902
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 10,
+  "watch_graded": 4,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

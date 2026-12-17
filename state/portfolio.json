@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 48.712,
+ "cash": 52.712,
  "fees_paid": 15.31,
  "peak_equity": 109.65,
  "day": "2026-12-17",
@@ -48,39 +48,6 @@
    "score": 0.4393,
    "mark_price": 0.99,
    "shadow": {}
-  },
-  {
-   "id": 596,
-   "ticker": "KXENGNLTOTAL-26DEC15BAAFGR-2",
-   "event_ticker": "KXENGNLTOTAL-26DEC15BAAFGR",
-   "series": "KXENGNLTOTAL",
-   "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
-   "side": "yes",
-   "contracts": 5,
-   "price": 0.88,
-   "fee": 0.04,
-   "cost": 4.44,
-   "opened_ts": 1797448534,
-   "close_ts": 1797536700.0,
-   "score": 0.5418,
-   "mark_price": 0.68,
-   "shadow": {
-    "10": {
-     "ts": 1797475526,
-     "bid": 0.69,
-     "proceeds": 3.37
-    },
-    "15": {
-     "ts": 1797475526,
-     "bid": 0.69,
-     "proceeds": 3.37
-    },
-    "20": {
-     "ts": 1797516027,
-     "bid": 0.68,
-     "proceeds": 3.32
-    }
-   }
   },
   {
    "id": 597,
@@ -15958,6 +15925,43 @@
    "pnl": 0.09,
    "result": "NO",
    "closed_ts": 1797531330,
+   "won": true
+  },
+  {
+   "id": 596,
+   "ticker": "KXENGNLTOTAL-26DEC15BAAFGR-2",
+   "event_ticker": "KXENGNLTOTAL-26DEC15BAAFGR",
+   "series": "KXENGNLTOTAL",
+   "label": "Will over 1.5 goals be scored? \u2014 Over 1.5 goals scored",
+   "side": "yes",
+   "contracts": 5,
+   "price": 0.88,
+   "fee": 0.04,
+   "cost": 4.44,
+   "opened_ts": 1797448534,
+   "close_ts": 1797536700.0,
+   "score": 0.5418,
+   "shadow": {
+    "10": {
+     "ts": 1797475526,
+     "bid": 0.69,
+     "proceeds": 3.37
+    },
+    "15": {
+     "ts": 1797475526,
+     "bid": 0.69,
+     "proceeds": 3.37
+    },
+    "20": {
+     "ts": 1797516027,
+     "bid": 0.68,
+     "proceeds": 3.32
+    }
+   },
+   "payout": 4.0,
+   "pnl": -0.44,
+   "result": "SCALAR",
+   "closed_ts": 1797540346,
    "won": true
   }
  ],
@@ -36936,92 +36940,99 @@
    1797539429,
    68.082,
    67.632
+  ],
+  [
+   1797540346,
+   67.642,
+   68.232
   ]
  ],
  "last_run": {
-  "ts": 1797539429,
+  "ts": 1797540346,
   "error": null,
   "markets_scanned": 2201,
-  "candidates": 30,
+  "candidates": 29,
   "rejections": {
-   "too little volume": 1979,
-   "no favorite in 80-95c band": 169,
-   "spread too wide": 16,
-   "favorite is slipping fast": 5,
+   "too little volume": 1977,
+   "no favorite in 80-95c band": 171,
+   "spread too wide": 15,
+   "favorite is slipping fast": 7,
    "nothing for sale at the ask": 2
   },
   "opened": [],
-  "settled": [],
-  "halt": "Drawdown brake: 37.9% below peak. New bets paused \u2014 review settings before resetting.",
+  "settled": [
+   596
+  ],
+  "halt": "Drawdown brake: 38.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
-   {
-    "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,570 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.49,
-    "volume_24h": 8832.29,
-    "score": 0.6626
-   },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 25.49,
-    "volume_24h": 18562.47,
-    "score": 0.6567
+    "price": 0.93,
+    "hours_to_close": 25.24,
+    "volume_24h": 18612.47,
+    "score": 0.6472
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 25.49,
-    "volume_24h": 48056.38,
-    "score": 0.6467
+    "hours_to_close": 25.24,
+    "volume_24h": 48017.64,
+    "score": 0.6472
    },
    {
     "label": "Ethereum price at Dec 18, 2026 at 5pm EST? \u2014 $1,410 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.49,
+    "hours_to_close": 25.24,
     "volume_24h": 5493.55,
-    "score": 0.6372
-   },
-   {
-    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,000 to 44,499.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.49,
-    "volume_24h": 2297.18,
-    "score": 0.6188
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,000 or above",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 25.49,
-    "volume_24h": 18836.01,
-    "score": 0.6167
+    "score": 0.6377
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $44,000 or above",
     "side": "yes",
     "price": 0.9,
-    "hours_to_close": 25.49,
-    "volume_24h": 26065.0,
-    "score": 0.6167
+    "hours_to_close": 25.24,
+    "volume_24h": 23467.53,
+    "score": 0.6172
    },
    {
     "label": "Will it rain in Lexington on Dec 18, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 32.49,
+    "hours_to_close": 32.24,
     "volume_24h": 3510.04,
-    "score": 0.6105
+    "score": 0.6108
+   },
+   {
+    "label": "Will it rain in Cleveland on Dec 18, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 32.24,
+    "volume_24h": 7256.16,
+    "score": 0.6045
+   },
+   {
+    "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,500 to 44,999.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 25.24,
+    "volume_24h": 2671.36,
+    "score": 0.6042
+   },
+   {
+    "label": "Will the maximum temperature be >69\u00b0 on Dec 18, 2026? \u2014 70\u00b0 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 33.22,
+    "volume_24h": 1045.06,
+    "score": 0.58
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 2,
+  "watch_graded": 3,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

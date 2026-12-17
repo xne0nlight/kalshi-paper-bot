@@ -40,7 +40,7 @@
    "opened_ts": 1797426923,
    "close_ts": 1797526740.0,
    "score": 0.4251,
-   "mark_price": 0.91,
+   "mark_price": 0.92,
    "shadow": {
     "10": {
      "ts": 1797488129,
@@ -168,7 +168,7 @@
    "opened_ts": 1797464732,
    "close_ts": 1797544800.0,
    "score": 0.6644,
-   "mark_price": 0.9,
+   "mark_price": 0.91,
    "shadow": {
     "10": {
      "ts": 1797471926,
@@ -36834,92 +36834,97 @@
    1797523229,
    67.522,
    66.502
+  ],
+  [
+   1797524124,
+   67.522,
+   66.582
   ]
  ],
  "last_run": {
-  "ts": 1797523229,
+  "ts": 1797524124,
   "error": null,
   "markets_scanned": 2093,
-  "candidates": 21,
+  "candidates": 18,
   "rejections": {
-   "too little volume": 1944,
-   "no favorite in 80-95c band": 111,
-   "spread too wide": 12,
-   "favorite is slipping fast": 3,
-   "nothing for sale at the ask": 2
+   "too little volume": 1946,
+   "no favorite in 80-95c band": 110,
+   "spread too wide": 13,
+   "favorite is slipping fast": 5,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 38.4% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 29.74,
+    "volume_24h": 74972.37,
+    "score": 0.6588
+   },
+   {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 29.99,
+    "hours_to_close": 29.74,
     "volume_24h": 8724.42,
-    "score": 0.6439
+    "score": 0.6443
+   },
+   {
+    "label": "Will the President's approval rating be below 37.1 according to RealClearPolitics? \u2014 Below 37.1",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 23.74,
+    "volume_24h": 22977.32,
+    "score": 0.6406
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $48,000 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 29.99,
+    "hours_to_close": 29.74,
     "volume_24h": 17561.03,
-    "score": 0.6383
-   },
-   {
-    "label": "Will the President's approval rating be below 37.1 according to RealClearPolitics? \u2014 Below 37.1",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 23.99,
-    "volume_24h": 23061.02,
-    "score": 0.63
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,000 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 29.99,
-    "volume_24h": 38572.24,
-    "score": 0.6083
-   },
-   {
-    "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,000 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 29.99,
-    "volume_24h": 75222.37,
-    "score": 0.6083
-   },
-   {
-    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 23.99,
-    "volume_24h": 5598.71,
-    "score": 0.6011
+    "score": 0.6388
    },
    {
     "label": "Bitcoin price on Dec 18, 2026? \u2014 $42,500 or above",
     "side": "yes",
     "price": 0.93,
-    "hours_to_close": 29.99,
-    "volume_24h": 23801.99,
-    "score": 0.5883
+    "hours_to_close": 29.74,
+    "volume_24h": 22622.17,
+    "score": 0.6388
+   },
+   {
+    "label": "Bitcoin price on Dec 18, 2026? \u2014 $43,000 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 29.74,
+    "volume_24h": 38637.73,
+    "score": 0.6188
    },
    {
     "label": "Bitcoin price range on Dec 18, 2026? \u2014 $44,500 to 44,999.99",
     "side": "no",
-    "price": 0.92,
-    "hours_to_close": 29.99,
-    "volume_24h": 13541.77,
-    "score": 0.5783
+    "price": 0.91,
+    "hours_to_close": 29.74,
+    "volume_24h": 13688.67,
+    "score": 0.6188
+   },
+   {
+    "label": "Will the President's approval rating be between 37.7 and 37.9 according to RealClearPolitics? \u2014 37.7 to 37.9",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 23.74,
+    "volume_24h": 5158.93,
+    "score": 0.5991
    }
   ],
   "skipped": {},
-  "watch_added": 1,
-  "watch_graded": 0,
+  "watch_added": 0,
+  "watch_graded": 1,
   "api_calls": 42
  },
  "shadow_since": 1791904549,

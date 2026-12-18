@@ -37430,17 +37430,22 @@
    1797624928,
    68.712,
    68.712
+  ],
+  [
+   1797625843,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797624928,
+  "ts": 1797625843,
   "error": null,
   "markets_scanned": 531,
-  "candidates": 3,
+  "candidates": 5,
   "rejections": {
-   "too little volume": 437,
-   "no favorite in 80-95c band": 82,
-   "spread too wide": 9
+   "too little volume": 431,
+   "no favorite in 80-95c band": 85,
+   "spread too wide": 10
   },
   "opened": [],
   "settled": [],
@@ -37450,29 +37455,45 @@
     "label": "Will it rain in Chicago on Dec 19, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 33.74,
+    "hours_to_close": 33.49,
     "volume_24h": 4751.91,
-    "score": 0.6286
+    "score": 0.629
+   },
+   {
+    "label": "Will the maximum temperature be 74-75\u00b0 on Dec 19, 2026? \u2014 74\u00b0 to 75\u00b0",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 35.47,
+    "volume_24h": 597.02,
+    "score": 0.5489
    },
    {
     "label": "Will it rain in Detroit on Dec 19, 2026?",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 32.74,
+    "hours_to_close": 32.49,
     "volume_24h": 4207.12,
-    "score": 0.536
+    "score": 0.5364
+   },
+   {
+    "label": "Will the minimum temperature be <29\u00b0 on Dec 19, 2026? \u2014 28\u00b0 or below",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 33.47,
+    "volume_24h": 383.0,
+    "score": 0.437
    },
    {
     "label": "Will the maximum temperature be 38-39\u00b0 on Dec 19, 2026? \u2014 38\u00b0 to 39\u00b0",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 33.73,
-    "volume_24h": 331.03,
-    "score": 0.332
+    "hours_to_close": 33.47,
+    "volume_24h": 340.03,
+    "score": 0.3332
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 41
  },

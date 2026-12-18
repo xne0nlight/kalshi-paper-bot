@@ -37254,24 +37254,46 @@
    1797595241,
    67.862,
    68.592
+  ],
+  [
+   1797596127,
+   67.862,
+   68.592
   ]
  ],
  "last_run": {
-  "ts": 1797595241,
+  "ts": 1797596127,
   "error": null,
   "markets_scanned": 24,
-  "candidates": 0,
+  "candidates": 2,
   "rejections": {
-   "no favorite in 80-95c band": 13,
+   "no favorite in 80-95c band": 11,
    "too little volume": 8,
    "spread too wide": 3
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 38.1% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 18, 2026 be above 56.5%? \u2014 Above 56.5%",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 26.74,
+    "volume_24h": 486.0,
+    "score": 0.4957
+   },
+   {
+    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 18, 2026 be above 58.0%? \u2014 Above 58.0%",
+    "side": "yes",
+    "price": 0.86,
+    "hours_to_close": 26.74,
+    "volume_24h": 505.0,
+    "score": 0.3769
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 43
  },

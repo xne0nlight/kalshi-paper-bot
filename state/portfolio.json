@@ -37290,38 +37290,48 @@
    1797599749,
    68.712,
    68.712
+  ],
+  [
+   1797600628,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797599749,
+  "ts": 1797600628,
   "error": null,
   "markets_scanned": 171,
-  "candidates": 1,
+  "candidates": 2,
   "rejections": {
    "too little volume": 158,
    "no favorite in 80-95c band": 9,
-   "spread too wide": 3
+   "spread too wide": 2
   },
   "opened": [],
-  "settled": [
-   594,
-   595
-  ],
+  "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 18, 2026 be above 56.5%? \u2014 Above 56.5%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.74,
+    "hours_to_close": 25.49,
     "volume_24h": 486.0,
-    "score": 0.4577
+    "score": 0.4582
+   },
+   {
+    "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 18, 2026 be above 58.0%? \u2014 Above 58.0%",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 25.49,
+    "volume_24h": 505.0,
+    "score": 0.3995
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 24,
-  "api_calls": 42
+  "watch_graded": 0,
+  "api_calls": 41
  },
  "shadow_since": 1791904549,
  "phase": {

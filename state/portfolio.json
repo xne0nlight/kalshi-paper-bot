@@ -37390,17 +37390,22 @@
    1797617730,
    68.712,
    68.712
+  ],
+  [
+   1797618630,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797617730,
+  "ts": 1797618630,
   "error": null,
-  "markets_scanned": 413,
-  "candidates": 1,
+  "markets_scanned": 438,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 365,
-   "no favorite in 80-95c band": 42,
-   "spread too wide": 5
+   "too little volume": 378,
+   "no favorite in 80-95c band": 52,
+   "spread too wide": 6
   },
   "opened": [],
   "settled": [],
@@ -37410,9 +37415,17 @@
     "label": "Will it rain in Detroit on Dec 19, 2026?",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 34.74,
+    "hours_to_close": 34.49,
     "volume_24h": 4092.12,
-    "score": 0.5224
+    "score": 0.5728
+   },
+   {
+    "label": "Will the maximum temperature be 38-39\u00b0 on Dec 19, 2026? \u2014 38\u00b0 to 39\u00b0",
+    "side": "no",
+    "price": 0.81,
+    "hours_to_close": 35.48,
+    "volume_24h": 268.26,
+    "score": 0.2929
    }
   ],
   "skipped": {},

@@ -2,54 +2,13 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 60.712,
+ "cash": 68.712,
  "fees_paid": 15.31,
  "peak_equity": 109.65,
  "day": "2026-12-18",
  "day_start_equity": 67.862,
  "next_id": 600,
- "open_positions": [
-  {
-   "id": 594,
-   "ticker": "KXHIGHMIA-26DEC17-B78.5",
-   "event_ticker": "KXHIGHMIA-26DEC17",
-   "series": "KXHIGHMIA",
-   "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.93,
-   "fee": 0.02,
-   "cost": 3.74,
-   "opened_ts": 1797440427,
-   "close_ts": 1797569940.0,
-   "score": 0.4597,
-   "mark_price": 0.99,
-   "shadow": {
-    "10": {
-     "ts": 1797442230,
-     "bid": 0.83,
-     "proceeds": 3.28
-    }
-   }
-  },
-  {
-   "id": 595,
-   "ticker": "KXHIGHNY-26DEC17-B41.5",
-   "event_ticker": "KXHIGHNY-26DEC17",
-   "series": "KXHIGHNY",
-   "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.91,
-   "fee": 0.03,
-   "cost": 3.67,
-   "opened_ts": 1797440427,
-   "close_ts": 1797569940.0,
-   "score": 0.4393,
-   "mark_price": 0.99,
-   "shadow": {}
-  }
- ],
+ "open_positions": [],
  "closed_positions": [
   {
    "id": 11,
@@ -15970,6 +15929,54 @@
    "pnl": 0.26,
    "result": "NO",
    "closed_ts": 1797598833,
+   "won": true
+  },
+  {
+   "id": 594,
+   "ticker": "KXHIGHMIA-26DEC17-B78.5",
+   "event_ticker": "KXHIGHMIA-26DEC17",
+   "series": "KXHIGHMIA",
+   "label": "Will the maximum temperature be 78-79\u00b0 on Dec 17, 2026? \u2014 78\u00b0 to 79\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1797440427,
+   "close_ts": 1797569940.0,
+   "score": 0.4597,
+   "shadow": {
+    "10": {
+     "ts": 1797442230,
+     "bid": 0.83,
+     "proceeds": 3.28
+    }
+   },
+   "payout": 4.0,
+   "pnl": 0.26,
+   "result": "NO",
+   "closed_ts": 1797599749,
+   "won": true
+  },
+  {
+   "id": 595,
+   "ticker": "KXHIGHNY-26DEC17-B41.5",
+   "event_ticker": "KXHIGHNY-26DEC17",
+   "series": "KXHIGHNY",
+   "label": "Will the maximum temperature be 41-42\u00b0 on Dec 17, 2026? \u2014 41\u00b0 to 42\u00b0",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.91,
+   "fee": 0.03,
+   "cost": 3.67,
+   "opened_ts": 1797440427,
+   "close_ts": 1797569940.0,
+   "score": 0.4393,
+   "shadow": {},
+   "payout": 4.0,
+   "pnl": 0.33,
+   "result": "NO",
+   "closed_ts": 1797599749,
    "won": true
   }
  ],
@@ -37278,37 +37285,43 @@
    1797598833,
    68.122,
    68.632
+  ],
+  [
+   1797599749,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797598833,
+  "ts": 1797599749,
   "error": null,
-  "markets_scanned": 19,
+  "markets_scanned": 171,
   "candidates": 1,
   "rejections": {
+   "too little volume": 158,
    "no favorite in 80-95c band": 9,
-   "too little volume": 6,
    "spread too wide": 3
   },
   "opened": [],
   "settled": [
-   597
+   594,
+   595
   ],
-  "halt": "Drawdown brake: 37.9% below peak. New bets paused \u2014 review settings before resetting.",
+  "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 18, 2026 be above 56.5%? \u2014 Above 56.5%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 25.99,
+    "hours_to_close": 25.74,
     "volume_24h": 486.0,
-    "score": 0.4572
+    "score": 0.4577
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 12,
-  "api_calls": 43
+  "watch_graded": 24,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

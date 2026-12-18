@@ -37360,24 +37360,46 @@
    1797612330,
    68.712,
    68.712
+  ],
+  [
+   1797613229,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797612330,
+  "ts": 1797613229,
   "error": null,
-  "markets_scanned": 141,
-  "candidates": 0,
+  "markets_scanned": 297,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 132,
-   "no favorite in 80-95c band": 8,
+   "too little volume": 275,
+   "no favorite in 80-95c band": 19,
    "spread too wide": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will it rain in Detroit on Dec 19, 2026?",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.99,
+    "volume_24h": 4092.12,
+    "score": 0.5209
+   },
+   {
+    "label": "Will it rain in Orlando on Dec 19, 2026?",
+    "side": "no",
+    "price": 0.82,
+    "hours_to_close": 35.99,
+    "volume_24h": 344.4,
+    "score": 0.3104
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
   "api_calls": 41
  },

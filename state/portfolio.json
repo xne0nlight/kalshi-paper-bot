@@ -37405,41 +37405,54 @@
    1797620431,
    68.712,
    68.712
+  ],
+  [
+   1797621329,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797620431,
+  "ts": 1797621329,
   "error": null,
   "markets_scanned": 465,
-  "candidates": 2,
+  "candidates": 3,
   "rejections": {
-   "too little volume": 399,
-   "no favorite in 80-95c band": 55,
-   "spread too wide": 9
+   "too little volume": 393,
+   "no favorite in 80-95c band": 61,
+   "spread too wide": 8
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Will it rain in Chicago on Dec 19, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 34.74,
+    "volume_24h": 4112.91,
+    "score": 0.6226
+   },
+   {
     "label": "Will it rain in Detroit on Dec 19, 2026?",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 33.99,
+    "hours_to_close": 33.74,
     "volume_24h": 4092.12,
-    "score": 0.5734
+    "score": 0.5737
    },
    {
     "label": "Will the maximum temperature be 38-39\u00b0 on Dec 19, 2026? \u2014 38\u00b0 to 39\u00b0",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 34.97,
+    "hours_to_close": 34.73,
     "volume_24h": 268.26,
-    "score": 0.4335
+    "score": 0.4338
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 41
  },

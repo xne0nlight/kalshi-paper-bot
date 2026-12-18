@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1791476132.2148023,
  "starting_bankroll": 100.0,
- "cash": 56.712,
+ "cash": 60.712,
  "fees_paid": 15.31,
  "peak_equity": 109.65,
  "day": "2026-12-18",
@@ -46,23 +46,6 @@
    "opened_ts": 1797440427,
    "close_ts": 1797569940.0,
    "score": 0.4393,
-   "mark_price": 0.99,
-   "shadow": {}
-  },
-  {
-   "id": 597,
-   "ticker": "KXRAIN-26DEC17-NOLA",
-   "event_ticker": "KXRAIN-26DEC17",
-   "series": "KXRAIN",
-   "label": "Will it rain in New Orleans on Dec 17, 2026?",
-   "side": "no",
-   "contracts": 4,
-   "price": 0.93,
-   "fee": 0.02,
-   "cost": 3.74,
-   "opened_ts": 1797459325,
-   "close_ts": 1797573600.0,
-   "score": 0.621,
    "mark_price": 0.99,
    "shadow": {}
   }
@@ -15966,6 +15949,27 @@
    "pnl": 0.22,
    "result": "NO",
    "closed_ts": 1797545724,
+   "won": true
+  },
+  {
+   "id": 597,
+   "ticker": "KXRAIN-26DEC17-NOLA",
+   "event_ticker": "KXRAIN-26DEC17",
+   "series": "KXRAIN",
+   "label": "Will it rain in New Orleans on Dec 17, 2026?",
+   "side": "no",
+   "contracts": 4,
+   "price": 0.93,
+   "fee": 0.02,
+   "cost": 3.74,
+   "opened_ts": 1797459325,
+   "close_ts": 1797573600.0,
+   "score": 0.621,
+   "shadow": {},
+   "payout": 4.0,
+   "pnl": 0.26,
+   "result": "NO",
+   "closed_ts": 1797598833,
    "won": true
   }
  ],
@@ -37269,34 +37273,41 @@
    1797597924,
    67.862,
    68.592
+  ],
+  [
+   1797598833,
+   68.122,
+   68.632
   ]
  ],
  "last_run": {
-  "ts": 1797597924,
+  "ts": 1797598833,
   "error": null,
-  "markets_scanned": 24,
+  "markets_scanned": 19,
   "candidates": 1,
   "rejections": {
-   "no favorite in 80-95c band": 12,
-   "too little volume": 8,
+   "no favorite in 80-95c band": 9,
+   "too little volume": 6,
    "spread too wide": 3
   },
   "opened": [],
-  "settled": [],
-  "halt": "Drawdown brake: 38.1% below peak. New bets paused \u2014 review settings before resetting.",
+  "settled": [
+   597
+  ],
+  "halt": "Drawdown brake: 37.9% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
     "label": "Will Open vs. Closed Token Volume (open weights share) for Dec 18, 2026 be above 56.5%? \u2014 Above 56.5%",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 486.0,
-    "score": 0.4567
+    "score": 0.4572
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 12,
   "api_calls": 43
  },
  "shadow_since": 1791904549,

@@ -37755,59 +37755,25 @@
    1797684339,
    68.712,
    68.712
+  ],
+  [
+   1797685229,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797684339,
-  "error": null,
-  "markets_scanned": 189,
-  "candidates": 4,
-  "rejections": {
-   "too little volume": 147,
-   "no favorite in 80-95c band": 31,
-   "spread too wide": 7
-  },
+  "ts": 1797685229,
+  "error": "KalshiAPIError: HTTP 403: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=iso-8859-1\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>403 ERROR</H1>\n<H2>The request could ",
+  "markets_scanned": 0,
+  "candidates": 0,
+  "rejections": {},
   "opened": [],
   "settled": [],
-  "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [
-   {
-    "label": "Over 99.5 points scored",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 30.74,
-    "volume_24h": 1175.95,
-    "score": 0.5675
-   },
-   {
-    "label": "Over 119.5 points scored",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 30.74,
-    "volume_24h": 1244.43,
-    "score": 0.5393
-   },
-   {
-    "label": "Will there be at least 3 presidential actions in the week of Dec 13, 2026? \u2014 At least 3",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 26.24,
-    "volume_24h": 2408.34,
-    "score": 0.5188
-   },
-   {
-    "label": "Over 109.5 points scored",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 30.74,
-    "volume_24h": 894.17,
-    "score": 0.5186
-   }
-  ],
+  "halt": null,
+  "top_candidates": [],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
-  "api_calls": 42
+  "api_calls": 1
  },
  "shadow_since": 1791904549,
  "phase": {

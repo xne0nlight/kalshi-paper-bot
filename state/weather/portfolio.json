@@ -2,30 +2,11 @@
  "version": 1,
  "created_ts": 1792431793,
  "starting_bankroll": 100.0,
- "cash": 72.3187,
+ "cash": 73.3187,
  "fees_paid": 0.0,
  "next_id": 5074,
  "orders": [],
  "positions": [
-  {
-   "ticker": "KXLOWTDEN-26DEC18-T17",
-   "event_ticker": "KXLOWTDEN-26DEC18",
-   "series": "KXLOWTDEN",
-   "kind": "low",
-   "code": "DEN",
-   "date": "2026-12-18",
-   "label": "DEN low \u226416\u00b0 12-18",
-   "side": "no",
-   "strategy": "edge",
-   "close_ts": 1797663540.0,
-   "q_model": 0.9984,
-   "id": 4781,
-   "contracts": 1.0,
-   "cost": 0.44,
-   "opened_ts": 1797549331,
-   "mark_price": 0.93,
-   "avg_price": 0.44
-  },
   {
    "ticker": "KXLOWTPHX-26DEC18-B43.5",
    "event_ticker": "KXLOWTPHX-26DEC18",
@@ -101,25 +82,6 @@
    "opened_ts": 1797585330,
    "mark_price": 0.96,
    "avg_price": 0.08
-  },
-  {
-   "ticker": "KXLOWTDEN-26DEC18-B17.5",
-   "event_ticker": "KXLOWTDEN-26DEC18",
-   "series": "KXLOWTDEN",
-   "kind": "low",
-   "code": "DEN",
-   "date": "2026-12-18",
-   "label": "DEN low 17\u201318\u00b0 12-18",
-   "side": "no",
-   "strategy": "edge",
-   "close_ts": 1797663540.0,
-   "q_model": 0.959,
-   "id": 4854,
-   "contracts": 1.0,
-   "cost": 0.38,
-   "opened_ts": 1797587127,
-   "mark_price": 0.99,
-   "avg_price": 0.38
   },
   {
    "ticker": "KXLOWTAUS-26DEC19-T29",
@@ -308,7 +270,7 @@
    "contracts": 1.0,
    "cost": 0.17,
    "opened_ts": 1797625843,
-   "mark_price": 0.21,
+   "mark_price": 0.2,
    "avg_price": 0.17
   },
   {
@@ -327,7 +289,7 @@
    "contracts": 1.0,
    "cost": 0.36,
    "opened_ts": 1797645646,
-   "mark_price": 0.35,
+   "mark_price": 0.32,
    "avg_price": 0.36
   },
   {
@@ -346,7 +308,7 @@
    "contracts": 1.0,
    "cost": 0.47,
    "opened_ts": 1797648330,
-   "mark_price": 0.52,
+   "mark_price": 0.51,
    "avg_price": 0.47
   },
   {
@@ -384,7 +346,7 @@
    "contracts": 1.0,
    "cost": 0.43,
    "opened_ts": 1797665429,
-   "mark_price": 0.27,
+   "mark_price": 0.26,
    "avg_price": 0.43
   },
   {
@@ -16713,6 +16675,52 @@
    "pnl": 0.2225,
    "result": "YES",
    "closed_ts": 1797687028,
+   "won": true
+  },
+  {
+   "ticker": "KXLOWTDEN-26DEC18-T17",
+   "event_ticker": "KXLOWTDEN-26DEC18",
+   "series": "KXLOWTDEN",
+   "kind": "low",
+   "code": "DEN",
+   "date": "2026-12-18",
+   "label": "DEN low \u226416\u00b0 12-18",
+   "side": "no",
+   "strategy": "edge",
+   "close_ts": 1797663540.0,
+   "q_model": 0.9984,
+   "id": 4781,
+   "contracts": 1.0,
+   "cost": 0.44,
+   "opened_ts": 1797549331,
+   "avg_price": 0.44,
+   "payout": 0.0,
+   "pnl": -0.44,
+   "result": "YES",
+   "closed_ts": 1797688830,
+   "won": false
+  },
+  {
+   "ticker": "KXLOWTDEN-26DEC18-B17.5",
+   "event_ticker": "KXLOWTDEN-26DEC18",
+   "series": "KXLOWTDEN",
+   "kind": "low",
+   "code": "DEN",
+   "date": "2026-12-18",
+   "label": "DEN low 17\u201318\u00b0 12-18",
+   "side": "no",
+   "strategy": "edge",
+   "close_ts": 1797663540.0,
+   "q_model": 0.959,
+   "id": 4854,
+   "contracts": 1.0,
+   "cost": 0.38,
+   "opened_ts": 1797587127,
+   "avg_price": 0.38,
+   "payout": 1.0,
+   "pnl": 0.62,
+   "result": "NO",
+   "closed_ts": 1797688830,
    "won": true
   }
  ],
@@ -33326,6 +33334,11 @@
    1797687929,
    130.1765,
    122.5201
+  ],
+  [
+   1797688830,
+   130.3565,
+   121.5401
   ]
  ],
  "forecast_log": {
@@ -40068,36 +40081,6 @@
     "kind": "low",
     "close_ts": 1797663540.0
    },
-   "KXLOWTDEN-26DEC18-T17": {
-    "q": 0.003335448845882311,
-    "mkt": 0.40499999999999997,
-    "kind": "low",
-    "close_ts": 1797663540.0
-   },
-   "KXLOWTDEN-26DEC18-B23.5": {
-    "q": 0.29576820579189056,
-    "mkt": 0.045000000000000005,
-    "kind": "low",
-    "close_ts": 1797663540.0
-   },
-   "KXLOWTDEN-26DEC18-B21.5": {
-    "q": 0.2036965230807718,
-    "mkt": 0.175,
-    "kind": "low",
-    "close_ts": 1797663540.0
-   },
-   "KXLOWTDEN-26DEC18-B19.5": {
-    "q": 0.09308115509238989,
-    "mkt": 0.225,
-    "kind": "low",
-    "close_ts": 1797663540.0
-   },
-   "KXLOWTDEN-26DEC18-B17.5": {
-    "q": 0.024890144259383937,
-    "mkt": 0.18,
-    "kind": "low",
-    "close_ts": 1797663540.0
-   },
    "KXHIGHTPHX-26DEC18-T76": {
     "q": 0.014500154999933177,
     "mkt": 0.005,
@@ -41973,14 +41956,14 @@
   },
   "totals": {
    "all": {
-    "n": 10032,
-    "model": 1309.8600949201812,
-    "market": 944.4804750000494
+    "n": 10037,
+    "model": 1310.9916898734953,
+    "market": 944.9501750000494
    },
    "low": {
-    "n": 5016,
-    "model": 693.0868917560499,
-    "market": 495.7346749999937
+    "n": 5021,
+    "model": 694.2184867093644,
+    "market": 496.20437499999366
    },
    "high": {
     "n": 5016,
@@ -41990,11 +41973,20 @@
   }
  },
  "last_run": {
-  "ts": 1797687929,
+  "ts": 1797688830,
   "error": null,
   "errors": [],
   "fills": [],
-  "settled": [],
+  "settled": [
+   {
+    "ticker": "KXLOWTDEN-26DEC18-T17",
+    "pnl": -0.44
+   },
+   {
+    "ticker": "KXLOWTDEN-26DEC18-B17.5",
+    "pnl": 0.62
+   }
+  ],
   "cancelled": [],
   "placed": [],
   "markets": 0,
@@ -42002,7 +41994,7 @@
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 20.1
+  "seconds": 26.4
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

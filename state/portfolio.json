@@ -38345,20 +38345,97 @@
    1797790528,
    68.712,
    68.712
+  ],
+  [
+   1797791432,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797790528,
-  "error": "KalshiAPIError: HTTP 504: {\"error\":{\"code\":\"context_deadline_exceeded\",\"message\":\"context deadline exceeded\"}}",
-  "markets_scanned": 0,
-  "candidates": 0,
-  "rejections": {},
+  "ts": 1797791432,
+  "error": null,
+  "markets_scanned": 4205,
+  "candidates": 9,
+  "rejections": {
+   "too little volume": 4049,
+   "no favorite in 80-95c band": 125,
+   "spread too wide": 15,
+   "nothing for sale at the ask": 7
+  },
   "opened": [],
   "settled": [],
-  "halt": null,
-  "top_candidates": [],
+  "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
+  "top_candidates": [
+   {
+    "label": "Zurich wins",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 24.99,
+    "volume_24h": 88988.74,
+    "score": 0.5678
+   },
+   {
+    "label": "Will the maximum temperature be 49-50\u00b0 on Dec 21, 2026? \u2014 49\u00b0 to 50\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 34.47,
+    "volume_24h": 687.45,
+    "score": 0.5147
+   },
+   {
+    "label": "Will it rain in College Station on Dec 21, 2026?",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 35.49,
+    "volume_24h": 4166.0,
+    "score": 0.5021
+   },
+   {
+    "label": "Will the maximum temperature be 52-53\u00b0 on Dec 21, 2026? \u2014 52\u00b0 to 53\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 34.47,
+    "volume_24h": 384.95,
+    "score": 0.4959
+   },
+   {
+    "label": "Will the silver close price be above 43.75 USD/t.oz on December 21, 2026 at 5:00 PM EST? \u2014 Above $43.75",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 27.49,
+    "volume_24h": 435.04,
+    "score": 0.4607
+   },
+   {
+    "label": "Will it rain in Boston on Dec 21, 2026?",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 34.49,
+    "volume_24h": 1596.15,
+    "score": 0.4521
+   },
+   {
+    "label": "Will the maximum temperature be 64-65\u00b0 on Dec 21, 2026? \u2014 64\u00b0 to 65\u00b0",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 34.47,
+    "volume_24h": 660.0,
+    "score": 0.4034
+   },
+   {
+    "label": "Will it rain in San Antonio on Dec 21, 2026?",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 35.49,
+    "volume_24h": 4040.9,
+    "score": 0.4011
+   }
+  ],
   "skipped": {},
-  "api_calls": 17
+  "watch_added": 0,
+  "watch_graded": 0,
+  "api_calls": 41
  },
  "shadow_since": 1791904549,
  "phase": {

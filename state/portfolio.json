@@ -38305,38 +38305,60 @@
    1797783343,
    68.712,
    68.712
+  ],
+  [
+   1797784231,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797783343,
+  "ts": 1797784231,
   "error": null,
   "markets_scanned": 4097,
-  "candidates": 2,
+  "candidates": 4,
   "rejections": {
-   "too little volume": 3990,
+   "too little volume": 3988,
    "no favorite in 80-95c band": 90,
-   "spread too wide": 9,
-   "nothing for sale at the ask": 6
+   "spread too wide": 7,
+   "nothing for sale at the ask": 7,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Dune: Part Three Rotten Tomatoes score? \u2014 Above 77",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 22.49,
+    "volume_24h": 61727.61,
+    "score": 0.6037
+   },
+   {
     "label": "Zurich wins",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 27.24,
+    "hours_to_close": 26.99,
     "volume_24h": 88836.76,
-    "score": 0.5632
+    "score": 0.5637
    },
    {
     "label": "Will the silver close price be above 43.75 USD/t.oz on December 21, 2026 at 5:00 PM EST? \u2014 Above $43.75",
     "side": "no",
-    "price": 0.83,
-    "hours_to_close": 29.74,
-    "volume_24h": 429.04,
-    "score": 0.4363
+    "price": 0.85,
+    "hours_to_close": 29.49,
+    "volume_24h": 432.04,
+    "score": 0.4569
+   },
+   {
+    "label": "Will satisfaction with wage compensation fall below 52.3% in 2026? \u2014 Below 52.3%",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 23.47,
+    "volume_24h": 858.79,
+    "score": 0.3813
    }
   ],
   "skipped": {},

@@ -232,7 +232,7 @@
    "contracts": 10.0,
    "cost": 8.7,
    "opened_ts": 1797781530,
-   "mark_price": 0.54,
+   "mark_price": 0.53,
    "avg_price": 0.87
   },
   {
@@ -270,7 +270,7 @@
    "contracts": 1.0,
    "cost": 0.46,
    "opened_ts": 1797786929,
-   "mark_price": 0.4,
+   "mark_price": 0.44,
    "avg_price": 0.46
   },
   {
@@ -346,7 +346,7 @@
    "contracts": 1.0,
    "cost": 0.1,
    "opened_ts": 1797822929,
-   "mark_price": 0.11,
+   "mark_price": 0.05,
    "avg_price": 0.1
   },
   {
@@ -422,7 +422,7 @@
    "contracts": 7.2,
    "cost": 6.336,
    "opened_ts": 1797839128,
-   "mark_price": 0.8,
+   "mark_price": 0.81,
    "avg_price": 0.88
   },
   {
@@ -35237,6 +35237,11 @@
    1797858929,
    118.3787,
    117.2232
+  ],
+  [
+   1797859828,
+   118.3787,
+   117.1752
   ]
  ],
  "forecast_log": {
@@ -42105,42 +42110,6 @@
     "kind": "high",
     "close_ts": 1797836340.0
    },
-   "KXLOWTMIN-26DEC20-T27": {
-    "q": 0.47985412869949434,
-    "mkt": 0.825,
-    "kind": "low",
-    "close_ts": 1797832740.0
-   },
-   "KXLOWTMIN-26DEC20-T20": {
-    "q": 0.012405574717267743,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1797832740.0
-   },
-   "KXLOWTMIN-26DEC20-B26.5": {
-    "q": 0.20798085321278628,
-    "mkt": 0.15500000000000003,
-    "kind": "low",
-    "close_ts": 1797832740.0
-   },
-   "KXLOWTMIN-26DEC20-B24.5": {
-    "q": 0.16566598773292798,
-    "mkt": 0.02,
-    "kind": "low",
-    "close_ts": 1797832740.0
-   },
-   "KXLOWTMIN-26DEC20-B22.5": {
-    "q": 0.09520631925333524,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1797832740.0
-   },
-   "KXLOWTMIN-26DEC20-B20.5": {
-    "q": 0.03888713638418934,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1797832740.0
-   },
    "KXLOWTSFO-26DEC21-T48": {
     "q": 0.005801345970795232,
     "mkt": 0.01,
@@ -43944,14 +43913,14 @@
   },
   "totals": {
    "all": {
-    "n": 10626,
-    "model": 1384.1519054511052,
-    "market": 1001.2668500000561
+    "n": 10632,
+    "model": 1384.5038887842168,
+    "market": 1001.3219750000563
    },
    "low": {
-    "n": 5310,
-    "model": 733.2135229268691,
-    "market": 527.2121499999935
+    "n": 5316,
+    "model": 733.5655062599808,
+    "market": 527.2672749999937
    },
    "high": {
     "n": 5316,
@@ -43961,72 +43930,11 @@
   }
  },
  "last_run": {
-  "ts": 1797858929,
+  "ts": 1797859828,
   "error": null,
   "errors": [],
   "fills": [],
-  "settled": [
-   {
-    "ticker": "KXHIGHTSDF-26DEC20-T57",
-    "pnl": 2.25
-   },
-   {
-    "ticker": "KXHIGHTNOLA-26DEC20-T58",
-    "pnl": 2.55
-   },
-   {
-    "ticker": "KXHIGHTSDF-26DEC20-B54.5",
-    "pnl": -0.13
-   },
-   {
-    "ticker": "KXHIGHNY-26DEC20-B43.5",
-    "pnl": -0.27
-   },
-   {
-    "ticker": "KXHIGHTMIN-26DEC20-T43",
-    "pnl": -0.45
-   },
-   {
-    "ticker": "KXLOWTNOLA-26DEC20-T41",
-    "pnl": -0.7
-   },
-   {
-    "ticker": "KXLOWTNYC-26DEC20-B27.5",
-    "pnl": 0.02
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC20-B55.5",
-    "pnl": 0.59
-   },
-   {
-    "ticker": "KXLOWTDAL-26DEC20-T42",
-    "pnl": -0.09
-   },
-   {
-    "ticker": "KXHIGHTOKC-26DEC20-B63.5",
-    "pnl": -0.28
-   },
-   {
-    "ticker": "KXHIGHTBOS-26DEC20-B38.5",
-    "pnl": -0.25
-   },
-   {
-    "ticker": "KXHIGHTATL-26DEC20-B57.5",
-    "pnl": -0.26
-   },
-   {
-    "ticker": "KXHIGHTHOU-26DEC20-T62",
-    "pnl": -3.28
-   },
-   {
-    "ticker": "KXHIGHTSDF-26DEC20-B56.5",
-    "pnl": -0.34
-   },
-   {
-    "ticker": "KXHIGHTOKC-26DEC20-B61.5",
-    "pnl": -0.18
-   }
-  ],
+  "settled": [],
   "cancelled": [],
   "placed": [],
   "markets": 0,
@@ -44034,7 +43942,7 @@
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 22.7
+  "seconds": 21.5
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

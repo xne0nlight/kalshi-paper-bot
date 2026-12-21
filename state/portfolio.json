@@ -38800,15 +38800,20 @@
    1797872431,
    68.712,
    68.712
+  ],
+  [
+   1797873331,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797872431,
+  "ts": 1797873331,
   "error": null,
   "markets_scanned": 739,
-  "candidates": 5,
+  "candidates": 6,
   "rejections": {
-   "too little volume": 700,
+   "too little volume": 699,
    "no favorite in 80-95c band": 31,
    "spread too wide": 3
   },
@@ -38819,46 +38824,54 @@
    {
     "label": "Will the brent crude oil close price be above 90.50 USD/Bbl on December 22, 2026 at 5:00 PM EST? \u2014 Above $90.50",
     "side": "no",
-    "price": 0.93,
-    "hours_to_close": 28.99,
+    "price": 0.95,
+    "hours_to_close": 28.74,
     "volume_24h": 250.0,
-    "score": 0.52
+    "score": 0.5404
    },
    {
     "label": "Will the brent crude oil close price be above 90 USD/Bbl on December 22, 2026 at 5:00 PM EST? \u2014 Above $90",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 28.99,
+    "price": 0.92,
+    "hours_to_close": 28.74,
     "volume_24h": 250.5,
-    "score": 0.4801
+    "score": 0.5105
+   },
+   {
+    "label": "Will the gold close price be above 3680 USD/t.oz on December 22, 2026 at 5:00 PM EST? \u2014 Above $3680",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 28.74,
+    "volume_24h": 306.0,
+    "score": 0.507
    },
    {
     "label": "Will it rain in Detroit on Dec 22, 2026?",
     "side": "no",
     "price": 0.87,
-    "hours_to_close": 35.99,
-    "volume_24h": 2105.06,
-    "score": 0.4693
-   },
-   {
-    "label": "Will it rain in Atlanta on Dec 22, 2026?",
-    "side": "yes",
-    "price": 0.84,
-    "hours_to_close": 35.99,
-    "volume_24h": 784.57,
-    "score": 0.4071
+    "hours_to_close": 35.74,
+    "volume_24h": 2108.06,
+    "score": 0.4696
    },
    {
     "label": "Will the brent crude oil close price be above 86.50 USD/Bbl on December 22, 2026 at 5:00 PM EST? \u2014 Above $86.50",
     "side": "yes",
-    "price": 0.85,
-    "hours_to_close": 28.99,
+    "price": 0.83,
+    "hours_to_close": 28.74,
     "volume_24h": 255.0,
-    "score": 0.3906
+    "score": 0.4211
+   },
+   {
+    "label": "Will it rain in Atlanta on Dec 22, 2026?",
+    "side": "yes",
+    "price": 0.83,
+    "hours_to_close": 35.74,
+    "volume_24h": 797.57,
+    "score": 0.348
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 0,
   "watch_graded": 0,
   "api_calls": 41
  },

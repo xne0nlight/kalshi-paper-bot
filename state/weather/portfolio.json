@@ -2,9 +2,9 @@
  "version": 1,
  "created_ts": 1792431793,
  "starting_bankroll": 100.0,
- "cash": 11.9667,
+ "cash": 11.9267,
  "fees_paid": 0.0,
- "next_id": 5346,
+ "next_id": 5349,
  "orders": [
   {
    "ticker": "KXHIGHTORL-26DEC21-B72.5",
@@ -26,54 +26,8 @@
    "contracts": 8,
    "filled": 0.0,
    "placed_ts": 1797837327,
-   "checked_ts": 1797844539,
+   "checked_ts": 1797845430,
    "reserved": 7.28
-  },
-  {
-   "ticker": "KXHIGHTEWR-26DEC21-B54.5",
-   "event_ticker": "KXHIGHTEWR-26DEC21",
-   "series": "KXHIGHTEWR",
-   "kind": "high",
-   "code": "EWR",
-   "date": "2026-12-21",
-   "label": "EWR high 54\u201355\u00b0 12-21",
-   "side": "no",
-   "close_ts": 1797915540.0,
-   "q_model": 0.8617,
-   "mid": 0.34,
-   "strategy": "edge",
-   "price": 0.32,
-   "edge": 0.5356,
-   "q_used": 0.5978,
-   "id": 5335,
-   "contracts": 2,
-   "filled": 0.0,
-   "placed_ts": 1797840947,
-   "checked_ts": 1797844539,
-   "reserved": 0.64
-  },
-  {
-   "ticker": "KXLOWTCHI-26DEC21-B27.5",
-   "event_ticker": "KXLOWTCHI-26DEC21",
-   "series": "KXLOWTCHI",
-   "kind": "low",
-   "code": "MDW",
-   "date": "2026-12-21",
-   "label": "MDW low 27\u201328\u00b0 12-21",
-   "side": "no",
-   "close_ts": 1797919140.0,
-   "q_model": 0.8976,
-   "mid": 0.91,
-   "strategy": "favorite",
-   "price": 0.86,
-   "edge": 0.0376,
-   "q_used": 0.9038,
-   "id": 5344,
-   "contracts": 1,
-   "filled": 0.0,
-   "placed_ts": 1797844539,
-   "checked_ts": 1797844539,
-   "reserved": 0.86
   },
   {
    "ticker": "KXLOWTCHI-26DEC21-T30",
@@ -85,7 +39,7 @@
    "label": "MDW low \u226531\u00b0 12-21",
    "side": "yes",
    "close_ts": 1797919140.0,
-   "q_model": 0.6522,
+   "q_model": 0.5236,
    "mid": 0.24,
    "strategy": "edge",
    "price": 0.12,
@@ -95,8 +49,77 @@
    "contracts": 1,
    "filled": 0.0,
    "placed_ts": 1797844539,
-   "checked_ts": 1797844539,
+   "checked_ts": 1797845430,
    "reserved": 0.12
+  },
+  {
+   "ticker": "KXLOWTDC-26DEC21-B33.5",
+   "event_ticker": "KXLOWTDC-26DEC21",
+   "series": "KXLOWTDC",
+   "kind": "low",
+   "code": "DCA",
+   "date": "2026-12-21",
+   "label": "DCA low 33\u201334\u00b0 12-21",
+   "side": "no",
+   "close_ts": 1797915540.0,
+   "q_model": 0.9522,
+   "mid": 0.955,
+   "strategy": "favorite",
+   "price": 0.92,
+   "edge": 0.0322,
+   "q_used": 0.9536,
+   "id": 5346,
+   "contracts": 1,
+   "filled": 0.0,
+   "placed_ts": 1797845430,
+   "checked_ts": 1797845430,
+   "reserved": 0.92
+  },
+  {
+   "ticker": "KXLOWTSAN-26DEC21-T55",
+   "event_ticker": "KXLOWTSAN-26DEC21",
+   "series": "KXLOWTSAN",
+   "kind": "low",
+   "code": "SAN",
+   "date": "2026-12-21",
+   "label": "SAN low \u226556\u00b0 12-21",
+   "side": "no",
+   "close_ts": 1797926340.0,
+   "q_model": 0.9995,
+   "mid": 0.57,
+   "strategy": "edge",
+   "price": 0.39,
+   "edge": 0.6095,
+   "q_used": 0.7848,
+   "id": 5347,
+   "contracts": 1,
+   "filled": 0.0,
+   "placed_ts": 1797845430,
+   "checked_ts": 1797845430,
+   "reserved": 0.39
+  },
+  {
+   "ticker": "KXHIGHTSAN-26DEC21-B63.5",
+   "event_ticker": "KXHIGHTSAN-26DEC21",
+   "series": "KXHIGHTSAN",
+   "kind": "high",
+   "code": "SAN",
+   "date": "2026-12-21",
+   "label": "SAN high 63\u201364\u00b0 12-21",
+   "side": "yes",
+   "close_ts": 1797926340.0,
+   "q_model": 0.7409,
+   "mid": 0.42,
+   "strategy": "edge",
+   "price": 0.23,
+   "edge": 0.5109,
+   "q_used": 0.5805,
+   "id": 5348,
+   "contracts": 1,
+   "filled": 0.0,
+   "placed_ts": 1797845430,
+   "checked_ts": 1797845430,
+   "reserved": 0.23
   }
  ],
  "positions": [
@@ -648,7 +671,7 @@
    "contracts": 1.0,
    "cost": 0.46,
    "opened_ts": 1797786929,
-   "mark_price": 0.4,
+   "mark_price": 0.35,
    "avg_price": 0.46
   },
   {
@@ -686,7 +709,7 @@
    "contracts": 1.0,
    "cost": 0.36,
    "opened_ts": 1797792330,
-   "mark_price": 0.22,
+   "mark_price": 0.26,
    "avg_price": 0.36
   },
   {
@@ -781,7 +804,7 @@
    "contracts": 1.0,
    "cost": 0.23,
    "opened_ts": 1797836429,
-   "mark_price": 0.04,
+   "mark_price": 0.05,
    "avg_price": 0.23
   },
   {
@@ -876,7 +899,7 @@
    "contracts": 1.0,
    "cost": 0.23,
    "opened_ts": 1797842731,
-   "mark_price": 0.28,
+   "mark_price": 0.31,
    "avg_price": 0.23
   },
   {
@@ -895,7 +918,7 @@
    "contracts": 7.0,
    "cost": 5.74,
    "opened_ts": 1797843630,
-   "mark_price": 0.76,
+   "mark_price": 0.73,
    "avg_price": 0.82
   },
   {
@@ -914,7 +937,7 @@
    "contracts": 0.11,
    "cost": 0.011,
    "opened_ts": 1797844539,
-   "mark_price": 0.07,
+   "mark_price": 0.06,
    "avg_price": 0.1
   }
  ],
@@ -35190,6 +35213,11 @@
    1797844539,
    119.1987,
    118.9864
+  ],
+  [
+   1797845430,
+   119.1987,
+   118.8053
   ]
  ],
  "forecast_log": {
@@ -45174,143 +45202,40 @@
   }
  },
  "last_run": {
-  "ts": 1797844539,
+  "ts": 1797845430,
   "error": null,
   "errors": [],
-  "fills": [
-   {
-    "ticker": "KXLOWTDEN-26DEC21-B30.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.82,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTDEN-26DEC21-B30.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.82,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTDEN-26DEC21-B30.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.82,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTDEN-26DEC21-B30.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.82,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "side": "yes",
-    "qty": 0.01,
-    "price": 0.1,
-    "strategy": "edge"
-   }
-  ],
+  "fills": [],
   "settled": [],
   "cancelled": [
    {
-    "ticker": "KXLOWTDEN-26DEC21-B30.5",
-    "reason": "reprice 0.82->0.77"
+    "ticker": "KXHIGHTEWR-26DEC21-B54.5",
+    "reason": "reprice 0.32->0.35"
    },
    {
-    "ticker": "KXLOWTTTN-26DEC21-T35",
-    "reason": "reprice 0.11->0.21"
-   },
-   {
-    "ticker": "KXLOWTATL-26DEC21-T35",
-    "reason": "reprice 0.10->0.08"
+    "ticker": "KXLOWTCHI-26DEC21-B27.5",
+    "reason": "reprice 0.86->0.85"
    }
   ],
   "placed": [
    {
-    "ticker": "KXLOWTCHI-26DEC21-B27.5",
+    "ticker": "KXLOWTDC-26DEC21-B33.5",
     "side": "no",
-    "price": 0.86,
+    "price": 0.92,
     "contracts": 1,
     "strategy": "favorite"
    },
    {
-    "ticker": "KXLOWTCHI-26DEC21-T30",
+    "ticker": "KXLOWTSAN-26DEC21-T55",
+    "side": "no",
+    "price": 0.39,
+    "contracts": 1,
+    "strategy": "edge"
+   },
+   {
+    "ticker": "KXHIGHTSAN-26DEC21-B63.5",
     "side": "yes",
-    "price": 0.12,
+    "price": 0.23,
     "contracts": 1,
     "strategy": "edge"
    }
@@ -45354,12 +45279,12 @@
       "label": "43\u201344\u00b0",
       "q": 0.368,
       "bid": 0.19,
-      "ask": 0.34
+      "ask": 0.33
      },
      {
       "label": "45\u201346\u00b0",
       "q": 0.245,
-      "bid": 0.36,
+      "bid": 0.37,
       "ask": 0.65
      },
      {
@@ -45406,7 +45331,7 @@
      {
       "label": "26\u201327\u00b0",
       "q": 0.115,
-      "bid": 0.01,
+      "bid": null,
       "ask": 0.04
      },
      {
@@ -45419,7 +45344,7 @@
       "label": "30\u201331\u00b0",
       "q": 0.397,
       "bid": 0.27,
-      "ask": 0.47
+      "ask": 0.48
      },
      {
       "label": "32\u201333\u00b0",
@@ -45431,7 +45356,7 @@
       "label": "\u226534\u00b0",
       "q": 0.024,
       "bid": 0.01,
-      "ask": 0.03
+      "ask": 0.04
      }
     ]
    },
@@ -45490,7 +45415,7 @@
       "label": "\u226556\u00b0",
       "q": 0.0,
       "bid": 0.24,
-      "ask": 0.59
+      "ask": 0.62
      }
     ]
    },
@@ -45537,19 +45462,19 @@
       "label": "43\u201344\u00b0",
       "q": 0.239,
       "bid": 0.14,
-      "ask": 0.22
+      "ask": 0.23
      },
      {
       "label": "45\u201346\u00b0",
       "q": 0.199,
-      "bid": 0.28,
-      "ask": 0.38
+      "bid": 0.3,
+      "ask": 0.39
      },
      {
       "label": "\u226547\u00b0",
       "q": 0.142,
-      "bid": 0.39,
-      "ask": 0.47
+      "bid": 0.41,
+      "ask": 0.46
      }
     ]
    },
@@ -45564,7 +45489,7 @@
      "p90": 53.7
     },
     "nbm": 52.6,
-    "observed": 62.6,
+    "observed": 62.059999999999995,
     "bias": 0.11,
     "bias_src": "own 21d",
     "kernel_sd": 0.9,
@@ -45595,13 +45520,13 @@
      {
       "label": "51\u201352\u00b0",
       "q": 0.264,
-      "bid": 0.24,
-      "ask": 0.43
+      "bid": 0.28,
+      "ask": 0.36
      },
      {
       "label": "53\u201354\u00b0",
       "q": 0.21,
-      "bid": 0.31,
+      "bid": 0.36,
       "ask": 0.46
      },
      {
@@ -45701,7 +45626,7 @@
      {
       "label": "37\u201338\u00b0",
       "q": 0.504,
-      "bid": 0.06,
+      "bid": 0.07,
       "ask": 0.11
      },
      {
@@ -45760,7 +45685,7 @@
      {
       "label": "63\u201364\u00b0",
       "q": 0.741,
-      "bid": 0.33,
+      "bid": 0.22,
       "ask": 0.62
      },
      {
@@ -45825,14 +45750,14 @@
      {
       "label": "59\u201360\u00b0",
       "q": 0.422,
-      "bid": 0.34,
+      "bid": 0.36,
       "ask": 0.37
      },
      {
       "label": "61\u201362\u00b0",
       "q": 0.475,
-      "bid": 0.63,
-      "ask": 0.64
+      "bid": 0.61,
+      "ask": 0.63
      },
      {
       "label": "63\u201364\u00b0",
@@ -45878,8 +45803,8 @@
      {
       "label": "64\u201365\u00b0",
       "q": 0.29,
-      "bid": 0.61,
-      "ask": 0.62
+      "bid": 0.6,
+      "ask": 0.61
      },
      {
       "label": "66\u201367\u00b0",
@@ -45944,25 +45869,25 @@
       "label": "43\u201344\u00b0",
       "q": 0.024,
       "bid": null,
-      "ask": 0.03
+      "ask": 0.02
      },
      {
       "label": "45\u201346\u00b0",
       "q": 0.14,
       "bid": 0.03,
-      "ask": 0.09
+      "ask": 0.11
      },
      {
       "label": "47\u201348\u00b0",
       "q": 0.343,
-      "bid": 0.17,
-      "ask": 0.3
+      "bid": 0.37,
+      "ask": 0.5
      },
      {
       "label": "\u226549\u00b0",
       "q": 0.489,
-      "bid": 0.54,
-      "ask": 0.73
+      "bid": 0.48,
+      "ask": 0.55
      }
     ]
    },
@@ -45977,7 +45902,7 @@
      "p90": 39.0
     },
     "nbm": 36.5,
-    "observed": 48.2,
+    "observed": 46.94,
     "bias": -2.26,
     "bias_src": "own 21d",
     "kernel_sd": 2.57,
@@ -45996,14 +45921,14 @@
      {
       "label": "30\u201331\u00b0",
       "q": 0.102,
-      "bid": 0.16,
-      "ask": 0.24
+      "bid": 0.19,
+      "ask": 0.27
      },
      {
       "label": "32\u201333\u00b0",
       "q": 0.16,
-      "bid": 0.18,
-      "ask": 0.22
+      "bid": 0.1,
+      "ask": 0.21
      },
      {
       "label": "34\u201335\u00b0",
@@ -46192,12 +46117,12 @@
       "label": "57\u201358\u00b0",
       "q": 0.235,
       "bid": 0.04,
-      "ask": 0.26
+      "ask": 0.27
      },
      {
       "label": "\u226559\u00b0",
       "q": 0.146,
-      "bid": 0.79,
+      "bid": 0.78,
       "ask": 0.97
      }
     ]
@@ -46213,7 +46138,7 @@
      "p90": 44.5
     },
     "nbm": 46.8,
-    "observed": 39.2,
+    "observed": 39.02,
     "bias": -4.51,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -46225,19 +46150,19 @@
     "rows": [
      {
       "label": "\u226437\u00b0",
-      "q": 0.179,
-      "bid": 0.32,
-      "ask": 0.72
+      "q": 0.195,
+      "bid": 0.42,
+      "ask": 0.69
      },
      {
       "label": "38\u201339\u00b0",
-      "q": 0.496,
-      "bid": 0.28,
-      "ask": 0.66
+      "q": 0.547,
+      "bid": 0.31,
+      "ask": 0.61
      },
      {
       "label": "40\u201341\u00b0",
-      "q": 0.325,
+      "q": 0.258,
       "bid": null,
       "ask": 0.01
      },
@@ -46298,24 +46223,24 @@
       "label": "46\u201347\u00b0",
       "q": 0.06,
       "bid": 0.02,
-      "ask": 0.1
+      "ask": 0.09
      },
      {
       "label": "48\u201349\u00b0",
       "q": 0.169,
       "bid": 0.01,
-      "ask": 0.08
+      "ask": 0.07
      },
      {
       "label": "50\u201351\u00b0",
       "q": 0.309,
       "bid": 0.27,
-      "ask": 0.33
+      "ask": 0.32
      },
      {
       "label": "\u226552\u00b0",
       "q": 0.444,
-      "bid": 0.51,
+      "bid": 0.46,
       "ask": 0.79
      }
     ]
@@ -46357,7 +46282,7 @@
       "label": "21\u201322\u00b0",
       "q": 0.084,
       "bid": null,
-      "ask": 0.04
+      "ask": 0.05
      },
      {
       "label": "23\u201324\u00b0",
@@ -46369,7 +46294,7 @@
       "label": "25\u201326\u00b0",
       "q": 0.212,
       "bid": 0.02,
-      "ask": 0.07
+      "ask": 0.05
      },
      {
       "label": "\u226527\u00b0",
@@ -46410,7 +46335,7 @@
       "label": "53\u201354\u00b0",
       "q": 0.229,
       "bid": 0.01,
-      "ask": 0.06
+      "ask": 0.05
      },
      {
       "label": "55\u201356\u00b0",
@@ -46422,7 +46347,7 @@
       "label": "57\u201358\u00b0",
       "q": 0.302,
       "bid": 0.78,
-      "ask": 0.96
+      "ask": 0.95
      },
      {
       "label": "59\u201360\u00b0",
@@ -46481,18 +46406,18 @@
       "label": "52\u201353\u00b0",
       "q": 0.269,
       "bid": null,
-      "ask": 0.07
+      "ask": 0.05
      },
      {
       "label": "54\u201355\u00b0",
       "q": 0.253,
       "bid": 0.01,
-      "ask": 0.04
+      "ask": 0.07
      },
      {
       "label": "\u226556\u00b0",
       "q": 0.179,
-      "bid": 0.93,
+      "bid": 0.94,
       "ask": 0.99
      }
     ]
@@ -46508,7 +46433,7 @@
      "p90": 34.8
     },
     "nbm": 31.9,
-    "observed": 33.08,
+    "observed": 30.92,
     "bias": 0.85,
     "bias_src": "own 21d",
     "kernel_sd": 1.79,
@@ -46532,27 +46457,27 @@
      },
      {
       "label": "25\u201326\u00b0",
-      "q": 0.022,
+      "q": 0.024,
       "bid": 0.01,
       "ask": 0.02
      },
      {
       "label": "27\u201328\u00b0",
-      "q": 0.102,
+      "q": 0.12,
       "bid": 0.03,
       "ask": 0.15
      },
      {
       "label": "29\u201330\u00b0",
-      "q": 0.222,
-      "bid": 0.36,
+      "q": 0.331,
+      "bid": 0.44,
       "ask": 0.71
      },
      {
       "label": "\u226531\u00b0",
-      "q": 0.652,
+      "q": 0.524,
       "bid": 0.11,
-      "ask": 0.37
+      "ask": 0.39
      }
     ]
    },
@@ -46598,20 +46523,20 @@
      {
       "label": "54\u201355\u00b0",
       "q": 0.267,
-      "bid": 0.01,
-      "ask": 0.08
+      "bid": 0.02,
+      "ask": 0.11
      },
      {
       "label": "56\u201357\u00b0",
       "q": 0.191,
       "bid": 0.06,
-      "ask": 0.17
+      "ask": 0.16
      },
      {
       "label": "\u226558\u00b0",
       "q": 0.112,
-      "bid": 0.56,
-      "ask": 0.78
+      "bid": 0.6,
+      "ask": 0.74
      }
     ]
    },
@@ -46626,7 +46551,7 @@
      "p90": 75.0
     },
     "nbm": 72.9,
-    "observed": 60.8,
+    "observed": 60.980000000000004,
     "bias": 2.07,
     "bias_src": "own 21d",
     "kernel_sd": 1.83,
@@ -46639,7 +46564,7 @@
      {
       "label": "\u226469\u00b0",
       "q": 0.269,
-      "bid": 0.59,
+      "bid": 0.63,
       "ask": 0.69
      },
      {
@@ -46651,8 +46576,8 @@
      {
       "label": "72\u201373\u00b0",
       "q": 0.235,
-      "bid": 0.07,
-      "ask": 0.1
+      "bid": 0.08,
+      "ask": 0.11
      },
      {
       "label": "74\u201375\u00b0",
@@ -46822,8 +46747,8 @@
      {
       "label": "37\u201338\u00b0",
       "q": 0.358,
-      "bid": 0.56,
-      "ask": 0.63
+      "bid": 0.55,
+      "ask": 0.61
      },
      {
       "label": "39\u201340\u00b0",
@@ -46875,14 +46800,14 @@
      {
       "label": "\u226467\u00b0",
       "q": 0.083,
-      "bid": 0.45,
-      "ask": 0.46
+      "bid": 0.4,
+      "ask": 0.42
      },
      {
       "label": "68\u201369\u00b0",
       "q": 0.196,
-      "bid": 0.35,
-      "ask": 0.39
+      "bid": 0.43,
+      "ask": 0.45
      },
      {
       "label": "70\u201371\u00b0",
@@ -46893,8 +46818,8 @@
      {
       "label": "72\u201373\u00b0",
       "q": 0.28,
-      "bid": 0.03,
-      "ask": 0.04
+      "bid": 0.01,
+      "ask": 0.02
      },
      {
       "label": "74\u201375\u00b0",
@@ -46946,7 +46871,7 @@
      {
       "label": "70\u201371\u00b0",
       "q": 0.213,
-      "bid": 0.28,
+      "bid": 0.29,
       "ask": 0.3
      },
      {
@@ -47052,14 +46977,14 @@
      {
       "label": "\u226470\u00b0",
       "q": 0.419,
-      "bid": 0.53,
-      "ask": 0.54
+      "bid": 0.61,
+      "ask": 0.62
      },
      {
       "label": "71\u201372\u00b0",
       "q": 0.215,
-      "bid": 0.32,
-      "ask": 0.34
+      "bid": 0.27,
+      "ask": 0.28
      },
      {
       "label": "73\u201374\u00b0",
@@ -47135,14 +47060,14 @@
      {
       "label": "34\u201335\u00b0",
       "q": 0.293,
-      "bid": 0.43,
-      "ask": 0.46
+      "bid": 0.02,
+      "ask": 0.09
      },
      {
       "label": "\u226536\u00b0",
       "q": 0.344,
       "bid": 0.2,
-      "ask": 0.8
+      "ask": 0.7
      }
     ]
    },
@@ -47195,7 +47120,7 @@
       "label": "37\u201338\u00b0",
       "q": 0.29,
       "bid": 0.21,
-      "ask": 0.39
+      "ask": 0.35
      },
      {
       "label": "\u226539\u00b0",
@@ -47241,14 +47166,14 @@
      {
       "label": "34\u201335\u00b0",
       "q": 0.385,
-      "bid": 0.21,
-      "ask": 0.44
+      "bid": 0.27,
+      "ask": 0.46
      },
      {
       "label": "36\u201337\u00b0",
       "q": 0.479,
-      "bid": 0.47,
-      "ask": 0.7
+      "bid": 0.43,
+      "ask": 0.65
      },
      {
       "label": "38\u201339\u00b0",
@@ -47360,19 +47285,19 @@
       "label": "36\u201337\u00b0",
       "q": 0.151,
       "bid": 0.06,
-      "ask": 0.11
+      "ask": 0.14
      },
      {
       "label": "38\u201339\u00b0",
       "q": 0.297,
-      "bid": 0.25,
-      "ask": 0.32
+      "bid": 0.32,
+      "ask": 0.43
      },
      {
       "label": "40\u201341\u00b0",
       "q": 0.152,
       "bid": 0.26,
-      "ask": 0.42
+      "ask": 0.37
      },
      {
       "label": "\u226542\u00b0",
@@ -47537,25 +47462,25 @@
       "label": "33\u201334\u00b0",
       "q": 0.048,
       "bid": 0.01,
-      "ask": 0.07
+      "ask": 0.08
      },
      {
       "label": "35\u201336\u00b0",
       "q": 0.139,
       "bid": 0.09,
-      "ask": 0.44
+      "ask": 0.45
      },
      {
       "label": "37\u201338\u00b0",
       "q": 0.309,
-      "bid": 0.29,
+      "bid": 0.3,
       "ask": 0.67
      },
      {
       "label": "\u226539\u00b0",
       "q": 0.489,
       "bid": 0.2,
-      "ask": 0.49
+      "ask": 0.52
      }
     ]
    },
@@ -47607,8 +47532,8 @@
      {
       "label": "37\u201338\u00b0",
       "q": 0.208,
-      "bid": 0.09,
-      "ask": 0.54
+      "bid": 0.17,
+      "ask": 0.6
      },
      {
       "label": "\u226539\u00b0",
@@ -47655,24 +47580,24 @@
       "label": "30\u201331\u00b0",
       "q": 0.105,
       "bid": 0.01,
-      "ask": 0.07
+      "ask": 0.06
      },
      {
       "label": "32\u201333\u00b0",
       "q": 0.175,
-      "bid": 0.07,
-      "ask": 0.09
+      "bid": 0.39,
+      "ask": 0.45
      },
      {
       "label": "34\u201335\u00b0",
       "q": 0.237,
-      "bid": 0.43,
-      "ask": 0.72
+      "bid": 0.35,
+      "ask": 0.65
      },
      {
       "label": "\u226536\u00b0",
       "q": 0.428,
-      "bid": 0.07,
+      "bid": 0.06,
       "ask": 0.18
      }
     ]
@@ -47719,7 +47644,7 @@
      {
       "label": "51\u201352\u00b0",
       "q": 0.412,
-      "bid": 0.21,
+      "bid": 0.19,
       "ask": 0.31
      },
      {
@@ -47819,20 +47744,20 @@
      {
       "label": "\u226467\u00b0",
       "q": 0.672,
-      "bid": 0.44,
-      "ask": 0.64
+      "bid": 0.5,
+      "ask": 0.7
      },
      {
       "label": "68\u201369\u00b0",
       "q": 0.16,
-      "bid": 0.19,
-      "ask": 0.39
+      "bid": 0.16,
+      "ask": 0.36
      },
      {
       "label": "70\u201371\u00b0",
       "q": 0.128,
       "bid": 0.06,
-      "ask": 0.23
+      "ask": 0.2
      },
      {
       "label": "72\u201373\u00b0",
@@ -47896,14 +47821,14 @@
      {
       "label": "52\u201353\u00b0",
       "q": 0.296,
-      "bid": 0.21,
-      "ask": 0.32
+      "bid": 0.23,
+      "ask": 0.34
      },
      {
       "label": "54\u201355\u00b0",
       "q": 0.138,
-      "bid": 0.61,
-      "ask": 0.69
+      "bid": 0.57,
+      "ask": 0.66
      },
      {
       "label": "\u226556\u00b0",
@@ -47961,14 +47886,14 @@
      {
       "label": "58\u201359\u00b0",
       "q": 0.155,
-      "bid": 0.26,
-      "ask": 0.31
+      "bid": 0.25,
+      "ask": 0.3
      },
      {
       "label": "\u226560\u00b0",
       "q": 0.065,
-      "bid": 0.59,
-      "ask": 0.6
+      "bid": 0.63,
+      "ask": 0.65
      }
     ]
    },
@@ -48008,20 +47933,20 @@
      {
       "label": "46\u201347\u00b0",
       "q": 0.328,
-      "bid": 0.18,
-      "ask": 0.19
+      "bid": 0.2,
+      "ask": 0.22
      },
      {
       "label": "48\u201349\u00b0",
       "q": 0.305,
       "bid": 0.66,
-      "ask": 0.67
+      "ask": 0.69
      },
      {
       "label": "50\u201351\u00b0",
       "q": 0.142,
-      "bid": 0.09,
-      "ask": 0.1
+      "bid": 0.1,
+      "ask": 0.11
      },
      {
       "label": "\u226552\u00b0",
@@ -48061,14 +47986,14 @@
      {
       "label": "58\u201359\u00b0",
       "q": 0.219,
-      "bid": 0.01,
-      "ask": 0.02
+      "bid": 0.02,
+      "ask": 0.03
      },
      {
       "label": "60\u201361\u00b0",
       "q": 0.318,
-      "bid": 0.16,
-      "ask": 0.17
+      "bid": 0.15,
+      "ask": 0.19
      },
      {
       "label": "62\u201363\u00b0",
@@ -48197,8 +48122,8 @@
      {
       "label": "53\u201354\u00b0",
       "q": 0.116,
-      "bid": 0.34,
-      "ask": 0.36
+      "bid": 0.36,
+      "ask": 0.38
      },
      {
       "label": "\u226555\u00b0",
@@ -48244,8 +48169,8 @@
      {
       "label": "76\u201377\u00b0",
       "q": 0.303,
-      "bid": 0.6,
-      "ask": 0.62
+      "bid": 0.62,
+      "ask": 0.64
      },
      {
       "label": "78\u201379\u00b0",
@@ -48269,25 +48194,15 @@
    }
   ],
   "halt": null,
-  "candidates": 83,
+  "candidates": 82,
   "health": {
-   "open_meteo_ensemble": {
-    "ok": 50,
-    "fail": 0,
-    "last_error": null
-   },
-   "open_meteo_nbm": {
-    "ok": 25,
-    "fail": 0,
-    "last_error": null
-   },
    "nws_observations": {
     "ok": 50,
     "fail": 0,
     "last_error": null
    }
   },
-  "seconds": 28.9
+  "seconds": 24.1
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

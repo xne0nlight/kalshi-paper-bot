@@ -39275,25 +39275,62 @@
    1797957940,
    68.712,
    68.712
+  ],
+  [
+   1797958831,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797957940,
+  "ts": 1797958831,
   "error": null,
-  "markets_scanned": 777,
-  "candidates": 0,
+  "markets_scanned": 659,
+  "candidates": 4,
   "rejections": {
-   "too little volume": 766,
-   "no favorite in 80-95c band": 8,
-   "nothing for sale at the ask": 2,
-   "spread too wide": 1
+   "too little volume": 623,
+   "no favorite in 80-95c band": 29,
+   "spread too wide": 3
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will it rain in Philadelphia on Dec 23, 2026?",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 35.99,
+    "volume_24h": 930.78,
+    "score": 0.5527
+   },
+   {
+    "label": "Will it rain in Trenton on Dec 23, 2026?",
+    "side": "yes",
+    "price": 0.88,
+    "hours_to_close": 35.99,
+    "volume_24h": 2086.0,
+    "score": 0.479
+   },
+   {
+    "label": "Will the maximum temperature be 69-70\u00b0 on Dec 23, 2026? \u2014 69\u00b0 to 70\u00b0",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 35.97,
+    "volume_24h": 311.0,
+    "score": 0.4371
+   },
+   {
+    "label": "Will the maximum temperature be 64-65\u00b0 on Dec 23, 2026? \u2014 64\u00b0 to 65\u00b0",
+    "side": "no",
+    "price": 0.84,
+    "hours_to_close": 35.97,
+    "volume_24h": 979.5,
+    "score": 0.4144
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 48
  },

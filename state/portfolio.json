@@ -39290,18 +39290,23 @@
    1797960629,
    68.712,
    68.712
+  ],
+  [
+   1797961533,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797960629,
+  "ts": 1797961533,
   "error": null,
   "markets_scanned": 659,
-  "candidates": 5,
+  "candidates": 6,
   "rejections": {
    "too little volume": 615,
-   "no favorite in 80-95c band": 32,
-   "nothing for sale at the ask": 4,
-   "spread too wide": 3
+   "no favorite in 80-95c band": 34,
+   "nothing for sale at the ask": 3,
+   "spread too wide": 1
   },
   "opened": [],
   "settled": [],
@@ -39311,47 +39316,55 @@
     "label": "Will it rain in Philadelphia on Dec 23, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 35.49,
+    "hours_to_close": 35.24,
     "volume_24h": 935.78,
-    "score": 0.5635
+    "score": 0.5638
    },
    {
     "label": "Will it rain in Providence on Dec 23, 2026?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.49,
-    "volume_24h": 286.9,
-    "score": 0.5351
+    "hours_to_close": 35.24,
+    "volume_24h": 334.9,
+    "score": 0.4904
    },
    {
     "label": "Will the maximum temperature be 64-65\u00b0 on Dec 23, 2026? \u2014 64\u00b0 to 65\u00b0",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 35.48,
+    "hours_to_close": 35.22,
     "volume_24h": 997.5,
-    "score": 0.4856
+    "score": 0.4859
+   },
+   {
+    "label": "Will the gold close price be above 3649 USD/t.oz on December 23, 2026 at 5:00 PM EST? \u2014 Above $3649",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 28.24,
+    "volume_24h": 333.01,
+    "score": 0.4606
    },
    {
     "label": "Will it rain in Trenton on Dec 23, 2026?",
     "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 35.49,
-    "volume_24h": 2086.0,
-    "score": 0.4796
+    "price": 0.89,
+    "hours_to_close": 35.24,
+    "volume_24h": 2092.71,
+    "score": 0.44
    },
    {
     "label": "Will the maximum temperature be 69-70\u00b0 on Dec 23, 2026? \u2014 69\u00b0 to 70\u00b0",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 35.48,
+    "hours_to_close": 35.22,
     "volume_24h": 371.0,
-    "score": 0.3834
+    "score": 0.3837
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
-  "api_calls": 42
+  "watch_added": 1,
+  "watch_graded": 3,
+  "api_calls": 43
  },
  "shadow_since": 1791904549,
  "phase": {

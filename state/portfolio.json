@@ -39245,27 +39245,41 @@
    1797952530,
    68.712,
    68.712
+  ],
+  [
+   1797953441,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1797952530,
+  "ts": 1797953441,
   "error": null,
   "markets_scanned": 954,
-  "candidates": 0,
+  "candidates": 1,
   "rejections": {
-   "too little volume": 943,
-   "no favorite in 80-95c band": 9,
-   "nothing for sale at the ask": 1,
-   "spread too wide": 1
+   "too little volume": 939,
+   "no favorite in 80-95c band": 10,
+   "nothing for sale at the ask": 2,
+   "spread too wide": 2
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will the EUR/USD open price be between 1.07000 and 1.07199 at Dec 23, 2026 at 10am EST? \u2014 1.07000 to 1.07199",
+    "side": "no",
+    "price": 0.85,
+    "hours_to_close": 23.49,
+    "volume_24h": 300.0,
+    "score": 0.4571
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 7,
-  "api_calls": 46
+  "watch_added": 1,
+  "watch_graded": 2,
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

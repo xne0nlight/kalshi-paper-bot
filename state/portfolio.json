@@ -39725,66 +39725,95 @@
    1798039829,
    68.712,
    68.712
+  ],
+  [
+   1798040730,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798039829,
+  "ts": 1798040730,
   "error": null,
-  "markets_scanned": 853,
-  "candidates": 5,
+  "markets_scanned": 863,
+  "candidates": 11,
   "rejections": {
-   "too little volume": 794,
+   "too little volume": 803,
    "no favorite in 80-95c band": 41,
-   "spread too wide": 11,
-   "nothing for sale at the ask": 2
+   "spread too wide": 7,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Will the gold close price be above 3524 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3524",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 26.99,
+    "volume_24h": 389.0,
+    "score": 0.538
+   },
+   {
+    "label": "Will the gold close price be above 3662.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3662.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 26.99,
+    "volume_24h": 215.05,
+    "score": 0.5287
+   },
+   {
+    "label": "Will the silver close price be above 39.75 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $39.75",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 26.99,
+    "volume_24h": 444.0,
+    "score": 0.5223
+   },
+   {
     "label": "Will the silver close price be above 39.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $39.99",
     "side": "yes",
-    "price": 0.86,
-    "hours_to_close": 27.24,
+    "price": 0.87,
+    "hours_to_close": 26.99,
     "volume_24h": 1388.49,
-    "score": 0.5089
+    "score": 0.5194
+   },
+   {
+    "label": "Will the silver close price be above 40 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $40",
+    "side": "yes",
+    "price": 0.86,
+    "hours_to_close": 26.99,
+    "volume_24h": 463.66,
+    "score": 0.4737
    },
    {
     "label": "Will the silver close price be above 41.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $41.99",
     "side": "no",
-    "price": 0.88,
-    "hours_to_close": 27.24,
-    "volume_24h": 201.6,
-    "score": 0.4662
-   },
-   {
-    "label": "Will the gold close price be above 3622.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3622.99",
-    "side": "no",
     "price": 0.87,
-    "hours_to_close": 27.24,
-    "volume_24h": 236.17,
-    "score": 0.4613
+    "hours_to_close": 26.99,
+    "volume_24h": 201.6,
+    "score": 0.4567
    },
    {
     "label": "Will the gold close price be above 3522.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3522.99",
     "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 27.24,
+    "price": 0.93,
+    "hours_to_close": 26.99,
     "volume_24h": 679.02,
-    "score": 0.4356
+    "score": 0.4561
    },
    {
-    "label": "Will the natural gas close price be above 2.999 USD/MMBtu on December 24, 2026 at 5:00 PM EST? \u2014 Above $2.999",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 30.49,
-    "volume_24h": 239.61,
-    "score": 0.3961
+    "label": "Will the gold close price be above 3622.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3622.99",
+    "side": "no",
+    "price": 0.83,
+    "hours_to_close": 26.99,
+    "volume_24h": 236.17,
+    "score": 0.4218
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 40
  },

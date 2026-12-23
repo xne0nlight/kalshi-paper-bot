@@ -39770,17 +39770,23 @@
    1798047932,
    68.712,
    68.712
+  ],
+  [
+   1798048832,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798047932,
+  "ts": 1798048832,
   "error": null,
-  "markets_scanned": 965,
-  "candidates": 19,
+  "markets_scanned": 1103,
+  "candidates": 22,
   "rejections": {
-   "too little volume": 869,
-   "no favorite in 80-95c band": 68,
-   "spread too wide": 8,
+   "too little volume": 969,
+   "no favorite in 80-95c band": 95,
+   "spread too wide": 15,
+   "nothing for sale at the ask": 1,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -39788,74 +39794,74 @@
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Will it rain in St. Louis on Dec 24, 2026?",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 35.99,
+    "volume_24h": 4129.13,
+    "score": 0.6012
+   },
+   {
     "label": "Will the silver close price be above 42.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $42.99",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 24.99,
-    "volume_24h": 2200.97,
-    "score": 0.6085
+    "price": 0.93,
+    "hours_to_close": 24.74,
+    "volume_24h": 2125.97,
+    "score": 0.5979
    },
    {
     "label": "Will the gold close price be above 3524 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3524",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 24.99,
+    "hours_to_close": 24.74,
     "volume_24h": 389.0,
-    "score": 0.5621
+    "score": 0.5626
    },
    {
     "label": "Will it rain in Columbus on Dec 24, 2026?",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 827.0,
-    "score": 0.5598
+    "score": 0.5601
    },
    {
     "label": "Will the maximum temperature be 66-67\u00b0 on Dec 24, 2026? \u2014 66\u00b0 to 67\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 35.22,
+    "hours_to_close": 34.97,
     "volume_24h": 801.85,
-    "score": 0.5588
+    "score": 0.5591
    },
    {
     "label": "Will the brent crude oil close price be above 90.99 USD/Bbl on December 24, 2026 at 5:00 PM EST? \u2014 Above $90.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.24,
+    "hours_to_close": 27.99,
     "volume_24h": 2612.27,
-    "score": 0.5576
+    "score": 0.5581
    },
    {
     "label": "Will it rain in West Palm Beach on Dec 24, 2026?",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 785.29,
-    "score": 0.5381
+    "score": 0.5384
    },
    {
     "label": "Will the maximum temperature be 83-84\u00b0 on Dec 24, 2026? \u2014 83\u00b0 to 84\u00b0",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 35.22,
-    "volume_24h": 556.98,
-    "score": 0.5269
-   },
-   {
-    "label": "Will the gold close price be above 3662.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3662.99",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 24.99,
-    "volume_24h": 286.0,
-    "score": 0.5021
+    "hours_to_close": 34.97,
+    "volume_24h": 566.98,
+    "score": 0.5278
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 4,
   "watch_graded": 0,
-  "api_calls": 42
+  "api_calls": 44
  },
  "shadow_since": 1791904549,
  "phase": {

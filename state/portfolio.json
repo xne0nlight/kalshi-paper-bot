@@ -39960,93 +39960,25 @@
    1798082129,
    68.712,
    68.712
+  ],
+  [
+   1798083045,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798082129,
-  "error": null,
-  "markets_scanned": 3838,
-  "candidates": 67,
-  "rejections": {
-   "too little volume": 3476,
-   "no favorite in 80-95c band": 253,
-   "spread too wide": 32,
-   "nothing for sale at the ask": 6,
-   "favorite is slipping fast": 4
-  },
+  "ts": 1798083045,
+  "error": "KalshiAPIError: HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
+  "markets_scanned": 0,
+  "candidates": 0,
+  "rejections": {},
   "opened": [],
   "settled": [],
-  "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [
-   {
-    "label": "Bitcoin price on Dec 24, 2026? \u2014 $49,000 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 18.74,
-    "volume_24h": 12379.18,
-    "score": 0.6849
-   },
-   {
-    "label": "Will the gold close price be above 3582.99 USD/t.oz on December 24, 2026 at 1:45 PM EST? \u2014 Above $3582.99",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 15.49,
-    "volume_24h": 6661.42,
-    "score": 0.6845
-   },
-   {
-    "label": "Bitcoin price on Dec 24, 2026? \u2014 $48,750 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 18.74,
-    "volume_24h": 12062.52,
-    "score": 0.6749
-   },
-   {
-    "label": "Bitcoin price on Dec 24, 2026? \u2014 $45,250 or above",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 18.74,
-    "volume_24h": 7135.82,
-    "score": 0.6739
-   },
-   {
-    "label": "Bitcoin price on Dec 24, 2026? \u2014 $45,500 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 18.74,
-    "volume_24h": 6677.55,
-    "score": 0.6517
-   },
-   {
-    "label": "Bitcoin price on Dec 24, 2026? \u2014 $48,500 or above",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 18.74,
-    "volume_24h": 31551.05,
-    "score": 0.6349
-   },
-   {
-    "label": "Bitcoin price on Dec 24, 2026? \u2014 $45,750 or above",
-    "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 18.74,
-    "volume_24h": 7343.45,
-    "score": 0.6248
-   },
-   {
-    "label": "Bitcoin price range on Dec 24, 2026? \u2014 $46,750 to 46,999.99",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 18.74,
-    "volume_24h": 5327.91,
-    "score": 0.6244
-   }
-  ],
+  "halt": null,
+  "top_candidates": [],
   "skipped": {},
-  "watch_added": 3,
-  "watch_graded": 0,
-  "api_calls": 47
+  "api_calls": 15
  },
  "shadow_since": 1791904549,
  "phase": {

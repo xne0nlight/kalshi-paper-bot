@@ -289,7 +289,7 @@
    "contracts": 13.0,
    "cost": 10.92,
    "opened_ts": 1798039829,
-   "mark_price": 0.75,
+   "mark_price": 0.74,
    "avg_price": 0.84
   },
   {
@@ -308,7 +308,7 @@
    "contracts": 12.0,
    "cost": 10.56,
    "opened_ts": 1798042537,
-   "mark_price": 0.81,
+   "mark_price": 0.76,
    "avg_price": 0.88
   },
   {
@@ -346,7 +346,7 @@
    "contracts": 2.0,
    "cost": 0.32,
    "opened_ts": 1798049727,
-   "mark_price": 0.19,
+   "mark_price": 0.17,
    "avg_price": 0.16
   },
   {
@@ -479,7 +479,7 @@
    "contracts": 10.0,
    "cost": 9.3,
    "opened_ts": 1798064128,
-   "mark_price": 0.88,
+   "mark_price": 0.9,
    "avg_price": 0.93
   },
   {
@@ -498,7 +498,7 @@
    "contracts": 1.0,
    "cost": 0.09,
    "opened_ts": 1798067729,
-   "mark_price": 0.05,
+   "mark_price": 0.06,
    "avg_price": 0.09
   },
   {
@@ -574,7 +574,7 @@
    "contracts": 3.0,
    "cost": 2.52,
    "opened_ts": 1798079429,
-   "mark_price": 0.46,
+   "mark_price": 0.58,
    "avg_price": 0.84
   },
   {
@@ -593,7 +593,7 @@
    "contracts": 1.0,
    "cost": 0.2,
    "opened_ts": 1798082129,
-   "mark_price": 0.04,
+   "mark_price": 0.08,
    "avg_price": 0.2
   },
   {
@@ -612,7 +612,7 @@
    "contracts": 4.0,
    "cost": 3.28,
    "opened_ts": 1798088432,
-   "mark_price": 0.51,
+   "mark_price": 0.88,
    "avg_price": 0.82
   },
   {
@@ -631,7 +631,7 @@
    "contracts": 12.0,
    "cost": 9.84,
    "opened_ts": 1798089330,
-   "mark_price": 0.41,
+   "mark_price": 0.44,
    "avg_price": 0.82
   },
   {
@@ -688,7 +688,7 @@
    "contracts": 0.18,
    "cost": 0.0504,
    "opened_ts": 1798092932,
-   "mark_price": 0.19,
+   "mark_price": 0.2,
    "avg_price": 0.28
   },
   {
@@ -707,7 +707,7 @@
    "contracts": 1.0,
    "cost": 0.34,
    "opened_ts": 1798093830,
-   "mark_price": 0.23,
+   "mark_price": 0.2,
    "avg_price": 0.34
   },
   {
@@ -745,7 +745,7 @@
    "contracts": 9.0,
    "cost": 8.01,
    "opened_ts": 1798107327,
-   "mark_price": 0.88,
+   "mark_price": 0.87,
    "avg_price": 0.89
   }
  ],
@@ -37938,6 +37938,11 @@
    1798107327,
    112.4483,
    101.0163
+  ],
+  [
+   1798108227,
+   112.4483,
+   102.5781
   ]
  ],
  "forecast_log": {
@@ -47994,68 +47999,19 @@
   }
  },
  "last_run": {
-  "ts": 1798107327,
+  "ts": 1798108227,
   "error": null,
   "errors": [],
-  "fills": [
-   {
-    "ticker": "KXLOWTMIA-26DEC24-B68.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.89,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC24-B68.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.89,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC24-B68.5",
-    "side": "no",
-    "qty": 3.0,
-    "price": 0.89,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC24-B68.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.89,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC24-B68.5",
-    "side": "no",
-    "qty": 3.0,
-    "price": 0.89,
-    "strategy": "favorite"
-   }
-  ],
+  "fills": [],
   "settled": [],
-  "cancelled": [
-   {
-    "ticker": "KXHIGHTDC-26DEC24-B70.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTTTN-26DEC24-B50.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTSATX-26DEC24-B26.5",
-    "reason": "no longer qualifies"
-   }
-  ],
+  "cancelled": [],
   "placed": [],
   "markets": 0,
   "events": [],
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 23.4
+  "seconds": 23.5
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

@@ -8,25 +8,6 @@
  "orders": [],
  "positions": [
   {
-   "ticker": "KXLOWTMIN-26DEC23-T17",
-   "event_ticker": "KXLOWTMIN-26DEC23",
-   "series": "KXLOWTMIN",
-   "kind": "low",
-   "code": "MSP",
-   "date": "2026-12-23",
-   "label": "MSP low \u226518\u00b0 12-23",
-   "side": "yes",
-   "strategy": "edge",
-   "close_ts": 1798091940.0,
-   "q_model": 0.5095,
-   "id": 5560,
-   "contracts": 1.0,
-   "cost": 0.24,
-   "opened_ts": 1797974128,
-   "mark_price": 0.03,
-   "avg_price": 0.24
-  },
-  {
    "ticker": "KXHIGHTSEA-26DEC23-T47",
    "event_ticker": "KXHIGHTSEA-26DEC23",
    "series": "KXHIGHTSEA",
@@ -327,7 +308,7 @@
    "contracts": 10.0,
    "cost": 9.3,
    "opened_ts": 1798064128,
-   "mark_price": 0.89,
+   "mark_price": 0.87,
    "avg_price": 0.93
   },
   {
@@ -422,7 +403,7 @@
    "contracts": 3.0,
    "cost": 2.52,
    "opened_ts": 1798079429,
-   "mark_price": 0.6,
+   "mark_price": 0.88,
    "avg_price": 0.84
   },
   {
@@ -479,7 +460,7 @@
    "contracts": 12.0,
    "cost": 9.84,
    "opened_ts": 1798089330,
-   "mark_price": 0.23,
+   "mark_price": 0.27,
    "avg_price": 0.82
   },
   {
@@ -498,7 +479,7 @@
    "contracts": 3.0,
    "cost": 0.75,
    "opened_ts": 1798089330,
-   "mark_price": 0.3,
+   "mark_price": 0.29,
    "avg_price": 0.25
   },
   {
@@ -536,7 +517,7 @@
    "contracts": 0.18,
    "cost": 0.0504,
    "opened_ts": 1798092932,
-   "mark_price": 0.13,
+   "mark_price": 0.12,
    "avg_price": 0.28
   },
   {
@@ -555,7 +536,7 @@
    "contracts": 1.0,
    "cost": 0.34,
    "opened_ts": 1798093830,
-   "mark_price": 0.25,
+   "mark_price": 0.26,
    "avg_price": 0.34
   },
   {
@@ -593,7 +574,7 @@
    "contracts": 9.0,
    "cost": 8.01,
    "opened_ts": 1798107327,
-   "mark_price": 0.83,
+   "mark_price": 0.82,
    "avg_price": 0.89
   }
  ],
@@ -19042,6 +19023,29 @@
    "pnl": -0.31,
    "result": "YES",
    "closed_ts": 1798118129,
+   "won": false
+  },
+  {
+   "ticker": "KXLOWTMIN-26DEC23-T17",
+   "event_ticker": "KXLOWTMIN-26DEC23",
+   "series": "KXLOWTMIN",
+   "kind": "low",
+   "code": "MSP",
+   "date": "2026-12-23",
+   "label": "MSP low \u226518\u00b0 12-23",
+   "side": "yes",
+   "strategy": "edge",
+   "close_ts": 1798091940.0,
+   "q_model": 0.5095,
+   "id": 5560,
+   "contracts": 1.0,
+   "cost": 0.24,
+   "opened_ts": 1797974128,
+   "avg_price": 0.24,
+   "payout": 0.0,
+   "pnl": -0.24,
+   "result": "NO",
+   "closed_ts": 1798119943,
    "won": false
   }
  ],
@@ -38035,6 +38039,11 @@
    1798119029,
    113.9178,
    105.0208
+  ],
+  [
+   1798119943,
+   113.6778,
+   105.999
   ]
  ],
  "forecast_log": {
@@ -44975,186 +44984,6 @@
     "kind": "high",
     "close_ts": 1798095540.0
    },
-   "KXLOWTSATX-26DEC23-T43": {
-    "q": 0.12220761636272015,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTSATX-26DEC23-T36": {
-    "q": 0.07657884574785466,
-    "mkt": 0.02,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTSATX-26DEC23-B42.5": {
-    "q": 0.17921886255944475,
-    "mkt": 0.185,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTSATX-26DEC23-B40.5": {
-    "q": 0.25713696391796925,
-    "mkt": 0.435,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTSATX-26DEC23-B38.5": {
-    "q": 0.2311924328793976,
-    "mkt": 0.255,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTSATX-26DEC23-B36.5": {
-    "q": 0.13366527853261445,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTNOLA-26DEC23-T50": {
-    "q": 0.5352094716645276,
-    "mkt": 0.365,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTNOLA-26DEC23-T43": {
-    "q": 0.016853276153718965,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTNOLA-26DEC23-B49.5": {
-    "q": 0.19007351054570562,
-    "mkt": 0.28500000000000003,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTNOLA-26DEC23-B47.5": {
-    "q": 0.14953517403658653,
-    "mkt": 0.105,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTNOLA-26DEC23-B45.5": {
-    "q": 0.07775051132810534,
-    "mkt": 0.105,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTNOLA-26DEC23-B43.5": {
-    "q": 0.03057805627135664,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTMIN-26DEC23-T17": {
-    "q": 0.6164456037037628,
-    "mkt": 0.155,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTMIN-26DEC23-T10": {
-    "q": 0.001084598907991377,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTMIN-26DEC23-B16.5": {
-    "q": 0.2261921859870209,
-    "mkt": 0.435,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTMIN-26DEC23-B14.5": {
-    "q": 0.11227198794114557,
-    "mkt": 0.29000000000000004,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTMIN-26DEC23-B12.5": {
-    "q": 0.03639533334842251,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTMIN-26DEC23-B10.5": {
-    "q": 0.007610290111657695,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTHOU-26DEC23-T44": {
-    "q": 0.28844789233999296,
-    "mkt": 0.13,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTHOU-26DEC23-T37": {
-    "q": 0.00272395272685372,
-    "mkt": 0.01,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTHOU-26DEC23-B43.5": {
-    "q": 0.2786582867746873,
-    "mkt": 0.265,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTHOU-26DEC23-B41.5": {
-    "q": 0.2715568902414415,
-    "mkt": 0.47,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTHOU-26DEC23-B39.5": {
-    "q": 0.1303642405793657,
-    "mkt": 0.08,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTHOU-26DEC23-B37.5": {
-    "q": 0.02824873733765979,
-    "mkt": 0.01,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTDAL-26DEC23-T36": {
-    "q": 0.30937277933908086,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTDAL-26DEC23-T29": {
-    "q": 0.01801596871693671,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTDAL-26DEC23-B35.5": {
-    "q": 0.22680853546592217,
-    "mkt": 0.325,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTDAL-26DEC23-B33.5": {
-    "q": 0.22852465334952132,
-    "mkt": 0.43,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTDAL-26DEC23-B31.5": {
-    "q": 0.15501410346603195,
-    "mkt": 0.20500000000000002,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
-   "KXLOWTDAL-26DEC23-B29.5": {
-    "q": 0.06226395966250803,
-    "mkt": 0.015,
-    "kind": "low",
-    "close_ts": 1798091940.0
-   },
    "KXLOWTSDF-26DEC23-T52": {
     "q": 0.107859890067688,
     "mkt": 0.01,
@@ -46994,14 +46823,14 @@
   },
   "totals": {
    "all": {
-    "n": 11490,
-    "model": 1497.5265103698357,
-    "market": 1085.809175000064
+    "n": 11520,
+    "model": 1502.0167327456281,
+    "market": 1089.3713250000642
    },
    "low": {
-    "n": 5724,
-    "model": 787.7451992165237,
-    "market": 567.4352499999965
+    "n": 5754,
+    "model": 792.2354215923167,
+    "market": 570.9973999999966
    },
    "high": {
     "n": 5766,
@@ -47011,11 +46840,16 @@
   }
  },
  "last_run": {
-  "ts": 1798119029,
+  "ts": 1798119943,
   "error": null,
   "errors": [],
   "fills": [],
-  "settled": [],
+  "settled": [
+   {
+    "ticker": "KXLOWTMIN-26DEC23-T17",
+    "pnl": -0.24
+   }
+  ],
   "cancelled": [],
   "placed": [],
   "markets": 0,
@@ -47023,7 +46857,7 @@
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 22.9
+  "seconds": 26.1
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

@@ -4,7 +4,7 @@
  "starting_bankroll": 100.0,
  "cash": 10.4639,
  "fees_paid": 0.0,
- "next_id": 6119,
+ "next_id": 6122,
  "orders": [
   {
    "ticker": "KXHIGHTORL-26DEC26-T66",
@@ -26,7 +26,7 @@
    "contracts": 2,
    "filled": 0.0,
    "placed_ts": 1798271130,
-   "checked_ts": 1798276529,
+   "checked_ts": 1798277427,
    "reserved": 1.74
   },
   {
@@ -49,54 +49,8 @@
    "contracts": 12,
    "filled": 0.0,
    "placed_ts": 1798272030,
-   "checked_ts": 1798276529,
+   "checked_ts": 1798277427,
    "reserved": 10.32
-  },
-  {
-   "ticker": "KXLOWTSATX-26DEC26-B36.5",
-   "event_ticker": "KXLOWTSATX-26DEC26",
-   "series": "KXLOWTSATX",
-   "kind": "low",
-   "code": "SAT",
-   "date": "2026-12-26",
-   "label": "SAT low 36\u201337\u00b0 12-26",
-   "side": "no",
-   "close_ts": 1798351140.0,
-   "q_model": 0.9774,
-   "mid": 0.94,
-   "strategy": "favorite",
-   "price": 0.91,
-   "edge": 0.0674,
-   "q_used": 0.9587,
-   "id": 6108,
-   "contracts": 7,
-   "filled": 0.0,
-   "placed_ts": 1798272030,
-   "checked_ts": 1798276529,
-   "reserved": 6.37
-  },
-  {
-   "ticker": "KXLOWTTTN-26DEC26-B24.5",
-   "event_ticker": "KXLOWTTTN-26DEC26",
-   "series": "KXLOWTTTN",
-   "kind": "low",
-   "code": "TTN",
-   "date": "2026-12-26",
-   "label": "TTN low 24\u201325\u00b0 12-26",
-   "side": "no",
-   "close_ts": 1798347540.0,
-   "q_model": 0.9308,
-   "mid": 0.65,
-   "strategy": "edge",
-   "price": 0.35,
-   "edge": 0.5808,
-   "q_used": 0.7904,
-   "id": 6116,
-   "contracts": 1,
-   "filled": 0.0,
-   "placed_ts": 1798275627,
-   "checked_ts": 1798276529,
-   "reserved": 0.35
   },
   {
    "ticker": "KXLOWTLV-26DEC26-B31.5",
@@ -108,7 +62,7 @@
    "label": "LAS low 31\u201332\u00b0 12-26",
    "side": "no",
    "close_ts": 1798358340.0,
-   "q_model": 0.9888,
+   "q_model": 0.9747,
    "mid": 0.905,
    "strategy": "favorite",
    "price": 0.87,
@@ -118,7 +72,7 @@
    "contracts": 11,
    "filled": 0.0,
    "placed_ts": 1798276529,
-   "checked_ts": 1798276529,
+   "checked_ts": 1798277427,
    "reserved": 9.57
   },
   {
@@ -131,7 +85,7 @@
    "label": "SEA high 46\u201347\u00b0 12-26",
    "side": "yes",
    "close_ts": 1798358340.0,
-   "q_model": 0.3503,
+   "q_model": 0.3919,
    "mid": 0.135,
    "strategy": "edge",
    "price": 0.13,
@@ -141,8 +95,77 @@
    "contracts": 1,
    "filled": 0.0,
    "placed_ts": 1798276529,
-   "checked_ts": 1798276529,
+   "checked_ts": 1798277427,
    "reserved": 0.13
+  },
+  {
+   "ticker": "KXLOWTSATX-26DEC26-B36.5",
+   "event_ticker": "KXLOWTSATX-26DEC26",
+   "series": "KXLOWTSATX",
+   "kind": "low",
+   "code": "SAT",
+   "date": "2026-12-26",
+   "label": "SAT low 36\u201337\u00b0 12-26",
+   "side": "no",
+   "close_ts": 1798351140.0,
+   "q_model": 0.9773,
+   "mid": 0.935,
+   "strategy": "favorite",
+   "price": 0.9,
+   "edge": 0.0773,
+   "q_used": 0.9562,
+   "id": 6119,
+   "contracts": 7,
+   "filled": 0.0,
+   "placed_ts": 1798277427,
+   "checked_ts": 1798277427,
+   "reserved": 6.3
+  },
+  {
+   "ticker": "KXLOWTORL-26DEC26-T36",
+   "event_ticker": "KXLOWTORL-26DEC26",
+   "series": "KXLOWTORL",
+   "kind": "low",
+   "code": "MCO",
+   "date": "2026-12-26",
+   "label": "MCO low \u226435\u00b0 12-26",
+   "side": "no",
+   "close_ts": 1798347540.0,
+   "q_model": 0.9872,
+   "mid": 0.595,
+   "strategy": "edge",
+   "price": 0.34,
+   "edge": 0.6472,
+   "q_used": 0.7911,
+   "id": 6120,
+   "contracts": 1,
+   "filled": 0.0,
+   "placed_ts": 1798277427,
+   "checked_ts": 1798277427,
+   "reserved": 0.34
+  },
+  {
+   "ticker": "KXHIGHTDAL-26DEC26-B67.5",
+   "event_ticker": "KXHIGHTDAL-26DEC26",
+   "series": "KXHIGHTDAL",
+   "kind": "high",
+   "code": "DFW",
+   "date": "2026-12-26",
+   "label": "DFW high 67\u201368\u00b0 12-26",
+   "side": "yes",
+   "close_ts": 1798351140.0,
+   "q_model": 0.2983,
+   "mid": 0.085,
+   "strategy": "edge",
+   "price": 0.08,
+   "edge": 0.2183,
+   "q_used": 0.1917,
+   "id": 6121,
+   "contracts": 1,
+   "filled": 0.0,
+   "placed_ts": 1798277427,
+   "checked_ts": 1798277427,
+   "reserved": 0.08
   }
  ],
  "positions": [
@@ -542,7 +565,7 @@
    "contracts": 12.0,
    "cost": 9.72,
    "opened_ts": 1798217127,
-   "mark_price": 0.82,
+   "mark_price": 0.81,
    "avg_price": 0.81
   },
   {
@@ -618,7 +641,7 @@
    "contracts": 1.0,
    "cost": 0.48,
    "opened_ts": 1798218927,
-   "mark_price": 0.21,
+   "mark_price": 0.2,
    "avg_price": 0.48
   },
   {
@@ -656,7 +679,7 @@
    "contracts": 1.0,
    "cost": 0.5,
    "opened_ts": 1798228829,
-   "mark_price": 0.39,
+   "mark_price": 0.45,
    "avg_price": 0.5
   },
   {
@@ -789,7 +812,7 @@
    "contracts": 1.0,
    "cost": 0.44,
    "opened_ts": 1798254045,
-   "mark_price": 0.57,
+   "mark_price": 0.63,
    "avg_price": 0.44
   },
   {
@@ -979,7 +1002,7 @@
    "contracts": 12.0,
    "cost": 10.32,
    "opened_ts": 1798272929,
-   "mark_price": 0.71,
+   "mark_price": 0.75,
    "avg_price": 0.86
   },
   {
@@ -998,7 +1021,7 @@
    "contracts": 0.11,
    "cost": 0.0187,
    "opened_ts": 1798272929,
-   "mark_price": 0.41,
+   "mark_price": 0.33,
    "avg_price": 0.17
   },
   {
@@ -40043,6 +40066,11 @@
    1798276529,
    104.5974,
    106.0334
+  ],
+  [
+   1798277427,
+   104.5974,
+   106.4946
   ]
  ],
  "forecast_log": {
@@ -50843,37 +50871,40 @@
   }
  },
  "last_run": {
-  "ts": 1798276529,
+  "ts": 1798277427,
   "error": null,
   "errors": [],
-  "fills": [
-   {
-    "ticker": "KXHIGHTOKC-26DEC26-B56.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.82,
-    "strategy": "favorite"
-   }
-  ],
+  "fills": [],
   "settled": [],
   "cancelled": [
    {
-    "ticker": "KXLOWTLV-26DEC26-B31.5",
-    "reason": "reprice 0.88->0.87"
+    "ticker": "KXLOWTSATX-26DEC26-B36.5",
+    "reason": "reprice 0.91->0.90"
+   },
+   {
+    "ticker": "KXLOWTTTN-26DEC26-B24.5",
+    "reason": "reprice 0.35->0.40"
    }
   ],
   "placed": [
    {
-    "ticker": "KXLOWTLV-26DEC26-B31.5",
+    "ticker": "KXLOWTSATX-26DEC26-B36.5",
     "side": "no",
-    "price": 0.87,
-    "contracts": 11,
+    "price": 0.9,
+    "contracts": 7,
     "strategy": "favorite"
    },
    {
-    "ticker": "KXHIGHTSEA-26DEC26-B46.5",
+    "ticker": "KXLOWTORL-26DEC26-T36",
+    "side": "no",
+    "price": 0.34,
+    "contracts": 1,
+    "strategy": "edge"
+   },
+   {
+    "ticker": "KXHIGHTDAL-26DEC26-B67.5",
     "side": "yes",
-    "price": 0.13,
+    "price": 0.08,
     "contracts": 1,
     "strategy": "edge"
    }
@@ -50891,7 +50922,7 @@
      "p90": 49.7
     },
     "nbm": 48.3,
-    "observed": null,
+    "observed": 51.08,
     "bias": -2.14,
     "bias_src": "own 21d",
     "kernel_sd": 0.9,
@@ -50903,27 +50934,27 @@
     "rows": [
      {
       "label": "\u226444\u00b0",
-      "q": 0.042,
+      "q": 0.043,
       "bid": null,
       "ask": 0.02
      },
      {
       "label": "45\u201346\u00b0",
       "q": 0.168,
-      "bid": 0.08,
-      "ask": 0.21
+      "bid": 0.06,
+      "ask": 0.2
      },
      {
       "label": "47\u201348\u00b0",
       "q": 0.432,
-      "bid": 0.27,
+      "bid": 0.39,
       "ask": 0.44
      },
      {
       "label": "49\u201350\u00b0",
-      "q": 0.307,
-      "bid": 0.23,
-      "ask": 0.38
+      "q": 0.308,
+      "bid": 0.32,
+      "ask": 0.43
      },
      {
       "label": "51\u201352\u00b0",
@@ -50933,7 +50964,7 @@
      },
      {
       "label": "\u226553\u00b0",
-      "q": 0.002,
+      "q": 0.0,
       "bid": null,
       "ask": 0.01
      }
@@ -50950,7 +50981,7 @@
      "p90": 42.0
     },
     "nbm": 39.4,
-    "observed": null,
+    "observed": 44.96,
     "bias": 1.44,
     "bias_src": "own 21d",
     "kernel_sd": 1.07,
@@ -50981,20 +51012,20 @@
      {
       "label": "38\u201339\u00b0",
       "q": 0.298,
-      "bid": 0.14,
-      "ask": 0.26
+      "bid": 0.13,
+      "ask": 0.2
      },
      {
       "label": "40\u201341\u00b0",
-      "q": 0.343,
-      "bid": 0.32,
-      "ask": 0.46
+      "q": 0.344,
+      "bid": 0.33,
+      "ask": 0.48
      },
      {
       "label": "\u226542\u00b0",
       "q": 0.276,
-      "bid": 0.38,
-      "ask": 0.52
+      "bid": 0.39,
+      "ask": 0.51
      }
     ]
    },
@@ -51009,7 +51040,7 @@
      "p90": 50.5
     },
     "nbm": 44.3,
-    "observed": null,
+    "observed": 50.0,
     "bias": -4.78,
     "bias_src": "own 21d",
     "kernel_sd": 0.9,
@@ -51040,14 +51071,14 @@
      {
       "label": "43\u201344\u00b0",
       "q": 0.01,
-      "bid": 0.45,
-      "ask": 0.52
+      "bid": 0.41,
+      "ask": 0.51
      },
      {
       "label": "45\u201346\u00b0",
       "q": 0.001,
-      "bid": 0.21,
-      "ask": 0.29
+      "bid": 0.16,
+      "ask": 0.25
      },
      {
       "label": "\u226547\u00b0",
@@ -51068,7 +51099,7 @@
      "p90": 40.0
     },
     "nbm": 36.7,
-    "observed": null,
+    "observed": 37.4,
     "bias": 0.11,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -51086,31 +51117,31 @@
      },
      {
       "label": "29\u201330\u00b0",
-      "q": 0.002,
+      "q": 0.004,
       "bid": null,
       "ask": 0.02
      },
      {
       "label": "31\u201332\u00b0",
-      "q": 0.011,
+      "q": 0.025,
       "bid": 0.05,
       "ask": 0.14
      },
      {
       "label": "33\u201334\u00b0",
-      "q": 0.053,
-      "bid": 0.52,
-      "ask": 0.79
+      "q": 0.116,
+      "bid": 0.53,
+      "ask": 0.8
      },
      {
       "label": "35\u201336\u00b0",
-      "q": 0.148,
+      "q": 0.326,
       "bid": 0.19,
-      "ask": 0.36
+      "ask": 0.34
      },
      {
       "label": "\u226537\u00b0",
-      "q": 0.786,
+      "q": 0.529,
       "bid": null,
       "ask": 0.01
      }
@@ -51127,7 +51158,7 @@
      "p90": 56.1
     },
     "nbm": 46.5,
-    "observed": null,
+    "observed": 51.8,
     "bias": 0.87,
     "bias_src": "own 21d",
     "kernel_sd": 0.9,
@@ -51145,31 +51176,31 @@
      },
      {
       "label": "45\u201346\u00b0",
-      "q": 0.195,
+      "q": 0.196,
       "bid": 0.1,
-      "ask": 0.2
+      "ask": 0.19
      },
      {
       "label": "47\u201348\u00b0",
       "q": 0.067,
-      "bid": 0.37,
+      "bid": 0.46,
       "ask": 0.49
      },
      {
       "label": "49\u201350\u00b0",
       "q": 0.034,
-      "bid": 0.23,
+      "bid": 0.22,
       "ask": 0.27
      },
      {
       "label": "51\u201352\u00b0",
-      "q": 0.008,
+      "q": 0.088,
       "bid": 0.01,
       "ask": 0.03
      },
      {
       "label": "\u226553\u00b0",
-      "q": 0.301,
+      "q": 0.221,
       "bid": null,
       "ask": 0.01
      }
@@ -51186,7 +51217,7 @@
      "p90": 59.3
     },
     "nbm": 57.6,
-    "observed": null,
+    "observed": 51.8,
     "bias": -0.64,
     "bias_src": "own 21d",
     "kernel_sd": 2.22,
@@ -51198,27 +51229,27 @@
     "rows": [
      {
       "label": "\u226456\u00b0",
-      "q": 0.274,
+      "q": 0.273,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "57\u201358\u00b0",
-      "q": 0.324,
+      "q": 0.325,
       "bid": 0.02,
       "ask": 0.03
      },
      {
       "label": "59\u201360\u00b0",
       "q": 0.262,
-      "bid": 0.42,
+      "bid": 0.43,
       "ask": 0.44
      },
      {
       "label": "61\u201362\u00b0",
       "q": 0.111,
-      "bid": 0.46,
-      "ask": 0.51
+      "bid": 0.44,
+      "ask": 0.48
      },
      {
       "label": "63\u201364\u00b0",
@@ -51245,7 +51276,7 @@
      "p90": 48.4
     },
     "nbm": 44.1,
-    "observed": null,
+    "observed": 44.96,
     "bias": 1.78,
     "bias_src": "own 21d",
     "kernel_sd": 1.33,
@@ -51257,38 +51288,38 @@
     "rows": [
      {
       "label": "\u226443\u00b0",
-      "q": 0.095,
+      "q": 0.0,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "44\u201345\u00b0",
-      "q": 0.239,
+      "q": 0.282,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "46\u201347\u00b0",
-      "q": 0.35,
+      "q": 0.392,
       "bid": 0.13,
       "ask": 0.14
      },
      {
       "label": "48\u201349\u00b0",
-      "q": 0.246,
+      "q": 0.255,
       "bid": 0.34,
       "ask": 0.35
      },
      {
       "label": "50\u201351\u00b0",
-      "q": 0.064,
+      "q": 0.065,
       "bid": 0.4,
       "ask": 0.41
      },
      {
       "label": "\u226552\u00b0",
       "q": 0.006,
-      "bid": 0.06,
+      "bid": 0.04,
       "ask": 0.07
      }
     ]
@@ -51304,7 +51335,7 @@
      "p90": 71.8
     },
     "nbm": 69.7,
-    "observed": null,
+    "observed": 51.08,
     "bias": -0.37,
     "bias_src": "own 21d",
     "kernel_sd": 1.5,
@@ -51324,19 +51355,19 @@
       "label": "68\u201369\u00b0",
       "q": 0.221,
       "bid": 0.12,
-      "ask": 0.15
+      "ask": 0.13
      },
      {
       "label": "70\u201371\u00b0",
       "q": 0.421,
-      "bid": 0.49,
-      "ask": 0.53
+      "bid": 0.43,
+      "ask": 0.52
      },
      {
       "label": "72\u201373\u00b0",
       "q": 0.258,
       "bid": 0.38,
-      "ask": 0.44
+      "ask": 0.45
      },
      {
       "label": "74\u201375\u00b0",
@@ -51363,7 +51394,7 @@
      "p90": 56.0
     },
     "nbm": 52.5,
-    "observed": null,
+    "observed": 37.94,
     "bias": 2.02,
     "bias_src": "own 21d",
     "kernel_sd": 1.4,
@@ -51422,7 +51453,7 @@
      "p90": 73.1
     },
     "nbm": 69.0,
-    "observed": null,
+    "observed": 51.98,
     "bias": 3.55,
     "bias_src": "own 21d",
     "kernel_sd": 1.34,
@@ -51453,14 +51484,14 @@
      {
       "label": "71\u201372\u00b0",
       "q": 0.367,
-      "bid": 0.44,
-      "ask": 0.46
+      "bid": 0.46,
+      "ask": 0.47
      },
      {
       "label": "73\u201374\u00b0",
       "q": 0.278,
       "bid": 0.19,
-      "ask": 0.2
+      "ask": 0.21
      },
      {
       "label": "\u226575\u00b0",
@@ -51518,7 +51549,7 @@
      {
       "label": "38\u201339\u00b0",
       "q": 0.237,
-      "bid": 0.6,
+      "bid": 0.61,
       "ask": 0.67
      },
      {
@@ -51540,7 +51571,7 @@
      "p90": 27.3
     },
     "nbm": 26.6,
-    "observed": 35.06,
+    "observed": 33.8,
     "bias": -2.0,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -51553,8 +51584,8 @@
      {
       "label": "\u226421\u00b0",
       "q": 0.067,
-      "bid": 0.29,
-      "ask": 0.43
+      "bid": 0.28,
+      "ask": 0.37
      },
      {
       "label": "22\u201323\u00b0",
@@ -51572,7 +51603,7 @@
       "label": "26\u201327\u00b0",
       "q": 0.25,
       "bid": 0.11,
-      "ask": 0.21
+      "ask": 0.22
      },
      {
       "label": "28\u201329\u00b0",
@@ -51582,7 +51613,7 @@
      },
      {
       "label": "\u226530\u00b0",
-      "q": 0.127,
+      "q": 0.126,
       "bid": null,
       "ask": 0.02
      }
@@ -51618,8 +51649,8 @@
      {
       "label": "66\u201367\u00b0",
       "q": 0.221,
-      "bid": 0.05,
-      "ask": 0.06
+      "bid": 0.03,
+      "ask": 0.05
      },
      {
       "label": "68\u201369\u00b0",
@@ -51630,8 +51661,8 @@
      {
       "label": "70\u201371\u00b0",
       "q": 0.324,
-      "bid": 0.43,
-      "ask": 0.44
+      "bid": 0.42,
+      "ask": 0.43
      },
      {
       "label": "72\u201373\u00b0",
@@ -51717,7 +51748,7 @@
      "p90": 44.4
     },
     "nbm": 45.5,
-    "observed": 48.2,
+    "observed": 48.02,
     "bias": -2.48,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -51737,7 +51768,7 @@
       "label": "36\u201337\u00b0",
       "q": 0.023,
       "bid": 0.02,
-      "ask": 0.1
+      "ask": 0.11
      },
      {
       "label": "38\u201339\u00b0",
@@ -51747,21 +51778,21 @@
      },
      {
       "label": "40\u201341\u00b0",
-      "q": 0.177,
-      "bid": 0.07,
-      "ask": 0.45
+      "q": 0.178,
+      "bid": 0.09,
+      "ask": 0.3
      },
      {
       "label": "42\u201343\u00b0",
       "q": 0.269,
-      "bid": 0.1,
+      "bid": 0.11,
       "ask": 0.36
      },
      {
       "label": "\u226544\u00b0",
-      "q": 0.45,
+      "q": 0.449,
       "bid": 0.3,
-      "ask": 0.7
+      "ask": 0.67
      }
     ]
    },
@@ -51776,7 +51807,7 @@
      "p90": 37.5
     },
     "nbm": 41.2,
-    "observed": 44.6,
+    "observed": 44.06,
     "bias": -4.35,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -51796,23 +51827,23 @@
       "label": "34\u201335\u00b0",
       "q": 0.205,
       "bid": 0.1,
-      "ask": 0.16
+      "ask": 0.17
      },
      {
       "label": "36\u201337\u00b0",
       "q": 0.215,
       "bid": 0.27,
-      "ask": 0.33
+      "ask": 0.34
      },
      {
       "label": "38\u201339\u00b0",
       "q": 0.153,
       "bid": 0.33,
-      "ask": 0.4
+      "ask": 0.39
      },
      {
       "label": "40\u201341\u00b0",
-      "q": 0.071,
+      "q": 0.072,
       "bid": 0.07,
       "ask": 0.12
      },
@@ -51873,7 +51904,7 @@
       "label": "36\u201337\u00b0",
       "q": 0.461,
       "bid": 0.36,
-      "ask": 0.6
+      "ask": 0.58
      },
      {
       "label": "\u226538\u00b0",
@@ -51931,14 +51962,14 @@
      {
       "label": "18\u201319\u00b0",
       "q": 0.224,
-      "bid": 0.16,
-      "ask": 0.18
+      "bid": 0.09,
+      "ask": 0.16
      },
      {
       "label": "\u226520\u00b0",
       "q": 0.565,
       "bid": 0.77,
-      "ask": 0.85
+      "ask": 0.84
      }
     ]
    },
@@ -51984,8 +52015,8 @@
      {
       "label": "47\u201348\u00b0",
       "q": 0.452,
-      "bid": 0.64,
-      "ask": 0.75
+      "bid": 0.62,
+      "ask": 0.73
      },
      {
       "label": "49\u201350\u00b0",
@@ -52049,7 +52080,7 @@
      {
       "label": "45\u201346\u00b0",
       "q": 0.258,
-      "bid": 0.19,
+      "bid": 0.2,
       "ask": 0.3
      },
      {
@@ -52102,14 +52133,14 @@
      {
       "label": "34\u201335\u00b0",
       "q": 0.371,
-      "bid": 0.49,
-      "ask": 0.6
+      "bid": 0.42,
+      "ask": 0.47
      },
      {
       "label": "36\u201337\u00b0",
       "q": 0.359,
-      "bid": 0.31,
-      "ask": 0.39
+      "bid": 0.4,
+      "ask": 0.51
      },
      {
       "label": "\u226538\u00b0",
@@ -52130,7 +52161,7 @@
      "p90": 43.8
     },
     "nbm": 45.2,
-    "observed": 39.2,
+    "observed": 37.04,
     "bias": -5.36,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -52142,19 +52173,19 @@
     "rows": [
      {
       "label": "\u226436\u00b0",
-      "q": 0.125,
+      "q": 0.346,
       "bid": 0.98,
       "ask": 0.99
      },
      {
       "label": "37\u201338\u00b0",
-      "q": 0.322,
+      "q": 0.654,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "39\u201340\u00b0",
-      "q": 0.553,
+      "q": 0.0,
       "bid": null,
       "ask": 0.01
      },
@@ -52214,20 +52245,20 @@
      {
       "label": "71\u201372\u00b0",
       "q": 0.297,
-      "bid": 0.26,
-      "ask": 0.27
+      "bid": 0.25,
+      "ask": 0.29
      },
      {
       "label": "73\u201374\u00b0",
       "q": 0.166,
-      "bid": 0.59,
-      "ask": 0.6
+      "bid": 0.57,
+      "ask": 0.61
      },
      {
       "label": "75\u201376\u00b0",
       "q": 0.056,
       "bid": 0.15,
-      "ask": 0.18
+      "ask": 0.19
      },
      {
       "label": "\u226577\u00b0",
@@ -52321,7 +52352,7 @@
       "label": "\u226460\u00b0",
       "q": 0.485,
       "bid": 0.6,
-      "ask": 0.65
+      "ask": 0.62
      },
      {
       "label": "61\u201362\u00b0",
@@ -52403,14 +52434,14 @@
      {
       "label": "35\u201336\u00b0",
       "q": 0.357,
-      "bid": 0.31,
-      "ask": 0.32
+      "bid": 0.39,
+      "ask": 0.4
      },
      {
       "label": "\u226537\u00b0",
       "q": 0.113,
-      "bid": 0.57,
-      "ask": 0.61
+      "bid": 0.52,
+      "ask": 0.55
      }
     ]
    },
@@ -52439,12 +52470,12 @@
       "label": "\u226469\u00b0",
       "q": 0.447,
       "bid": 0.08,
-      "ask": 0.11
+      "ask": 0.1
      },
      {
       "label": "70\u201371\u00b0",
       "q": 0.366,
-      "bid": 0.47,
+      "bid": 0.49,
       "ask": 0.52
      },
      {
@@ -52522,7 +52553,7 @@
       "label": "69\u201370\u00b0",
       "q": 0.372,
       "bid": 0.41,
-      "ask": 0.45
+      "ask": 0.42
      },
      {
       "label": "\u226571\u00b0",
@@ -52574,7 +52605,7 @@
      {
       "label": "45\u201346\u00b0",
       "q": 0.244,
-      "bid": 0.45,
+      "bid": 0.47,
       "ask": 0.48
      },
      {
@@ -52693,18 +52724,18 @@
       "label": "24\u201325\u00b0",
       "q": 0.069,
       "bid": 0.04,
-      "ask": 0.66
+      "ask": 0.61
      },
      {
       "label": "26\u201327\u00b0",
       "q": 0.198,
       "bid": 0.15,
-      "ask": 0.8
+      "ask": 0.72
      },
      {
       "label": "\u226528\u00b0",
       "q": 0.715,
-      "bid": 0.55,
+      "bid": 0.28,
       "ask": 0.66
      }
     ]
@@ -52757,14 +52788,14 @@
      {
       "label": "33\u201334\u00b0",
       "q": 0.329,
-      "bid": 0.06,
-      "ask": 0.58
+      "bid": 0.05,
+      "ask": 0.56
      },
      {
       "label": "\u226535\u00b0",
       "q": 0.532,
-      "bid": 0.25,
-      "ask": 0.76
+      "bid": 0.23,
+      "ask": 0.86
      }
     ]
    },
@@ -52838,7 +52869,7 @@
      "p90": 45.9
     },
     "nbm": 41.8,
-    "observed": 42.8,
+    "observed": 41.0,
     "bias": 1.68,
     "bias_src": "own 10d",
     "kernel_sd": 3.0,
@@ -52850,37 +52881,37 @@
     "rows": [
      {
       "label": "\u226435\u00b0",
-      "q": 0.008,
-      "bid": 0.15,
-      "ask": 0.6
+      "q": 0.013,
+      "bid": 0.14,
+      "ask": 0.67
      },
      {
       "label": "36\u201337\u00b0",
-      "q": 0.033,
-      "bid": 0.2,
-      "ask": 0.59
+      "q": 0.055,
+      "bid": 0.13,
+      "ask": 0.67
      },
      {
       "label": "38\u201339\u00b0",
-      "q": 0.112,
-      "bid": 0.2,
-      "ask": 0.59
+      "q": 0.196,
+      "bid": 0.1,
+      "ask": 0.65
      },
      {
       "label": "40\u201341\u00b0",
-      "q": 0.278,
-      "bid": 0.11,
-      "ask": 0.6
+      "q": 0.529,
+      "bid": 0.13,
+      "ask": 0.7
      },
      {
       "label": "42\u201343\u00b0",
-      "q": 0.484,
+      "q": 0.207,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "\u226544\u00b0",
-      "q": 0.084,
+      "q": 0.0,
       "bid": null,
       "ask": 0.01
      }
@@ -52897,7 +52928,7 @@
      "p90": 39.4
     },
     "nbm": 34.3,
-    "observed": 35.06,
+    "observed": 33.98,
     "bias": 3.54,
     "bias_src": "own 21d",
     "kernel_sd": 0.9,
@@ -52921,25 +52952,25 @@
      },
      {
       "label": "30\u201331\u00b0",
-      "q": 0.015,
+      "q": 0.016,
       "bid": 0.02,
-      "ask": 0.04
+      "ask": 0.05
      },
      {
       "label": "32\u201333\u00b0",
-      "q": 0.256,
-      "bid": 0.6,
-      "ask": 0.66
+      "q": 0.287,
+      "bid": 0.61,
+      "ask": 0.65
      },
      {
       "label": "34\u201335\u00b0",
-      "q": 0.381,
-      "bid": 0.31,
+      "q": 0.697,
+      "bid": 0.24,
       "ask": 0.36
      },
      {
       "label": "\u226536\u00b0",
-      "q": 0.348,
+      "q": 0.0,
       "bid": null,
       "ask": 0.01
      }
@@ -53053,7 +53084,7 @@
       "label": "31\u201332\u00b0",
       "q": 0.306,
       "bid": 0.06,
-      "ask": 0.65
+      "ask": 0.6
      },
      {
       "label": "\u226533\u00b0",
@@ -53112,13 +53143,13 @@
       "label": "28\u201329\u00b0",
       "q": 0.291,
       "bid": 0.28,
-      "ask": 0.53
+      "ask": 0.58
      },
      {
       "label": "\u226530\u00b0",
       "q": 0.558,
-      "bid": 0.48,
-      "ask": 0.72
+      "bid": 0.35,
+      "ask": 0.7
      }
     ]
    },
@@ -53133,7 +53164,7 @@
      "p90": 36.0
     },
     "nbm": 33.3,
-    "observed": 33.8,
+    "observed": 33.08,
     "bias": 1.25,
     "bias_src": "own 21d",
     "kernel_sd": 1.64,
@@ -53151,25 +53182,25 @@
      },
      {
       "label": "28\u201329\u00b0",
-      "q": 0.047,
+      "q": 0.05,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "30\u201331\u00b0",
-      "q": 0.202,
+      "q": 0.223,
       "bid": 0.04,
       "ask": 0.12
      },
      {
       "label": "32\u201333\u00b0",
-      "q": 0.382,
+      "q": 0.496,
       "bid": 0.88,
       "ask": 0.94
      },
      {
       "label": "34\u201335\u00b0",
-      "q": 0.364,
+      "q": 0.228,
       "bid": null,
       "ask": 0.01
      },
@@ -53192,7 +53223,7 @@
      "p90": 34.3
     },
     "nbm": 28.6,
-    "observed": 30.2,
+    "observed": 28.4,
     "bias": 0.72,
     "bias_src": "own 21d",
     "kernel_sd": 2.98,
@@ -53204,39 +53235,39 @@
     "rows": [
      {
       "label": "\u226420\u00b0",
-      "q": 0.001,
+      "q": 0.002,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "21\u201322\u00b0",
-      "q": 0.008,
+      "q": 0.012,
       "bid": null,
       "ask": 0.01
      },
      {
       "label": "23\u201324\u00b0",
-      "q": 0.036,
+      "q": 0.053,
       "bid": null,
       "ask": 0.02
      },
      {
       "label": "25\u201326\u00b0",
-      "q": 0.113,
+      "q": 0.174,
       "bid": 0.01,
       "ask": 0.04
      },
      {
       "label": "27\u201328\u00b0",
-      "q": 0.254,
+      "q": 0.438,
       "bid": 0.15,
-      "ask": 0.49
+      "ask": 0.51
      },
      {
       "label": "\u226529\u00b0",
-      "q": 0.587,
-      "bid": 0.37,
-      "ask": 0.82
+      "q": 0.322,
+      "bid": 0.4,
+      "ask": 0.81
      }
     ]
    },
@@ -53341,13 +53372,13 @@
      {
       "label": "52\u201353\u00b0",
       "q": 0.245,
-      "bid": 0.35,
-      "ask": 0.36
+      "bid": 0.31,
+      "ask": 0.35
      },
      {
       "label": "54\u201355\u00b0",
       "q": 0.134,
-      "bid": 0.47,
+      "bid": 0.52,
       "ask": 0.55
      },
      {
@@ -53401,7 +53432,7 @@
       "label": "70\u201371\u00b0",
       "q": 0.297,
       "bid": 0.21,
-      "ask": 0.38
+      "ask": 0.36
      },
      {
       "label": "72\u201373\u00b0",
@@ -53453,7 +53484,7 @@
      {
       "label": "46\u201347\u00b0",
       "q": 0.348,
-      "bid": 0.25,
+      "bid": 0.23,
       "ask": 0.26
      },
      {
@@ -53518,13 +53549,13 @@
      {
       "label": "50\u201351\u00b0",
       "q": 0.343,
-      "bid": 0.51,
-      "ask": 0.57
+      "bid": 0.52,
+      "ask": 0.58
      },
      {
       "label": "52\u201353\u00b0",
       "q": 0.203,
-      "bid": 0.34,
+      "bid": 0.32,
       "ask": 0.35
      },
      {
@@ -53637,13 +53668,13 @@
       "label": "53\u201354\u00b0",
       "q": 0.337,
       "bid": 0.62,
-      "ask": 0.64
+      "ask": 0.63
      },
      {
       "label": "55\u201356\u00b0",
       "q": 0.257,
       "bid": 0.32,
-      "ask": 0.35
+      "ask": 0.34
      },
      {
       "label": "\u226557\u00b0",
@@ -53695,8 +53726,8 @@
      {
       "label": "48\u201349\u00b0",
       "q": 0.487,
-      "bid": 0.36,
-      "ask": 0.37
+      "bid": 0.34,
+      "ask": 0.35
      },
      {
       "label": "50\u201351\u00b0",
@@ -53748,8 +53779,8 @@
      {
       "label": "46\u201347\u00b0",
       "q": 0.321,
-      "bid": 0.68,
-      "ask": 0.7
+      "bid": 0.67,
+      "ask": 0.68
      },
      {
       "label": "48\u201349\u00b0",
@@ -53814,7 +53845,7 @@
       "label": "77\u201378\u00b0",
       "q": 0.189,
       "bid": 0.13,
-      "ask": 0.16
+      "ask": 0.14
      },
      {
       "label": "79\u201380\u00b0",
@@ -53832,20 +53863,15 @@
    }
   ],
   "halt": null,
-  "candidates": 83,
+  "candidates": 85,
   "health": {
-   "open_meteo_ensemble": {
-    "ok": 50,
-    "fail": 0,
-    "last_error": null
-   },
    "nws_observations": {
     "ok": 50,
     "fail": 0,
     "last_error": null
    }
   },
-  "seconds": 30.4
+  "seconds": 25.6
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

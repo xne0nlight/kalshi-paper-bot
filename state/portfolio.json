@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791537365,
-   100.48,
-   98.75
-  ],
-  [
    1791538258,
    100.48,
    98.6
@@ -40980,92 +40975,98 @@
    1798315228,
    68.712,
    68.712
+  ],
+  [
+   1798316127,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798315228,
+  "ts": 1798316127,
   "error": null,
   "markets_scanned": 907,
-  "candidates": 16,
+  "candidates": 21,
   "rejections": {
-   "too little volume": 737,
-   "no favorite in 80-95c band": 139,
+   "too little volume": 727,
+   "no favorite in 80-95c band": 142,
    "spread too wide": 14,
-   "nothing for sale at the ask": 1
+   "nothing for sale at the ask": 2,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Will the maximum temperature be 50-51\u00b0 on Dec 27, 2026? \u2014 50\u00b0 to 51\u00b0",
+    "label": "Will there be at least 5 presidential actions in the week of Dec 20, 2026? \u2014 At least 5",
     "side": "no",
-    "price": 0.95,
-    "hours_to_close": 32.98,
-    "volume_24h": 1578.34,
-    "score": 0.5938
+    "price": 0.94,
+    "hours_to_close": 18.74,
+    "volume_24h": 7235.11,
+    "score": 0.6143
    },
    {
     "label": "Will it rain in Washington DC on Dec 27, 2026?",
     "side": "yes",
-    "price": 0.9,
-    "hours_to_close": 32.99,
-    "volume_24h": 4622.24,
-    "score": 0.5787
+    "price": 0.92,
+    "hours_to_close": 32.74,
+    "volume_24h": 4743.24,
+    "score": 0.5999
+   },
+   {
+    "label": "Will average **gas prices** be above $3.3400? \u2014 Above 3.3400",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 32.73,
+    "volume_24h": 179098.14,
+    "score": 0.5942
+   },
+   {
+    "label": "Will the maximum temperature be 50-51\u00b0 on Dec 27, 2026? \u2014 50\u00b0 to 51\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 32.73,
+    "volume_24h": 1578.34,
+    "score": 0.5941
    },
    {
     "label": "Will it rain in New Orleans on Dec 27, 2026?",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 33.99,
-    "volume_24h": 795.87,
-    "score": 0.5701
+    "hours_to_close": 33.74,
+    "volume_24h": 798.87,
+    "score": 0.5706
+   },
+   {
+    "label": "Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 20, 2026? \u2014 80-99",
+    "side": "yes",
+    "price": 0.85,
+    "hours_to_close": 18.73,
+    "volume_24h": 5646.74,
+    "score": 0.5663
    },
    {
     "label": "Will more than 2600000 people be **screened by the TSA** on average this week? \u2014 Above 2.6 million",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 32.98,
+    "hours_to_close": 32.73,
     "volume_24h": 503.88,
-    "score": 0.5566
+    "score": 0.557
    },
    {
-    "label": "Will Donald Trump make between 100 and 119 Truth Social posts the week of Dec 20, 2026? \u2014 100-119",
+    "label": "Will it rain in Houston between Dec 26 and Dec 27, 2026?",
     "side": "no",
-    "price": 0.86,
-    "hours_to_close": 18.98,
-    "volume_24h": 3036.46,
-    "score": 0.5053
-   },
-   {
-    "label": "Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 20, 2026? \u2014 80-99",
-    "side": "yes",
-    "price": 0.83,
-    "hours_to_close": 18.98,
-    "volume_24h": 6774.32,
-    "score": 0.5014
-   },
-   {
-    "label": "Will Trump's RCP approval average be exactly 37.7 on Dec 27, 2026? \u2014 37.7%",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 21.98,
-    "volume_24h": 1410.35,
-    "score": 0.5013
-   },
-   {
-    "label": "Will it rain in Providence between Dec 26 and Dec 27, 2026?",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 32.99,
-    "volume_24h": 1466.05,
-    "score": 0.4913
+    "price": 0.89,
+    "hours_to_close": 33.74,
+    "volume_24h": 1241.95,
+    "score": 0.5249
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
-  "api_calls": 48
+  "api_calls": 47
  },
  "shadow_since": 1791904549,
  "phase": {

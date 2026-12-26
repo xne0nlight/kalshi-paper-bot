@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791522053,
-   100.48,
-   98.54
-  ],
-  [
    1791522961,
    100.48,
    98.27
@@ -40980,27 +40975,40 @@
    1798299929,
    68.712,
    68.712
+  ],
+  [
+   1798300828,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798299929,
+  "ts": 1798300828,
   "error": null,
   "markets_scanned": 184,
-  "candidates": 0,
+  "candidates": 1,
   "rejections": {
    "too little volume": 170,
    "no favorite in 80-95c band": 12,
-   "spread too wide": 1,
-   "nothing for sale at the ask": 1
+   "spread too wide": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will Donald Trump make between 100 and 119 Truth Social posts the week of Dec 20, 2026? \u2014 100-119",
+    "side": "no",
+    "price": 0.8,
+    "hours_to_close": 22.98,
+    "volume_24h": 2221.82,
+    "score": 0.3735
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
-  "api_calls": 41
+  "api_calls": 48
  },
  "shadow_since": 1791904549,
  "phase": {

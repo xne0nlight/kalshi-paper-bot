@@ -2,7 +2,7 @@
  "version": 1,
  "created_ts": 1792431793,
  "starting_bankroll": 100.0,
- "cash": 38.0639,
+ "cash": 51.0639,
  "fees_paid": 0.0,
  "next_id": 6128,
  "orders": [],
@@ -44,25 +44,6 @@
    "opened_ts": 1798126249,
    "mark_price": 0.99,
    "avg_price": 0.84
-  },
-  {
-   "ticker": "KXLOWTNYC-26DEC25-B31.5",
-   "event_ticker": "KXLOWTNYC-26DEC25",
-   "series": "KXLOWTNYC",
-   "kind": "low",
-   "code": "NYC",
-   "date": "2026-12-25",
-   "label": "NYC low 31\u201332\u00b0 12-25",
-   "side": "no",
-   "strategy": "favorite",
-   "close_ts": 1798261140.0,
-   "q_model": 0.9956,
-   "id": 5779,
-   "contracts": 13.0,
-   "cost": 11.18,
-   "opened_ts": 1798132528,
-   "mark_price": 0.97,
-   "avg_price": 0.86
   },
   {
    "ticker": "KXHIGHLAX-26DEC25-T67",
@@ -137,7 +118,7 @@
    "contracts": 12.0,
    "cost": 9.72,
    "opened_ts": 1798217127,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "avg_price": 0.81
   },
   {
@@ -194,7 +175,7 @@
    "contracts": 1.0,
    "cost": 0.11,
    "opened_ts": 1798218927,
-   "mark_price": 0.1,
+   "mark_price": 0.16,
    "avg_price": 0.11
   },
   {
@@ -213,7 +194,7 @@
    "contracts": 1.0,
    "cost": 0.48,
    "opened_ts": 1798218927,
-   "mark_price": 0.19,
+   "mark_price": 0.11,
    "avg_price": 0.48
   },
   {
@@ -251,7 +232,7 @@
    "contracts": 1.0,
    "cost": 0.5,
    "opened_ts": 1798228829,
-   "mark_price": 0.57,
+   "mark_price": 0.56,
    "avg_price": 0.5
   },
   {
@@ -384,7 +365,7 @@
    "contracts": 1.0,
    "cost": 0.44,
    "opened_ts": 1798254045,
-   "mark_price": 0.7,
+   "mark_price": 0.75,
    "avg_price": 0.44
   },
   {
@@ -536,7 +517,7 @@
    "contracts": 0.01,
    "cost": 0.0012,
    "opened_ts": 1798269329,
-   "mark_price": 0.01,
+   "mark_price": 0.02,
    "avg_price": 0.12
   },
   {
@@ -631,7 +612,7 @@
    "contracts": 1.0,
    "cost": 0.82,
    "opened_ts": 1798276529,
-   "mark_price": 0.79,
+   "mark_price": 0.85,
    "avg_price": 0.82
   },
   {
@@ -20150,6 +20131,29 @@
    "result": "YES",
    "closed_ts": 1798290927,
    "won": false
+  },
+  {
+   "ticker": "KXLOWTNYC-26DEC25-B31.5",
+   "event_ticker": "KXLOWTNYC-26DEC25",
+   "series": "KXLOWTNYC",
+   "kind": "low",
+   "code": "NYC",
+   "date": "2026-12-25",
+   "label": "NYC low 31\u201332\u00b0 12-25",
+   "side": "no",
+   "strategy": "favorite",
+   "close_ts": 1798261140.0,
+   "q_model": 0.9956,
+   "id": 5779,
+   "contracts": 13.0,
+   "cost": 11.18,
+   "opened_ts": 1798132528,
+   "avg_price": 0.86,
+   "payout": 13.0,
+   "pnl": 1.82,
+   "result": "NO",
+   "closed_ts": 1798291830,
+   "won": true
   }
  ],
  "equity_history": [
@@ -40097,6 +40101,11 @@
    1798290927,
    104.8962,
    108.5174
+  ],
+  [
+   1798291830,
+   106.7162,
+   108.8675
   ]
  ],
  "forecast_log": {
@@ -47781,42 +47790,6 @@
     "kind": "high",
     "close_ts": 1798268340.0
    },
-   "KXHIGHCHI-26DEC25-T42": {
-    "q": 0.01280305874228287,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798264740.0
-   },
-   "KXHIGHCHI-26DEC25-T35": {
-    "q": 0.11836625628600964,
-    "mkt": 0.025,
-    "kind": "high",
-    "close_ts": 1798264740.0
-   },
-   "KXHIGHCHI-26DEC25-B41.5": {
-    "q": 0.06635676342491115,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798264740.0
-   },
-   "KXHIGHCHI-26DEC25-B39.5": {
-    "q": 0.19679381115643282,
-    "mkt": 0.125,
-    "kind": "high",
-    "close_ts": 1798264740.0
-   },
-   "KXHIGHCHI-26DEC25-B37.5": {
-    "q": 0.3274255334165098,
-    "mkt": 0.5,
-    "kind": "high",
-    "close_ts": 1798264740.0
-   },
-   "KXHIGHCHI-26DEC25-B35.5": {
-    "q": 0.27825457697385453,
-    "mkt": 0.35,
-    "kind": "high",
-    "close_ts": 1798264740.0
-   },
    "KXLOWTTTN-26DEC25-T32": {
     "q": 0.3265792478327732,
     "mkt": 0.21500000000000002,
@@ -47851,294 +47824,6 @@
     "q": 0.04364380544472985,
     "mkt": 0.015,
     "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTORL-26DEC25-T45": {
-    "q": 0.48760933465413553,
-    "mkt": 0.065,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTORL-26DEC25-T38": {
-    "q": 0.005284769742837815,
-    "mkt": 0.060000000000000005,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTORL-26DEC25-B44.5": {
-    "q": 0.24414055452983857,
-    "mkt": 0.2,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTORL-26DEC25-B42.5": {
-    "q": 0.1686082259753948,
-    "mkt": 0.53,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTORL-26DEC25-B40.5": {
-    "q": 0.0728236884631658,
-    "mkt": 0.24000000000000002,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTORL-26DEC25-B38.5": {
-    "q": 0.021533426634628438,
-    "mkt": 0.065,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTNYC-26DEC25-T38": {
-    "q": 0.22741328708807013,
-    "mkt": 0.005,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTNYC-26DEC25-T31": {
-    "q": 4.778604977665745e-06,
-    "mkt": 0.01,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTNYC-26DEC25-B37.5": {
-    "q": 0.2453347059783242,
-    "mkt": 0.02,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTNYC-26DEC25-B35.5": {
-    "q": 0.3577076060803,
-    "mkt": 0.38,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTNYC-26DEC25-B33.5": {
-    "q": 0.16411512190195784,
-    "mkt": 0.505,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTNYC-26DEC25-B31.5": {
-    "q": 0.005424500346371029,
-    "mkt": 0.085,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTMIA-26DEC25-T56": {
-    "q": 0.3421137736711529,
-    "mkt": 0.05,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTMIA-26DEC25-T49": {
-    "q": 0.0003417407446761301,
-    "mkt": 0.025,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTMIA-26DEC25-B55.5": {
-    "q": 0.19024153719404574,
-    "mkt": 0.29500000000000004,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTMIA-26DEC25-B53.5": {
-    "q": 0.2540864633505401,
-    "mkt": 0.41500000000000004,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTMIA-26DEC25-B51.5": {
-    "q": 0.18279550632471822,
-    "mkt": 0.185,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXLOWTMIA-26DEC25-B49.5": {
-    "q": 0.030420978714867958,
-    "mkt": 0.045,
-    "kind": "low",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTBOS-26DEC25-T66": {
-    "q": 0.11061099561128242,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTBOS-26DEC25-T59": {
-    "q": 0.024485033799402953,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTBOS-26DEC25-B65.5": {
-    "q": 0.187254410620921,
-    "mkt": 0.135,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTBOS-26DEC25-B63.5": {
-    "q": 0.30074429085791704,
-    "mkt": 0.445,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTBOS-26DEC25-B61.5": {
-    "q": 0.26358811442545305,
-    "mkt": 0.41500000000000004,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTBOS-26DEC25-B59.5": {
-    "q": 0.11331715468502454,
-    "mkt": 0.025,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTATL-26DEC25-T49": {
-    "q": 0.041062262906994454,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTATL-26DEC25-T42": {
-    "q": 0.08274162139499268,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTATL-26DEC25-B48.5": {
-    "q": 0.1216331121818497,
-    "mkt": 0.025,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTATL-26DEC25-B46.5": {
-    "q": 0.25333931309772884,
-    "mkt": 0.545,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTATL-26DEC25-B44.5": {
-    "q": 0.303380460955462,
-    "mkt": 0.395,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHTATL-26DEC25-B42.5": {
-    "q": 0.19784322946297325,
-    "mkt": 0.025,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHPHIL-26DEC25-T52": {
-    "q": 0.02469323094604212,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHPHIL-26DEC25-T45": {
-    "q": 0.09268523454839489,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHPHIL-26DEC25-B51.5": {
-    "q": 0.07927243416845586,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHPHIL-26DEC25-B49.5": {
-    "q": 0.23384702086986603,
-    "mkt": 0.315,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHPHIL-26DEC25-B47.5": {
-    "q": 0.3730203422332312,
-    "mkt": 0.665,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHPHIL-26DEC25-B45.5": {
-    "q": 0.19648173723401083,
-    "mkt": 0.015,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHNY-26DEC25-T58": {
-    "q": 0.253209027851659,
-    "mkt": 0.895,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHNY-26DEC25-T51": {
-    "q": 0.003797279245437752,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHNY-26DEC25-B57.5": {
-    "q": 0.31275806969577513,
-    "mkt": 0.065,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHNY-26DEC25-B55.5": {
-    "q": 0.27842205607117665,
-    "mkt": 0.035,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHNY-26DEC25-B53.5": {
-    "q": 0.1284828647515998,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHNY-26DEC25-B51.5": {
-    "q": 0.02333070238435239,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHMIA-26DEC25-T74": {
-    "q": 0.16056773373428374,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHMIA-26DEC25-T67": {
-    "q": 0.12040509593434844,
-    "mkt": 0.955,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHMIA-26DEC25-B73.5": {
-    "q": 0.10658704271583097,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHMIA-26DEC25-B71.5": {
-    "q": 0.18869721761810013,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHMIA-26DEC25-B69.5": {
-    "q": 0.2363373418483623,
-    "mkt": 0.005,
-    "kind": "high",
-    "close_ts": 1798261140.0
-   },
-   "KXHIGHMIA-26DEC25-B67.5": {
-    "q": 0.1874055681490751,
-    "mkt": 0.055,
-    "kind": "high",
     "close_ts": 1798261140.0
    },
    "KXLOWTSFO-26DEC26-T52": {
@@ -49944,83 +49629,31 @@
   },
   "totals": {
    "all": {
-    "n": 12042,
-    "model": 1570.545819928364,
-    "market": 1135.3708500000698
+    "n": 12096,
+    "model": 1577.065456707344,
+    "market": 1140.38295000007
    },
    "low": {
-    "n": 6018,
-    "model": 831.5268545893739,
-    "market": 597.1383249999982
+    "n": 6036,
+    "model": 833.8165983212373,
+    "market": 598.5846749999984
    },
    "high": {
-    "n": 6024,
-    "model": 739.018965338996,
-    "market": 538.2325250000006
+    "n": 6060,
+    "model": 743.2488583861132,
+    "market": 541.7982750000016
    }
   }
  },
  "last_run": {
-  "ts": 1798290927,
+  "ts": 1798291830,
   "error": null,
   "errors": [],
   "fills": [],
   "settled": [
    {
-    "ticker": "KXLOWTHOU-26DEC25-T34",
-    "pnl": -0.4
-   },
-   {
-    "ticker": "KXLOWTOKC-26DEC25-T28",
-    "pnl": -0.09
-   },
-   {
-    "ticker": "KXLOWTAUS-26DEC25-T22",
-    "pnl": -0.74
-   },
-   {
-    "ticker": "KXLOWTNOLA-26DEC25-T34",
-    "pnl": -0.24
-   },
-   {
-    "ticker": "KXLOWTOKC-26DEC25-B21.5",
-    "pnl": 0.15
-   },
-   {
-    "ticker": "KXHIGHAUS-26DEC25-B63.5",
-    "pnl": -0.32
-   },
-   {
-    "ticker": "KXHIGHTDAL-26DEC25-B61.5",
-    "pnl": -0.3
-   },
-   {
-    "ticker": "KXHIGHTHOU-26DEC25-B61.5",
-    "pnl": 0.68
-   },
-   {
-    "ticker": "KXHIGHTTTN-26DEC25-T45",
-    "pnl": 0.54
-   },
-   {
-    "ticker": "KXHIGHNY-26DEC25-T58",
-    "pnl": 0.81
-   },
-   {
-    "ticker": "KXLOWTNOLA-26DEC25-B29.5",
-    "pnl": 0.15
-   },
-   {
-    "ticker": "KXHIGHPHIL-26DEC25-B47.5",
-    "pnl": -0.09
-   },
-   {
-    "ticker": "KXLOWTDAL-26DEC25-B26.5",
-    "pnl": 0.32
-   },
-   {
-    "ticker": "KXHIGHMIA-26DEC25-T67",
-    "pnl": -0.1712
+    "ticker": "KXLOWTNYC-26DEC25-B31.5",
+    "pnl": 1.82
    }
   ],
   "cancelled": [],
@@ -50030,7 +49663,7 @@
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 23.2
+  "seconds": 22.3
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791510354,
-   100.48,
-   98.99
-  ],
-  [
    1791511257,
    100.48,
    98.93
@@ -40980,34 +40975,31 @@
    1798288227,
    68.712,
    68.712
+  ],
+  [
+   1798289128,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798288227,
+  "ts": 1798289128,
   "error": null,
   "markets_scanned": 25,
-  "candidates": 1,
+  "candidates": 0,
   "rejections": {
    "too little volume": 14,
-   "no favorite in 80-95c band": 10
+   "no favorite in 80-95c band": 10,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [
-   {
-    "label": "Will there be at least 5 presidential actions in the week of Dec 20, 2026? \u2014 At least 5",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 26.49,
-    "volume_24h": 5683.99,
-    "score": 0.6462
-   }
-  ],
+  "top_candidates": [],
   "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
-  "api_calls": 49
+  "api_calls": 48
  },
  "shadow_since": 1791904549,
  "phase": {

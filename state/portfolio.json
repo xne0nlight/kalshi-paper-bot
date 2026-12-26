@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791547259,
-   100.48,
-   98.66
-  ],
-  [
    1791548155,
    100.48,
    96.71
@@ -40980,92 +40975,98 @@
    1798325149,
    68.712,
    68.712
+  ],
+  [
+   1798326041,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798325149,
+  "ts": 1798326041,
   "error": null,
   "markets_scanned": 1618,
   "candidates": 30,
   "rejections": {
-   "too little volume": 1383,
-   "no favorite in 80-95c band": 192,
-   "spread too wide": 12,
-   "favorite is slipping fast": 1
+   "too little volume": 1379,
+   "no favorite in 80-95c band": 197,
+   "spread too wide": 9,
+   "favorite is slipping fast": 2,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 27, 2026? \u2014 $47,750 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 23.24,
-    "volume_24h": 8251.36,
-    "score": 0.6256
-   },
-   {
     "label": "Bitcoin price on Dec 27, 2026? \u2014 $50,750 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 23.24,
-    "volume_24h": 1732.88,
-    "score": 0.6048
+    "hours_to_close": 22.99,
+    "volume_24h": 13860.92,
+    "score": 0.6624
+   },
+   {
+    "label": "Bitcoin price on Dec 27, 2026? \u2014 $47,750 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 22.99,
+    "volume_24h": 8251.36,
+    "score": 0.6462
+   },
+   {
+    "label": "Bitcoin price on Dec 27, 2026? \u2014 $47,500 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 22.99,
+    "volume_24h": 2206.95,
+    "score": 0.6232
    },
    {
     "label": "Will the maximum temperature be 50-51\u00b0 on Dec 27, 2026? \u2014 50\u00b0 to 51\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 30.22,
+    "hours_to_close": 29.97,
     "volume_24h": 1786.08,
-    "score": 0.6019
-   },
-   {
-    "label": "Bitcoin price on Dec 27, 2026? \u2014 $47,500 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 23.24,
-    "volume_24h": 1968.52,
-    "score": 0.5989
+    "score": 0.6023
    },
    {
     "label": "Bitcoin price on Dec 27, 2026? \u2014 $50,500 or above",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 23.24,
+    "price": 0.9,
+    "hours_to_close": 22.99,
     "volume_24h": 2488.19,
-    "score": 0.5865
+    "score": 0.5771
    },
    {
-    "label": "Bitcoin price on Dec 27, 2026? \u2014 $48,000 or above",
+    "label": "Bitcoin price on Dec 27, 2026? \u2014 $48,250 or above",
     "side": "yes",
+    "price": 0.85,
+    "hours_to_close": 22.99,
+    "volume_24h": 10565.9,
+    "score": 0.5724
+   },
+   {
+    "label": "Will average **gas prices** be above $3.3400? \u2014 Above 3.3400",
+    "side": "no",
     "price": 0.86,
-    "hours_to_close": 23.24,
-    "volume_24h": 5483.58,
-    "score": 0.5623
+    "hours_to_close": 29.97,
+    "volume_24h": 187590.88,
+    "score": 0.5684
    },
    {
     "label": "Will more than 2600000 people be **screened by the TSA** on average this week? \u2014 Above 2.6 million",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 30.22,
+    "hours_to_close": 29.97,
     "volume_24h": 483.88,
-    "score": 0.5594
-   },
-   {
-    "label": "Will the maximum temperature be <46\u00b0 on Dec 27, 2026? \u2014 45\u00b0 or below",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 30.22,
-    "volume_24h": 247.65,
-    "score": 0.5376
+    "score": 0.5598
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 2,
   "watch_graded": 0,
-  "api_calls": 42
+  "api_calls": 46
  },
  "shadow_since": 1791904549,
  "phase": {

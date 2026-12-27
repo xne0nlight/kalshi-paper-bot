@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791599451,
-   102.23,
-   102.57
-  ],
-  [
    1791600348,
    102.23,
    102.63
@@ -40980,44 +40975,33 @@
    1798377328,
    68.712,
    68.712
+  ],
+  [
+   1798378229,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798377328,
+  "ts": 1798378229,
   "error": null,
   "markets_scanned": 3990,
-  "candidates": 2,
+  "candidates": 0,
   "rejections": {
    "too little volume": 3884,
    "no favorite in 80-95c band": 98,
-   "spread too wide": 5,
+   "spread too wide": 6,
+   "nothing for sale at the ask": 1,
    "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [
-   {
-    "label": "Jumanji: Open World Rotten Tomatoes score? \u2014 Above 45",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 25.74,
-    "volume_24h": 12886.51,
-    "score": 0.5562
-   },
-   {
-    "label": "Will the silver close price be above 44 USD/t.oz on December 28, 2026 at 5:00 PM EST? \u2014 Above $44",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 32.74,
-    "volume_24h": 491.76,
-    "score": 0.4562
-   }
-  ],
+  "top_candidates": [],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 26,
-  "api_calls": 47
+  "watch_graded": 0,
+  "api_calls": 44
  },
  "shadow_since": 1791904549,
  "phase": {

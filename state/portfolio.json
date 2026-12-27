@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791608447,
-   102.23,
-   102.84
-  ],
-  [
    1791609347,
    102.23,
    102.84
@@ -40980,18 +40975,24 @@
    1798386329,
    68.712,
    68.712
+  ],
+  [
+   1798387242,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798386329,
+  "ts": 1798387242,
   "error": null,
-  "markets_scanned": 4063,
-  "candidates": 4,
+  "markets_scanned": 3824,
+  "candidates": 5,
   "rejections": {
-   "too little volume": 3982,
-   "no favorite in 80-95c band": 71,
-   "spread too wide": 5,
-   "nothing for sale at the ask": 1
+   "too little volume": 3754,
+   "no favorite in 80-95c band": 61,
+   "spread too wide": 2,
+   "nothing for sale at the ask": 1,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
@@ -41001,39 +41002,47 @@
     "label": "Jumanji: Open World Rotten Tomatoes score? \u2014 Above 45",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 23.24,
-    "volume_24h": 13539.97,
-    "score": 0.5118
+    "hours_to_close": 22.99,
+    "volume_24h": 13537.6,
+    "score": 0.5124
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 82.99 USD/Bbl on Dec 28, 2026? \u2014 Above $82.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 31.49,
+    "volume_24h": 1240.77,
+    "score": 0.4781
    },
    {
     "label": "Mr. Irrelevant Rotten Tomatoes score? \u2014 Above 90",
     "side": "yes",
     "price": 0.84,
-    "hours_to_close": 23.24,
-    "volume_24h": 20496.44,
-    "score": 0.4618
+    "hours_to_close": 22.99,
+    "volume_24h": 20515.79,
+    "score": 0.4624
    },
    {
     "label": "Will the gold close price be above 3609 USD/t.oz on December 28, 2026 at 5:00 PM EST? \u2014 Above $3609",
     "side": "yes",
     "price": 0.85,
-    "hours_to_close": 30.24,
+    "hours_to_close": 29.99,
     "volume_24h": 261.48,
-    "score": 0.4394
+    "score": 0.4398
    },
    {
     "label": "Will the WTI crude oil settlement price be above 79.99 USD/Bbl on Dec 28, 2026? \u2014 Above $79.99",
     "side": "yes",
     "price": 0.82,
-    "hours_to_close": 31.74,
+    "hours_to_close": 31.49,
     "volume_24h": 1336.1,
-    "score": 0.3601
+    "score": 0.3605
    }
   ],
   "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
-  "api_calls": 48
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

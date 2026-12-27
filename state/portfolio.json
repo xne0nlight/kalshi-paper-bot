@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791597652,
-   101.79,
-   102.4
-  ],
-  [
    1791598547,
    101.79,
    102.58
@@ -40980,18 +40975,22 @@
    1798375527,
    68.712,
    68.712
+  ],
+  [
+   1798376427,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798375527,
+  "ts": 1798376427,
   "error": null,
   "markets_scanned": 3990,
-  "candidates": 3,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 3883,
-   "no favorite in 80-95c band": 98,
-   "spread too wide": 4,
-   "nothing for sale at the ask": 1,
+   "too little volume": 3884,
+   "no favorite in 80-95c band": 96,
+   "spread too wide": 7,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -40999,33 +40998,25 @@
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Mr. Irrelevant Rotten Tomatoes score? \u2014 Above 90",
-    "side": "yes",
-    "price": 0.8,
-    "hours_to_close": 26.24,
-    "volume_24h": 18988.61,
-    "score": 0.4651
-   },
-   {
-    "label": "Harry Potter and the Philosopher's Stone Rotten Tomatoes score? \u2014 Above 80",
-    "side": "yes",
-    "price": 0.82,
-    "hours_to_close": 26.24,
-    "volume_24h": 4381.3,
-    "score": 0.4583
+    "label": "Jumanji: Open World Rotten Tomatoes score? \u2014 Above 45",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 25.99,
+    "volume_24h": 12881.51,
+    "score": 0.5556
    },
    {
     "label": "Will the silver close price be above 44 USD/t.oz on December 28, 2026 at 5:00 PM EST? \u2014 Above $44",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 33.24,
+    "hours_to_close": 32.99,
     "volume_24h": 374.33,
-    "score": 0.4466
+    "score": 0.4469
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 5,
   "api_calls": 47
  },
  "shadow_since": 1791904549,

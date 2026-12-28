@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791657052,
-   103.24,
-   104.23
-  ],
-  [
    1791657950,
    103.24,
    104.2
@@ -40980,20 +40975,98 @@
    1798434938,
    68.712,
    68.712
+  ],
+  [
+   1798435829,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798434938,
-  "error": "KalshiAPIError: HTTP 429: {\"error\":{\"code\":\"too_many_requests\",\"message\":\"too many requests\"}}",
-  "markets_scanned": 0,
-  "candidates": 0,
-  "rejections": {},
+  "ts": 1798435829,
+  "error": null,
+  "markets_scanned": 5069,
+  "candidates": 76,
+  "rejections": {
+   "too little volume": 4581,
+   "no favorite in 80-95c band": 370,
+   "spread too wide": 35,
+   "favorite is slipping fast": 4,
+   "nothing for sale at the ask": 3
+  },
   "opened": [],
   "settled": [],
-  "halt": null,
-  "top_candidates": [],
+  "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
+  "top_candidates": [
+   {
+    "label": "Bitcoin price on Dec 28, 2026? \u2014 $50,250 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 22614.2,
+    "score": 0.6934
+   },
+   {
+    "label": "Bitcoin price on Dec 28, 2026? \u2014 $46,250 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 16.49,
+    "volume_24h": 17537.52,
+    "score": 0.6934
+   },
+   {
+    "label": "Bitcoin price on Dec 28, 2026? \u2014 $46,500 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 16.49,
+    "volume_24h": 32874.35,
+    "score": 0.6734
+   },
+   {
+    "label": "Bitcoin price on Dec 28, 2026? \u2014 $50,000 or above",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 16.49,
+    "volume_24h": 38701.5,
+    "score": 0.6634
+   },
+   {
+    "label": "Bitcoin price on Dec 28, 2026? \u2014 $46,750 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 16.49,
+    "volume_24h": 39675.1,
+    "score": 0.6534
+   },
+   {
+    "label": "Will the silver close price be above 43 USD/t.oz on December 28, 2026 at 5:00 PM EST? \u2014 Above $43",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 16.49,
+    "volume_24h": 3898.14,
+    "score": 0.6427
+   },
+   {
+    "label": "Bitcoin price on Dec 28, 2026? \u2014 $49,750 or above",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 16.49,
+    "volume_24h": 20353.42,
+    "score": 0.6334
+   },
+   {
+    "label": "Will the maximum temperature be 73-74\u00b0 on Dec 28, 2026? \u2014 73\u00b0 to 74\u00b0",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 23.48,
+    "volume_24h": 2256.04,
+    "score": 0.6228
+   }
+  ],
   "skipped": {},
-  "api_calls": 44
+  "watch_added": 6,
+  "watch_graded": 0,
+  "api_calls": 43
  },
  "shadow_since": 1791904549,
  "phase": {

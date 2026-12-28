@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791711059,
-   104.04,
-   105.4
-  ],
-  [
    1791711947,
    104.04,
    105.34
@@ -40980,92 +40975,97 @@
    1798488928,
    68.712,
    68.712
+  ],
+  [
+   1798489830,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798488928,
+  "ts": 1798489830,
   "error": null,
   "markets_scanned": 767,
-  "candidates": 17,
+  "candidates": 19,
   "rejections": {
-   "too little volume": 666,
-   "no favorite in 80-95c band": 76,
+   "too little volume": 665,
+   "no favorite in 80-95c band": 74,
    "spread too wide": 7,
-   "nothing for sale at the ask": 1
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Will it rain in San Diego on Dec 29, 2026?",
+    "label": "Will the minimum temperature be >25\u00b0 on Dec 29, 2026? \u2014 26\u00b0 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 35.74,
-    "volume_24h": 369.32,
-    "score": 0.523
-   },
-   {
-    "label": "Will it rain in Los Angeles on Dec 29, 2026?",
-    "side": "yes",
-    "price": 0.94,
-    "hours_to_close": 35.74,
-    "volume_24h": 263.33,
-    "score": 0.522
+    "price": 0.95,
+    "hours_to_close": 33.48,
+    "volume_24h": 239.1,
+    "score": 0.5317
    },
    {
     "label": "Will the maximum temperature be 48-49\u00b0 on Dec 29, 2026? \u2014 48\u00b0 to 49\u00b0",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 32.73,
-    "volume_24h": 421.1,
-    "score": 0.5211
+    "hours_to_close": 32.48,
+    "volume_24h": 473.32,
+    "score": 0.5253
+   },
+   {
+    "label": "Will it rain in San Diego on Dec 29, 2026?",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 35.49,
+    "volume_24h": 369.32,
+    "score": 0.5233
+   },
+   {
+    "label": "Will it rain in Los Angeles on Dec 29, 2026?",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 35.49,
+    "volume_24h": 263.33,
+    "score": 0.5223
+   },
+   {
+    "label": "Will it rain in Charlotte on Dec 29, 2026?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 32.48,
+    "volume_24h": 3666.0,
+    "score": 0.5219
+   },
+   {
+    "label": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 29, 2026? \u2014 Above $81.99",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 26.99,
+    "volume_24h": 611.0,
+    "score": 0.5127
    },
    {
     "label": "Will it rain in Louisville on Dec 29, 2026?",
     "side": "no",
     "price": 0.86,
-    "hours_to_close": 32.74,
+    "hours_to_close": 32.49,
     "volume_24h": 1790.94,
-    "score": 0.5082
-   },
-   {
-    "label": "Will the maximum temperature be 40-41\u00b0 on Dec 29, 2026? \u2014 40\u00b0 to 41\u00b0",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 33.73,
-    "volume_24h": 358.5,
-    "score": 0.4845
+    "score": 0.5086
    },
    {
     "label": "Will the maximum temperature be <47\u00b0 on Dec 29, 2026? \u2014 46\u00b0 or below",
     "side": "no",
     "price": 0.89,
-    "hours_to_close": 32.73,
+    "hours_to_close": 32.48,
     "volume_24h": 208.0,
-    "score": 0.4682
-   },
-   {
-    "label": "Will it rain in Washington DC on Dec 29, 2026?",
-    "side": "yes",
-    "price": 0.8,
-    "hours_to_close": 32.74,
-    "volume_24h": 2069.88,
-    "score": 0.4529
-   },
-   {
-    "label": "Will the maximum temperature be 62-63\u00b0 on Dec 29, 2026? \u2014 62\u00b0 to 63\u00b0",
-    "side": "no",
-    "price": 0.85,
-    "hours_to_close": 33.73,
-    "volume_24h": 362.62,
-    "score": 0.4449
+    "score": 0.4686
    }
   ],
   "skipped": {},
-  "watch_added": 5,
+  "watch_added": 2,
   "watch_graded": 0,
-  "api_calls": 46
+  "api_calls": 45
  },
  "shadow_since": 1791904549,
  "phase": {

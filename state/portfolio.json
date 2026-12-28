@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791714657,
-   104.04,
-   105.31
-  ],
-  [
    1791715542,
    104.04,
    105.49
@@ -40980,92 +40975,98 @@
    1798492529,
    68.712,
    68.712
+  ],
+  [
+   1798493428,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798492529,
+  "ts": 1798493428,
   "error": null,
   "markets_scanned": 3887,
-  "candidates": 32,
+  "candidates": 30,
   "rejections": {
-   "too little volume": 3756,
-   "no favorite in 80-95c band": 85,
-   "spread too wide": 13,
-   "favorite is slipping fast": 1
+   "too little volume": 3747,
+   "no favorite in 80-95c band": 91,
+   "spread too wide": 17,
+   "favorite is slipping fast": 1,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 29, 2026? \u2014 $46,500 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 24.49,
+    "volume_24h": 6264.36,
+    "score": 0.6536
+   },
+   {
     "label": "Will it rain in Charlotte on Dec 29, 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 31.73,
-    "volume_24h": 4748.64,
-    "score": 0.6214
-   },
-   {
-    "label": "Bitcoin price on Dec 29, 2026? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 24.74,
-    "volume_24h": 5589.0,
-    "score": 0.6194
+    "hours_to_close": 31.48,
+    "volume_24h": 4948.64,
+    "score": 0.6231
    },
    {
     "label": "Bitcoin price on Dec 29, 2026? \u2014 $46,750 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 24.74,
-    "volume_24h": 3656.22,
-    "score": 0.6055
+    "price": 0.93,
+    "hours_to_close": 24.49,
+    "volume_24h": 3708.44,
+    "score": 0.6166
+   },
+   {
+    "label": "Bitcoin price on Dec 29, 2026? \u2014 $50,500 or above",
+    "side": "no",
+    "price": 0.9,
+    "hours_to_close": 24.49,
+    "volume_24h": 5707.0,
+    "score": 0.6006
    },
    {
     "label": "Bitcoin price on Dec 29, 2026? \u2014 $50,250 or above",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 24.74,
-    "volume_24h": 7180.02,
-    "score": 0.5975
+    "price": 0.86,
+    "hours_to_close": 24.49,
+    "volume_24h": 7191.02,
+    "score": 0.5681
+   },
+   {
+    "label": "Bitcoin price on Dec 29, 2026? \u2014 $51,000 or above",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 24.49,
+    "volume_24h": 283.1,
+    "score": 0.5529
    },
    {
     "label": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 29, 2026? \u2014 Above $81.99",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 26.24,
+    "hours_to_close": 25.99,
     "volume_24h": 611.0,
-    "score": 0.5341
+    "score": 0.5346
    },
    {
     "label": "Will the minimum temperature be >25\u00b0 on Dec 29, 2026? \u2014 26\u00b0 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 32.73,
+    "hours_to_close": 32.48,
     "volume_24h": 239.1,
-    "score": 0.5328
-   },
-   {
-    "label": "Will the maximum temperature be 48-49\u00b0 on Dec 29, 2026? \u2014 48\u00b0 to 49\u00b0",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 31.73,
-    "volume_24h": 504.32,
-    "score": 0.5284
-   },
-   {
-    "label": "Will it rain in San Diego on Dec 29, 2026?",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 34.74,
-    "volume_24h": 369.32,
-    "score": 0.5242
+    "score": 0.5331
    }
   ],
   "skipped": {},
-  "watch_added": 13,
+  "watch_added": 4,
   "watch_graded": 0,
-  "api_calls": 47
+  "api_calls": 45
  },
  "shadow_since": 1791904549,
  "phase": {

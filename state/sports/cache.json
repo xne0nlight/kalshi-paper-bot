@@ -1633,12 +1633,33 @@
    ]
   },
   "NCAAF|20261227": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": []
   },
   "NFL|20261227": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
+    {
+     "start_ts": 1798420800.0,
+     "state": "in",
+     "detail": "2:21 - 1st",
+     "home": "Dallas Cowboys",
+     "away": "Jacksonville Jaguars",
+     "teams": {
+      "home": {
+       "name": "Dallas Cowboys",
+       "short": "Cowboys",
+       "abbr": "DAL",
+       "record": "5-9"
+      },
+      "away": {
+       "name": "Jacksonville Jaguars",
+       "short": "Jaguars",
+       "abbr": "JAX",
+       "record": "10-4"
+      }
+     }
+    },
     {
      "start_ts": 1798394400.0,
      "state": "post",
@@ -1806,32 +1827,11 @@
        "record": "13-2"
       }
      }
-    },
-    {
-     "start_ts": 1798420800.0,
-     "state": "pre",
-     "detail": "12/27 - 8:20 PM EST",
-     "home": "Dallas Cowboys",
-     "away": "Jacksonville Jaguars",
-     "teams": {
-      "home": {
-       "name": "Dallas Cowboys",
-       "short": "Cowboys",
-       "abbr": "DAL",
-       "record": "5-9"
-      },
-      "away": {
-       "name": "Jacksonville Jaguars",
-       "short": "Jaguars",
-       "abbr": "JAX",
-       "record": "10-4"
-      }
-     }
     }
    ]
   },
   "NHL|20261227": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
     {
      "start_ts": 1798401600.0,
@@ -1877,8 +1877,8 @@
     },
     {
      "start_ts": 1798412400.0,
-     "state": "in",
-     "detail": "6:57 - 3rd",
+     "state": "post",
+     "detail": "Final/OT",
      "home": "Columbus Blue Jackets",
      "away": "Edmonton Oilers",
      "teams": {
@@ -1886,20 +1886,20 @@
        "name": "Columbus Blue Jackets",
        "short": "Blue Jackets",
        "abbr": "CBJ",
-       "record": "18-18-1"
+       "record": "18-18-2"
       },
       "away": {
        "name": "Edmonton Oilers",
        "short": "Oilers",
        "abbr": "EDM",
-       "record": "27-8-4"
+       "record": "28-8-4"
       }
      }
     },
     {
      "start_ts": 1798416000.0,
      "state": "in",
-     "detail": "11:47 - 2nd",
+     "detail": "18:05 - 3rd",
      "home": "Montreal Canadiens",
      "away": "Dallas Stars",
      "teams": {
@@ -1920,7 +1920,7 @@
     {
      "start_ts": 1798416000.0,
      "state": "in",
-     "detail": "11:24 - 2nd",
+     "detail": "18:09 - 3rd",
      "home": "New Jersey Devils",
      "away": "Boston Bruins",
      "teams": {
@@ -1941,7 +1941,7 @@
     {
      "start_ts": 1798416000.0,
      "state": "in",
-     "detail": "15:02 - 2nd",
+     "detail": "End of 2nd",
      "home": "New York Islanders",
      "away": "Ottawa Senators",
      "teams": {
@@ -1962,7 +1962,7 @@
     {
      "start_ts": 1798419600.0,
      "state": "in",
-     "detail": "15:18 - 1st",
+     "detail": "End of 1st",
      "home": "Anaheim Ducks",
      "away": "Colorado Avalanche",
      "teams": {
@@ -1983,7 +1983,7 @@
    ]
   },
   "NBA|20261227": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
     {
      "start_ts": 1798403400.0,
@@ -2008,8 +2008,8 @@
     },
     {
      "start_ts": 1798412400.0,
-     "state": "in",
-     "detail": "3:18 - 4th",
+     "state": "post",
+     "detail": "Final",
      "home": "Cleveland Cavaliers",
      "away": "Washington Wizards",
      "teams": {
@@ -2017,20 +2017,20 @@
        "name": "Cleveland Cavaliers",
        "short": "Cavaliers",
        "abbr": "CLE",
-       "record": "14-17"
+       "record": "15-17"
       },
       "away": {
        "name": "Washington Wizards",
        "short": "Wizards",
        "abbr": "WSH",
-       "record": "12-20"
+       "record": "12-21"
       }
      }
     },
     {
      "start_ts": 1798412400.0,
-     "state": "in",
-     "detail": "4:52 - 4th",
+     "state": "post",
+     "detail": "Final",
      "home": "Miami Heat",
      "away": "Charlotte Hornets",
      "teams": {
@@ -2038,20 +2038,20 @@
        "name": "Miami Heat",
        "short": "Heat",
        "abbr": "MIA",
-       "record": "20-11"
+       "record": "20-12"
       },
       "away": {
        "name": "Charlotte Hornets",
        "short": "Hornets",
        "abbr": "CHA",
-       "record": "12-18"
+       "record": "13-18"
       }
      }
     },
     {
      "start_ts": 1798412400.0,
-     "state": "in",
-     "detail": "6:56 - 4th",
+     "state": "post",
+     "detail": "Final",
      "home": "New York Knicks",
      "away": "Brooklyn Nets",
      "teams": {
@@ -2059,20 +2059,20 @@
        "name": "New York Knicks",
        "short": "Knicks",
        "abbr": "NY",
-       "record": "15-16"
+       "record": "16-16"
       },
       "away": {
        "name": "Brooklyn Nets",
        "short": "Nets",
        "abbr": "BKN",
-       "record": "12-19"
+       "record": "12-20"
       }
      }
     },
     {
      "start_ts": 1798412400.0,
-     "state": "in",
-     "detail": "4:56 - 4th",
+     "state": "post",
+     "detail": "Final",
      "home": "Orlando Magic",
      "away": "Milwaukee Bucks",
      "teams": {
@@ -2080,20 +2080,20 @@
        "name": "Orlando Magic",
        "short": "Magic",
        "abbr": "ORL",
-       "record": "16-14"
+       "record": "17-14"
       },
       "away": {
        "name": "Milwaukee Bucks",
        "short": "Bucks",
        "abbr": "MIL",
-       "record": "5-27"
+       "record": "5-28"
       }
      }
     },
     {
      "start_ts": 1798412400.0,
-     "state": "in",
-     "detail": "2:05 - 4th",
+     "state": "post",
+     "detail": "Final",
      "home": "Sacramento Kings",
      "away": "Utah Jazz",
      "teams": {
@@ -2101,20 +2101,20 @@
        "name": "Sacramento Kings",
        "short": "Kings",
        "abbr": "SAC",
-       "record": "4-25"
+       "record": "4-26"
       },
       "away": {
        "name": "Utah Jazz",
        "short": "Jazz",
        "abbr": "UTAH",
-       "record": "8-24"
+       "record": "9-24"
       }
      }
     },
     {
      "start_ts": 1798416000.0,
      "state": "in",
-     "detail": "Halftime",
+     "detail": "End of 3rd",
      "home": "Detroit Pistons",
      "away": "Portland Trail Blazers",
      "teams": {
@@ -2135,7 +2135,7 @@
     {
      "start_ts": 1798416000.0,
      "state": "in",
-     "detail": "Halftime",
+     "detail": "4:29 - 4th",
      "home": "San Antonio Spurs",
      "away": "Atlanta Hawks",
      "teams": {
@@ -2156,7 +2156,7 @@
     {
      "start_ts": 1798419600.0,
      "state": "in",
-     "detail": "8:45 - 1st",
+     "detail": "4:04 - 2nd",
      "home": "Denver Nuggets",
      "away": "Indiana Pacers",
      "teams": {
@@ -2176,8 +2176,8 @@
     },
     {
      "start_ts": 1798421400.0,
-     "state": "pre",
-     "detail": "12/27 - 8:30 PM EST",
+     "state": "in",
+     "detail": "2:50 - 1st",
      "home": "Golden State Warriors",
      "away": "Minnesota Timberwolves",
      "teams": {
@@ -2240,7 +2240,7 @@
    ]
   },
   "NCAAF|20261228": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
     {
      "start_ts": 1798484400.0,
@@ -2287,7 +2287,7 @@
    ]
   },
   "NBA|20261228": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
     {
      "start_ts": 1798504200.0,
@@ -2327,7 +2327,7 @@
        "name": "Cleveland Cavaliers",
        "short": "Cavaliers",
        "abbr": "CLE",
-       "record": "14-17"
+       "record": "15-17"
       }
      }
     },
@@ -2376,7 +2376,7 @@
    ]
   },
   "NFL|20261228": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
     {
      "start_ts": 1798506900.0,
@@ -2402,7 +2402,7 @@
    ]
   },
   "NHL|20261228": {
-   "ts": 1798420542,
+   "ts": 1798423239,
    "games": [
     {
      "start_ts": 1798484400.0,
@@ -2484,7 +2484,7 @@
        "name": "Edmonton Oilers",
        "short": "Oilers",
        "abbr": "EDM",
-       "record": "27-8-4"
+       "record": "28-8-4"
       }
      }
     },

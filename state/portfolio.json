@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791784854,
-   106.11,
-   106.72
-  ],
-  [
    1791785749,
    106.11,
    106.86
@@ -40980,24 +40975,95 @@
    1798562744,
    68.712,
    68.712
+  ],
+  [
+   1798563629,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798562744,
+  "ts": 1798563629,
   "error": null,
-  "markets_scanned": 785,
-  "candidates": 0,
+  "markets_scanned": 1149,
+  "candidates": 9,
   "rejections": {
-   "too little volume": 780,
-   "no favorite in 80-95c band": 3,
-   "spread too wide": 2
+   "too little volume": 1075,
+   "no favorite in 80-95c band": 57,
+   "spread too wide": 7,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will OpenAI release Sol 6.3 or greater before Dec 31, 2026? \u2014 Before Dec 31, 2026",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 35.98,
+    "volume_24h": 6970.5,
+    "score": 0.6383
+   },
+   {
+    "label": "Will average **gas prices** be above $3.33? \u2014 Above 3.33",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 35.98,
+    "volume_24h": 30241.35,
+    "score": 0.63
+   },
+   {
+    "label": "Will it rain in Pittsburgh on Dec 30, 2026?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 35.99,
+    "volume_24h": 492.0,
+    "score": 0.542
+   },
+   {
+    "label": "Will it rain in New York City on Dec 30, 2026?",
+    "side": "yes",
+    "price": 0.83,
+    "hours_to_close": 35.99,
+    "volume_24h": 3304.02,
+    "score": 0.4939
+   },
+   {
+    "label": "Will the maximum temperature be 40-41\u00b0 on Dec 30, 2026? \u2014 40\u00b0 to 41\u00b0",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 35.98,
+    "volume_24h": 876.35,
+    "score": 0.4908
+   },
+   {
+    "label": "Will average **gas prices** be above $3.35? \u2014 Above 3.35",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 35.98,
+    "volume_24h": 19662.04,
+    "score": 0.49
+   },
+   {
+    "label": "Will it rain in Trenton on Dec 30, 2026?",
+    "side": "yes",
+    "price": 0.81,
+    "hours_to_close": 35.99,
+    "volume_24h": 3519.43,
+    "score": 0.476
+   },
+   {
+    "label": "Will it rain in Washington DC on Dec 30, 2026?",
+    "side": "no",
+    "price": 0.81,
+    "hours_to_close": 35.99,
+    "volume_24h": 1186.46,
+    "score": 0.4406
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 9,
   "watch_graded": 0,
   "api_calls": 41
  },

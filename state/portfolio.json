@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791879358,
-   105.17,
-   102.97
-  ],
-  [
    1791880260,
    105.17,
    102.52
@@ -40980,90 +40975,96 @@
    1798657230,
    68.712,
    68.712
+  ],
+  [
+   1798658130,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798657230,
+  "ts": 1798658130,
   "error": null,
   "markets_scanned": 4490,
-  "candidates": 41,
+  "candidates": 40,
   "rejections": {
-   "too little volume": 3956,
-   "no favorite in 80-95c band": 457,
-   "spread too wide": 32,
-   "nothing for sale at the ask": 4
+   "too little volume": 3955,
+   "no favorite in 80-95c band": 465,
+   "spread too wide": 24,
+   "nothing for sale at the ask": 5,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Will the S&P 500 be between 7400 and 7599.99 on Dec 31, 2026 at 4pm EST? \u2014 7,400 to 7,599.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 25.99,
-    "volume_24h": 34142.01,
-    "score": 0.6656
-   },
-   {
     "label": "Will the price of Gold be above 3600 on December 31, 2026 at 05:00 PM EST? \u2014 3,600 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 26.99,
-    "volume_24h": 12673.55,
-    "score": 0.6537
+    "price": 0.93,
+    "hours_to_close": 26.74,
+    "volume_24h": 12808.39,
+    "score": 0.6441
    },
    {
     "label": "Will the gold close price be above 3446.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3446.99",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 26.99,
-    "volume_24h": 15862.27,
-    "score": 0.6137
+    "hours_to_close": 26.74,
+    "volume_24h": 15470.37,
+    "score": 0.6141
    },
    {
-    "label": "BTC price on Jan 1, 2027? \u2014 50,000 to 54,999.99",
+    "label": "Will the maximum temperature be <42\u00b0 on Dec 31, 2026? \u2014 41\u00b0 or below",
     "side": "no",
-    "price": 0.865,
-    "hours_to_close": 33.99,
-    "volume_24h": 231200.16,
-    "score": 0.6025
+    "price": 0.94,
+    "hours_to_close": 33.73,
+    "volume_24h": 3278.3,
+    "score": 0.6065
+   },
+   {
+    "label": "Will the S&P 500 be between 7200 and 7399.99 on Dec 31, 2026 at 4pm EST? \u2014 7,200 to 7,399.99",
+    "side": "yes",
+    "price": 0.89,
+    "hours_to_close": 25.74,
+    "volume_24h": 45741.33,
+    "score": 0.6062
+   },
+   {
+    "label": "Who will be named in Epstein documents released in 2026? \u2014 Leonardo DiCaprio",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 33.73,
+    "volume_24h": 6364.44,
+    "score": 0.5982
+   },
+   {
+    "label": "Will the S&P 500 be between 7400 and 7599.99 on Dec 31, 2026 at 4pm EST? \u2014 7,400 to 7,599.99",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 25.74,
+    "volume_24h": 53696.97,
+    "score": 0.5962
    },
    {
     "label": "Will the price of WTI oil be above 80 on December 31, 2026 at 02:30 PM EST? \u2014 80 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 24.49,
-    "volume_24h": 4774.07,
-    "score": 0.5948
+    "hours_to_close": 24.24,
+    "volume_24h": 4795.04,
+    "score": 0.5955
    },
    {
-    "label": "Will the S&P 500 be above 7400 on Dec 31, 2026 at 4pm EST? \u2014 7,400 or above",
+    "label": "BTC price on Jan 1, 2027? \u2014 50,000 to 54,999.99",
     "side": "no",
-    "price": 0.9,
-    "hours_to_close": 25.99,
-    "volume_24h": 4246.08,
-    "score": 0.5877
-   },
-   {
-    "label": "Will the S&P 500 be between 7200 and 7399.99 on Dec 31, 2026 at 4pm EST? \u2014 7,200 to 7,399.99",
-    "side": "yes",
-    "price": 0.86,
-    "hours_to_close": 25.99,
-    "volume_24h": 30724.58,
-    "score": 0.5756
-   },
-   {
-    "label": "Will the silver close price be above 41.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $41.99",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 26.99,
-    "volume_24h": 883.16,
-    "score": 0.5646
+    "price": 0.863,
+    "hours_to_close": 33.74,
+    "volume_24h": 231697.18,
+    "score": 0.5808
    }
   ],
   "skipped": {},
-  "watch_added": 5,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 41
  },

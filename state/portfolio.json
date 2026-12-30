@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791874854,
-   105.17,
-   104.56
-  ],
-  [
    1791875750,
    105.17,
    104.77
@@ -40980,91 +40975,96 @@
    1798652727,
    68.712,
    68.712
+  ],
+  [
+   1798653634,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798652727,
+  "ts": 1798653634,
   "error": null,
-  "markets_scanned": 4280,
-  "candidates": 30,
+  "markets_scanned": 4434,
+  "candidates": 32,
   "rejections": {
-   "too little volume": 3781,
-   "no favorite in 80-95c band": 435,
-   "spread too wide": 30,
+   "too little volume": 3905,
+   "no favorite in 80-95c band": 460,
+   "spread too wide": 34,
    "nothing for sale at the ask": 2,
-   "favorite is slipping fast": 2
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Will the gold close price be above 3446.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3446.99",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 28.24,
-    "volume_24h": 15717.89,
+    "label": "BTC price on Jan 1, 2027? \u2014 50,000 to 54,999.99",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 34.99,
+    "volume_24h": 207471.29,
+    "score": 0.6012
+   },
+   {
+    "label": "Will SpaceX release Grok 4.8 or greater before Jan 1, 2027? \u2014 Before Jan 1, 2027",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 34.97,
+    "volume_24h": 14982.97,
     "score": 0.5813
    },
    {
-    "label": "BTC price on Jan 1, 2027? \u2014 50,000 to 54,999.99",
+    "label": "Will the gold close price be above 3446.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3446.99",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 27.99,
+    "volume_24h": 16229.29,
+    "score": 0.5718
+   },
+   {
+    "label": "Will the S&P 500 be between 7400 and 7599.99 on Dec 31, 2026 at 4pm EST? \u2014 7,400 to 7,599.99",
     "side": "no",
-    "price": 0.841,
-    "hours_to_close": 35.24,
-    "volume_24h": 222964.95,
-    "score": 0.5769
+    "price": 0.85,
+    "hours_to_close": 26.99,
+    "volume_24h": 35419.1,
+    "score": 0.5637
    },
    {
     "label": "Will the gold close price be above 3598.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3598.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 28.24,
-    "volume_24h": 2778.93,
-    "score": 0.5596
-   },
-   {
-    "label": "Will the Nasdaq-100 be above 27000 on Dec 31, 2026 at 4pm EST? \u2014 27,000 or above",
-    "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 27.24,
-    "volume_24h": 600.57,
-    "score": 0.5516
+    "hours_to_close": 27.99,
+    "volume_24h": 2768.93,
+    "score": 0.56
    },
    {
     "label": "Will Elon Musk's net worth on December 31, 2026 be above $1.0 trillion? \u2014 Above $1.0 trillion",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 28.23,
-    "volume_24h": 341.41,
-    "score": 0.5514
+    "hours_to_close": 27.97,
+    "volume_24h": 311.26,
+    "score": 0.5489
    },
    {
     "label": "Will the silver close price be above 41.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $41.99",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 28.24,
+    "hours_to_close": 27.99,
     "volume_24h": 1446.16,
-    "score": 0.5484
+    "score": 0.5488
    },
    {
-    "label": "Will the gold close price be above 3578.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3578.99",
+    "label": "ETH price on Jan 1, 2027? \u2014 1,250 to 1,499.99",
     "side": "no",
-    "price": 0.88,
-    "hours_to_close": 28.24,
-    "volume_24h": 2186.07,
-    "score": 0.5418
-   },
-   {
-    "label": "Will it snow in Detroit on New Year's Eve?",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 35.23,
-    "volume_24h": 606.27,
-    "score": 0.5397
+    "price": 0.901,
+    "hours_to_close": 34.99,
+    "volume_24h": 457.45,
+    "score": 0.5468
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 41
  },

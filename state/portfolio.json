@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791819947,
-   104.53,
-   103.54
-  ],
-  [
    1791820868,
    104.53,
    103.46
@@ -40980,17 +40975,23 @@
    1798597829,
    68.712,
    68.712
+  ],
+  [
+   1798598728,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798597829,
+  "ts": 1798598728,
   "error": null,
   "markets_scanned": 4450,
-  "candidates": 50,
+  "candidates": 49,
   "rejections": {
-   "too little volume": 4145,
-   "no favorite in 80-95c band": 233,
-   "spread too wide": 21,
+   "too little volume": 4139,
+   "no favorite in 80-95c band": 231,
+   "spread too wide": 27,
+   "nothing for sale at the ask": 3,
    "favorite is slipping fast": 1
   },
   "opened": [],
@@ -40998,74 +40999,74 @@
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 30, 2026? \u2014 $46,250 or above",
+    "label": "Bitcoin price on Dec 30, 2026? \u2014 $50,000 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 19.24,
+    "volume_24h": 14837.81,
+    "score": 0.6732
+   },
+   {
+    "label": "Bitcoin price on Dec 30, 2026? \u2014 $46,000 or above",
     "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 19.24,
+    "volume_24h": 10163.05,
+    "score": 0.6732
+   },
+   {
+    "label": "Bitcoin price on Dec 30, 2026? \u2014 $50,250 or above",
+    "side": "no",
     "price": 0.95,
-    "hours_to_close": 19.49,
-    "volume_24h": 10542.53,
-    "score": 0.6824
+    "hours_to_close": 19.24,
+    "volume_24h": 6722.89,
+    "score": 0.6703
    },
    {
     "label": "Will Diesel Price on December 31, 2026 be above $4.90? \u2014 Above $4.90",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 26.48,
-    "volume_24h": 27606.34,
-    "score": 0.6647
+    "hours_to_close": 26.23,
+    "volume_24h": 27598.97,
+    "score": 0.6652
+   },
+   {
+    "label": "Bitcoin price on Dec 30, 2026? \u2014 $46,250 or above",
+    "side": "yes",
+    "price": 0.93,
+    "hours_to_close": 19.24,
+    "volume_24h": 14398.91,
+    "score": 0.6632
    },
    {
     "label": "Will average **gas prices** be above $3.35? \u2014 Above 3.35",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 26.48,
-    "volume_24h": 23434.94,
-    "score": 0.6547
+    "hours_to_close": 26.23,
+    "volume_24h": 19369.94,
+    "score": 0.6552
    },
    {
-    "label": "Bitcoin price on Dec 30, 2026? \u2014 $50,250 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.49,
-    "volume_24h": 5693.33,
-    "score": 0.654
-   },
-   {
-    "label": "Bitcoin price on Dec 30, 2026? \u2014 $50,000 or above",
+    "label": "Bitcoin price on Dec 30, 2026? \u2014 $49,750 or above",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 19.49,
-    "volume_24h": 11941.44,
-    "score": 0.6424
+    "hours_to_close": 19.24,
+    "volume_24h": 9035.14,
+    "score": 0.6399
    },
    {
-    "label": "Bitcoin price on Dec 30, 2026? \u2014 $46,500 or above",
-    "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 19.49,
-    "volume_24h": 7080.99,
-    "score": 0.6411
-   },
-   {
-    "label": "Bitcoin price on Dec 30, 2026? \u2014 $46,750 or above",
-    "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 19.49,
-    "volume_24h": 6313.7,
-    "score": 0.6074
-   },
-   {
-    "label": "Bitcoin price range on Dec 30, 2026? \u2014 $47,500 to 47,749.99",
+    "label": "Ripple price at Dec 30, 2026 at 5pm EST? \u2014 $0.77991 or above",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 19.49,
-    "volume_24h": 1360.33,
-    "score": 0.6074
+    "price": 0.95,
+    "hours_to_close": 19.24,
+    "volume_24h": 2579.53,
+    "score": 0.6391
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 1,
   "watch_graded": 0,
-  "api_calls": 42
+  "api_calls": 41
  },
  "shadow_since": 1791904549,
  "phase": {

@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791950447,
-   104.18,
-   103.65
-  ],
-  [
    1791951337,
    104.18,
    103.59
@@ -40980,91 +40975,97 @@
    1798728328,
    68.712,
    68.712
+  ],
+  [
+   1798729231,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798728328,
+  "ts": 1798729231,
   "error": null,
-  "markets_scanned": 2182,
-  "candidates": 16,
+  "markets_scanned": 2281,
+  "candidates": 12,
   "rejections": {
-   "too little volume": 1903,
-   "no favorite in 80-95c band": 248,
-   "spread too wide": 10,
-   "favorite is slipping fast": 5
+   "too little volume": 2009,
+   "no favorite in 80-95c band": 244,
+   "spread too wide": 12,
+   "favorite is slipping fast": 3,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $54,000 or above",
-    "side": "no",
+    "label": "Bitcoin price on Jan 1, 2027? \u2014 $48,000 or above",
+    "side": "yes",
     "price": 0.95,
-    "hours_to_close": 31.24,
-    "volume_24h": 6785.62,
-    "score": 0.6438
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $52,000 to 52,499.99",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 31.24,
-    "volume_24h": 13947.78,
-    "score": 0.6364
+    "hours_to_close": 30.99,
+    "volume_24h": 15028.99,
+    "score": 0.6068
    },
    {
     "label": "Bitcoin price on Jan 1, 2027? \u2014 $48,500 or above",
     "side": "yes",
-    "price": 0.92,
-    "hours_to_close": 31.24,
-    "volume_24h": 20096.57,
-    "score": 0.6264
-   },
-   {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $53,500 or above",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 31.24,
-    "volume_24h": 6939.43,
-    "score": 0.6245
-   },
-   {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $49,000 or above",
-    "side": "yes",
-    "price": 0.88,
-    "hours_to_close": 31.24,
-    "volume_24h": 17181.29,
-    "score": 0.5864
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $50,000 to 50,499.99",
-    "side": "no",
-    "price": 0.88,
-    "hours_to_close": 31.24,
-    "volume_24h": 21108.7,
-    "score": 0.5864
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,500 to 49,999.99",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 31.24,
-    "volume_24h": 21542.99,
-    "score": 0.5764
+    "price": 0.91,
+    "hours_to_close": 30.99,
+    "volume_24h": 20250.86,
+    "score": 0.5668
    },
    {
     "label": "Ethereum price at Jan 1, 2027 at 5pm EST? \u2014 $1,550 or above",
     "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 31.24,
+    "price": 0.94,
+    "hours_to_close": 30.99,
     "volume_24h": 690.63,
-    "score": 0.5694
+    "score": 0.5598
+   },
+   {
+    "label": "Bitcoin price on Jan 1, 2027? \u2014 $49,000 or above",
+    "side": "yes",
+    "price": 0.85,
+    "hours_to_close": 30.99,
+    "volume_24h": 17232.97,
+    "score": 0.5568
+   },
+   {
+    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $52,000 to 52,499.99",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 30.99,
+    "volume_24h": 13947.78,
+    "score": 0.5468
+   },
+   {
+    "label": "Ethereum price at Jan 1, 2027 at 5pm EST? \u2014 $1,710 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 30.99,
+    "volume_24h": 2701.44,
+    "score": 0.5442
+   },
+   {
+    "label": "Will the President's approval rating be between 38.1 and 38.3 according to RealClearPolitics? \u2014 38.1 to 38.3",
+    "side": "no",
+    "price": 0.86,
+    "hours_to_close": 24.99,
+    "volume_24h": 3275.63,
+    "score": 0.5414
+   },
+   {
+    "label": "Bitcoin price on Jan 1, 2027? \u2014 $53,000 or above",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 30.99,
+    "volume_24h": 18245.59,
+    "score": 0.5368
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 0,
+  "watch_graded": 1,
   "api_calls": 41
  },
  "shadow_since": 1791904549,

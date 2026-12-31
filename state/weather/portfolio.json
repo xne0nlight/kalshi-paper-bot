@@ -26,7 +26,7 @@
    "contracts": 2,
    "filled": 0.0,
    "placed_ts": 1798694129,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 0.22
   },
   {
@@ -49,7 +49,7 @@
    "contracts": 3,
    "filled": 0.0,
    "placed_ts": 1798704048,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 0.33
   },
   {
@@ -72,7 +72,7 @@
    "contracts": 5,
    "filled": 0.0,
    "placed_ts": 1798704929,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 0.55
   },
   {
@@ -95,7 +95,7 @@
    "contracts": 11,
    "filled": 0.0,
    "placed_ts": 1798705824,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 9.46
   },
   {
@@ -118,7 +118,7 @@
    "contracts": 3,
    "filled": 0.0,
    "placed_ts": 1798705824,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 0.33
   },
   {
@@ -141,7 +141,7 @@
    "contracts": 8,
    "filled": 0.0,
    "placed_ts": 1798706724,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 7.36
   },
   {
@@ -164,7 +164,7 @@
    "contracts": 89,
    "filled": 0.0,
    "placed_ts": 1798707631,
-   "checked_ts": 1798707631,
+   "checked_ts": 1798708528,
    "reserved": 9.79
   }
  ],
@@ -44583,6 +44583,11 @@
    1798707631,
    106.6191,
    95.6905
+  ],
+  [
+   1798708528,
+   106.6191,
+   95.6905
   ]
  ],
  "forecast_log": {
@@ -57083,26 +57088,13 @@
   }
  },
  "last_run": {
-  "ts": 1798707631,
+  "ts": 1798708528,
   "error": null,
   "errors": [],
   "fills": [],
   "settled": [],
-  "cancelled": [
-   {
-    "ticker": "KXLOWTDEN-26DEC31-T27",
-    "reason": "no longer qualifies"
-   }
-  ],
-  "placed": [
-   {
-    "ticker": "KXLOWTWPB-26DEC31-B60.5",
-    "side": "no",
-    "price": 0.11,
-    "contracts": 89,
-    "strategy": "edge"
-   }
-  ],
+  "cancelled": [],
+  "placed": [],
   "markets": 324,
   "events": [
    {
@@ -57147,7 +57139,7 @@
      {
       "label": "49\u201350\u00b0",
       "q": 0.289,
-      "bid": 0.41,
+      "bid": 0.05,
       "ask": 0.75
      },
      {
@@ -57206,7 +57198,7 @@
      {
       "label": "36\u201337\u00b0",
       "q": 0.253,
-      "bid": 0.4,
+      "bid": 0.33,
       "ask": 0.69
      },
      {
@@ -57395,7 +57387,7 @@
      {
       "label": "\u226559\u00b0",
       "q": 0.466,
-      "bid": 0.38,
+      "bid": 0.26,
       "ask": 0.64
      }
     ]
@@ -58209,7 +58201,7 @@
      {
       "label": "49\u201350\u00b0",
       "q": 0.247,
-      "bid": 0.39,
+      "bid": 0.05,
       "ask": 0.62
      },
      {
@@ -58988,7 +58980,7 @@
      {
       "label": "\u226525\u00b0",
       "q": 0.744,
-      "bid": 0.77,
+      "bid": 0.57,
       "ask": 0.97
      }
     ]
@@ -59094,7 +59086,7 @@
      {
       "label": "23\u201324\u00b0",
       "q": 0.16,
-      "bid": 0.47,
+      "bid": 0.31,
       "ask": 0.7
      },
      {
@@ -59454,7 +59446,7 @@
      {
       "label": "30\u201331\u00b0",
       "q": 0.335,
-      "bid": 0.47,
+      "bid": 0.31,
       "ask": 0.9
      },
      {
@@ -60293,7 +60285,7 @@
    }
   ],
   "halt": null,
-  "candidates": 122,
+  "candidates": 123,
   "health": {
    "nws_observations": {
     "ok": 54,
@@ -60301,7 +60293,7 @@
     "last_error": null
    }
   },
-  "seconds": 26.3
+  "seconds": 25.0
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

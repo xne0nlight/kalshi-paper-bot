@@ -460,7 +460,7 @@
    "contracts": 3.5,
    "cost": 2.8,
    "opened_ts": 1798650929,
-   "mark_price": 0.6,
+   "mark_price": 0.62,
    "avg_price": 0.8
   },
   {
@@ -498,7 +498,7 @@
    "contracts": 12.0,
    "cost": 10.44,
    "opened_ts": 1798653634,
-   "mark_price": 0.7,
+   "mark_price": 0.72,
    "avg_price": 0.87
   },
   {
@@ -536,7 +536,7 @@
    "contracts": 1.0,
    "cost": 0.39,
    "opened_ts": 1798666231,
-   "mark_price": 0.27,
+   "mark_price": 0.29,
    "avg_price": 0.39
   },
   {
@@ -574,7 +574,7 @@
    "contracts": 1.0,
    "cost": 0.3,
    "opened_ts": 1798686929,
-   "mark_price": 0.16,
+   "mark_price": 0.15,
    "avg_price": 0.3
   },
   {
@@ -612,7 +612,7 @@
    "contracts": 2.0,
    "cost": 0.78,
    "opened_ts": 1798694129,
-   "mark_price": 0.14,
+   "mark_price": 0.12,
    "avg_price": 0.39
   },
   {
@@ -631,7 +631,7 @@
    "contracts": 1.0,
    "cost": 0.12,
    "opened_ts": 1798695928,
-   "mark_price": 0.02,
+   "mark_price": 0.03,
    "avg_price": 0.12
   },
   {
@@ -669,7 +669,7 @@
    "contracts": 9.0,
    "cost": 7.56,
    "opened_ts": 1798712127,
-   "mark_price": 0.86,
+   "mark_price": 0.85,
    "avg_price": 0.84
   },
   {
@@ -44484,6 +44484,11 @@
    1798712127,
    106.6191,
    106.1397
+  ],
+  [
+   1798713048,
+   106.6191,
+   106.3397
   ]
  ],
  "forecast_log": {
@@ -56984,70 +56989,19 @@
   }
  },
  "last_run": {
-  "ts": 1798712127,
+  "ts": 1798713048,
   "error": null,
   "errors": [],
-  "fills": [
-   {
-    "ticker": "KXLOWTDEN-26DEC31-T27",
-    "side": "no",
-    "qty": 5.0,
-    "price": 0.84,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTDEN-26DEC31-T27",
-    "side": "no",
-    "qty": 4.0,
-    "price": 0.84,
-    "strategy": "favorite"
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC31-B55.5",
-    "side": "no",
-    "qty": 1.0,
-    "price": 0.92,
-    "strategy": "favorite"
-   }
-  ],
+  "fills": [],
   "settled": [],
-  "cancelled": [
-   {
-    "ticker": "KXLOWTTPA-26DEC31-T39",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTTPA-26DEC31-B39.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXHIGHTTPA-26DEC31-T70",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTSEA-26DEC31-B34.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTDEN-26DEC31-T27",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXLOWTMIA-26DEC31-B55.5",
-    "reason": "no longer qualifies"
-   },
-   {
-    "ticker": "KXHIGHTWPB-26DEC31-T68",
-    "reason": "no longer qualifies"
-   }
-  ],
+  "cancelled": [],
   "placed": [],
   "markets": 0,
   "events": [],
   "halt": null,
   "candidates": 0,
   "health": {},
-  "seconds": 25.1
+  "seconds": 28.8
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

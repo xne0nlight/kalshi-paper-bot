@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791961242,
-   104.18,
-   103.92
-  ],
-  [
    1791962139,
    104.18,
    104.01
@@ -40980,92 +40975,97 @@
    1798739124,
    68.712,
    68.712
+  ],
+  [
+   1798740048,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798739124,
+  "ts": 1798740048,
   "error": null,
-  "markets_scanned": 2598,
-  "candidates": 21,
+  "markets_scanned": 2737,
+  "candidates": 24,
   "rejections": {
-   "too little volume": 2289,
-   "no favorite in 80-95c band": 276,
-   "spread too wide": 10,
-   "favorite is slipping fast": 1,
-   "nothing for sale at the ask": 1
+   "too little volume": 2411,
+   "no favorite in 80-95c band": 287,
+   "spread too wide": 11,
+   "nothing for sale at the ask": 3,
+   "favorite is slipping fast": 1
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Bitcoin price on Jan 1, 2027? \u2014 $47,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 27.99,
+    "volume_24h": 17604.99,
+    "score": 0.6618
+   },
+   {
     "label": "Bitcoin price on Jan 1, 2027? \u2014 $51,500 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 28.24,
+    "hours_to_close": 27.99,
     "volume_24h": 8939.52,
-    "score": 0.6577
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $50,500 to 50,999.99",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 28.24,
-    "volume_24h": 21640.31,
-    "score": 0.6113
-   },
-   {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $47,500 or above",
-    "side": "yes",
-    "price": 0.91,
-    "hours_to_close": 28.24,
-    "volume_24h": 7234.78,
-    "score": 0.6108
+    "score": 0.6581
    },
    {
     "label": "Bitcoin price on Jan 1, 2027? \u2014 $51,000 or above",
     "side": "no",
     "price": 0.92,
-    "hours_to_close": 28.24,
+    "hours_to_close": 27.99,
     "volume_24h": 21737.48,
-    "score": 0.5813
+    "score": 0.6318
+   },
+   {
+    "label": "Bitcoin price on Jan 1, 2027? \u2014 $47,500 or above",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 27.99,
+    "volume_24h": 7234.44,
+    "score": 0.6012
+   },
+   {
+    "label": "Bitcoin price on Jan 1, 2027? \u2014 $50,500 or above",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 27.99,
+    "volume_24h": 11834.04,
+    "score": 0.5918
+   },
+   {
+    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $49,500 to 49,999.99",
+    "side": "no",
+    "price": 0.88,
+    "hours_to_close": 27.99,
+    "volume_24h": 21896.58,
+    "score": 0.5918
+   },
+   {
+    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $50,000 to 50,499.99",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 27.99,
+    "volume_24h": 20603.89,
+    "score": 0.5818
    },
    {
     "label": "Will Mike Waltz be out as Ambassador to the United Nations before 2027?",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 21.23,
-    "volume_24h": 41788.64,
-    "score": 0.5771
-   },
-   {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.86,
-    "hours_to_close": 28.24,
-    "volume_24h": 11134.51,
-    "score": 0.5713
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $50,000 to 50,499.99",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 28.24,
-    "volume_24h": 20603.89,
-    "score": 0.5713
-   },
-   {
-    "label": "Robert Downey Jr. back as Iron Man by 2027? \u2014 By Jan 1, 2027",
-    "side": "no",
-    "price": 0.89,
-    "hours_to_close": 21.24,
-    "volume_24h": 15142.66,
-    "score": 0.5671
+    "hours_to_close": 20.97,
+    "volume_24h": 41787.64,
+    "score": 0.5779
    }
   ],
   "skipped": {},
-  "watch_added": 0,
-  "watch_graded": 0,
+  "watch_added": 4,
+  "watch_graded": 1,
   "api_calls": 41
  },
  "shadow_since": 1791904549,

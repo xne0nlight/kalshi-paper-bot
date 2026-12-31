@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791932452,
-   103.8,
-   103.62
-  ],
-  [
    1791933346,
    103.8,
    103.65
@@ -40980,91 +40975,98 @@
    1798710328,
    68.712,
    68.712
+  ],
+  [
+   1798711226,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798710328,
+  "ts": 1798711226,
   "error": null,
-  "markets_scanned": 8992,
-  "candidates": 10,
+  "markets_scanned": 9715,
+  "candidates": 45,
   "rejections": {
-   "too little volume": 7757,
-   "no favorite in 80-95c band": 1090,
-   "spread too wide": 135
+   "too little volume": 8404,
+   "no favorite in 80-95c band": 1117,
+   "spread too wide": 143,
+   "favorite is slipping fast": 4,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $49,000 or above",
+    "side": "yes",
+    "price": 0.95,
+    "hours_to_close": 11.99,
+    "volume_24h": 39937.37,
+    "score": 0.7167
+   },
+   {
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $49,250 or above",
+    "side": "yes",
+    "price": 0.92,
+    "hours_to_close": 11.99,
+    "volume_24h": 12730.92,
+    "score": 0.6867
+   },
+   {
     "label": "Will Jay-Z release a new album in 2026?",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 19.23,
+    "hours_to_close": 18.98,
     "volume_24h": 8808.7,
-    "score": 0.6691
+    "score": 0.67
+   },
+   {
+    "label": "Will the gold close price be above 3518.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3518.99",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 11.99,
+    "volume_24h": 8040.66,
+    "score": 0.6696
    },
    {
     "label": "BTC price on Jan 1, 2027? \u2014 55,000 to 59,999.99",
     "side": "no",
     "price": 0.943,
-    "hours_to_close": 19.24,
+    "hours_to_close": 18.99,
     "volume_24h": 643664.7,
-    "score": 0.6612
+    "score": 0.667
    },
    {
-    "label": "Will the S&P 500 be between 7400 and 7599.99 on Dec 31, 2026 at 4pm EST? \u2014 7,400 to 7,599.99",
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $52,500 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 11.24,
-    "volume_24h": 94177.13,
-    "score": 0.6118
+    "hours_to_close": 11.99,
+    "volume_24h": 22658.7,
+    "score": 0.6567
    },
    {
-    "label": "Will it rain in Salt Lake City on Dec 31, 2026?",
+    "label": "Ethereum price at Dec 31, 2026 at 5pm EST? \u2014 $1,590 or above",
     "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 21.23,
-    "volume_24h": 13406.65,
-    "score": 0.5671
+    "price": 0.88,
+    "hours_to_close": 11.99,
+    "volume_24h": 8195.09,
+    "score": 0.6402
    },
    {
-    "label": "Will the maximum temperature be 57-58\u00b0 on Dec 31, 2026? \u2014 57\u00b0 to 58\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 21.23,
-    "volume_24h": 344.52,
-    "score": 0.5575
-   },
-   {
-    "label": "Will the S&P 500 be between 7200 and 7399.99 on Dec 31, 2026 at 4pm EST? \u2014 7,200 to 7,399.99",
+    "label": "Will the gold close price be above 3518 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3518",
     "side": "yes",
-    "price": 0.87,
-    "hours_to_close": 11.24,
-    "volume_24h": 62272.84,
-    "score": 0.5418
-   },
-   {
-    "label": "Will the President's approval rating be between 38.1 and 38.3 according to RealClearPolitics? \u2014 38.1 to 38.3",
-    "side": "no",
-    "price": 0.87,
-    "hours_to_close": 30.24,
-    "volume_24h": 1327.42,
-    "score": 0.5122
-   },
-   {
-    "label": "Will the maximum temperature be 66-67\u00b0 on Dec 31, 2026? \u2014 66\u00b0 to 67\u00b0",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 22.23,
-    "volume_24h": 782.73,
-    "score": 0.4415
+    "price": 0.92,
+    "hours_to_close": 11.99,
+    "volume_24h": 2210.55,
+    "score": 0.6376
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 5,
   "watch_graded": 0,
-  "api_calls": 45
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

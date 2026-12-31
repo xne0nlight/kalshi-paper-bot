@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1791902745,
-   105.94,
-   103.57
-  ],
-  [
    1791903650,
    105.94,
    103.6
@@ -40980,91 +40975,95 @@
    1798680629,
    68.712,
    68.712
+  ],
+  [
+   1798681529,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798680629,
+  "ts": 1798681529,
   "error": null,
   "markets_scanned": 8050,
-  "candidates": 56,
+  "candidates": 72,
   "rejections": {
-   "too little volume": 7283,
+   "too little volume": 7271,
    "no favorite in 80-95c band": 637,
-   "spread too wide": 65,
-   "nothing for sale at the ask": 7,
-   "favorite is slipping fast": 2
+   "spread too wide": 62,
+   "nothing for sale at the ask": 8
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Bitcoin price on Dec 31, 2026? \u2014 $48,500 or above",
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $48,000 or above",
     "side": "yes",
     "price": 0.95,
-    "hours_to_close": 20.49,
-    "volume_24h": 23760.37,
-    "score": 0.6793
+    "hours_to_close": 20.24,
+    "volume_24h": 7526.69,
+    "score": 0.6708
    },
    {
-    "label": "Bitcoin price on Dec 31, 2026? \u2014 $54,750 or above",
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $53,250 or above",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 20.24,
+    "volume_24h": 8847.55,
+    "score": 0.666
+   },
+   {
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $53,500 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.49,
-    "volume_24h": 6205.33,
-    "score": 0.6637
+    "hours_to_close": 20.24,
+    "volume_24h": 6286.0,
+    "score": 0.6649
+   },
+   {
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $48,250 or above",
+    "side": "yes",
+    "price": 0.94,
+    "hours_to_close": 20.24,
+    "volume_24h": 4621.66,
+    "score": 0.6449
+   },
+   {
+    "label": "Will the gold close price be above 3598.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3598.99",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 20.24,
+    "volume_24h": 2951.22,
+    "score": 0.6403
+   },
+   {
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $48,500 or above",
+    "side": "yes",
+    "price": 0.91,
+    "hours_to_close": 20.24,
+    "volume_24h": 29286.14,
+    "score": 0.64
+   },
+   {
+    "label": "Bitcoin price on Dec 31, 2026? \u2014 $52,750 or above",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 20.24,
+    "volume_24h": 18230.79,
+    "score": 0.62
    },
    {
     "label": "Bitcoin price on Dec 31, 2026? \u2014 $48,750 or above",
     "side": "yes",
-    "price": 0.93,
-    "hours_to_close": 20.49,
-    "volume_24h": 8675.79,
-    "score": 0.6546
-   },
-   {
-    "label": "Bitcoin price on Dec 31, 2026? \u2014 $54,000 or above",
-    "side": "no",
-    "price": 0.92,
-    "hours_to_close": 20.49,
-    "volume_24h": 7479.21,
-    "score": 0.6398
-   },
-   {
-    "label": "Bitcoin price on Dec 31, 2026? \u2014 $54,250 or above",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 20.49,
-    "volume_24h": 3896.06,
-    "score": 0.6386
-   },
-   {
-    "label": "Will the gold close price be above 3446.99 USD/t.oz on December 31, 2026 at 5:00 PM EST? \u2014 Above $3446.99",
-    "side": "yes",
-    "price": 0.95,
-    "hours_to_close": 20.49,
-    "volume_24h": 14324.77,
-    "score": 0.6293
-   },
-   {
-    "label": "Bitcoin price on Dec 31, 2026? \u2014 $54,500 or above",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 20.49,
-    "volume_24h": 2157.41,
-    "score": 0.6293
-   },
-   {
-    "label": "Bitcoin price on Dec 31, 2026? \u2014 $53,750 or above",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 20.49,
-    "volume_24h": 11527.7,
-    "score": 0.6293
+    "price": 0.89,
+    "hours_to_close": 20.24,
+    "volume_24h": 8814.28,
+    "score": 0.6159
    }
   ],
   "skipped": {},
-  "watch_added": 3,
+  "watch_added": 6,
   "watch_graded": 0,
   "api_calls": 41
  },

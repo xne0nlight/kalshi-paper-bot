@@ -4,7 +4,7 @@
  "starting_bankroll": 100.0,
  "cash": 10.6763,
  "fees_paid": 0.0,
- "next_id": 6735,
+ "next_id": 6736,
  "orders": [
   {
    "ticker": "KXLOWTTPA-26DEC31-T39",
@@ -26,7 +26,7 @@
    "contracts": 2,
    "filled": 0.0,
    "placed_ts": 1798694129,
-   "checked_ts": 1798706724,
+   "checked_ts": 1798707631,
    "reserved": 0.22
   },
   {
@@ -49,31 +49,8 @@
    "contracts": 3,
    "filled": 0.0,
    "placed_ts": 1798704048,
-   "checked_ts": 1798706724,
+   "checked_ts": 1798707631,
    "reserved": 0.33
-  },
-  {
-   "ticker": "KXLOWTDEN-26DEC31-T27",
-   "event_ticker": "KXLOWTDEN-26DEC31",
-   "series": "KXLOWTDEN",
-   "kind": "low",
-   "code": "DEN",
-   "date": "2026-12-31",
-   "label": "DEN low \u226426\u00b0 12-31",
-   "side": "no",
-   "close_ts": 1798786740.0,
-   "q_model": 0.9228,
-   "mid": 0.94,
-   "strategy": "favorite",
-   "price": 0.89,
-   "edge": 0.0506,
-   "q_used": 0.9403,
-   "id": 6729,
-   "contracts": 11,
-   "filled": 0.0,
-   "placed_ts": 1798704929,
-   "checked_ts": 1798706724,
-   "reserved": 9.79
   },
   {
    "ticker": "KXHIGHTTPA-26DEC31-T70",
@@ -95,7 +72,7 @@
    "contracts": 5,
    "filled": 0.0,
    "placed_ts": 1798704929,
-   "checked_ts": 1798706724,
+   "checked_ts": 1798707631,
    "reserved": 0.55
   },
   {
@@ -118,7 +95,7 @@
    "contracts": 11,
    "filled": 0.0,
    "placed_ts": 1798705824,
-   "checked_ts": 1798706724,
+   "checked_ts": 1798707631,
    "reserved": 9.46
   },
   {
@@ -141,7 +118,7 @@
    "contracts": 3,
    "filled": 0.0,
    "placed_ts": 1798705824,
-   "checked_ts": 1798706724,
+   "checked_ts": 1798707631,
    "reserved": 0.33
   },
   {
@@ -164,8 +141,31 @@
    "contracts": 8,
    "filled": 0.0,
    "placed_ts": 1798706724,
-   "checked_ts": 1798706724,
+   "checked_ts": 1798707631,
    "reserved": 7.36
+  },
+  {
+   "ticker": "KXLOWTWPB-26DEC31-B60.5",
+   "event_ticker": "KXLOWTWPB-26DEC31",
+   "series": "KXLOWTWPB",
+   "kind": "low",
+   "code": "DJT",
+   "date": "2026-12-31",
+   "label": "DJT low 60\u201361\u00b0 12-31",
+   "side": "no",
+   "close_ts": 1798779540.0,
+   "q_model": 1.0,
+   "mid": 0.545,
+   "strategy": "edge",
+   "price": 0.11,
+   "edge": 0.89,
+   "q_used": 0.7725,
+   "id": 6735,
+   "contracts": 89,
+   "filled": 0.0,
+   "placed_ts": 1798707631,
+   "checked_ts": 1798707631,
+   "reserved": 9.79
   }
  ],
  "positions": [
@@ -44578,6 +44578,11 @@
    1798706724,
    106.6191,
    95.6905
+  ],
+  [
+   1798707631,
+   106.6191,
+   95.6905
   ]
  ],
  "forecast_log": {
@@ -57078,24 +57083,24 @@
   }
  },
  "last_run": {
-  "ts": 1798706724,
+  "ts": 1798707631,
   "error": null,
   "errors": [],
   "fills": [],
   "settled": [],
   "cancelled": [
    {
-    "ticker": "KXHIGHTSFO-26DEC31-B60.5",
-    "reason": "reprice 0.91->0.73"
+    "ticker": "KXLOWTDEN-26DEC31-T27",
+    "reason": "no longer qualifies"
    }
   ],
   "placed": [
    {
-    "ticker": "KXLOWTNYC-26DEC31-B28.5",
+    "ticker": "KXLOWTWPB-26DEC31-B60.5",
     "side": "no",
-    "price": 0.92,
-    "contracts": 8,
-    "strategy": "favorite"
+    "price": 0.11,
+    "contracts": 89,
+    "strategy": "edge"
    }
   ],
   "markets": 324,
@@ -57524,7 +57529,7 @@
      "p90": 66.8
     },
     "nbm": 66.8,
-    "observed": 60.8,
+    "observed": 60.980000000000004,
     "bias": -0.34,
     "bias_src": "own 21d",
     "kernel_sd": 1.46,
@@ -57760,7 +57765,7 @@
      "p90": 32.6
     },
     "nbm": 36.5,
-    "observed": 32.0,
+    "observed": 30.92,
     "bias": -3.91,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -57772,31 +57777,31 @@
     "rows": [
      {
       "label": "\u226426\u00b0",
-      "q": 0.077,
+      "q": 0.092,
       "bid": null,
       "ask": 0.12
      },
      {
       "label": "27\u201328\u00b0",
-      "q": 0.151,
+      "q": 0.185,
       "bid": 0.05,
       "ask": 0.24
      },
      {
       "label": "29\u201330\u00b0",
-      "q": 0.287,
+      "q": 0.364,
       "bid": 0.05,
       "ask": 0.57
      },
      {
       "label": "31\u201332\u00b0",
-      "q": 0.389,
+      "q": 0.359,
       "bid": 0.05,
       "ask": 0.64
      },
      {
       "label": "33\u201334\u00b0",
-      "q": 0.096,
+      "q": 0.0,
       "bid": null,
       "ask": 0.01
      },
@@ -58114,7 +58119,7 @@
      "p90": 28.7
     },
     "nbm": 26.3,
-    "observed": 26.6,
+    "observed": 26.060000000000002,
     "bias": 1.18,
     "bias_src": "own 21d",
     "kernel_sd": 1.99,
@@ -58132,25 +58137,25 @@
      },
      {
       "label": "21\u201322\u00b0",
-      "q": 0.029,
+      "q": 0.032,
       "bid": null,
       "ask": 0.02
      },
      {
       "label": "23\u201324\u00b0",
-      "q": 0.154,
+      "q": 0.181,
       "bid": 0.05,
       "ask": 0.49
      },
      {
       "label": "25\u201326\u00b0",
-      "q": 0.445,
+      "q": 0.551,
       "bid": 0.31,
       "ask": 0.64
      },
      {
       "label": "27\u201328\u00b0",
-      "q": 0.369,
+      "q": 0.232,
       "bid": null,
       "ask": 0.01
      },
@@ -58232,7 +58237,7 @@
      "p90": 47.9
     },
     "nbm": 46.9,
-    "observed": 48.2,
+    "observed": 48.02,
     "bias": -3.64,
     "bias_src": "own 21d",
     "kernel_sd": 3.0,
@@ -58250,31 +58255,31 @@
      },
      {
       "label": "40\u201341\u00b0",
-      "q": 0.116,
+      "q": 0.117,
       "bid": null,
       "ask": 0.02
      },
      {
       "label": "42\u201343\u00b0",
-      "q": 0.216,
+      "q": 0.217,
       "bid": 0.04,
       "ask": 0.52
      },
      {
       "label": "44\u201345\u00b0",
-      "q": 0.256,
+      "q": 0.259,
       "bid": 0.05,
       "ask": 0.69
      },
      {
       "label": "46\u201347\u00b0",
-      "q": 0.221,
+      "q": 0.224,
       "bid": 0.05,
       "ask": 0.79
      },
      {
       "label": "\u226548\u00b0",
-      "q": 0.137,
+      "q": 0.128,
       "bid": null,
       "ask": 0.02
      }
@@ -59254,7 +59259,7 @@
      {
       "label": "28\u201329\u00b0",
       "q": 0.028,
-      "bid": 0.06,
+      "bid": null,
       "ask": 0.09
      },
      {
@@ -60288,7 +60293,7 @@
    }
   ],
   "halt": null,
-  "candidates": 123,
+  "candidates": 122,
   "health": {
    "nws_observations": {
     "ok": 54,
@@ -60296,7 +60301,7 @@
     "last_error": null
    }
   },
-  "seconds": 25.1
+  "seconds": 26.3
  },
  "phase": {
   "name": "Weather v1: maker-only, goal $150",

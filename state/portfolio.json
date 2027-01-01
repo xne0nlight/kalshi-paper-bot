@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792025128,
-   106.87,
-   106.59
-  ],
-  [
    1792026034,
    106.87,
    106.64
@@ -40980,17 +40975,23 @@
    1798802126,
    68.712,
    68.712
+  ],
+  [
+   1798803027,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798802126,
+  "ts": 1798803027,
   "error": null,
   "markets_scanned": 539,
-  "candidates": 4,
+  "candidates": 3,
   "rejections": {
    "too little volume": 480,
    "no favorite in 80-95c band": 43,
-   "spread too wide": 12
+   "spread too wide": 12,
+   "nothing for sale at the ask": 1
   },
   "opened": [],
   "settled": [],
@@ -40999,34 +41000,26 @@
    {
     "label": "Will it rain in San Francisco on Jan 1, 2027?",
     "side": "yes",
-    "price": 0.82,
-    "hours_to_close": 20.74,
-    "volume_24h": 17057.29,
-    "score": 0.4985
+    "price": 0.81,
+    "hours_to_close": 20.49,
+    "volume_24h": 17097.77,
+    "score": 0.5393
    },
    {
     "label": "Will the maximum temperature be 45-46\u00b0 on Jan 1, 2027? \u2014 45\u00b0 to 46\u00b0",
     "side": "no",
     "price": 0.84,
-    "hours_to_close": 20.73,
+    "hours_to_close": 20.48,
     "volume_24h": 1834.65,
-    "score": 0.4634
+    "score": 0.4641
    },
    {
     "label": "Will it rain in Seattle on Jan 1, 2027?",
     "side": "no",
     "price": 0.83,
-    "hours_to_close": 20.74,
-    "volume_24h": 9121.83,
-    "score": 0.4555
-   },
-   {
-    "label": "Will the maximum temperature be 55-56\u00b0 on Jan 1, 2027? \u2014 55\u00b0 to 56\u00b0",
-    "side": "no",
-    "price": 0.81,
-    "hours_to_close": 20.73,
-    "volume_24h": 1852.29,
-    "score": 0.4337
+    "hours_to_close": 20.49,
+    "volume_24h": 9129.15,
+    "score": 0.4563
    }
   ],
   "skipped": {},

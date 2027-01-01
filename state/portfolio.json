@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792044932,
-   106.89,
-   105.96
-  ],
-  [
    1792045841,
    106.89,
    105.99
@@ -40980,24 +40975,62 @@
    1798821944,
    68.712,
    68.712
+  ],
+  [
+   1798822838,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798821944,
+  "ts": 1798822838,
   "error": null,
-  "markets_scanned": 588,
-  "candidates": 0,
+  "markets_scanned": 785,
+  "candidates": 4,
   "rejections": {
-   "too little volume": 573,
-   "no favorite in 80-95c band": 13,
-   "spread too wide": 2
+   "too little volume": 742,
+   "no favorite in 80-95c band": 33,
+   "spread too wide": 6
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
-  "top_candidates": [],
+  "top_candidates": [
+   {
+    "label": "Will it rain in Pittsburgh on Jan 2, 2027?",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 35.99,
+    "volume_24h": 1321.0,
+    "score": 0.4441
+   },
+   {
+    "label": "Will the maximum temperature be 74-75\u00b0 on Jan 2, 2027? \u2014 74\u00b0 to 75\u00b0",
+    "side": "yes",
+    "price": 0.85,
+    "hours_to_close": 35.97,
+    "volume_24h": 348.38,
+    "score": 0.4408
+   },
+   {
+    "label": "Will Donald Trump make between 80 and 99 Truth Social posts the week of Dec 27, 2026? \u2014 80-99",
+    "side": "no",
+    "price": 0.87,
+    "hours_to_close": 35.97,
+    "volume_24h": 1589.97,
+    "score": 0.4102
+   },
+   {
+    "label": "Will it rain in Philadelphia on Jan 2, 2027?",
+    "side": "yes",
+    "price": 0.85,
+    "hours_to_close": 35.99,
+    "volume_24h": 371.46,
+    "score": 0.3928
+   }
+  ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 4,
   "watch_graded": 0,
   "api_calls": 41
  },

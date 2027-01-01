@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792020631,
-   106.87,
-   106.53
-  ],
-  [
    1792021530,
    106.87,
    106.44
@@ -40980,17 +40975,22 @@
    1798797645,
    68.712,
    68.712
+  ],
+  [
+   1798798526,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798797645,
+  "ts": 1798798526,
   "error": null,
-  "markets_scanned": 2160,
-  "candidates": 35,
+  "markets_scanned": 572,
+  "candidates": 6,
   "rejections": {
-   "too little volume": 1731,
-   "no favorite in 80-95c band": 343,
-   "spread too wide": 50,
+   "too little volume": 494,
+   "no favorite in 80-95c band": 57,
+   "spread too wide": 14,
    "nothing for sale at the ask": 1
   },
   "opened": [],
@@ -40998,74 +40998,58 @@
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Will it rain in San Antonio on Jan 1, 2027?",
-    "side": "no",
-    "price": 0.95,
-    "hours_to_close": 19.99,
-    "volume_24h": 12511.08,
-    "score": 0.6808
-   },
-   {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $50,500 or above",
-    "side": "no",
-    "price": 0.91,
-    "hours_to_close": 11.99,
-    "volume_24h": 43751.78,
-    "score": 0.6767
-   },
-   {
-    "label": "Bitcoin price on Jan 1, 2027? \u2014 $48,500 or above",
-    "side": "yes",
-    "price": 0.89,
-    "hours_to_close": 11.99,
-    "volume_24h": 35100.72,
-    "score": 0.6567
-   },
-   {
-    "label": "Will the maximum temperature be 46-47\u00b0 on Jan 1, 2027? \u2014 46\u00b0 to 47\u00b0",
-    "side": "no",
-    "price": 0.93,
-    "hours_to_close": 18.97,
-    "volume_24h": 6394.8,
-    "score": 0.6495
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $48,000 to 48,499.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 11.99,
-    "volume_24h": 1641.06,
-    "score": 0.6479
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $50,500 to 50,999.99",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 11.99,
-    "volume_24h": 1310.49,
-    "score": 0.6406
-   },
-   {
-    "label": "Bitcoin price range on Jan 1, 2027? \u2014 $48,500 to 48,999.99",
-    "side": "no",
-    "price": 0.84,
-    "hours_to_close": 11.99,
-    "volume_24h": 7633.1,
-    "score": 0.598
-   },
-   {
     "label": "Will the maximum temperature be 78-79\u00b0 on Jan 1, 2027? \u2014 78\u00b0 to 79\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 20.97,
+    "hours_to_close": 20.73,
     "volume_24h": 1112.27,
-    "score": 0.5964
+    "score": 0.5971
+   },
+   {
+    "label": "Will the maximum temperature be 57-58\u00b0 on Jan 1, 2027? \u2014 57\u00b0 to 58\u00b0",
+    "side": "no",
+    "price": 0.91,
+    "hours_to_close": 20.73,
+    "volume_24h": 458.15,
+    "score": 0.5382
+   },
+   {
+    "label": "Will it rain in San Francisco on Jan 1, 2027?",
+    "side": "yes",
+    "price": 0.9,
+    "hours_to_close": 21.74,
+    "volume_24h": 16870.44,
+    "score": 0.5257
+   },
+   {
+    "label": "Will it rain in Seattle on Jan 1, 2027?",
+    "side": "no",
+    "price": 0.82,
+    "hours_to_close": 21.74,
+    "volume_24h": 8705.69,
+    "score": 0.4912
+   },
+   {
+    "label": "Will the minimum temperature be 49-50\u00b0 on Jan 1, 2027? \u2014 49\u00b0 to 50\u00b0",
+    "side": "no",
+    "price": 0.92,
+    "hours_to_close": 21.73,
+    "volume_24h": 977.42,
+    "score": 0.47
+   },
+   {
+    "label": "Will the maximum temperature be 63-64\u00b0 on Jan 1, 2027? \u2014 63\u00b0 to 64\u00b0",
+    "side": "no",
+    "price": 0.8,
+    "hours_to_close": 20.73,
+    "volume_24h": 1214.91,
+    "score": 0.3599
    }
   ],
   "skipped": {},
-  "watch_added": 1,
+  "watch_added": 0,
   "watch_graded": 0,
-  "api_calls": 47
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

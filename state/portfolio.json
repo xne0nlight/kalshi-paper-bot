@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792049444,
-   106.89,
-   105.63
-  ],
-  [
    1792050334,
    106.89,
    105.63
@@ -40980,17 +40975,22 @@
    1798826423,
    68.712,
    68.712
+  ],
+  [
+   1798827323,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798826423,
+  "ts": 1798827323,
   "error": null,
   "markets_scanned": 901,
-  "candidates": 7,
+  "candidates": 12,
   "rejections": {
-   "too little volume": 845,
-   "no favorite in 80-95c band": 42,
-   "spread too wide": 7
+   "too little volume": 834,
+   "no favorite in 80-95c band": 50,
+   "spread too wide": 5
   },
   "opened": [],
   "settled": [],
@@ -41000,63 +41000,71 @@
     "label": "Will it rain in Dallas on Jan 2, 2027?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.99,
+    "hours_to_close": 35.74,
     "volume_24h": 2035.7,
-    "score": 0.5982
+    "score": 0.5985
    },
    {
     "label": "Will it rain in Pittsburgh on Jan 2, 2027?",
     "side": "no",
-    "price": 0.91,
-    "hours_to_close": 34.99,
-    "volume_24h": 1323.0,
-    "score": 0.5454
+    "price": 0.9,
+    "hours_to_close": 34.74,
+    "volume_24h": 1432.57,
+    "score": 0.5383
+   },
+   {
+    "label": "Will the maximum temperature be 76-77\u00b0 on Jan 2, 2027? \u2014 76\u00b0 to 77\u00b0",
+    "side": "no",
+    "price": 0.93,
+    "hours_to_close": 34.73,
+    "volume_24h": 396.73,
+    "score": 0.5265
    },
    {
     "label": "Will the maximum temperature be 44-45\u00b0 on Jan 2, 2027? \u2014 44\u00b0 to 45\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 34.98,
+    "hours_to_close": 34.73,
     "volume_24h": 210.0,
-    "score": 0.5256
+    "score": 0.5259
+   },
+   {
+    "label": "Will it snow in Washington, DC on Jan 2, 2027?",
+    "side": "no",
+    "price": 0.94,
+    "hours_to_close": 34.73,
+    "volume_24h": 331.1,
+    "score": 0.4807
    },
    {
     "label": "Will it rain in Providence on Jan 2, 2027?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 238.43,
-    "score": 0.4797
+    "score": 0.48
    },
    {
     "label": "Will the maximum temperature be 72-73\u00b0 on Jan 2, 2027? \u2014 72\u00b0 to 73\u00b0",
     "side": "no",
-    "price": 0.89,
-    "hours_to_close": 34.98,
-    "volume_24h": 504.07,
-    "score": 0.444
+    "price": 0.91,
+    "hours_to_close": 34.73,
+    "volume_24h": 547.07,
+    "score": 0.467
    },
    {
     "label": "Will it rain in Philadelphia on Jan 2, 2027?",
     "side": "yes",
     "price": 0.85,
-    "hours_to_close": 34.99,
+    "hours_to_close": 34.74,
     "volume_24h": 372.46,
-    "score": 0.3941
-   },
-   {
-    "label": "Will it rain in San Antonio on Jan 2, 2027?",
-    "side": "no",
-    "price": 0.8,
-    "hours_to_close": 35.99,
-    "volume_24h": 565.12,
-    "score": 0.3065
+    "score": 0.3945
    }
   ],
   "skipped": {},
   "watch_added": 3,
   "watch_graded": 0,
-  "api_calls": 42
+  "api_calls": 41
  },
  "shadow_since": 1791904549,
  "phase": {

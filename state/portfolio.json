@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792048535,
-   106.89,
-   105.63
-  ],
-  [
    1792049444,
    106.89,
    105.63
@@ -40980,73 +40975,86 @@
    1798825523,
    68.712,
    68.712
+  ],
+  [
+   1798826423,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798825523,
+  "ts": 1798826423,
   "error": null,
-  "markets_scanned": 785,
-  "candidates": 6,
+  "markets_scanned": 901,
+  "candidates": 7,
   "rejections": {
-   "too little volume": 738,
-   "no favorite in 80-95c band": 36,
-   "spread too wide": 5
+   "too little volume": 845,
+   "no favorite in 80-95c band": 42,
+   "spread too wide": 7
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
+    "label": "Will it rain in Dallas on Jan 2, 2027?",
+    "side": "no",
+    "price": 0.95,
+    "hours_to_close": 35.99,
+    "volume_24h": 2035.7,
+    "score": 0.5982
+   },
+   {
     "label": "Will it rain in Pittsburgh on Jan 2, 2027?",
     "side": "no",
     "price": 0.91,
-    "hours_to_close": 35.24,
-    "volume_24h": 1321.0,
-    "score": 0.545
+    "hours_to_close": 34.99,
+    "volume_24h": 1323.0,
+    "score": 0.5454
    },
    {
     "label": "Will the maximum temperature be 44-45\u00b0 on Jan 2, 2027? \u2014 44\u00b0 to 45\u00b0",
     "side": "no",
-    "price": 0.94,
-    "hours_to_close": 35.23,
+    "price": 0.95,
+    "hours_to_close": 34.98,
     "volume_24h": 210.0,
-    "score": 0.5153
-   },
-   {
-    "label": "Will it snow in Washington, DC on Jan 2, 2027?",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 35.23,
-    "volume_24h": 331.1,
-    "score": 0.48
+    "score": 0.5256
    },
    {
     "label": "Will it rain in Providence on Jan 2, 2027?",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 238.43,
-    "score": 0.4794
+    "score": 0.4797
+   },
+   {
+    "label": "Will the maximum temperature be 72-73\u00b0 on Jan 2, 2027? \u2014 72\u00b0 to 73\u00b0",
+    "side": "no",
+    "price": 0.89,
+    "hours_to_close": 34.98,
+    "volume_24h": 504.07,
+    "score": 0.444
    },
    {
     "label": "Will it rain in Philadelphia on Jan 2, 2027?",
     "side": "yes",
     "price": 0.85,
-    "hours_to_close": 35.24,
+    "hours_to_close": 34.99,
     "volume_24h": 372.46,
-    "score": 0.3938
+    "score": 0.3941
    },
    {
-    "label": "Will the maximum temperature be 74-75\u00b0 on Jan 2, 2027? \u2014 74\u00b0 to 75\u00b0",
-    "side": "yes",
-    "price": 0.84,
-    "hours_to_close": 35.23,
-    "volume_24h": 357.38,
-    "score": 0.3325
+    "label": "Will it rain in San Antonio on Jan 2, 2027?",
+    "side": "no",
+    "price": 0.8,
+    "hours_to_close": 35.99,
+    "volume_24h": 565.12,
+    "score": 0.3065
    }
   ],
   "skipped": {},
-  "watch_added": 2,
+  "watch_added": 3,
   "watch_graded": 0,
   "api_calls": 42
  },

@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792023329,
-   106.87,
-   106.67
-  ],
-  [
    1792024230,
    106.87,
    106.79
@@ -40980,59 +40975,49 @@
    1798800331,
    68.712,
    68.712
+  ],
+  [
+   1798801224,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798800331,
+  "ts": 1798801224,
   "error": null,
-  "markets_scanned": 572,
-  "candidates": 4,
+  "markets_scanned": 539,
+  "candidates": 2,
   "rejections": {
-   "too little volume": 494,
-   "no favorite in 80-95c band": 57,
-   "spread too wide": 17
+   "too little volume": 480,
+   "no favorite in 80-95c band": 43,
+   "spread too wide": 12,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
   "halt": "Drawdown brake: 37.3% below peak. New bets paused \u2014 review settings before resetting.",
   "top_candidates": [
    {
-    "label": "Will the maximum temperature be 78-79\u00b0 on Jan 1, 2027? \u2014 78\u00b0 to 79\u00b0",
-    "side": "no",
-    "price": 0.94,
-    "hours_to_close": 20.22,
-    "volume_24h": 1112.27,
-    "score": 0.5986
-   },
-   {
-    "label": "Will the maximum temperature be 57-58\u00b0 on Jan 1, 2027? \u2014 57\u00b0 to 58\u00b0",
-    "side": "no",
-    "price": 0.9,
-    "hours_to_close": 20.22,
-    "volume_24h": 545.55,
-    "score": 0.5354
-   },
-   {
     "label": "Will it rain in Seattle on Jan 1, 2027?",
     "side": "no",
-    "price": 0.85,
-    "hours_to_close": 21.24,
-    "volume_24h": 8791.04,
-    "score": 0.4729
+    "price": 0.82,
+    "hours_to_close": 20.99,
+    "volume_24h": 9116.24,
+    "score": 0.4448
    },
    {
     "label": "Will the maximum temperature be 45-46\u00b0 on Jan 1, 2027? \u2014 45\u00b0 to 46\u00b0",
     "side": "no",
     "price": 0.85,
-    "hours_to_close": 21.22,
+    "hours_to_close": 20.98,
     "volume_24h": 1834.65,
-    "score": 0.4219
+    "score": 0.4226
    }
   ],
   "skipped": {},
   "watch_added": 0,
   "watch_graded": 0,
-  "api_calls": 48
+  "api_calls": 42
  },
  "shadow_since": 1791904549,
  "phase": {

@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792089035,
-   108.26,
-   103.74
-  ],
-  [
    1792089933,
    108.26,
    105.51
@@ -40980,17 +40975,23 @@
    1798866024,
    68.712,
    68.712
+  ],
+  [
+   1798866924,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798866024,
+  "ts": 1798866924,
   "error": null,
   "markets_scanned": 1813,
-  "candidates": 59,
+  "candidates": 63,
   "rejections": {
-   "too little volume": 1502,
-   "no favorite in 80-95c band": 221,
-   "spread too wide": 31
+   "too little volume": 1495,
+   "no favorite in 80-95c band": 232,
+   "spread too wide": 21,
+   "nothing for sale at the ask": 2
   },
   "opened": [],
   "settled": [],
@@ -41000,70 +41001,70 @@
     "label": "Bitcoin price on Jan 2, 2027? \u2014 $49,000 or above",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 16.99,
-    "volume_24h": 57724.22,
-    "score": 0.6913
+    "hours_to_close": 16.74,
+    "volume_24h": 57802.22,
+    "score": 0.6923
    },
    {
     "label": "Bitcoin price on Jan 2, 2027? \u2014 $45,000 or above",
     "side": "yes",
     "price": 0.94,
-    "hours_to_close": 16.99,
-    "volume_24h": 89803.01,
-    "score": 0.6813
+    "hours_to_close": 16.74,
+    "volume_24h": 89816.42,
+    "score": 0.6823
    },
    {
     "label": "Bitcoin price on Jan 2, 2027? \u2014 $48,750 or above",
     "side": "no",
     "price": 0.93,
-    "hours_to_close": 16.99,
-    "volume_24h": 44445.83,
-    "score": 0.6713
+    "hours_to_close": 16.74,
+    "volume_24h": 44740.41,
+    "score": 0.6723
    },
    {
     "label": "Bitcoin price on Jan 2, 2027? \u2014 $45,250 or above",
     "side": "yes",
     "price": 0.92,
-    "hours_to_close": 16.99,
-    "volume_24h": 52426.43,
-    "score": 0.6613
+    "hours_to_close": 16.74,
+    "volume_24h": 53476.86,
+    "score": 0.6623
    },
    {
     "label": "Ethereum price at Jan 2, 2027 at 5pm EST? \u2014 $1,600 or above",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.99,
-    "volume_24h": 4331.13,
-    "score": 0.6541
+    "hours_to_close": 16.74,
+    "volume_24h": 4573.61,
+    "score": 0.6569
    },
    {
     "label": "Bitcoin price on Jan 2, 2027? \u2014 $48,500 or above",
     "side": "no",
     "price": 0.9,
-    "hours_to_close": 16.99,
-    "volume_24h": 42241.77,
-    "score": 0.6413
+    "hours_to_close": 16.74,
+    "volume_24h": 42297.55,
+    "score": 0.6423
    },
    {
     "label": "Bitcoin price range on Jan 2, 2027? \u2014 $47,750 to 47,999.99",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 16.99,
-    "volume_24h": 2362.34,
-    "score": 0.6343
+    "hours_to_close": 16.74,
+    "volume_24h": 2375.34,
+    "score": 0.6355
    },
    {
     "label": "Bitcoin price on Jan 2, 2027? \u2014 $45,500 or above",
     "side": "yes",
     "price": 0.89,
-    "hours_to_close": 16.99,
-    "volume_24h": 44714.09,
-    "score": 0.6313
+    "hours_to_close": 16.74,
+    "volume_24h": 45246.26,
+    "score": 0.6323
    }
   ],
   "skipped": {},
   "watch_added": 0,
-  "watch_graded": 2,
+  "watch_graded": 1,
   "api_calls": 41
  },
  "shadow_since": 1791904549,

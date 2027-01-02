@@ -15982,11 +15982,6 @@
  ],
  "equity_history": [
   [
-   1792121476,
-   105.54,
-   103.91
-  ],
-  [
    1792122368,
    105.54,
    104.33
@@ -40980,17 +40975,22 @@
    1798888523,
    68.712,
    68.712
+  ],
+  [
+   1798889424,
+   68.712,
+   68.712
   ]
  ],
  "last_run": {
-  "ts": 1798888523,
+  "ts": 1798889424,
   "error": null,
   "markets_scanned": 130,
-  "candidates": 4,
+  "candidates": 5,
   "rejections": {
    "too little volume": 78,
-   "no favorite in 80-95c band": 46,
-   "spread too wide": 2
+   "no favorite in 80-95c band": 44,
+   "spread too wide": 3
   },
   "opened": [],
   "settled": [],
@@ -41000,37 +41000,45 @@
     "label": "Will the maximum temperature be <62\u00b0 on Jan 2, 2027? \u2014 61\u00b0 or below",
     "side": "no",
     "price": 0.88,
-    "hours_to_close": 20.73,
+    "hours_to_close": 20.48,
     "volume_24h": 5794.02,
-    "score": 0.5908
+    "score": 0.5915
    },
    {
     "label": "Will the maximum temperature be 54-55\u00b0 on Jan 2, 2027? \u2014 54\u00b0 to 55\u00b0",
     "side": "no",
     "price": 0.94,
-    "hours_to_close": 20.73,
-    "volume_24h": 604.21,
-    "score": 0.5772
+    "hours_to_close": 20.48,
+    "volume_24h": 616.01,
+    "score": 0.5786
    },
    {
     "label": "Will the maximum temperature be 47-48\u00b0 on Jan 2, 2027? \u2014 47\u00b0 to 48\u00b0",
     "side": "no",
     "price": 0.95,
-    "hours_to_close": 20.73,
+    "hours_to_close": 20.48,
     "volume_24h": 277.1,
-    "score": 0.5119
+    "score": 0.5626
+   },
+   {
+    "label": "Will it rain in Seattle on Jan 2, 2027?",
+    "side": "yes",
+    "price": 0.84,
+    "hours_to_close": 20.49,
+    "volume_24h": 7693.01,
+    "score": 0.5607
    },
    {
     "label": "Will the maximum temperature be 58-59\u00b0 on Jan 2, 2027? \u2014 58\u00b0 to 59\u00b0",
     "side": "no",
     "price": 0.83,
-    "hours_to_close": 20.73,
+    "hours_to_close": 20.48,
     "volume_24h": 784.3,
-    "score": 0.4757
+    "score": 0.4764
    }
   ],
   "skipped": {},
-  "watch_added": 0,
+  "watch_added": 1,
   "watch_graded": 0,
   "api_calls": 42
  },
